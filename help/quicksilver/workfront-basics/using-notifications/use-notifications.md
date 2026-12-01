@@ -17,10 +17,10 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: eb88b92afb906ee997f96d5dbad2d5b8de62b8c2
 workflow-type: tm+mt
-source-wordcount: '120'
-ht-degree: 73%
+source-wordcount: '123'
+ht-degree: 71%
 ---
 # Verwenden von Benachrichtigungen: Artikelindex
 
@@ -32,7 +32,7 @@ Dieser Abschnitt enthält die folgenden Artikel:
 
 * [[!DNL Adobe Workfront]-Benachrichtigungen](../../workfront-basics/using-notifications/wf-notifications.md)
 * [Ändern Ihrer eigenen E-Mail-Benachrichtigungen](../../workfront-basics/using-notifications/activate-or-deactivate-your-own-event-notifications.md)
-* [Elemente in abonnieren [!DNL Adobe Workfront]](../../workfront-basics/using-notifications/subscribe-to-items-in-workfront.md)
+* [Elemente in  [!DNL Adobe Workfront] abonnieren](../../workfront-basics/using-notifications/subscribe-to-items-in-workfront.md)
 * [Überblick über In-App-Benachrichtigungen](../../workfront-basics/using-notifications/in-app-notifications-overview.md)
 * [Anzeigen und Verwalten von In-App-Benachrichtigungen](../../workfront-basics/using-notifications/view-and-manage-in-app-notifications.md)
 * [Aktivieren der E-Mail-Zustellung in der Sandbox-Umgebung in der Vorschau](../../workfront-basics/using-notifications/enable-delivery-emails-from-preview-sandbox-environment.md)
@@ -53,3 +53,4 @@ Dieser Abschnitt enthält die folgenden Artikel:
 * [Benachrichtigungen: Verschiedene Informationen](../../workfront-basics/using-notifications/notifications-misc-information.md)
 * [Benachrichtigungen: Von mir eingereichte Anfragen](../../workfront-basics/using-notifications/notifications-requests-i-have-made.md)
 * [Benachrichtigungen: Delegierung](../../workfront-basics/using-notifications/notifications-delegation.md)
+* [Benachrichtigungen: Einheitliche Genehmigungen](/help/quicksilver/workfront-basics/using-notifications/notifications-unified-approvals.md)
