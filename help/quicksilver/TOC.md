@@ -3,7 +3,7 @@ user-guide-title: Handbuch für Workfront
 user-guide-description: Nutzen Sie die Dokumente, Tutorials und zusätzlichen Ressourcen, um zu erfahren, wie Sie Adobe Workfront in Ihrem Unternehmen implementieren und effektiv nutzen können.
 role: User
 feature-set: Workfront
-source-git-commit: f826fcc29be7293fe13b40d8e55e2d412341b615
+source-git-commit: f99606351c7bf862b535f1a8c83f7a35ef3053c3
 workflow-type: tm+mt
 source-wordcount: '14776'
 ht-degree: 90%
@@ -23,11 +23,11 @@ ht-degree: 90%
       * [Agile-Verbesserungen im ersten Quartal 2027](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-agile.md)
       * [KI-Verbesserungen für das erste Quartal 2027](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md)
       * [Verbesserungen bei Dokumenten für das erste Quartal 2027](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md)
-      * {hide-from-toc}[Verbesserungen beim Finanzmanagement im ersten Quartal 2027](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-financial-management-enhancements.md)
+      * {hide-from-toc}[Verbesserungen beim Finanzmanagement für das erste Quartal 2027](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-financial-management-enhancements.md)
       * [Projektverbesserungen im ersten Quartal 2027](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-projects.md)
       * [Erstes Quartal 2027 Weitere Verbesserungen](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md)
     * Version 4. Quartal 2026 {#release-26-q4}
-      * [Versionsübersicht für das vierte Quartal 2026](/help/quicksilver/product-announcements/product-releases/26-q4-release-activity/26-q4-release-overview.md)
+      * [Versionsübersicht 4. Quartal 2026](/help/quicksilver/product-announcements/product-releases/26-q4-release-activity/26-q4-release-overview.md)
       * [Verbesserungen für Administratoren im vierten Quartal 2026](/help/quicksilver/product-announcements/product-releases/26-q4-release-activity/26-q4-admin-and-setup.md)
       * [KI-Verbesserungen für das vierte Quartal 2026](/help/quicksilver/product-announcements/product-releases/26-q4-release-activity/26-q4-ai.md)
       * [Verbesserungen bei Dokumenten für das vierte Quartal 2026](/help/quicksilver/product-announcements/product-releases/26-q4-release-activity/26-q4-documents.md)
@@ -275,11 +275,11 @@ ht-degree: 90%
       * [Veröffentlichungen für Adobe Workfront-Planung im ersten Quartal 2025](product-announcements/product-releases/planning-release-activity/planning-release-activity-25-q1.md)
       * [Veröffentlichungen für Adobe Workfront-Planung im vierten Quartal 2024](product-announcements/product-releases/planning-release-activity/planning-release-activity-24-q4.md)
     * Veröffentlichungen für Adobe Workfront – begrenzte Verfügbarkeit{#limited-availability-release-activity}
-      * {hide-from-toc}[Versionsaktivität der Adobe Workfront-Funktionen mit begrenzter Verfügbarkeit](/help/quicksilver/product-announcements/product-releases/limited-availability-release-activity/limited-availability-release-activity-article-index.md)
-      * {hide-from-toc}[Versionsaktivität im ersten Quartal 2027 für Adobe Workfront - Funktionen mit begrenzter Verfügbarkeit](/help/quicksilver/product-announcements/product-releases/limited-availability-release-activity/limited-availability-release-activity-27-q1.md)
-      * {hide-from-toc}[Versionsaktivität für Adobe Workfront im vierten Quartal 2026 - Funktionen mit begrenzter Verfügbarkeit](/help/quicksilver/product-announcements/product-releases/limited-availability-release-activity/limited-availability-release-activity-26-q4.md)
-      * {hide-from-toc}[Versionsaktivität für Adobe Workfront im zweiten Quartal 2026 - Funktionen mit begrenzter Verfügbarkeit](/help/quicksilver/product-announcements/product-releases/limited-availability-release-activity/limited-availability-release-activity-26-q2.md)
-      * {hide-from-toc}[Versionsaktivität im ersten Quartal 2026 für Adobe Workfront - Funktionen mit begrenzter Verfügbarkeit](/help/quicksilver/product-announcements/product-releases/limited-availability-release-activity/limited-availability-release-activity-26-q1.md)
+      * {hide-from-toc}[Adobe Workfront-Funktionen mit begrenzter Verfügbarkeit](/help/quicksilver/product-announcements/product-releases/limited-availability-release-activity/limited-availability-release-activity-article-index.md)
+      * {hide-from-toc}[Versionsaktivität im ersten Quartal 2027 für Funktionen mit eingeschränkter Verfügbarkeit von Adobe Workfront](/help/quicksilver/product-announcements/product-releases/limited-availability-release-activity/limited-availability-release-activity-27-q1.md)
+      * {hide-from-toc}[Versionsaktivität für Adobe Workfront im vierten Quartal 2026 - eingeschränkte Verfügbarkeit](/help/quicksilver/product-announcements/product-releases/limited-availability-release-activity/limited-availability-release-activity-26-q4.md)
+      * {hide-from-toc}[Versionsaktivität für das zweite Quartal 2026 für Funktionen mit begrenzter Verfügbarkeit von Adobe Workfront](/help/quicksilver/product-announcements/product-releases/limited-availability-release-activity/limited-availability-release-activity-26-q2.md)
+      * {hide-from-toc}[Versionsaktivität im ersten Quartal 2026 für Funktionen mit eingeschränkter Verfügbarkeit von Adobe Workfront](/help/quicksilver/product-announcements/product-releases/limited-availability-release-activity/limited-availability-release-activity-26-q1.md)
     * Adobe Workfront-Szenarienplaner – Veröffentlichungen {#scenario-planner-release}
       * [Adobe Workfront-Szenarienplaner – Veröffentlichungen](product-announcements/product-releases/scenario-planner-release-activity/sp-release-activity.md)
       * [Adobe Workfront-Szenarienplaner mit Version 21.3](product-announcements/product-releases/scenario-planner-release-activity/sp-release-21-3.md)
@@ -458,11 +458,11 @@ ht-degree: 90%
       * [Benutzerdefiniertes SMTP als Option für ausgehende E-Mails entfernen](product-announcements/announcements/announcement-archive/remove-custom-smtp.md)
   * Beta-Programme {#beta}
     * [Beta-Programme](product-announcements/betas/betas.md)
-    * {hide-from-toc}[Beta-Programm für die Funktion „Connected Organisations“](product-announcements/betas/connected-organizations-beta/connected-organization-beta.md)
+    * {hide-from-toc}[Funktion der verbundenen Organisationen - Beta-Programm](product-announcements/betas/connected-organizations-beta/connected-organization-beta.md)
     * Beta-Version von Arbeitsflächen-Dashboards {#canvas-dashboards-beta}
       * [Informationen zur Beta-Version von Arbeitsflächen-Dashboards](product-announcements/betas/canvas-dashboards-beta/canvas-dashboards-beta-information.md)
       * {hide-from-toc}[Reporting-Arbeitsfläche - Betaversion - Übersicht](product-announcements/betas/canvas-dashboards-beta/reporting-canvas-beta-overview.md)
-      * {hide-from-toc}[Canvas Dashboards - Betaversion: Versionsaktivität](product-announcements/betas/canvas-dashboards-beta/canvas-dashboards-release-activity.md)
+      * {hide-from-toc}[Beta-Version von Canvas-Dashboards: Versionsaktivität](product-announcements/betas/canvas-dashboards-beta/canvas-dashboards-release-activity.md)
     * Beta-Version des neuen Kommentierungserlebnisses {#new-commenting-experience-beta}
       * {hide-from-toc}[Neue Beta-Kommentar-Erlebnisinformationen](product-announcements/betas/new-commenting-experience-beta/new-commenting-beta-experience-information.md)
       * {hide-from-toc}[Neues Kommentarerlebnis](product-announcements/betas/new-commenting-experience-beta/unified-commenting-experience.md)
@@ -610,11 +610,11 @@ ht-degree: 90%
       * {hide-from-toc}[Single Sign-on: Artikelindex](administration-and-setup/add-users/single-sign-on/single-sign-on.md)
       * {hide-from-toc}[Übersicht über Single Sign-on](administration-and-setup/add-users/single-sign-on/sso-in-workfront.md)
       * {hide-from-toc}[Benutzer für einmaliges Anmelden aktualisieren](administration-and-setup/add-users/single-sign-on/update-users-sso.md)
-      * {hide-from-toc}[Konfigurieren von Workfront mit SAML 2.0](administration-and-setup/add-users/single-sign-on/configure-workfront-saml-2.md)
-      * {hide-from-toc}[Aktualisieren von SAML 2.0-Metadaten im Identitätsanbieter](administration-and-setup/add-users/single-sign-on/update-saml-2-metadata-ip.md)
+      * {hide-from-toc}[Workfront mit SAML 2.0 konfigurieren](administration-and-setup/add-users/single-sign-on/configure-workfront-saml-2.md)
+      * {hide-from-toc}[SAML 2.0-Metadaten im Identitätsanbieter aktualisieren](administration-and-setup/add-users/single-sign-on/update-saml-2-metadata-ip.md)
       * {hide-from-toc}[Konfigurieren von Adobe Workfront mit SAML 2.0 mithilfe von ADFS](administration-and-setup/add-users/single-sign-on/configure-workfront-saml-2-adfs.md)
       * {hide-from-toc}[Aktivieren von Outlook für Workfront und SAML 2.0](administration-and-setup/add-users/single-sign-on/enable-outlook-for-use-w-wf-and-saml-2.md)
-      * {hide-from-toc}[Deaktivieren von Single Sign-on](administration-and-setup/add-users/single-sign-on/deactivate-sso.md)
+      * {hide-from-toc}[Single Sign-on deaktivieren](administration-and-setup/add-users/single-sign-on/deactivate-sso.md)
     * Erstellen und Verwalten von Teams {#create-manage-teams}
       * [Verwalten von Teams](administration-and-setup/add-users/create-and-manage-teams/create-and-manage-teams.md)
       * [Erstellen eines Teams](administration-and-setup/add-users/create-and-manage-teams/create-a-team-from-setup.md)
@@ -746,8 +746,8 @@ ht-degree: 90%
       * [Ändern der Workfront-Domain](administration-and-setup/manage-workfront/security/change-your-workfront-domain.md)
       * [Verwalten von API-Schlüsseln](administration-and-setup/manage-workfront/security/manage-api-keys.md)
       * [Datenschutzrichtlinie](administration-and-setup/manage-workfront/security/workfront-privacy-policy.md)
-      * {hide-from-toc}[Erweiterte Authentifizierung - Übersicht](administration-and-setup/manage-workfront/security/get-started-enhanced-authentication.md)
-      * {hide-from-toc}[Aktualisieren von SAML 2.0-Metadaten in Ihrem IDP bei Verwendung der erweiterten Authentifizierung](administration-and-setup/add-users/single-sign-on/update-saml-2-metadata-ip-eauth.md)
+      * {hide-from-toc}[Übersicht über die erweiterte Authentifizierung](administration-and-setup/manage-workfront/security/get-started-enhanced-authentication.md)
+      * {hide-from-toc}[SAML 2.0-Metadaten in Ihrem IDP bei Verwendung der erweiterten Authentifizierung aktualisieren](administration-and-setup/add-users/single-sign-on/update-saml-2-metadata-ip-eauth.md)
     * Wechselkurse {#exchange-rates}
       * [Wechselkurse](administration-and-setup/manage-workfront/exchange-rates/exchange-rates.md)
       * [Einrichten von Wechselkursen](administration-and-setup/manage-workfront/exchange-rates/set-up-exchange-rates.md)
@@ -891,7 +891,7 @@ ht-degree: 90%
     * [Nicht authentifizierte E-Mail wird nicht akzeptiert](administration-and-setup/tips-tricks-and-troubleshooting/unauthenticated-email-not-accepted-domains-dmarc-policy.md)
     * [Workfront: ZScaler-Einstellungen können die Leistung beeinträchtigen](administration-and-setup/tips-tricks-and-troubleshooting/zscaler-affects-performance.md)
     * [Benutzeranmeldeinformationen im Vergleich zu SAML-Anmeldeinformationen](administration-and-setup/tips-tricks-and-troubleshooting/wf-user-credentials-vs-saml-user-credentials.md)
-    * {hide-from-toc}[Die automatischen Upgrade-Optionen in den Zugriffsebenen müssen aktualisiert werden](administration-and-setup/tips-tricks-and-troubleshooting/update-auto-upgrade-in-access-levels.md)
+    * {hide-from-toc}[Optionen für das automatische Upgrade in den Zugriffsebenen aktualisieren](administration-and-setup/tips-tricks-and-troubleshooting/update-auto-upgrade-in-access-levels.md)
 * Adobe Workfront – Grundlagen {#basics}
   * [Adobe Workfront – Grundlagen: Artikelindex](workfront-basics/workfront-basics.md)
   * [Glossar zur Terminologie von Adobe Workfront](workfront-basics/navigate-workfront/workfront-navigation/workfront-terminology-glossary.md)
@@ -1056,7 +1056,7 @@ ht-degree: 90%
       * [Verwalten Ihres Adobe Workfront-Kontos](workfront-basics/manage-your-account-and-profile/managing-your-workfront-account/manage-workfront-account.md)
       * [Anmelden bei Adobe Workfront](workfront-basics/manage-your-account-and-profile/managing-your-workfront-account/log-in-to-workfront.md)
       * [Abmelden von Adobe Workfront](workfront-basics/manage-your-account-and-profile/managing-your-workfront-account/log-out-of-workfront.md)
-      * {hide-from-toc}[Zurücksetzen des Passworts eines Benutzers mit erweiterter Authentifizierung](workfront-basics/manage-your-account-and-profile/managing-your-workfront-account/reset-user-password-eauth.md)
+      * {hide-from-toc}[Benutzerkennwort mit erweiterter Authentifizierung zurücksetzen](workfront-basics/manage-your-account-and-profile/managing-your-workfront-account/reset-user-password-eauth.md)
       * [Erhalten von E-Mail-Einladungen und Erstellen eines Passworts für Adobe Workfront](workfront-basics/manage-your-account-and-profile/managing-your-workfront-account/receive-email-invitations.md)
       * [Erstellen eines Kontos in [!DNL Adobe Workfront] als externer Benutzer bzw. externe Benutzerin](workfront-basics/manage-your-account-and-profile/managing-your-workfront-account/create-account-external-user.md)
       * [Zurücksetzen Ihres Passworts](workfront-basics/manage-your-account-and-profile/managing-your-workfront-account/reset-your-password.md)
@@ -1225,7 +1225,7 @@ ht-degree: 90%
     * [Löschen von Dokumenten](documents/managing-documents/delete-documents.md)
     * [Einfügen von Bildern aus der Zwischenablage](documents/managing-documents/paste-image-clipboard.md)
     * [Massenbearbeitung von Dokumenten](/help/quicksilver/documents/managing-documents/bulk-edit-documents.md)
-    * {hide-from-toc}[AddBuilder in Workfront Document Details](/help/quicksilver/documents/managing-documents/app-builder-doc-details.md)
+    * {hide-from-toc}[AddBuilder in Workfront-Dokumentdetails](/help/quicksilver/documents/managing-documents/app-builder-doc-details.md)
   * Organisieren von Dokumenten {#organize-documents}
     * [Organisieren von Dokumenten](documents/organizing-documents/organize-documents.md)
     * [Erstellen von Dokumentordnern](documents/organizing-documents/create-documents-folder.md)
@@ -1340,7 +1340,7 @@ ht-degree: 90%
       * [Grundlegendes zu Projektmetriken](manage-work/projects/manage-projects/project-metrics.md)
       * [Überblick über Projektbeschränkungen](manage-work/projects/manage-projects/project-maximums.md)
       * [Zusammenfassen von Aktualisierungen mit dem KI-Assistenten](/help/quicksilver/manage-work/projects/manage-projects/summarize-projects-ai-assistant.md)
-      * {hide-from-toc}[Verwenden Sie den Projektkoordinator](/help/quicksilver/manage-work/projects/manage-projects/use-project-coordinator.md)
+      * {hide-from-toc}[Verwenden des Projektkoordinators](/help/quicksilver/manage-work/projects/manage-projects/use-project-coordinator.md)
       * [Übersicht über das Dokumentenmanagement für Projekte und zugehörige Objekte](manage-work/projects/manage-projects/manage-documents-on-projects.md)
     * Erstellen und Verwalten von Projektvorlagen {#create-and-manage-project-templates}
       * [Erstellen und Verwalten von Projektvorlagen: Artikelindex](manage-work/projects/create-and-manage-templates/create-manage-templates.md)
@@ -1637,7 +1637,7 @@ ht-degree: 90%
 * Reporting {#reporting}
   * [Berichte und Dashboards: Artikelindex](reports-and-dashboards/reports-and-dashboards-overview.md)
   * Dashboards für die Arbeitsfläche {#canvas-dashboards}
-    * {hide-from-toc}[Arbeitsflächen-Dashboards - Übersicht](reports-and-dashboards/canvas-dashboards/canvas-dashboards-overview.md)
+    * {hide-from-toc}[Übersicht über die Arbeitsflächen-Dashboards](reports-and-dashboards/canvas-dashboards/canvas-dashboards-overview.md)
     * [Verwenden von Arbeitsflächen-Dashboards](/help/quicksilver/reports-and-dashboards/canvas-dashboards/use-canvas-dashboards.md)
     * Erstellen von Dashboards {#create-dashboards}
       * [Erstellen von Arbeitsflächen-Dashboards: Artikelindex](/help/quicksilver/reports-and-dashboards/canvas-dashboards/create-dashboards/create-dashboards-article-index.md)
@@ -1663,7 +1663,7 @@ ht-degree: 90%
       * [Verwalten von Berichten: Artikelindex](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/manage-reports-article-index.md)
       * [Bearbeiten eines Berichts in einem Arbeitsflächen-Dashboard](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/edit-a-report.md)
       * [Filtern eines Berichts in einem Arbeitsflächen-Dashboard](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/filter-a-report.md)
-      * [Referenz zum Berichtsfilter für Canvas-Dashboards](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/filter-reference.md)
+      * [Berichtsfilterreferenz für Arbeitsflächen-Dashboards](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/filter-reference.md)
       * [Gruppieren von Berichtsdaten in einem Arbeitsflächen-Dashboard](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md)
       * [Kopieren und Verschieben von Berichten in Arbeitsflächen-Dashboards](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/duplicate-a-report.md)
       * [Löschen eines Berichts in einem Arbeitsflächen-Dashboard](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/delete-a-report.md)
@@ -1862,13 +1862,13 @@ ht-degree: 90%
       * [Drucken eines Dashboards](reports-and-dashboards/dashboards/creating-and-managing-dashboards/print-dashboard.md)
       * [Freigeben eines Dashboards](reports-and-dashboards/dashboards/creating-and-managing-dashboards/share-dashboard.md)
       * [Entfernen einer externen Seite aus einem Dashboard](reports-and-dashboards/dashboards/creating-and-managing-dashboards/remove-external-page-from-dashboard.md)
-      * {hide-from-toc}[Arbeitsflächen-Dashboards - Übersicht](reports-and-dashboards/dashboards/creating-and-managing-dashboards/canvas-dashboards-overview.md)
+      * {hide-from-toc}[Übersicht über die Arbeitsflächen-Dashboards](reports-and-dashboards/dashboards/creating-and-managing-dashboards/canvas-dashboards-overview.md)
   * Workfront Data Connect {#data-lake}
     * [Überblick über Workfront Data Connect](reports-and-dashboards/data-lake/data-lake-overview.md)
     * [Erstellen eines Leserkontos oder einer Verbindung für Snowflake](reports-and-dashboards/data-lake/create-a-reader-account.md)
     * [Herstellen einer Verbindung mit Workfront Data Connect](reports-and-dashboards/data-lake/share-data-externally.md)
     * [Datenwörterbuch für Workfront Data Connect](reports-and-dashboards/data-lake/data-dictionary.md)
-    * {hide-from-toc}[Registrieren eines privaten Listeneintrags für Workfront Data Connect](reports-and-dashboards/data-lake/register-a-private-listing.md)
+    * {hide-from-toc}[Privaten Eintrag für Workfront Data Connect registrieren](reports-and-dashboards/data-lake/register-a-private-listing.md)
     * {hide-from-toc}[Datenwörterbuchtest](/help/quicksilver/reports-and-dashboards/data-lake/data-dictionary-test.md)
     * [Beispiele für Workfront Data Connect-Abfragen](reports-and-dashboards/data-lake/basic-query-examples.md)
     * [Anzeigen von Nutzungsmetriken für Workfront Data Connect](reports-and-dashboards/data-lake/view-usage-metrics.md)
@@ -1947,6 +1947,7 @@ ht-degree: 90%
     * [Planen des Rollouts von Adobe Cloud-Speicher](/help/quicksilver/review-and-approve-work/plan-adobe-cloud-storage-rollout.md)
     * [Aktivieren des Adobe-Cloud-Speichers für Ihr Unternehmen](administration-and-setup/set-up-workfront/configure-system-defaults/enable-esm.md)
     * [Konvertieren veralteter Objekte in Adobe Cloud-Speicher](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md)
+    * [Aktualisieren von Workfront Fusion-Szenarien für eine einheitliche Überprüfung und Genehmigung](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md)
   * Arbeitsgenehmigungen {#work-approvals}
     * [Arbeitsgenehmigungen](review-and-approve-work/manage-approvals/manage-approvals.md)
     * [Überblick über den Genehmigungsprozess](review-and-approve-work/manage-approvals/approval-process-in-workfront.md)
@@ -2112,7 +2113,6 @@ ht-degree: 90%
     * [Erste Schritte mit der Integration von Adobe Express und Workfront mit Frame.io](/help/quicksilver/review-and-approve-work/native-integrations/frame-io/express-wf-frame.md)
   * Tipps, Tricks und Fehlerbehebung für Genehmigungen {#ttt-approvals}
     * [Tipps, Tricks und Fehlerbehebung für Genehmigungen: Artikelindex](review-and-approve-work/tips-tricks-troubleshooting-approvals/tips-tricks-troubleshooting-approvals.md)
-    * [Aktualisieren von Workfront Fusion-Szenarien für eine einheitliche Überprüfung und Genehmigung](/help/quicksilver/review-and-approve-work/tips-tricks-troubleshooting-approvals/fusion-remediation-for-unified-approvals.md)
     * [Anzeigen der Anzahl der Korrekturabzugs- und Dokumentenentscheidungen für alle Benutzenden](review-and-approve-work/tips-tricks-troubleshooting-approvals/view-number-of-decisions-for-users.md)
 * Arbeitszeittabellen {#timesheets}
   * [Arbeitszeittabellen: Artikelindex](timesheets/timesheets-all.md)
@@ -2235,9 +2235,9 @@ ht-degree: 90%
   * Best Practices für Adobe Workfront-Planung {#adobe-workfront-planning-best-practices}
     * [Best Practices für Adobe Workfront: Artikelindex](planning/best-practices.md/best-practices-article-index.md)
     * [Stellen Sie Ihr strategisches Zuhause bereit: ein 30-tägiges Launchpad](planning/best-practices.md/30-day-launchpad.md)
-    * [Gestalten Sie Ihren Erfolg: Modellieren Ihrer Kampagnenhierarchie](planning/best-practices.md/model-campaign-hierarchy.md)
+    * [Erfolg gestalten: Kampagnenhierarchie modellieren](planning/best-practices.md/model-campaign-hierarchy.md)
     * [Marketing-Kalender erstellen: keine Decks, nur Klarheit](planning/best-practices.md/marketing-calendar.md)
-    * [Verwandeln Sie Ihren ersten Sieg in nachhaltigen Schwung: ein Playbook für gemanagte Skalierung](planning/best-practices.md/playbook-how-to-scale.md)
+    * [Verwandeln Sie Ihren ersten Gewinn in nachhaltigen Schwung: ein Playbook für gemanagte Skalierung](planning/best-practices.md/playbook-how-to-scale.md)
     * [Brücke bauen: Strategischen Intent mit Projekten verbinden](planning/best-practices.md/the-bridge-connect-strategy-with-projects.md)
   * Architektur von Adobe Workfront-Planung {#adobe-workfront-planning-architecture}
     * [Architektur: Artikelindex](planning/architecture/architecture-information.md)
@@ -2369,7 +2369,7 @@ ht-degree: 90%
       * [Erfassen der Zeit mit dem Adobe Workfront-Plug-in](workfront-integrations-and-apps/adobe-workfront-for-creative-cloud/wf-cc-log-time.md)
       * [Verwalten von  [!DNL Adobe Workfront] -Benachrichtigungen über Adobe Creative Cloud](/help/quicksilver/workfront-integrations-and-apps/adobe-workfront-for-creative-cloud/wf-cc-notifications.md)
     * Hochladen von Dokumenten und Korrekturabzügen mit dem Adobe Workfront-Plug-in für Creative Cloud-Anwendungen {#upload-docs-proofs-wf-cc}
-      * {hide-from-toc}[Hochladen von Dokumenten und Korrekturabzügen aus dem/ [!DNL Adobe Workfront plugin]  in das [!DNL Creative Cloud]](workfront-integrations-and-apps/adobe-workfront-for-creative-cloud/upload-documents-and-proofs.md)
+      * {hide-from-toc}[Dokumente und Korrekturabzüge von der  [!DNL Adobe Workfront plugin]  in die  [!DNL Creative Cloud] hochladen](workfront-integrations-and-apps/adobe-workfront-for-creative-cloud/upload-documents-and-proofs.md)
       * [Hochladen von Dokumenten und Korrekturabzügen mit dem Adobe Workfront-Plug-in für Creative Cloud-Anwendungen](workfront-integrations-and-apps/adobe-workfront-for-creative-cloud/wf-cc-docs-proofs-toc.md)
       * [Hochladen von Korrekturabzügen aus Photoshop](workfront-integrations-and-apps/adobe-workfront-for-creative-cloud/wf-cc-proofs-ps.md)
       * [Hochladen von Dokumenten aus Photoshop](workfront-integrations-and-apps/adobe-workfront-for-creative-cloud/wf-cc-docs-ps.md)
@@ -2635,10 +2635,10 @@ ht-degree: 90%
     * {hide-from-toc}[Workfront Proof Mobile](workfront-proof/wp-mobile/wp-mobile.md)
     * Workfront Proof-Apps {#wf-proof-mobile-apps}
       * {hide-from-toc}[Workfront Proof Mobile Apps](workfront-proof/wp-mobile/wp-mobile-apps/wp-mobile-apps.md)
-      * {hide-from-toc}[Workfront Proof Mobile App](workfront-proof/wp-mobile/wp-mobile-apps/wp-mobile-app-phones.md)
-      * {hide-from-toc}[Workfront Proof Mobile App für Tablets](workfront-proof/wp-mobile/wp-mobile-apps/wp-mobile-app-tablet.md)
+      * {hide-from-toc}[Workfront Proof-Mobile-App](workfront-proof/wp-mobile/wp-mobile-apps/wp-mobile-app-phones.md)
+      * {hide-from-toc}[Workfront Proof-Mobile-App für Tablets](workfront-proof/wp-mobile/wp-mobile-apps/wp-mobile-app-tablet.md)
     * Tipps, Tricks und Fehlerbehebung für die Workfront Proof-App {#ttt-wf-proof-mobile-apps}
-      * {hide-from-toc}[Tipps, Tricks und Fehlerbehebung für die Mobile App von Workfront Proof](workfront-proof/wp-mobile/tips-tricks-and-troubleshooting/tips-tricks-troubleshooting-wp-mobile.md)
+      * {hide-from-toc}[Tipps, Tricks und Fehlerbehebungen für die Workfront Proof Mobile App](workfront-proof/wp-mobile/tips-tricks-and-troubleshooting/tips-tricks-troubleshooting-wp-mobile.md)
       * {hide-from-toc}[Anmeldung bei der Workfront Proof Mobile App nicht möglich](workfront-proof/wp-mobile/tips-tricks-and-troubleshooting/unable-to-log-in.md)
   * Workfront Proof Tech Corner {#wf-proof-tech-corner}
     * [Workfront Proof Tech Corner](workfront-proof/wp-tech-corner/tech-corner.md)
@@ -2776,9 +2776,9 @@ ht-degree: 90%
   * [App Builder: Artikelindex](/help/quicksilver/app-builder/app-builder-toc.md)
   * [Abrufen und Installieren von Anwendungen aus Adobe Exchange](/help/quicksilver/app-builder/install-apps-on-exchange.md)
   * [Erstellen benutzerdefinierter Anwendungen für Workfront mit Adobe App Builder](/help/quicksilver/app-builder/app-builder.md)
-  * {hide-from-toc}[Erstellen von App Builder-Apps mit Claude Code-Kenntnissen](/help/quicksilver/app-builder/build-apps-with-claude-code-skills.md)
+  * {hide-from-toc}[Erstellen von App Builder-Apps mit Claude-Code-Kenntnissen](/help/quicksilver/app-builder/build-apps-with-claude-code-skills.md)
 * {hide-from-toc}[Ausgeblendetes Testdokument](hidden-test.md)
-* {hide-from-toc}[2 ausblenden](hidden-test-2.md)
+* {hide-from-toc}[Ausblenden 2](hidden-test-2.md)
 
 
 

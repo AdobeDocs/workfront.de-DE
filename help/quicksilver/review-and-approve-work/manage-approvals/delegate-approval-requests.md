@@ -36,14 +36,14 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
 workflow-type: tm+mt
 source-wordcount: '1203'
 ht-degree: 3%
 ---
 # Delegieren von Genehmigungsanfragen
 
-Sie können die Ihnen zugewiesene Arbeit vorübergehend delegieren, während Sie abwesend sind. Sie können Aufgaben- und Problemzuweisungen oder Genehmigungsanfragen delegieren. In diesem Artikel wird beschrieben, wie Sie Genehmigungsanforderungen delegieren. Informationen zum Delegieren von Aufgaben- und Problemzuweisungen finden Sie unter [Delegieren von Aufgaben und Problemen](../../manage-work/delegate-work/how-to-delegate-work.md).
+Sie können die Ihnen zugewiesene Arbeit vorübergehend delegieren, während Sie abwesend sind. Sie können Aufgaben- und Problemzuweisungen oder Genehmigungsanfragen delegieren. In diesem Artikel wird beschrieben, wie Sie Genehmigungsanforderungen delegieren. Informationen zum Delegieren von Aufgaben- und Problemzuweisungen finden Sie unter [Aufgaben und Probleme delegieren](../../manage-work/delegate-work/how-to-delegate-work.md).
 
 Sie können die folgenden Arten von Genehmigungen delegieren, unabhängig davon, wie die Genehmigung Ihnen zugewiesen wurde (unabhängig davon, ob sie direkt Ihnen, einem Team, dem Sie angehören, oder Ihrem Aufgabengebiet zugewiesen wurden):
 
@@ -78,7 +78,7 @@ Sie können keine Genehmigungen für Arbeitszeittabellen, Dokumente oder Korrekt
   <tr> 
    <td role="rowheader"><p>Adobe Workfront-Lizenz</p></td> 
    <td>
-   <p>Beitragen oder höher</p>
+   <p>Licht oder höher</p>
    <p>Überprüfen oder höher</p> 
    </td> 
   </tr> 
@@ -99,7 +99,7 @@ Während des festgelegten Genehmigungszeitraums hat der Benutzer, an den Sie ein
 
   >[!NOTE]
   >
-  > Der Adobe Workfront-Administrator kann den Zugriff von Benutzenden auf bestimmte Objekttypen einschränken. Wenn ein(e) Benutzende(r) keinen Zugriff auf einen Objekttyp hat und dem/r Benutzenden eine Genehmigung dieses Typs delegiert wird, hat der/die Benutzende keinen Lesezugriff auf das Objekt. Der Benutzer kann jedoch weiterhin Genehmigungsanfragen von der Seite **Startseite“ genehmigen oder**, wie unter &quot;[&#x200B; Arbeit“ &#x200B;](../../review-and-approve-work/manage-approvals/approving-work.md).\
+  > Der Adobe Workfront-Administrator kann den Zugriff von Benutzenden auf bestimmte Objekttypen einschränken. Wenn ein(e) Benutzende(r) keinen Zugriff auf einen Objekttyp hat und dem/r Benutzenden eine Genehmigung dieses Typs delegiert wird, hat der/die Benutzende keinen Lesezugriff auf das Objekt. Der Benutzer kann jedoch weiterhin Genehmigungsanfragen von der **Startseite** genehmigen oder ablehnen, wie unter [Genehmigen von Arbeit](../../review-and-approve-work/manage-approvals/approving-work.md) beschrieben.\
   >Beispiel: Benutzer A gehört zu Gruppe A. Der Workfront-Administrator hat die Zugriffsrechte von Gruppe A eingeschränkt, sodass Benutzende in dieser Gruppe keine Aufgaben in Workfront sehen können. Wenn eine Aufgabengenehmigungsanfrage an einen Benutzer delegiert wird, kann Benutzer A die Aufgabe, mit der die Genehmigung verknüpft ist, nicht anzeigen. Benutzer A kann jedoch die Genehmigungsanfrage von der Startseite aus genehmigen oder ablehnen.
 
   Informationen dazu, wie der Workfront-Administrator den Zugriff auf Objekttypen innerhalb von Setup einschränken kann, finden Sie unter [Erstellen oder Ändern benutzerdefinierter Zugriffsebenen](../../administration-and-setup/add-users/configure-and-grant-access/create-modify-access-levels.md). 
@@ -133,20 +133,20 @@ Beachten Sie beim Delegieren von Genehmigungen Folgendes:
 
 So delegieren Sie Genehmigungen an einen anderen Benutzer:
 
-1. Klicken Sie oben rechts auf **[!UICONTROL Hauptmenü]** ![Hauptmenüsymbol](assets/main-menu-icon.png) und dann auf **[!UICONTROL Startseite]**.
+1. Klicken Sie oben rechts auf das **[!UICONTROL Hauptmenü]** ![Hauptmenüsymbol](assets/main-menu-icon.png) und dann auf **[!UICONTROL Startseite]**.
 1. (Bedingt) Klicken Sie auf **Anpassen**, um das Widget **Meine Genehmigungen** hinzuzufügen.
-1. Gehen Sie zum Widget Meine Genehmigungen und klicken Sie auf **Meine Genehmigungen delegieren**.
+1. Gehen Sie zum Widget Meine Genehmigungen und klicken Sie dann auf **Meine Genehmigungen delegieren**.
 
    >[!NOTE]
    >
    >Workfront-Admins können die Delegierung von Genehmigungen über den Bereich „Setup“ deaktivieren. Wenn die Delegierung von Genehmigungen deaktiviert ist, wird die Schaltfläche Genehmigungen delegieren nicht angezeigt.
 
-   ![Genehmigungen in der Startseite delegieren](assets/delegate-approvals-home.png)
+   ![Genehmigungen auf der Startseite delegieren](assets/delegate-approvals-home.png)
 
 1. Geben Sie im Abschnitt „Meine Genehmigungen delegieren“ folgende Informationen an:
 
    * **Name**: Geben Sie den Namen des Benutzers ein, an den Sie Genehmigungen delegieren möchten, und klicken Sie auf den Namen, wenn er im Dropdown-Menü angezeigt wird.
-   * **Startdatum**: Wählen Sie das Datum aus, an dem Genehmigungen weitergeleitet werden. Die Weiterleitung beginnt um 12:00 Uhr an dem von Ihnen ausgewählten Datum.\
+   * **Startdatum**: Wählen Sie das Datum aus, an dem die Genehmigungen weitergeleitet werden sollen. Die Weiterleitung beginnt um 12:00 Uhr an dem von Ihnen ausgewählten Datum.\
      Das Startdatum muss das aktuelle Datum oder ein Datum in der Zukunft sein.
    * **Enddatum**: Führen Sie einen der folgenden Schritte aus:
      * Wählen Sie das Datum aus, an dem Genehmigungen nicht mehr weitergeleitet werden sollen. Die Weiterleitung endet um 23:59 Uhr an dem von Ihnen ausgewählten Datum.
@@ -156,8 +156,8 @@ So delegieren Sie Genehmigungen an einen anderen Benutzer:
 
 ### Delegieren von Genehmigungen von Ihrem Benutzerprofil
 
-1. Klicken Sie auf das **Hauptmenü**-Symbol > **Ihr Name** > **Urlaub** im linken Bereich.
-1. Klicken Sie **Genehmigungen delegieren**.
+1. Klicken Sie auf das Symbol **Hauptmenü** > **Ihr Name** > **Urlaub** im linken Bedienfeld.
+1. Klicken Sie auf **Genehmigungen delegieren**.
 
    >[!NOTE]
    >
@@ -166,7 +166,7 @@ So delegieren Sie Genehmigungen an einen anderen Benutzer:
 1. Geben Sie im Abschnitt „Meine Genehmigungen delegieren“ folgende Informationen an:
 
    * **Name**: Geben Sie den Namen des Benutzers ein, an den Sie Genehmigungen delegieren möchten, und klicken Sie auf den Namen, wenn er im Dropdown-Menü angezeigt wird.
-   * **Startdatum**: Wählen Sie das Datum aus, an dem Genehmigungen weitergeleitet werden. Die Weiterleitung beginnt um 12:00 Uhr an dem von Ihnen ausgewählten Datum.\
+   * **Startdatum**: Wählen Sie das Datum aus, an dem die Genehmigungen weitergeleitet werden sollen. Die Weiterleitung beginnt um 12:00 Uhr an dem von Ihnen ausgewählten Datum.\
      Das Startdatum muss das aktuelle Datum oder ein Datum in der Zukunft sein.
    * **Enddatum**: Führen Sie einen der folgenden Schritte aus:
      * Wählen Sie das Datum aus, an dem Genehmigungen nicht mehr weitergeleitet werden sollen. Die Weiterleitung endet um 23:59 Uhr an dem von Ihnen ausgewählten Datum.
@@ -174,11 +174,11 @@ So delegieren Sie Genehmigungen an einen anderen Benutzer:
 
 ## Aktualisieren oder Beenden einer Genehmigungsdelegierung {#update-or-stop-an-approval-delegation}
 
-1. Klicken Sie oben rechts auf **[!UICONTROL Hauptmenü]** ![Hauptmenüsymbol](assets/main-menu-icon.png) und dann auf **[!UICONTROL Startseite]**.
+1. Klicken Sie oben rechts auf das **[!UICONTROL Hauptmenü]** ![Hauptmenüsymbol](assets/main-menu-icon.png) und dann auf **[!UICONTROL Startseite]**.
 1. (Bedingt) Klicken Sie auf **Anpassen**, um das Widget **Meine Genehmigungen** hinzuzufügen.
 
 1. Gehen Sie zum Widget Meine Genehmigungen und klicken Sie dann auf **Delegierung bearbeiten**.
-   ![Delegierungen bearbeiten](assets/edit-delegations.png)
+   ![Delegationen bearbeiten](assets/edit-delegations.png)
 <!--
    Or
 
@@ -187,9 +187,9 @@ So delegieren Sie Genehmigungen an einen anderen Benutzer:
 
 1. (Bedingt) Führen Sie einen der folgenden Schritte aus:
 
-   * So aktualisieren Sie die vorhandene Genehmigungsdelegierung: Ändern Sie die angezeigten Informationen und klicken Sie dann auf **Speichern**.
+   * Um die vorhandene Genehmigungsdelegierung zu aktualisieren: Ändern Sie die angezeigten Informationen und klicken Sie dann auf **Speichern**.
 
-   * So stoppen Sie die vorhandene Delegierung: Klicken Sie auf **Delegierung stoppen** und klicken Sie dann zur Bestätigung **Delegierung** Beenden“.
+   * Um die vorhandene Delegierung zu stoppen: Klicken Sie auf **Delegierung stoppen** und klicken Sie dann auf **Delegierung stoppen**, um sie zu bestätigen.
 
 ## Delegierte Genehmigungen anzeigen {#view-delegated-approvals}
 
@@ -201,7 +201,7 @@ Im Widget Meine Genehmigungen können Sie nur die folgenden Arten von Genehmigun
 
 So zeigen Sie delegierte Genehmigungen an:
 
-1. Klicken Sie oben rechts auf **[!UICONTROL Hauptmenü]** ![Hauptmenüsymbol](assets/main-menu-icon.png) und dann auf **[!UICONTROL Startseite]**.
+1. Klicken Sie oben rechts auf das **[!UICONTROL Hauptmenü]** ![Hauptmenüsymbol](assets/main-menu-icon.png) und dann auf **[!UICONTROL Startseite]**.
 1. (Bedingt) Klicken Sie auf **Anpassen**, um das Widget **Meine Genehmigungen** hinzuzufügen.
-1. Klicken Sie im **Meine Genehmigungen** auf das Dropdown-Menü **Filter** und dann auf **Delegierte Genehmigungen**.\
+1. Klicken Sie im Widget **Meine Genehmigungen** auf das Dropdown-Menü **Filter** und dann auf **Delegierte Genehmigungen**.\
    Alle an Sie delegierten Genehmigungen werden in der Liste angezeigt.

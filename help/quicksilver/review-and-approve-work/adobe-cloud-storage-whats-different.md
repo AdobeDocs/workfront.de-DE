@@ -6,7 +6,7 @@ description: Machen Sie sich mit den wichtigsten Unterschieden bei Adobe Cloud-S
 author: Courtney
 feature: System Setup and Administration, Work Management, Digital Content and Documents
 role: Admin
-source-git-commit: 120abd12533cfed2e5c7f8c2f849d34a26054dbb
+source-git-commit: 090bfa3ad1685d5f760abd7ddb0763290a4e9304
 workflow-type: tm+mt
 source-wordcount: '1714'
 ht-degree: 0%
@@ -15,7 +15,7 @@ ht-degree: 0%
 
 Mit dem Adobe-Cloud-Speicher kann Ihre Umgebung zwei Objekttypen enthalten: Objekte auf dem alten Workfront-Speicher (die Objekte, die Sie heute haben) und Objekte, die mit dem Adobe-Cloud-Speicher erstellt wurden. Der neue Dokumentbereich, der Frame.io-Viewer und die anderen hier beschriebenen Verhaltensweisen gelten nur für Objekte, die den Adobe-Cloud-Speicher verwenden.
 
-Eine Orientierung zum Verschieben finden Sie unter [Wechseln zu Workfront auf Adobe Cloud-Speicher](/help/quicksilver/review-and-approve-work/workfront-storage.md).
+Eine Orientierung zum Verschieben finden Sie unter [Wechseln zu Workfront im Adobe Cloud-Speicher](/help/quicksilver/review-and-approve-work/workfront-storage.md).
 
 ## Legacy-Workfront-Speicher und Adobe-Cloud-Speicher
 
@@ -42,9 +42,9 @@ Die größte tägliche Änderung mit Adobe Cloud Storage ist der neue Dokumentbe
 | [Regeln für die Objektbenennung](#object-naming-rules) | Es gelten strenge Benennungsregeln: eindeutige Namen innerhalb eines Portfolios oder Projekts, keine Sonderzeichen, kein Punkt oder Leerzeichen am Ende und eine Beschränkung auf 255 Zeichen. | Workfront benennt Objekte bei Konflikten automatisch um. Prüfen Sie die Vorlagen, die neue Projektnamen und -strukturen generieren. |
 | [Objektportabilität](#object-portability) | In den meisten Szenarien können Sie Objekte nur zwischen Speichermodellen verschieben, kopieren und konvertieren. | Sie können ein älteres Objekt in drei bestimmte Fälle in den Adobe-Cloud-Speicher konvertieren. Dokumente und Dokumentordner werden während der Konvertierung nicht aus dem alten Speicher verschoben. |
 | [Funktionen nicht verfügbar](#capabilities-not-available-on-adobe-cloud-storage-objects) | Workfront Proof, der Workfront-Dokument-Viewer, Favoriten-Dokumente und Anfragedokumente sind nicht Teil des Erlebnisses. | Ältere Objekte behalten diese Funktionen bei. Workfront Proof erhält keine neuen Investitionen und wird in einer zukünftigen Version eingestellt. |
-| [Speicherquote](#storage-quota) | Der Speicher wird für ältere Workfront-Projekte und Adobe-Cloud-Speicherprojekte mit 60 GB pro lizenziertem Anwender ohne feste Obergrenze gepoolt. | Systemadministratoren können die Speichernutzung auf der Seite „Kundeninformationen“ im Setup einsehen. |
-| [Jährliche Begrenzung der Videoprüfung](#annual-video-review-cap) | Für Anfragen zum Nachweis von Videos gilt eine Obergrenze auf Unternehmensebene von 10 % der gebührenpflichtigen Workfront-Benutzerlizenzen (Standard und Light). | Sobald Sie die Obergrenze erreicht haben, können Sie bis zum nächsten Jahreszeitraum keine neuen Videoprüfungen erstellen. In-App-Benachrichtigungen werden zu 80 % bzw. 100 % empfangen. Die Begrenzung gilt nicht für Frame.io Enterprise-Kunden. |
-| [Workfront Fusion](#workfront-fusion-on-adobe-cloud-storage-projects) | Vorhandene, auf Korrekturabzügen basierende Fusionsszenarien funktionieren nicht automatisch für Adobe Cloud-Speicherprojekte. | Szenarien, die sich auf Legacy-Projekte beziehen, funktionieren weiterhin. Jedes betroffene Szenario nutzt einen von drei Pfaden: Bearbeiten, Neuerstellen oder Außerkraftsetzung. |
+| [Speicherkontingent](#storage-quota) | Der Speicher wird für ältere Workfront-Projekte und Adobe-Cloud-Speicherprojekte mit 60 GB pro lizenziertem Anwender ohne feste Obergrenze gepoolt. | Systemadministratoren können die Speichernutzung auf der Seite „Kundeninformationen“ im Setup einsehen. |
+| [Obergrenze für die jährliche Videoüberprüfung](#annual-video-review-cap) | Für Anfragen zum Nachweis von Videos gilt eine Obergrenze auf Unternehmensebene von 10 % der gebührenpflichtigen Workfront-Benutzerlizenzen (Standard und Light). | Sobald Sie die Obergrenze erreicht haben, können Sie bis zum nächsten Jahreszeitraum keine neuen Videoprüfungen erstellen. In-App-Benachrichtigungen werden zu 80 % bzw. 100 % empfangen. Die Begrenzung gilt nicht für Frame.io Enterprise-Kunden. |
+| [Workfront Fusion](#workfront-fusion-on-adobe-cloud-storage-projects) | Vorhandene, auf Korrekturabzügen basierende Fusionsszenarien funktionieren nicht automatisch für Adobe-Cloud-Speicherprojekte. | Szenarien, die sich auf ältere Projekte beziehen, funktionieren weiterhin. Jedes betroffene Szenario nutzt einen von drei Pfaden: Bearbeiten, Neuerstellen oder Außerkraftsetzung. |
 
 ## Der neue Dokumentbereich
 
@@ -52,7 +52,7 @@ Der neue Dokumentbereich ist ein einheitliches Dokumenterlebnis für die Adobe-C
 
 Der Bereich Globale Dokumente ist nicht Teil der neuen -Version. In Adobe Cloud-Speicherprojekten können Sie von einem Programm, einem Portfolio, einem Projekt, einer Aufgabe oder einem Problem aus auf Dokumente zugreifen.
 
-Weitere Informationen finden Sie unter [Bereich Dokumente](/help/quicksilver/documents/managing-documents/documents-area.md).
+Weitere Informationen finden Sie unter [Der Dokumentbereich](/help/quicksilver/documents/managing-documents/documents-area.md).
 
 ## Dokumentberechtigungen
 
@@ -63,7 +63,7 @@ Dokumentberechtigungen unterscheiden sich grundlegend von Adobe Cloud-Speicherpr
 * Unterordner erben Berechtigungen vom übergeordneten systemgenerierten Dokumentordner.
 * Teilaufgaben erben keine Berechtigungen von übergeordneten Aufgaben. Sie müssen einer Unteraufgabe direkt hinzugefügt werden, um auf ihren systemgenerierten Dokumentenordner zuzugreifen.
 
-Weitere Informationen zur Funktionsweise von Dokumentberechtigungen finden Sie unter [Objektberechtigungen und Zugriffsebene - Übersicht für das Adobe-Cloud-Speichermodell](/help/quicksilver/review-and-approve-work/esm-access-permissions.md#how-document-permissions-work).
+Weitere Informationen zur Funktionsweise von Dokumentberechtigungen finden Sie unter [Objektberechtigungen und Zugriffsebene - Übersicht für das Adobe Cloud-Speichermodell](/help/quicksilver/review-and-approve-work/esm-access-permissions.md#how-document-permissions-work).
 
 ## Zuordnung von Objektberechtigungen
 
@@ -83,7 +83,7 @@ In der folgenden Tabelle sind Workfront-Objektberechtigungen den Frame.io-Berech
 
 Zuordnung von Verwalten und Beitragen zur Bearbeitung und Freigabe in Frame.io. Berücksichtigen Sie bei der Überprüfung Ihrer Freigabemuster für Adobe Cloud-Speicherprojekte, ob es Ihrem Governance-Modell entspricht, dass Mitwirkende dieselben Funktionen für die Überprüfungsseite wie Manager haben, einschließlich der externen Freigabe.
 
-Weitere Informationen finden Sie unter [Objektberechtigungen und Zugriffsebene - Übersicht für das Adobe-Cloud-Speichermodell](/help/quicksilver/review-and-approve-work/esm-access-permissions.md#permission-mapping-to-frameio).
+Weitere Informationen finden Sie unter [Objektberechtigungen und Zugriffsebene - Übersicht für das Adobe Cloud-Speichermodell](/help/quicksilver/review-and-approve-work/esm-access-permissions.md#permission-mapping-to-frameio).
 
 ## Prüfer und Validierungsanzeiger
 
@@ -94,7 +94,7 @@ Der Frame.io-Viewer bietet:
 * Markup- und Kommentar-Tools, einschließlich Freihandzeichnung und Standardformen wie Kreise, Pfeile und Quadrate
 * Mit Zeitstempel versehene Kommentare mit rahmengenauer Präzision für Videobesprechungen
 * Versionsverlauf und Versionsvergleich
-* Mobile-Zugriff für die Prüfung und Genehmigung unterwegs mit der iOS-App [Frame.io](https://help.frame.io/en/collections/9679120-ios-app)
+* Mobile-Zugriff für die Überprüfung und Genehmigung unterwegs mit der [Frame.io-iOS-App](https://help.frame.io/en/collections/9679120-ios-app)
 * Unterstützung von über 40 Dateiformaten, einschließlich aller gängigen Video-, Bild-, Audio-, PDF- und Microsoft Office-Typen, mit nativer Wiedergabe für professionelle Videoformate wie ProRes, H.265 und DNxHD sowie Unterstützung für Dateien mit bis zu 500 GB
 
 ## Benennungsregeln für Objekte
@@ -105,7 +105,7 @@ Die folgenden Regeln gelten für Adobe Cloud-Speicherprojekte:
 
 | Regel | Detail |
 |---|---|
-| Eindeutige Programm- und Projektnamen | Programme und Projekte können nicht denselben Namen haben, wenn sie demselben Portfolio angehören. |
+| Eindeutige Programm- und Projektnamen | Programme und Projekte können nicht denselben Namen haben, wenn sie zum gleichen Portfolio gehören. |
 | Eindeutige Dokumentnamen | Dokumente können nicht denselben Namen haben, wenn sie zum selben Projekt gehören. Dokumentnamen müssen innerhalb desselben übergeordneten Elements in der Ordnerhierarchie eindeutig sein. |
 | Unzulässige Zeichen | Programme, Portfolios, Projekte, Vorlagen, Aufgaben, Probleme, Dokumentordner und Dokumente dürfen keine der folgenden Sonderzeichen enthalten: `\ / : * ? " \| < >` |
 | Nachfolgende Zeichen | Programme, Portfolios, Projekte, Vorlagen, Aufgaben, Probleme und Dokumentordner dürfen keine Namen haben, die mit einem Punkt oder einer Leerstelle enden. |
@@ -127,7 +127,7 @@ During a group-scoped rollout, only members of the group that has Adobe cloud st
 For more information, see [Plan your Adobe cloud storage rollout](/help/quicksilver/review-and-approve-work/plan-adobe-cloud-storage-rollout.md).
 -->
 
-Weitere Informationen finden Sie unter [Konvertieren veralteter Objekte in Adobe Cloud-Speicher](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md).
+Weitere Informationen finden Sie unter [Ältere Objekte in Adobe Cloud-Speicher konvertieren](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md).
 
 ## Funktionen nicht verfügbar in Adobe Cloud-Speicherobjekten
 
@@ -144,9 +144,9 @@ Die folgenden Funktionen sind nicht Teil von Adobe Cloud-Speicherobjekten:
 
 Der Speicher wird für ältere Workfront-Objekte und Adobe-Cloud-Speicherobjekte gepoolt. Jeder lizenzierte Benutzer erhält 60 GB Speicher. Es gibt keine feste Obergrenze für die Speichernutzung, aber Workfront-Administratoren erhalten E-Mail-Benachrichtigungen, wenn die Nutzung 75 %, 90 % und 100 % des Kontingents erreicht.
 
-Die aktuelle Speichernutzung und das aktuelle Kontingent finden Sie unter **Setup** > **System** > **Kundeninformationen**.
+Die aktuelle Speichernutzung und das aktuelle Kontingent finden Sie unter **Einrichtung** > **System** > **Kundeninformationen**.
 
-Weitere Informationen finden Sie unter [Überprüfen von Dokumentspeicherbeschränkungen](/help/quicksilver/documents/managing-documents/check-document-storage.md).
+Weitere Informationen finden Sie unter [Überprüfen der Speicherbeschränkungen für Dokumente](/help/quicksilver/documents/managing-documents/check-document-storage.md).
 
 ## Jährliche Begrenzung der Videoprüfung
 
@@ -156,10 +156,10 @@ Für Anfragen zum Nachweis von Videos gilt eine jährliche Obergrenze von 10 % d
 * Wenn Sie die Obergrenze erreicht haben, können Sie bis zum nächsten Jahreszeitraum keine neuen Videoüberprüfungsanfragen erstellen.
 * Diese Beschränkung gilt nicht für Frame.io Enterprise-Kunden. Wenn Ihr Unternehmen regelmäßig große Mengen an Videoinhalten überprüft, wenden Sie sich an Ihren Adobe-Kundenbetreuer, um mehr über die Frame.io Enterprise-Lizenzierung zu erfahren.
 
-Weitere Informationen finden Sie in den häufig gestellten Fragen zum Überprüfen und Genehmigen von Assets und Videos unter [Einheitliche Überprüfung und Genehmigung - Übersicht](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/document-approvals-overview.md).
+Weitere Informationen finden Sie in den häufig gestellten Fragen zum Überprüfen und Genehmigen von Assets und Videos in der [Übersicht über die einheitliche Überprüfung und Genehmigung](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/document-approvals-overview.md).
 
 ## Workfront Fusion in Adobe Cloud-Speicherprojekten
 
-Bestehende Workfront Fusion-Szenarien, die auf veralteten Proofing-Tests basieren, funktionieren nicht automatisch für Adobe Cloud-Speicherprojekte. Testversandspezifische Module, Webhooks und API-Endpunkte haben in einigen Fällen direkte Entsprechungen, in anderen sind es signifikante Änderungen. Szenarien, die sich auf ältere Projekte beziehen, funktionieren weiterhin wie bisher.
+Vorhandene Workfront Fusion-Szenarien, die auf Legacy-Proofing basieren, funktionieren nicht automatisch für Adobe Cloud-Speicherprojekte. Testversandspezifische Module, Webhooks und API-Endpunkte haben in einigen Fällen direkte Entsprechungen, in anderen sind es signifikante Änderungen. Szenarien, die sich auf ältere Projekte beziehen, funktionieren weiterhin wie bisher.
 
-Detaillierte Informationen zu den Auswirkungen auf gängige Szenario-Typen und zur Klassifizierung der einzelnen Szenarien als „Bearbeiten“, „Neu erstellen“ oder „Eingestellt“ basierend auf ihrer Funktionalität finden Sie unter [Aktualisieren von Workfront Fusion-Szenarien für eine einheitliche Überprüfung und Genehmigung](/help/quicksilver/review-and-approve-work/tips-tricks-troubleshooting-approvals/fusion-remediation-for-unified-approvals.md).
+Detaillierte Informationen zu den Auswirkungen auf gängige Szenario-Typen und zur Klassifizierung der einzelnen Szenarien als „Bearbeiten“, „Neu erstellen“ oder „Eingestellt“ basierend auf ihrer Funktionalität finden Sie unter [Aktualisieren von Workfront Fusion-Szenarien für eine einheitliche Überprüfung und Genehmigung](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md).
