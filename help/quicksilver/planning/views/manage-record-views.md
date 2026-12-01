@@ -30,7 +30,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
 workflow-type: tm+mt
 source-wordcount: '1394'
 ht-degree: 5%
@@ -55,7 +55,7 @@ Datensätze können in den folgenden Ansichten angezeigt werden:
 
 * Tabelle
 
-  Weitere Informationen finden Sie unter [Verwalten der Tabellenansicht](/help/quicksilver/planning/views/manage-the-table-view.md).
+  Weitere Informationen finden Sie unter [Tabellenansicht verwalten](/help/quicksilver/planning/views/manage-the-table-view.md).
 
 * Timeline
 
@@ -63,7 +63,7 @@ Datensätze können in den folgenden Ansichten angezeigt werden:
 
 * Kalender
 
-  Weitere Informationen finden Sie unter [Verwalten der Kalenderansicht](/help/quicksilver/planning/views/manage-the-calendar-view.md).
+  Weitere Informationen finden Sie unter [Kalenderansicht verwalten](/help/quicksilver/planning/views/manage-the-calendar-view.md).
 
 * Liste
 
@@ -80,8 +80,8 @@ Datensätze können in den folgenden Ansichten angezeigt werden:
 
 In diesem Artikel werden die folgenden Informationen zu Datensatzansichten beschrieben:
 
-* [Erstellen und Bearbeiten einer Ansicht](#create-or-edit-record-views)
-* [Aktivieren der Echtzeit-Präsenzindikatoren in einer Ansicht](#enable-the-real-time-presence-indicator-in-a-view)
+* [Ansicht erstellen und bearbeiten](#create-or-edit-record-views)
+* [Echtzeit-Präsenzindikatoren in einer Ansicht aktivieren](#enable-the-real-time-presence-indicator-in-a-view)
   <!--* [Add a view as a favorite](#add-a-view-as-a-favorite) - not possible yet-->
 
 Weitere Informationen zum Verwalten von Workfront Planning-Datensatzansichten finden Sie in den folgenden Artikeln:
@@ -234,6 +234,23 @@ Old:
   >
   >Einige Ansichtselemente sind nicht für alle Ansichten verfügbar.
 
+<!--    
+<div class="preview">
+
+* Record views are organized in the following sections, by default: 
+
+    * **My views**: Views you created. 
+    * **Shared views**: Views shared with you by others. 
+    * **System views**: Views created by the system. System views are available only for list views. 
+
+    You cannot rename of modify default view sections. 
+
+* You can create custom sections for your views and move your views or the views shared with you to the custom sections. You cannot move system views to a custom view. 
+
+</div>
+-->
+
+<!--above - check for casing, right now it shows capital "V" for these sections-->
 
 ## Ähnlichkeiten und Unterschiede zwischen Datensatzansichten
 
@@ -291,7 +308,7 @@ Weitere Informationen zu Listenansichten finden Sie unter [Verwalten der Listena
 
    Standardmäßig werden alle Datensätze des ausgewählten Typs in der Tabellenansicht angezeigt.
 
-1. Klicken Sie auf das Dropdown![Symbol „Dropdown](assets/drop-down-icon.png) neben dem Namen der aktuellen Ansicht und dann auf **+Neue Ansicht**.
+1. Klicken Sie auf das Dropdownsymbol ![Dropdown-Symbol](assets/drop-down-icon.png) neben dem Namen der aktuellen Ansicht und dann auf **+Neue Ansicht**.
 
 1. Wählen Sie aus den folgenden Ansichtstypen:
 
@@ -299,7 +316,9 @@ Weitere Informationen zu Listenansichten finden Sie unter [Verwalten der Listena
    * Timeline
    * Kalender
 
-1. Wählen Sie einen Ansichtstyp aus und klicken Sie dann auf **Erstellen**. Dem Dropdown-Menü wird eine neue Ansicht hinzugefügt.
+1. Wählen Sie einen Ansichtstyp aus und klicken Sie dann auf **Erstellen**. Dem Dropdown-Menü <!--<span class="preview">in the **My views** section</span>--> wird eine neue Ansicht hinzugefügt.
+
+   <!--<span class="preview">Shared views are listed under the **Shared views** section. </span>-->
 
    >[!TIP]
    >
@@ -312,11 +331,22 @@ Weitere Informationen zu Listenansichten finden Sie unter [Verwalten der Listena
 
    ![Ansichtsfeld erstellen](assets/create-view-box.png)
 
+   <!--
+    1. <span class="preview">(Optional) From a view you created or that is shared with you, hover over the name of the view, then click the **More** menu ![More menu](assets/more-menu.png) > **Move to section** > choose a section to move the view to another section</span>
+        <span class="preview">Or</span>
+        <span class="preview">Click **New section** to create a section.</span>
+        <span class="preview">The **New section** box opens.</span>
+    1. <span class="preview">(Conditional) In the **New section** box, add a name for the section, then click **Create**.</span>
+        <span class="preview">![New section box for views](assets/new-section-box-with-create-button.png)</span>
+        <span class="preview">The view you selected is placed under the new section. You can move views between sections any time.</span>
+        <span class="preview">Sections you create are visible only to you. Other users can create their own sections.</span>
+    1. <span class="preview">(Optional) Hover over the name of a section, click the **More** menu ![More menu](assets/more-menu.png), then click **Rename** to rename a section.</span>
+    -->
 1. (Optional) Um eine vorhandene Ansicht zu bearbeiten, klicken Sie auf das Dropdown-Menü rechts neben dem Namen der aktuellen Ansicht, geben Sie dann den Namen einer Ansicht in das Feld **Suche** ein und drücken Sie die Eingabetaste auf der Tastatur.
 
    >[!TIP]
    >
-   >Sie können die folgende Tastaturkombination verwenden, um das globale Suchfeld von einer beliebigen Workfront Planning-Seite aus zu öffnen und nach Ansichten zu suchen:
+   >Sie können die folgende Tastaturkombination verwenden, um das globale Suchfeld von einer beliebigen Workfront-Planungsseite aus zu öffnen und nach Ansichten zu suchen:
    >
    >* STRG+K für Windows
    >* ⌘+K für Mac
@@ -327,7 +357,7 @@ Weitere Informationen zu Listenansichten finden Sie unter [Verwalten der Listena
 
    ![Dropdown-Liste mit Ansichtstypen in der Eintragstypliste](assets/view-types-drop-down-from-record-type-list.png)
 
-1. (Bedingt) Klicken Sie **Weiter**, wenn Sie eine Timeline- oder Kalenderansicht erstellen.
+1. (Bedingt) Klicken Sie beim Erstellen einer Zeitleisten- oder Kalenderansicht auf **Weiter**.
 
    Standardmäßig weist Workfront der Ansicht einen der folgenden Namen zu:
 
@@ -337,7 +367,7 @@ Weitere Informationen zu Listenansichten finden Sie unter [Verwalten der Listena
 
    Die Zahl ist ein automatisch generierter Inkrement.
 
-1. (Bedingt) Wählen Sie die **Start** und **Enddatum** für die Datensätze aus, die in der Zeitleisten- oder Kalenderansicht angezeigt werden.
+1. (Bedingt) Wählen Sie das **Start-** und **Enddatum** für die Datensätze aus, die in der Zeitleisten- oder Kalenderansicht angezeigt werden.
 
    >[!NOTE]
    >
@@ -350,16 +380,16 @@ Weitere Informationen zu Listenansichten finden Sie unter [Verwalten der Listena
 1. Klicken Sie auf **Erstellen**.
 
    Die Ansicht wird als neue Registerkarte angezeigt. Ansichten werden in der chronologischen Reihenfolge ab dem Zeitpunkt angezeigt, zu dem sie erstellt oder für Sie freigegeben wurden.
-1. (Optional) Klicken Sie auf das **Mehr**-Menü ![Mehr Caret-Down-Symbol &#x200B;](assets/more-caret-down-icon-views.png) neben der letzten Ansicht, um alle Ansichten für den ausgewählten Datensatztyp anzuzeigen.
+1. (Optional) Klicken Sie auf das Menü **Mehr** ![Mehr Caret-Down-Symbol Ansichten](assets/more-caret-down-icon-views.png) neben der letzten Ansicht, um alle Ansichten für den ausgewählten Datensatztyp anzuzeigen.
 
-   Zusätzliche Ansichten werden unter dem Menü **Mehr** nach der letzten Registerkarte Ansicht angezeigt. Die Zahl neben dem Menü **Mehr** zeigt die Anzahl der zusätzlichen Ansichten an.
-1. (Optional) Um eine Ansicht nach ihrer Erstellung umzubenennen, klicken Sie auf das Dropdown-Menü „Ansicht“ und dann auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png) > **Umbenennen**, um den Ansichtsnamen zu aktualisieren
+   Zusätzliche Ansichten werden unter dem Menü **Mehr** nach der letzten Registerkarte „Ansicht“ angezeigt. Die Zahl neben dem Menü **Mehr** zeigt die Anzahl der zusätzlichen Ansichten an.
+1. (Optional) Um eine Ansicht nach ihrer Erstellung umzubenennen, klicken Sie auf das Dropdown-Menü „Ansicht“ und dann auf das Menü **Mehr** ![Menü &#x200B;](assets/more-menu.png) > **Umbenennen**, um den Ansichtsnamen zu aktualisieren
 
    ODER
 
    Doppelklicken Sie auf den Namen der Ansicht und geben Sie den neuen Namen ein.  <!--ensure there is not another saving step here?!-->
 
-1. (Optional) Klicken Sie auf das **Vollbildsymbol**-Symbol ![Vollbildsymbol öffnen](assets/open-full-screen-icon.png) um eine beliebige Ansicht im Vollbildmodus zu öffnen. Klicken Sie dann auf das **Vollbildsymbol beenden**-Symbol ![Vollbildsymbol beenden](assets/exit-full-screen-icon.png) oder auf der Tastatur auf Esc , um den Vollbildmodus zu verlassen.
+1. (Optional) Klicken Sie auf das Symbol **Vollbild** ![Vollbildsymbol öffnen](assets/open-full-screen-icon.png), um eine Ansicht im Vollbildmodus zu öffnen, und dann auf das Symbol **Vollbildmodus beenden** ![Vollbildsymbol beenden](assets/exit-full-screen-icon.png) oder auf der Tastatur auf „Esc“, um den Vollbildmodus zu verlassen.
 
 1. (Optional) Informationen zum Verwalten eines bestimmten Ansichtstyps finden Sie in folgenden Artikeln:
 
@@ -379,7 +409,7 @@ Die Avatare anderer Benutzer, die Datensatzinformationen gleichzeitig bearbeiten
 
 Wenn Sie die Tabellenansicht anzeigen, können Sie auch anzeigen, welches Feld ein anderer Benutzer zum Zeitpunkt der Anzeige des Datensatzes bearbeitet.
 
-Weitere Informationen finden Sie unter [Verwalten der Tabellenansicht](/help/quicksilver/planning/views/manage-the-table-view.md).
+Weitere Informationen finden Sie unter [Tabellenansicht verwalten](/help/quicksilver/planning/views/manage-the-table-view.md).
 
 
 
