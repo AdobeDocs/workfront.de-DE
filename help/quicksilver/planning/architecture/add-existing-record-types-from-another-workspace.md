@@ -30,7 +30,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
 workflow-type: tm+mt
 source-wordcount: '781'
 ht-degree: 2%
@@ -165,11 +165,11 @@ And
    >Wenn keine Datensatztypen zum Hinzufügen zu anderen Arbeitsbereichen in Ihrem System konfiguriert sind, wird die Option **Vorhandene hinzufügen** nicht angezeigt.
 
 1. Klicken Sie auf **Fortfahren**.
-1. (Bedingt) Klicken Sie im **Wählen Sie den Datensatztyp aus** auf die Karte für den Datensatztyp, den Sie aus einem vorhandenen Arbeitsbereich hinzufügen möchten, und klicken Sie dann auf **Hinzufügen**.
+1. (Bedingt) Klicken Sie im Feld **Datensatztyp auswählen** auf die Karte für den Datensatztyp, den Sie aus einem vorhandenen Arbeitsbereich hinzufügen möchten, und klicken Sie dann auf **Hinzufügen**.
 
-Wenn Sie die Vorschau -Umgebung verwenden, können Sie auf mehrere Datensatztypen klicken und dann auf **Hinzufügen**. Alle globalen Datensatztypen aus allen Arbeitsbereichen, in denen sie verfügbar sind, werden in der Liste angezeigt.
+Wenn Sie die Vorschau-Umgebung verwenden, können Sie mehrere Datensatztypen auswählen und dann auf **Hinzufügen** klicken. Alle globalen Datensatztypen aus allen Arbeitsbereichen, in denen sie verfügbar sind, werden in der Liste angezeigt.
 
-Der Datensatztyp wird dem ausgewählten sekundären Arbeitsbereich hinzugefügt und das Symbol **globaler Datensatztyp** (Symbol ![Globaler Datensatz im sekundären Arbeitsbereich](assets/global-icon-secondary-workspace.png) wird auf der Karte des Datensatztyps angezeigt.
+Der Datensatztyp wird dem ausgewählten sekundären Arbeitsbereich hinzugefügt und das Symbol **Globaler Datensatztyp** ![Symbol für Globalen Datensatz im sekundären Arbeitsbereich](assets/global-icon-secondary-workspace.png) wird auf der Karte des Datensatztyps angezeigt.
 Das Symbol für den globalen Datensatztyp enthält einen Pfeil, wenn er auf einem Datensatztyp im sekundären Arbeitsbereich angezeigt wird, um anzugeben, dass der Datensatztyp aus einem vorhandenen Datensatztyp hinzugefügt wurde.
 
 Folgendes geschieht:
@@ -187,9 +187,20 @@ Folgendes geschieht:
   >Das Erscheinungsbild, zusätzliche Einstellungen oder ursprüngliche Felder des neuen Datensatztyps können nicht bearbeitet werden. Sie können den Datensatztyp und alle zugehörigen Originalfelder und -einstellungen nur über den ursprünglichen Arbeitsbereich bearbeiten.
   >
 
-1. (Optional) Bewegen Sie den Mauszeiger über das Symbol für den globalen ![&#x200B; (Symbol für den globalen Datensatz im sekundären &#x200B;](assets/global-icon-secondary-workspace.png)), um den Namen des ursprünglichen Arbeitsbereichs anzuzeigen, aus dem der Datensatztyp hinzugefügt wurde.
+  <!--
+      At release, change the note above with this:
+      >[!NOTE]
+      >
+      >In the Production environment, you cannot edit the new record type's appearance, additional settings, or original fields. You can edit the record type and all its original fields and settings only from the original workspace.
+      >
+      ><span class="preview">In the Preview environment you cannot edit the new record type's appearance, additional settings, or original fields, but you can add more fields to it. </span>
+      >
+      >For information, see [Cross-workspace record type overview](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
+      -->
+
+1. (Optional) Bewegen Sie den Mauszeiger über das Symbol für den globalen Datensatztyp ![Symbol für den globalen Datensatz im sekundären Arbeitsbereich](assets/global-icon-secondary-workspace.png), um den Namen des ursprünglichen Arbeitsbereichs anzuzeigen, aus dem der Datensatztyp hinzugefügt wurde.
 1. (Optional) Klicken Sie auf und ziehen Sie den neu hinzugefügten Datensatztyp dann per Drag-and-Drop in einen beliebigen Abschnitt im Arbeitsbereich.
-1. (Optional) Klicken Sie auf **Karte des neuen Datensatztyps oder** rechts neben dem Namen des Datensatztyps auf der Seite auf das Menü „Mehr“ und dann auf eine der folgenden Aktionen:
+1. (Optional) Klicken Sie auf der Karte des neuen Datensatztyps oder rechts neben dem Namen des Datensatztyps auf das Menü **Mehr** und klicken Sie dann auf eine der folgenden Optionen:
 
    * **Freigeben**, um den Datensatztyp aus dem sekundären Arbeitsbereich freizugeben.
    * **Löschen**, um den Datensatztyp aus dem sekundären Arbeitsbereich zu löschen. Durch Löschen von Datensatztypen aus dem sekundären Arbeitsbereich werden auch aus dem sekundären Arbeitsbereich hinzugefügte Datensätze gelöscht.

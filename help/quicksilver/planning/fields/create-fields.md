@@ -32,13 +32,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f1a19ac5c3f8ca548a1bf203c34118c0bfb30550
+source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
 workflow-type: tm+mt
-source-wordcount: '5676'
+source-wordcount: '5688'
 ht-degree: 2%
 ---
 <!--
-Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=de ??
+Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=en ??
 -->
 
 <!--
@@ -188,7 +188,7 @@ Old:
 * Felder können nur in der Tabellenansicht erstellt werden.
 * In der Produktionsumgebung werden neu hinzugefügte Felder hinzugefügt, die in allen Tabellenansichten sichtbar sind.
 
-  <span class="preview">In der Vorschau -Umgebung werden neu hinzugefügte Felder in allen Tabellenansichten, die sie enthalten, als ausgeblendete Felder hinzugefügt. Die neuen Felder sind in der Ansicht sichtbar, die Sie zum Hinzufügen verwenden. </span>
+  <span class="preview">In der Vorschau-Umgebung werden neu hinzugefügte Felder in allen Tabellenansichten, die sie enthalten, als ausgeblendete Felder hinzugefügt. Die neuen Felder sind in der Ansicht sichtbar, die Sie zum Hinzufügen verwenden. </span>
 
 ## Erstellen von Feldern durch Verbinden von Datensatztypen
 
@@ -232,7 +232,7 @@ Beim Importieren von Feldern aus Workfront wird von jedem Feld eine Kopie für e
 
 Nachdem Sie die Felder kopiert haben, sind sie voneinander unabhängig und tauschen keine Informationen aus.
 
-Weitere Informationen finden Sie unter [Felder aus Workfront &#x200B;](/help/quicksilver/planning/fields/import-fields-from-workfront.md).
+Weitere Informationen finden Sie unter [Felder aus Workfront importieren](/help/quicksilver/planning/fields/import-fields-from-workfront.md).
 
 
 ## Erstellen neuer Felder {#create-fields-from-scratch}
@@ -246,6 +246,13 @@ Weitere Informationen finden Sie unter [Felder aus Workfront &#x200B;](/help/qui
 1. Klicken Sie auf den Arbeitsbereich, für dessen Datensätze Sie Felder erstellen möchten.
 
    Der Arbeitsbereich wird geöffnet und die Datensatztypen werden angezeigt.
+
+   >[!TIP]
+   >
+   >Felder für globale Datensatztypen können nicht in ihren sekundären Arbeitsbereichen <!--in the Production environment--> erstellt werden.
+   >
+   ><!--<span class="preview">You can create fields for a global record type in the secondary workspace in the Preview environment.</span>-->
+
 
 1. Klicken Sie auf die Karte eines Datensatztyps.
 
@@ -261,14 +268,14 @@ Weitere Informationen finden Sie unter [Felder aus Workfront &#x200B;](/help/qui
    >
    >    Einige Felder sind möglicherweise ausgeblendet. Klicken Sie auf Felder und aktivieren Sie den Umschalter der Felder, die als Spalten in der Tabellenansicht angezeigt werden sollen.
 
-1. Klicken Sie oben rechts in der Tabellenansicht auf das Symbol **+** .
+1. Klicken Sie oben rechts in der Tabellenansicht auf das Symbol **+**
 
    ODER
 
-   Bewegen Sie den Mauszeiger über die Kopfzeile einer Spalte, klicken Sie auf den nach unten zeigenden Pfeil nach dem Feldnamen und klicken Sie dann auf **Links einfügen** oder **Rechts einfügen** um das neue Feld hinzuzufügen.
-1. Suchen Sie auf **Registerkarte** Neues Feld“ im Feld **Feldtyp** nach einem Feldtyp, oder wählen Sie einen der folgenden Feldtypen aus:
+   Bewegen Sie den Mauszeiger über die Kopfzeile einer Spalte, klicken Sie auf den nach unten zeigenden Pfeil nach dem Feldnamen und klicken Sie dann auf **Einfügen nach links** oder **Einfügen nach rechts**, um das neue Feld hinzuzufügen.
+1. Suchen Sie auf der Registerkarte **Neues Feld** im Feld **Feldtyp** nach einem Feldtyp oder wählen Sie einen der folgenden Feldtypen aus:
 
-   Suchen Sie auf der Registerkarte **Neues** mithilfe eines beliebigen zugehörigen Keywords im Feld **Feldtyp** nach einem Feldtyp, oder wählen Sie einen der unten aufgeführten Feldtypen aus.
+   Suchen Sie auf der Registerkarte **Neues Feld** im Feld **Feldtyp** nach einem Feldtyp, indem Sie ein beliebiges Keyword verwenden, oder wählen Sie einen der unten aufgeführten Feldtypen aus.
 
    >[!TIP]
    >
@@ -284,7 +291,7 @@ Weitere Informationen finden Sie unter [Felder aus Workfront &#x200B;](/help/qui
    * [Zahl](#number)
    * [Prozentsatz](#percentage)
    * [Währung](#currency)
-   * [checkbox](#checkbox)
+   * [Kontrollkästchen](#checkbox)
    * [Formel](#formula)
    * [Personen](#people)
    * [Erstellt von](#created-by)
@@ -319,19 +326,19 @@ Weitere Informationen finden Sie unter [Felder aus Workfront &#x200B;](/help/qui
 
 1. (Optional und bedingt) Nachdem Sie ein Feld hinzugefügt haben, bewegen Sie den Mauszeiger über den Feldnamen in der Spaltenüberschrift der Tabellenansicht und klicken Sie auf das Dropdown-Menü **Mehr** und dann auf **Feld freigeben**, um das Feld freizugeben.
 
-   Weitere Informationen finden Sie unter [Felder freigeben](/help/quicksilver/planning/access/share-fields.md).
+   Weitere Informationen finden Sie unter [Freigeben von Feldern](/help/quicksilver/planning/access/share-fields.md).
 
 ### Einzeiliger Text {#single-line-text}
 
 Einzeilige Textfelder erfassen begrenzte alphanumerische Informationen. Sie können beispielsweise die Informationen zu Verantwortlichen, Verantwortlichen, Teams oder Organisationseinheiten in einem einzeiligen Textfeld erfassen. Der Inhalt eines einzeiligen Textfelds kann bis zu 1.000 Zeichen lang sein. <!-- used to be 250 but just tested with 1000 and it allowed this as a maximum. -->
 
-1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Erstellen neuer Felder](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Einzeiliger Text** aus.
+1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Felder von Grund auf neu erstellen](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Einzeiliger Text** aus.
 
-   ![Einzeiliger Textfeldtyp](assets/single-line-text-field-type.png)
+   ![Einzeiliges Textfeld](assets/single-line-text-field-type.png)
 
-1. Fügen Sie die folgenden Informationen auf der Registerkarte **Neues Feld** hinzu:
+1. Fügen Sie in die Registerkarte **Neues Feld** folgende Informationen ein:
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Detailseite des Datensatzes angezeigt wird. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
-   * **Beschreibung**: Zusätzliche Informationen über das Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spaltenüberschrift des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
+   * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spaltenüberschrift des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
 
    <!--
     * <span class="preview">**Make this field's values unique for all records**: Activate this setting if you want the field values for all record of this type to be unique. For example, if this field stores a unique text identifier like Serial code, the code must be unique for each record. If the field is imported in a secondary record space of a global record type, the field restriction applies in the secondary workspace as well. However, the values are restricted only for records that belong to the same workspace. As you create or edit records, any duplicate values are highlighted with a warning. The warning applies for all records, regardless how you create or edit them (manually, through importing them, using  request form, or using the Workfront MCP server). </span>
@@ -354,14 +361,14 @@ Absatzfelder erfassen zusätzliche alphanumerische Informationen über einen Dat
 >
 
 
-1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Erstellen neuer Felder](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den **Absatz**-Feldtyp aus.
+1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Felder von Grund auf neu erstellen](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Absatz** aus.
 
    ![Absatzfeldtyp](assets/paragraph-field-type.png)
 
 
-1. Fügen Sie die folgenden Informationen auf der Registerkarte **Neues Feld** hinzu:
+1. Fügen Sie in die Registerkarte **Neues Feld** folgende Informationen ein:
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Detailseite des Datensatzes angezeigt wird. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
-   * **Beschreibung**: Zusätzliche Informationen über das Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
+   * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
 1. Klicken Sie auf **Erstellen**.
 
    Das neue Absatzfeld wird dem Datensatztyp als Spalte hinzugefügt und seine Werte können Datensätzen zugeordnet werden.
@@ -373,21 +380,21 @@ Sie können ein Feld mit Mehrfachauswahl verwenden, um zusätzliche Informatione
 
 >[!NOTE]
 >
->Zusätzlich zu den in diesem Abschnitt beschriebenen Funktionen können Sie neue Optionen hinzufügen, wenn Sie den Mehrfachauswahl-Feldwert eines Datensatzes inline in der Tabellenansicht bearbeiten. Weitere Informationen finden Sie im Abschnitt „Bearbeiten von Informationen zu Einzel- oder Mehrfachauswahlfeldern“ im Artikel [Bearbeiten von Datensätzen](/help/quicksilver/planning/records/edit-records.md).
+>Zusätzlich zu den in diesem Abschnitt beschriebenen Funktionen können Sie neue Optionen hinzufügen, wenn Sie den Mehrfachauswahl-Feldwert eines Datensatzes inline in der Tabellenansicht bearbeiten. Weitere Informationen finden Sie im Abschnitt „Informationen zu Einzel- oder Mehrfachauswahlfeldern bearbeiten“ im Artikel [Datensätze bearbeiten](/help/quicksilver/planning/records/edit-records.md).
 >
 
-1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Erstellen neuer Felder](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann **Feldtyp Mehrfachauswahl** aus.
+1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Felder von Grund auf neu erstellen](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Mehrfachauswahl** aus.
 
    ![Feldtyp mit Mehrfachauswahl](assets/multi-select-field-type.png)
 
 
-1. Fügen Sie die folgenden Informationen auf der Registerkarte **Neues Feld** hinzu:
+1. Fügen Sie in die Registerkarte **Neues Feld** folgende Informationen ein:
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Detailseite des Datensatzes angezeigt wird. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
-   * **Beschreibung**: Zusätzliche Informationen über das Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
-   * **Wahlen**: Die Optionen, die Benutzende beim Aktualisieren dieses Felds auswählen können. Sie können sowohl Zahlen als auch Buchstaben für den Namen jeder Auswahl verwenden.
-1. Klicken Sie **Auswahl hinzufügen**, um weitere Auswahlmöglichkeiten hinzuzufügen. Es gibt keine Begrenzung dafür, wie viele Auswahlmöglichkeiten Sie einem Mehrfachauswahlfeld hinzufügen können.
+   * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
+   * **Wahlen**: Die Optionen, die Benutzerinnen und Benutzer beim Aktualisieren dieses Felds auswählen können. Sie können sowohl Zahlen als auch Buchstaben für den Namen jeder Auswahl verwenden.
+1. Klicken Sie auf **Auswahl hinzufügen**, um weitere Auswahlmöglichkeiten hinzuzufügen. Es gibt keine Begrenzung dafür, wie viele Auswahlmöglichkeiten Sie einem Mehrfachauswahlfeld hinzufügen können.
 1. (Optional) Ziehen Sie jede Auswahl manuell in die gewünschte Reihenfolge oder wählen Sie sie aus.
-   **Auswahl sortieren A-Z** Option, wenn die Auswahl automatisch in alphabetischer Reihenfolge aufgeführt werden soll. <!--Add this if they added this functionality: You cannot edit this option after you save the field.-->
+   **Sortieren Sie die Optionen A-Z**, wenn Sie möchten, dass die Auswahlmöglichkeiten automatisch in alphabetischer Reihenfolge aufgelistet werden. <!--Add this if they added this functionality: You cannot edit this option after you save the field.-->
 1. (Optional) Um eine Auswahl zu entfernen, klicken Sie auf das Symbol **x** rechts neben ihr.
 1. Klicken Sie links neben einer Auswahl auf das Farbfeld, um die Farbauswahl zu erweitern und die Farbe der einzelnen Optionen anzupassen.
 
@@ -395,10 +402,10 @@ Sie können ein Feld mit Mehrfachauswahl verwenden, um zusätzliche Informatione
 
    ODER
 
-   Klicken Sie **Benutzerdefiniert**, um eine benutzerdefinierte Farbe mithilfe einer Farbauswahl oder eines Hexadezimalcodes auszuwählen.
+   Klicken Sie auf **Benutzerdefiniert**, um eine benutzerdefinierte Farbe mithilfe einer Farbauswahl oder eines Hexadezimalcodes auszuwählen.
 1. Klicken Sie auf eine Stelle außerhalb des Farbfelds, um es zu schließen.
 
-1. Wählen **im Feld** die Optionen aus, die standardmäßig in diesem Feld angezeigt werden sollen. Sie können mehrere Optionen auswählen. Benutzer können die Standardoptionen bei der Aktualisierung dieses Felds entfernen.
+1. Wählen Sie im Feld **Standardoptionen** die Optionen aus, die Sie standardmäßig in diesem Feld anzeigen möchten. Sie können mehrere Optionen auswählen. Benutzer können die Standardoptionen bei der Aktualisierung dieses Felds entfernen.
 
 1. Klicken Sie auf **Erstellen**.
 
@@ -415,7 +422,7 @@ Sie können ein Feld mit Mehrfachauswahl verwenden, um zusätzliche Informatione
    >
    >* Werte können zwischen mehreren Feldern wiederholt werden, müssen aber für ein Feld eindeutig sein.
    >
-   > ![Wertumschalter anzeigen](assets/show-values-toggle-and-choices-with-values.png)
+   > ![Umschalter für Wert anzeigen](assets/show-values-toggle-and-choices-with-values.png)
 
 1. (Optional) Verwenden Sie die Auswahlwerte in Ihren API-Aufrufen und anderen Integrationen.
 
@@ -425,27 +432,27 @@ Mit Einzelauswahlfeldern können Sie zusätzliche Informationen in jedem beliebi
 
 >[!NOTE]
 >
->Zusätzlich zu den in diesem Abschnitt beschriebenen Funktionen können Sie neue Optionen hinzufügen, wenn Sie den Einzelauswahlfeldwert eines Datensatzes inline in der Tabellenansicht bearbeiten. Weitere Informationen finden Sie im Abschnitt „Bearbeiten von Informationen zu Einzel- oder Mehrfachauswahlfeldern“ im Artikel [Bearbeiten von Datensätzen](/help/quicksilver/planning/records/edit-records.md).
+>Zusätzlich zu den in diesem Abschnitt beschriebenen Funktionen können Sie neue Optionen hinzufügen, wenn Sie den Einzelauswahlfeldwert eines Datensatzes inline in der Tabellenansicht bearbeiten. Weitere Informationen finden Sie im Abschnitt „Informationen zu Einzel- oder Mehrfachauswahlfeldern bearbeiten“ im Artikel [Datensätze bearbeiten](/help/quicksilver/planning/records/edit-records.md).
 >
 
-1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Erstellen neuer Felder](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Einzelauswahl** aus.
+1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Felder von Grund auf neu erstellen](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Einmalauswahl** aus.
 
-   ![Feldtyp für Einzelauswahl](assets/single-select-field-type.png)
+   ![Feldtyp mit Einzelauswahl](assets/single-select-field-type.png)
 
-1. Fügen Sie die folgenden Informationen auf der Registerkarte **Neues Feld** hinzu:
+1. Fügen Sie in die Registerkarte **Neues Feld** folgende Informationen ein:
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Detailseite des Datensatzes angezeigt wird. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
-   * **Beschreibung**: Zusätzliche Informationen über das Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
-   * **Wahlen**: Die Optionen, die nach dem Speichern des Felds aus dem Dropdown-Menü ausgewählt werden können. Sie können sowohl Zahlen als auch Buchstaben für den Namen jeder Auswahl haben.
+   * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
+   * **Wahlen**: Die verfügbaren Optionen, die nach dem Speichern des Felds aus dem Dropdown-Menü ausgewählt werden können. Sie können sowohl Zahlen als auch Buchstaben für den Namen jeder Auswahl haben.
 
-1. Klicken Sie **Auswahl hinzufügen**, um weitere Auswahlmöglichkeiten hinzuzufügen. Es gibt keine Begrenzung dafür, wie viele Auswahlmöglichkeiten Sie einem Feld mit nur einer Auswahl hinzufügen können.
-1. (Optional) Ziehen Sie die einzelnen Auswahlmöglichkeiten manuell in die gewünschte Reihenfolge oder wählen Sie die Option **Auswahl sortieren A-Z** aus, wenn die Auswahlmöglichkeiten automatisch in alphabetischer Reihenfolge aufgeführt werden sollen. <!--Add this if they added this functionality: You cannot edit this option after you save the field.-->
+1. Klicken Sie auf **Auswahl hinzufügen**, um weitere Auswahlmöglichkeiten hinzuzufügen. Es gibt keine Begrenzung dafür, wie viele Auswahlmöglichkeiten Sie einem Feld mit nur einer Auswahl hinzufügen können.
+1. (Optional) Ziehen Sie die einzelnen Auswahlmöglichkeiten manuell in die gewünschte Reihenfolge, oder wählen Sie die Option **Auswahl sortieren A-Z** aus, wenn die Auswahlmöglichkeiten automatisch in alphabetischer Reihenfolge aufgeführt werden sollen. <!--Add this if they added this functionality: You cannot edit this option after you save the field.-->
 1. (Optional) Um eine Auswahl zu entfernen, klicken Sie auf das Symbol **x** rechts neben ihr.
 1. Klicken Sie links neben einer Auswahl auf das Farbfeld, um die Farbauswahl zu erweitern und die Farbe der einzelnen Optionen anzupassen.
 1. Klicken Sie auf **Farbfelder**, um eine vordefinierte Farbe auszuwählen
 
    ODER
 
-   Klicken Sie **Benutzerdefiniert**, um eine benutzerdefinierte Farbe mithilfe einer Farbauswahl oder eines Hexadezimalcodes auszuwählen.
+   Klicken Sie auf **Benutzerdefiniert**, um eine benutzerdefinierte Farbe mithilfe einer Farbauswahl oder eines Hexadezimalcodes auszuwählen.
 
 1. Wählen Sie im Feld **Standardauswahl** die Auswahl aus, die Sie standardmäßig in diesem Feld anzeigen möchten. Sie können nur eine Option auswählen. Benutzer können die Standardauswahl entfernen, während sie dieses Feld aktualisieren.
 
@@ -465,7 +472,7 @@ Mit Einzelauswahlfeldern können Sie zusätzliche Informationen in jedem beliebi
    >
    >* Werte können zwischen mehreren Feldern wiederholt werden, müssen aber für ein Feld eindeutig sein.
    >
-   > ![Wertumschalter anzeigen](assets/show-values-toggle-and-choices-with-values.png)
+   > ![Umschalter für Wert anzeigen](assets/show-values-toggle-and-choices-with-values.png)
 
 1. (Optional) Verwenden Sie die Auswahlwerte in Ihren API-Aufrufen und anderen Integrationen.
 
@@ -473,27 +480,27 @@ Mit Einzelauswahlfeldern können Sie zusätzliche Informationen in jedem beliebi
 
 Sie können ein Datumsfeld verwenden, um zusätzliche Informationen im Datums- und Uhrzeitformat zu erfassen.
 
-1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Erstellen neuer Felder](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Datum** aus.
+1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Felder von Grund auf neu erstellen](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Datum** aus.
 
    ![Datumsfeldtyp](assets/date-field-type.png)
 
 
-1. Fügen Sie die folgenden Informationen auf der Registerkarte **Neues Feld** hinzu:
+1. Fügen Sie in die Registerkarte **Neues Feld** folgende Informationen ein:
 
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Datensatzseite angezeigt wird. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
-   * **Beschreibung**: Zusätzliche Informationen über das Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
+   * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
    * **Datumsformat**: Der Typ des Datumsformats, das Sie in diesem Feld anzeigen möchten. <!--update this casing - submitted bug for it-->
    * Wählen Sie aus den folgenden Formaten aus:
-     * **short**: 6/9/26
+     * **Kurz**: 6/9/26
      * **Medium**: 9. Juni 2026
-     * **Long** 9. Juni 2026
-     * **Zeit einbeziehen**: Wählen Sie diese Option aus, wenn Sie einen Zeitstempel einbeziehen möchten. Diese Option ist standardmäßig deaktiviert. Nach dem Speichern des Felds kann keine Zeit eingeschlossen werden.
+     * **Lang** 9. Juni 2026
+     * **Uhrzeit einschließen**: Wählen Sie diese Option aus, wenn Sie einen Zeitstempel einbeziehen möchten. Diese Option ist standardmäßig deaktiviert. Nach dem Speichern des Felds kann keine Zeit eingeschlossen werden.
 
    * Wählen Sie aus den folgenden Optionen aus:
 
      * **24hr**: Beispiel: 18:00
-     * **12**: Beispiel: 18:00 Uhr
-     * **Allen Benutzern dieselbe Zeitzone anzeigen** und anschließend eine **Zeitzone** auswählen: Wählen Sie diese Option aus, wenn Sie allen Benutzern, die sich das Feld ansehen, unabhängig von der Zeitzone des Benutzers denselben Zeitstempel anzeigen möchten. Die ausgewählte Zeitzone wird der Spaltenüberschrift für dieses Feld hinzugefügt.
+     * **12hr**: Beispiel: 18:00 Uhr
+     * **Allen Benutzern dieselbe Zeitzone anzeigen**, und dann eine **Zeitzone auswählen**: Wählen Sie diese Option aus, wenn Sie allen Benutzern, die sich das Feld ansehen, denselben Zeitstempel anzeigen möchten, unabhängig von der Zeitzone ihrer Benutzer. Die ausgewählte Zeitzone wird der Spaltenüberschrift für dieses Feld hinzugefügt.
 
 1. Klicken Sie auf **Erstellen**.
 
@@ -508,16 +515,16 @@ Zahlenfeldtypen erfassen Informationen in einem Zahlenformat.
 >Zahlenfelder werden in einem Formular-Builder für Anfragen als einzeiliger Textfeldtyp angezeigt.
 >
 >Das Feldformat wird jedoch beibehalten, und die Werte dieser Felder werden nach dem Senden der Anfrage auf der Seite mit den Datensatztypen und Anfragedetails als Zahlen angezeigt.
->Weitere Informationen finden Sie unter [Erstellen und Verwalten eines Anfrageformulars in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
+>Weitere Informationen finden Sie unter [Anforderungsformular erstellen und verwalten in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
 
 
-1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Erstellen neuer Felder](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Zahl** aus.
+1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Felder von Grund auf neu erstellen](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Zahl** aus.
 
-   ![Feldtyp Zahl](assets/number-field-type.png)
-1. Fügen Sie die folgenden Informationen auf der Registerkarte **Neues Feld** hinzu:
+   ![Feldtyp ](assets/number-field-type.png)
+1. Fügen Sie in die Registerkarte **Neues Feld** folgende Informationen ein:
 
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Datensatzseite angezeigt wird.
-   * **Beschreibung**: Zusätzliche Informationen über das Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
+   * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
    <!--
     * <span class="preview">**Make this field's values unique for all records**: Activate this setting if you want the field values for all record of this type to be unique. For example, if this field stores a unique number identifier like Serial number, the number must be unique for each record. If the field is imported in a secondary record space of a global record type, the field restriction applies in the secondary workspace as well. However, the values are restricted only for records that belong to the same workspace. As you create or edit records, any duplicate values are highlighted with a warning. The warning applies for all records, regardless how you create or edit them (manually, through importing them, using  request form, or using the Workfront MCP server). </span>
     -->
@@ -541,16 +548,16 @@ Prozentuale Feldtypen erfassen Informationen in einem Zahlenformat, gefolgt von 
 >Prozentuale Felder werden in einem Formular-Builder für Anfragen als einzeiliger Textfeldtyp angezeigt.
 >
 >Das Feldformat wird jedoch beibehalten und die Werte dieser Felder werden nach dem Senden der Anfrage als Prozentwerte für den Datensatztyp und auf der Seite mit den Anfragedetails angezeigt.
->Weitere Informationen finden Sie unter [Erstellen und Verwalten eines Anfrageformulars in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
+>Weitere Informationen finden Sie unter [Anforderungsformular erstellen und verwalten in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
 
 
-1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Erstellen neuer Felder](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Prozentsatz** aus.
+1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Felder von Grund auf neu erstellen](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Prozentsatz** aus.
 
-   ![Feldtyp Prozentsatz](assets/percentage-field-type.png)
+   ![Feldtyp in Prozent](assets/percentage-field-type.png)
 
-1. Fügen Sie die folgenden Informationen auf der Registerkarte **Neues Feld** hinzu:
+1. Fügen Sie in die Registerkarte **Neues Feld** folgende Informationen ein:
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Datensatzseite angezeigt wird.
-   * **Beschreibung**: Zusätzliche Informationen über das Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
+   * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
    * **Genauigkeit**: Die Anzahl der Dezimalstellen, die Sie für das Feld aufzeichnen möchten. Sie können bis zu 6 Dezimalstellen anzeigen.
    * **Negative Zahlen zulassen**: Wählen Sie diese Option aus, wenn Sie negative Prozentwerte in diesem Feld zulassen möchten. Diese Option ist standardmäßig deaktiviert.
 
@@ -558,7 +565,7 @@ Prozentuale Feldtypen erfassen Informationen in einem Zahlenformat, gefolgt von 
      >
      >Wenn Sie Negative Zahlen zulassen auswählen und negative Werte in den Datensätzen gespeichert werden, mit denen das Feld verknüpft ist, können Sie die Auswahl der Einstellung in Zukunft nicht mehr aufheben.
 
-   * **Anzeigen als**: Wählen Sie aus dem Dropdown-Menü aus, wie die Prozentwerte in der Tabellenansicht angezeigt werden sollen. Wählen Sie aus den folgenden Optionen aus:
+   * **Anzeigen als**: Wählen Sie im Dropdown-Menü aus, wie die Prozentwerte in der Tabellenansicht angezeigt werden sollen. Wählen Sie aus den folgenden Optionen aus:
      * **Zahl**: Der Prozentwert wird als Zahl angezeigt, gefolgt vom Prozentzeichen.
      * **Balken**: Der Prozentwert wird als Balken neben der Prozentzahl angezeigt. Die Füllfarbe des Balkens gibt den Prozentwert an. Dies ist die Standardauswahl.
      * **Kreis**: Der Prozentwert wird als Umriss eines Kreises neben der Prozentzahl angezeigt. Die Füllfarbe des Umrisses des Kreises gibt den Prozentwert an.
@@ -581,16 +588,16 @@ Währungs -Feldtypen erfassen Informationen in einem Zahlenformat mit vorangeste
 >Währungsfelder werden in einem Formular-Builder für Anfragen als einzeilige Textfelder angezeigt.
 >
 >Das Feldformat wird jedoch beibehalten, und die Werte dieser Felder werden nach dem Senden der Anfrage auf der Seite mit den Datensatztypen und Anfragedetails als Währung angezeigt.
->Weitere Informationen finden Sie unter [Erstellen und Verwalten eines Anfrageformulars in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
+>Weitere Informationen finden Sie unter [Anforderungsformular erstellen und verwalten in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
 
-1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Erstellen neuer Felder](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Währung** aus.
+1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Felder von Grund auf neu erstellen](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Währung** aus.
 
-   ![Feldtyp Währung](assets/currency-field-type.png)
+   ![Währungsfeldtyp](assets/currency-field-type.png)
 
-1. Fügen Sie die folgenden Informationen auf der Registerkarte **Neues Feld** hinzu:
+1. Fügen Sie in die Registerkarte **Neues Feld** folgende Informationen ein:
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Datensatzseite angezeigt wird. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
-   * **Beschreibung**: Zusätzliche Informationen über das Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
-   * **Währung**: Der Währungstyp, der in diesem Feld angezeigt werden soll. Dies ist eine Liste der Währungen nach der Internationalen Organisation für Normung (ISO).
+   * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
+   * **Währung**: Der Währungstyp, den Sie in diesem Feld anzeigen möchten. Dies ist eine Liste der Währungen nach der Internationalen Organisation für Normung (ISO).
    * **Genauigkeit**: Die Anzahl der Dezimalstellen, die Sie für das Feld aufzeichnen möchten. Es können bis zu 6 Dezimalstellen angezeigt werden.
    * **Negative Zahlen zulassen**: Wählen Sie diese Option aus, wenn Sie negative Währungswerte in diesem Feld zulassen möchten. Diese Option ist standardmäßig deaktiviert.
 
@@ -606,13 +613,13 @@ Währungs -Feldtypen erfassen Informationen in einem Zahlenformat mit vorangeste
 
 Sie können den Feldtyp Kontrollkästchen verwenden, um einem Datensatz eine einzelne Kontrollkästchen-Option hinzuzufügen. Sie können dieses Feld verwenden, um ein bestimmtes Attribut oder einen bestimmten Status für diesen Datensatz anzugeben. Sie können sie beispielsweise als Markierung für das Tracking von Fertigstellung, Genehmigung oder anderen binären Attributen für jeden Datensatz verwenden.
 
-1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Erstellen neuer Felder](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Kontrollkästchen** aus.
+1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Felder von Grund auf neu erstellen](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Kontrollkästchen** aus.
 
    ![Checkbox-Feldtyp](assets/checkbox-field-type.png)
 
-1. Fügen Sie die folgenden Informationen auf der Registerkarte **Neues Feld** hinzu:
+1. Fügen Sie in die Registerkarte **Neues Feld** folgende Informationen ein:
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Datensatzseite angezeigt wird. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
-   * **Beschreibung**: Zusätzliche Informationen über das Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
+   * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
 1. Klicken Sie auf **Erstellen**.
 
    Das neue Kontrollkästchen-Feld wird dem Datensatztyp als Spalte hinzugefügt und seine Werte können Datensätzen zugeordnet werden.
@@ -621,23 +628,23 @@ Sie können den Feldtyp Kontrollkästchen verwenden, um einem Datensatz eine ein
 
 Formelfelder generieren einen neuen Wert anhand vorhandener Werte aus anderen Feldern in einem Datensatztyp und einer Funktion, die angibt, wie die vorhandenen Werte berechnet werden sollen.
 
-Weitere Informationen finden Sie unter [Übersicht über Formelfelder](/help/quicksilver/planning/fields/formula-fields.md).
+Weitere Informationen finden Sie unter Übersicht über [Formelfelder](/help/quicksilver/planning/fields/formula-fields.md).
 
-1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Erstellen neuer Felder](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Formel** aus.
+1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Felder von Grund auf neu erstellen](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Formel** aus.
 
    ![Neues Formelfeld mit Ausdrucksliste](assets/new-formula-field-with-list-of-expressions.png)
 
-1. Fügen Sie die folgenden Informationen auf der Registerkarte **Neues Feld** hinzu:
+1. Fügen Sie in die Registerkarte **Neues Feld** folgende Informationen ein:
 
    * **Name**: Geben Sie einen Namen für das neue Feld ein.
-   * **Beschreibung**: Hinzufügen von Informationen zum neuen Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
-   * **Formel**: Beginnen Sie mit der Eingabe mindestens eines Zeichens, um auf einen Ausdruck zuzugreifen, und wählen Sie ihn aus, wenn er in der Liste angezeigt wird.
+   * **Beschreibung**: Fügen Sie Informationen über das neue Feld hinzu. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
+   * **Formel**: Beginnen Sie mit der Eingabe mindestens eines Zeichens, um auf einen Ausdruck zuzugreifen, und wählen Sie diesen aus, wenn er in der Liste angezeigt wird.
 
 1. Klicken Sie auf den ausgewählten Ausdruck, um die Definition anzuzeigen und ihre Formatierung anzuzeigen.
 
    ![Beschreibung des Formelausdrucks](assets/description-of-formula-expression.png)
 
-   Weitere Informationen dazu, welche Ausdrücke unterstützt werden, finden Sie unter [Übersicht über Formelfelder](/help/quicksilver/planning/fields/formula-fields.md).
+   Weitere Informationen dazu, welche Ausdrücke unterstützt werden, finden Sie unter Übersicht über [Formelfelder](/help/quicksilver/planning/fields/formula-fields.md).
 
 
    >[!TIP]
@@ -656,7 +663,7 @@ Weitere Informationen finden Sie unter [Übersicht über Formelfelder](/help/qui
    >
    >* Sie können auf ein Feld verweisen, das bis zu vier Felder (und Objekte) vom aktuellen Datensatztyp entfernt ist. Wenn Sie z. B. ein Formelfeld für eine Aktivitätsdatensatzart (1) erstellen und die Aktivität mit der Kampagnendatensatzart (2) verknüpft ist, die mit einem Workfront-Projekt (3) verbunden ist, können Sie in der Formel, die Sie für die Aktivitätsdatensatzart erstellen, auf das Budgetfeld (4) des Projekts verweisen.
    >
-   >![Formel Beispiel Projektbudget Vier Felder wurden entfernt &#x200B;](assets/formula-example-project-budget-four-fields-removed.png)
+   >![Beispiel für ein Formelprojekt: Vier Felder für Budget entfernt ](assets/formula-example-project-budget-four-fields-removed.png)
    >
 
 1. (Optional) Klicken Sie auf **Maximieren**, um das Feld Formel in einem größeren Bereich zu öffnen.
@@ -664,23 +671,23 @@ Weitere Informationen finden Sie unter [Übersicht über Formelfelder](/help/qui
    Das Feld Formel wird in einem größeren Fenster geöffnet.
 1. (Optional und bedingt) Wenn Sie das Feld Formel in einem größeren Bereich geöffnet haben, klicken Sie auf **Minimieren**, um zum ursprünglichen Feld Formel zurückzukehren.
 
-1. Wählen Sie im Feld **Format** eine der folgenden Optionen, um das Format des im Feld „Formeltyp“ angezeigten Ergebnisses zu bestimmen:
+1. Wählen Sie im Feld **Format** eine der folgenden Optionen, um das Format des im Feld vom Typ Formel angezeigten Ergebnisses zu ermitteln:
 
    * **Text**: Das Ergebnis des Formelfelds wird als einfacher Text angezeigt.
    * **Zahl**: Das Ergebnis des Formelfelds wird als Zahl angezeigt.
    * **Prozent**: Das Ergebnis des Formelfelds wird als Zahl angezeigt, gefolgt von einem Prozentsymbol.
-   * **Währung**: Das Ergebnis des Formelfelds wird als Zahl angezeigt, der ein Währungssymbol vorangestellt oder gefolgt wird.
+   * **Währung**: Das Ergebnis des Formelfelds wird als Zahl angezeigt, der ein Währungssymbol vorangestellt ist oder der ein solches folgt.
    * **Tags**: Das Ergebnis des Formelfelds wird als Tag mit dem Namen des Objekts angezeigt.
 
      >[!TIP]
      >
      >Wir empfehlen Tags für Felder, die Arrays anzeigen. In diesem Fall wird jedes Array-Element als separates Tag angezeigt.
 
-     ![Liste der Formelfeldformate mit ausgewähltem Tag hervorgehoben](assets/formula-field-formats-list-with-tag-selected-highlighted.png)
+     Liste der ![Formelfeldformate mit ausgewähltem Tag](assets/formula-field-formats-list-with-tag-selected-highlighted.png)
 
    * **Datum**: Das Ergebnis des Formelfelds wird als Datum angezeigt.
 
-     Eine Vorschau davon, wie das Ergebnis aussehen wird, wird unter dem Feld **Format** angezeigt.
+     Unter dem Feld **Format** wird eine Vorschau des Ergebnisses angezeigt.
 
      >[!WARNING]
      >
@@ -692,7 +699,7 @@ Weitere Informationen finden Sie unter [Übersicht über Formelfelder](/help/qui
 
 ### Personen
 
-Mit dem Feldtyp Personen können Sie einen Benutzer zu einem Datensatz hinzufügen. Dies ist ein Feld mit automatischer Textvervollständigung, in dem Sie nur Benutzer hinzufügen können<!--, roles, or teams--> die bereits in Ihrer Workfront-Instanz vorhanden sind.
+Mit dem Feldtyp Personen können Sie einen Benutzer zu einem Datensatz hinzufügen. Dies ist ein Feld mit automatischer Textvervollständigung, in dem Sie nur Benutzer<!--, roles, or teams--> hinzufügen können, die bereits in Ihrer Workfront-Instanz vorhanden sind.
 
 >[!TIP]
 >
@@ -702,15 +709,15 @@ Mit dem Feldtyp Personen können Sie einen Benutzer zu einem Datensatz hinzufüg
 >
 >* Personenfelder werden in einem Formular-Builder als Referenz- (oder Verbindungs-) Feldtyp angezeigt.
 >
->Weitere Informationen finden Sie unter [Erstellen und Verwalten eines Anfrageformulars in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
+>Weitere Informationen finden Sie unter [Anforderungsformular erstellen und verwalten in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
 
-1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Erstellen neuer Felder](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Personen** aus.
+1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Felder von Grund auf neu erstellen](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Personen** aus.
 
-   ![Personen-Feldtyp](assets/people-field-type.png)
+   Feldtyp ![Personen](assets/people-field-type.png)
 
-1. Fügen Sie die folgenden Informationen auf der Registerkarte **Neues Feld** hinzu:
+1. Fügen Sie in die Registerkarte **Neues Feld** folgende Informationen ein:
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Datensatzseite angezeigt wird.
-   * **Beschreibung**: Zusätzliche Informationen über das Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
+   * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
    * **Mehrere Werte zulassen**: Wählen Sie diese Option aus, wenn Sie Benutzern das Hinzufügen mehrerer Benutzer zu diesem Feld ermöglichen möchten. Diese Option ist standardmäßig deaktiviert.
 
    >[!NOTE]
@@ -719,7 +726,7 @@ Mit dem Feldtyp Personen können Sie einen Benutzer zu einem Datensatz hinzufüg
 
 1. Wählen Sie im Feld **Standardbenutzer** oder **Standardbenutzer** die Benutzer aus, die Sie standardmäßig in diesem Feld anzeigen möchten.
 
-   Sie können mehrere Benutzer auswählen, wenn Sie auch die Einstellung **Mehrere Werte zulassen** ausgewählt haben.
+   Sie können mehr als einen Benutzer auswählen, wenn Sie auch die Einstellung **Mehrere Werte zulassen** ausgewählt haben.
 
    Benutzer können die Standardbenutzer entfernen, während sie dieses Feld aktualisieren.
 
@@ -735,14 +742,14 @@ Mit dem Feldtyp Personen können Sie einen Benutzer zu einem Datensatz hinzufüg
 
 Mit dem Feldtyp Erstellt von können Sie den Benutzer, der den Datensatz erstellt hat, zu einem Datensatz hinzufügen. Dies ist ein schreibgeschütztes Feld, das automatisch mit dem Namen des Benutzers ausgefüllt wird, der beim Erstellen des Datensatzes angemeldet war.
 
-1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Erstellen neuer Felder](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Erstellt von** aus.
+1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Felder von Grund auf neu erstellen](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Erstellt von** aus.
 
    ![Erstellt nach Feldtyp](assets/created-by-field-type.png)
 
-1. Fügen Sie die folgenden Informationen auf der Registerkarte **Neues Feld** hinzu:
+1. Fügen Sie in die Registerkarte **Neues Feld** folgende Informationen ein:
 
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Datensatzseite angezeigt wird. <!--this might change and they might prepopulate it with "Created by"-->
-   * **Beschreibung**: Zusätzliche Informationen über das Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
+   * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
 
 1. Klicken Sie auf **Erstellen**.
 
@@ -753,29 +760,29 @@ Mit dem Feldtyp Erstellt von können Sie den Benutzer, der den Datensatz erstell
 
 Mit dem Feldtyp Erstellungsdatum können Sie das Datum, an dem der Datensatz erstellt wurde, zu einem Datensatz hinzufügen. Dies ist ein schreibgeschütztes Feld, das automatisch mit dem Datum (und optional mit der Uhrzeit) gefüllt wird, an dem der Datensatz erstellt wurde.
 
-1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Erstellen neuer Felder](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Erstellungsdatum** aus.
+1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Felder von Grund auf neu erstellen](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Erstellungsdatum** aus.
 
    ![Feldtyp für Erstellungsdatum](assets/created-date-field-type.png)
 
    <!--check the image above - added bug fix for UI text changes-->
 
-1. Fügen Sie die folgenden Informationen auf der Registerkarte **Neues Feld** hinzu:
+1. Fügen Sie in die Registerkarte **Neues Feld** folgende Informationen ein:
 
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Datensatzseite angezeigt wird. <!--this might change and they might prepopulate it with "Created date"-->
-   * **Beschreibung**: Zusätzliche Informationen über das Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
+   * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
    * **Datumsformat**: Wählen Sie aus den folgenden Formaten:
 
-     * **Locale**: Entspricht dem Gebietsschema Ihres Browsers.
+     * **Gebietsschema**: Entspricht dem Gebietsschema Ihres Browsers.
      * **Standard**: 05/16/2023
-     * **Long**: 16. Mai 2023
+     * **Lang**: 16. Mai 2023
      * **Europäisch**: 16/05/2023
      * **ISO**: 16.05.2023
-   * **Zeit einbeziehen**: Wählen Sie diese Option aus, wenn Sie einen Zeitstempel einbeziehen möchten. Diese Option ist standardmäßig deaktiviert. Nach dem Speichern des Felds kann keine Zeit eingeschlossen werden.
+   * **Uhrzeit einschließen**: Wählen Sie diese Option aus, wenn Sie einen Zeitstempel einbeziehen möchten. Diese Option ist standardmäßig deaktiviert. Nach dem Speichern des Felds kann keine Zeit eingeschlossen werden.
 
      Wählen Sie aus den folgenden Optionen aus:
 
      * **24hr**: Beispiel: 18:00
-     * **12**: Beispiel: 18:00 Uhr
+     * **12hr**: Beispiel: 18:00 Uhr
 
 1. Klicken Sie auf **Erstellen**.
 
@@ -785,14 +792,14 @@ Mit dem Feldtyp Erstellungsdatum können Sie das Datum, an dem der Datensatz ers
 
 Mit dem Feldtyp Zuletzt geändert von können Sie den Benutzer, der den Datensatz zuletzt geändert hat, zu einem Datensatz hinzufügen. Dies ist ein schreibgeschütztes Feld, das automatisch mit dem Namen des Benutzers ausgefüllt wird, der beim letzten Aktualisieren des Datensatzes angemeldet war.
 
-1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Erstellen neuer Felder](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Zuletzt geändert von** aus.
+1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Felder von Grund auf neu erstellen](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Zuletzt geändert von** aus.
 
-   ![Zuletzt geändert nach Feldtyp](assets/last-modified-by-field-type.png)
+   ![Zuletzt geändert von Feldtyp](assets/last-modified-by-field-type.png)
 
-1. Fügen Sie die folgenden Informationen auf der Registerkarte **Neues Feld** hinzu:
+1. Fügen Sie in die Registerkarte **Neues Feld** folgende Informationen ein:
 
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Datensatzseite angezeigt wird. <!--this might change and they might prepopulate it with "Created by"-->
-   * **Beschreibung**: Zusätzliche Informationen über das Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
+   * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
 
 1. Klicken Sie auf **Erstellen**.
 
@@ -802,29 +809,29 @@ Mit dem Feldtyp Zuletzt geändert von können Sie den Benutzer, der den Datensat
 
 Mit dem Feldtyp Datum der letzten Änderung können Sie einem Datensatz das Datum der letzten Änderung eines Datensatzes hinzufügen. Dies ist ein schreibgeschütztes Feld, das automatisch mit dem Datum (und optional mit der Uhrzeit) der letzten Änderung des Datensatzes ausgefüllt wird.
 
-1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Erstellen neuer Felder](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Erstellungsdatum** aus.
+1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Felder von Grund auf neu erstellen](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Erstellungsdatum** aus.
 
-   ![Feldtyp „Datum der letzten Änderung“](assets/last-modified-date-field-type.png)
+   ![Feldtyp für das Datum der letzten Änderung](assets/last-modified-date-field-type.png)
 
    <!--check the image above - added bug fix for UI text changes-->
 
-1. Fügen Sie die folgenden Informationen auf der Registerkarte **Neues Feld** hinzu:
+1. Fügen Sie in die Registerkarte **Neues Feld** folgende Informationen ein:
 
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Datensatzseite angezeigt wird. <!--this might change and they might prepopulate it with "Created date"-->
-   * **Beschreibung**: Zusätzliche Informationen über das Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
+   * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
    * **Datumsformat**: Wählen Sie aus den folgenden Formaten:
 
-     * **Locale**: Entspricht dem Gebietsschema Ihres Browsers.
+     * **Gebietsschema**: Entspricht dem Gebietsschema Ihres Browsers.
      * **Standard**: 05/16/2023
-     * **Long**: 16. Mai 2023
+     * **Lang**: 16. Mai 2023
      * **Europäisch**: 16/05/2023
      * **ISO**: 16.05.2023
-   * **Zeit einbeziehen**: Wählen Sie diese Option aus, wenn Sie einen Zeitstempel einbeziehen möchten. Diese Option ist standardmäßig deaktiviert. Nach dem Speichern des Felds kann keine Zeit eingeschlossen werden.
+   * **Uhrzeit einschließen**: Wählen Sie diese Option aus, wenn Sie einen Zeitstempel einbeziehen möchten. Diese Option ist standardmäßig deaktiviert. Nach dem Speichern des Felds kann keine Zeit eingeschlossen werden.
 
      Wählen Sie aus den folgenden Optionen aus:
 
      * **24hr**: Beispiel: 18:00
-     * **12**: Beispiel: 18:00 Uhr
+     * **12hr**: Beispiel: 18:00 Uhr
 
 1. Klicken Sie auf **Erstellen**.
 
@@ -895,20 +902,20 @@ You can use the Approved by field type to add the user who last approved the req
 
 ## Eintrags-ID
 
-Sie können den Feldtyp Datensatz-ID verwenden, um eine systemgenerierte, schreibgeschützte Kennung für jeden Datensatz anzuzeigen.
+Sie können den Feldtyp Datensatz-ID verwenden, um für jeden Datensatz eine systemgenerierte, schreibgeschützte Kennung anzuzeigen.
 
 Nach der Erstellung wird das Feld für die Datensatz-ID automatisch mit einem alphanumerischen Wert ausgefüllt. Sie können ihn in Formelfeldern und in API-Integrationen verwenden, um jeden Datensatz eindeutig zu identifizieren.
 
 Der Wert eines Datensatz-ID-Feldes kann nicht manuell geändert werden.
 
-1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Erstellen neuer Felder](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Datensatz** aus.
+1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Felder von Grund auf neu erstellen](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Datensatz-ID** aus.
 
-   ![Feldtyp Datensatz-ID](assets/record-id-field-type.png)
+   Feldtyp ![Datensatz-ID](assets/record-id-field-type.png)
 
-1. Fügen Sie die folgenden Informationen auf der Registerkarte **Neues Feld** hinzu:
+1. Fügen Sie in die Registerkarte **Neues Feld** folgende Informationen ein:
 
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Datensatzseite angezeigt wird.
-   * **Beschreibung**: Zusätzliche Informationen über das Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
+   * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
 
 1. Klicken Sie auf **Erstellen**.
 

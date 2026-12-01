@@ -26,14 +26,12 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: 16e4d70d45e4f312d31f3cd491754820ef0c9b9d
+source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
 workflow-type: tm+mt
-source-wordcount: '1948'
+source-wordcount: '1974'
 ht-degree: 0%
 ---
 # Übersicht über Workspace-übergreifende Datensatztypen
-
-
 
 <span class="preview">Die hervorgehobenen Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Sie ist nur in der Vorschau -Umgebung für alle Kunden verfügbar. Nach der Veröffentlichung in der Vorschau sind dieselben Funktionen auch monatlich in der Produktionsumgebung für Kunden verfügbar, die schnelle Versionen aktiviert haben. </span>
 
@@ -66,7 +64,7 @@ In Adobe Workfront Planning können Sie Workspace-übergreifende Funktionen für
 >* Beliebiger Workflow und ein Planning Prime- oder Ultimate-Paket
 >
 >Weitere Informationen zu den einzelnen Workfront-Planungspaketen erhalten Sie von Ihrem Workfront-Kundenbetreuer.
->Weitere Informationen finden Sie unter [Adobe Workfront Planning-Zugriffsübersicht](/help/quicksilver/planning/access/access-overview.md).
+>Weitere Informationen finden Sie unter [Übersicht über den Zugriff auf Adobe Workfront Planning](/help/quicksilver/planning/access/access-overview.md).
 
 Im Folgenden finden Sie arbeitsbereichsübergreifende Funktionen von Datensatztypen:
 
@@ -110,7 +108,7 @@ Gehen Sie wie folgt vor, um globale Datensatztypen zu verwenden:
 
 Der als „global“ konfigurierte Datensatztyp hat die folgenden Eigenschaften:
 
-* Alle zugehörigen Informationen (Erscheinungsbild, ursprüngliche Felder) können nur im ursprünglichen Arbeitsbereich bearbeitet werden.
+* Alle zugehörigen Informationen (Erscheinungsbild, Originalfelder) können nur im ursprünglichen Arbeitsbereich bearbeitet werden.
 
 * Sie können die folgenden Aktionen für den globalen Datensatztyp in seinem ursprünglichen Arbeitsbereich ausführen:
 
@@ -128,6 +126,7 @@ Der als „global“ konfigurierte Datensatztyp hat die folgenden Eigenschaften:
   * Herstellen einer Verbindung von anderen Arbeitsbereichen
   * Anfrageformulare erstellen und verwalten
   * Automatisierungen erstellen und verwalten
+  * Geschäftsregeln erstellen und verwalten
 
 * Die folgenden Datensätze werden im Primären Arbeitsbereich eines globalen Datensatztyps angezeigt:
 
@@ -135,7 +134,7 @@ Der als „global“ konfigurierte Datensatztyp hat die folgenden Eigenschaften:
   * Datensätze, die von globalen Datensatztypen in den sekundären Arbeitsbereichen hinzugefügt wurden, in denen sie hinzugefügt wurden
 
     Die Datensätze, die Sie aus einem sekundären Arbeitsbereich hinzufügen, werden aggregiert und im primären Arbeitsbereich angezeigt. Alle Mitglieder des ursprünglichen primären Arbeitsbereichs erhalten Ansichtsberechtigungen für sie, und die Datensätze sind für sie nur im Primären Arbeitsbereich sichtbar, selbst wenn sie keine Berechtigungen für den sekundären Arbeitsbereich haben.
-* Die folgenden Szenarien zeigen, welche Berechtigungen Sie für die im primären Arbeitsbereich angezeigten Datensätze haben, je nachdem, aus welcher Quelle sie hinzugefügt wurden:
+* Die folgenden Szenarien gelten für die Art von Berechtigungen, die Sie für die im primären Arbeitsbereich angezeigten Datensätze haben, je nachdem, aus welcher Quelle sie hinzugefügt wurden:
 
   * Sie haben für die im Primären Arbeitsbereich erstellten Datensätze dieselben Berechtigungen wie für den Arbeitsbereich und den ursprünglichen globalen Datensatztyp.
   * Sie haben dieselben Berechtigungen für die in einem sekundären Arbeitsbereich erstellten Datensätze wie für den sekundären Arbeitsbereich und den globalen Datensatztyp in diesem Bereich.
@@ -158,7 +157,9 @@ Der als „global“ konfigurierte Datensatztyp hat die folgenden Eigenschaften:
 
   Die Einstellungen der im ursprünglichen Arbeitsbereich erstellten Felder sind in den sekundären Arbeitsbereichen für alle Mitglieder schreibgeschützt, unabhängig von ihren Berechtigungen für den sekundären Arbeitsbereich.
 
-  Sekundär Workspace-Manager können die Feldeinstellungen für Felder, die im ursprünglichen Workspace konfiguriert wurden, nicht ändern. Nur die Arbeitsbereich-Manager des ursprünglichen Arbeitsbereichs können die Feldeinstellungen im ursprünglichen Arbeitsbereich ändern.
+  Sekundär Workspace-Manager können die Feldeinstellungen für Felder, die im ursprünglichen Workspace konfiguriert wurden, nicht ändern. Nur die Workspace-Manager des ursprünglichen Workspace können die Feldeinstellungen im ursprünglichen Workspace ändern.
+
+  <!--<span class="preview">Fields created for the global record types in their secondary workspaces are not visible in the primary workspace.</span>-->
 
 ### Überlegungen zu globalen Datensatztypen in einem sekundären Arbeitsbereich
 
@@ -170,7 +171,7 @@ Der als „global“ konfigurierte Datensatztyp hat die folgenden Eigenschaften:
 
   * Löschen.
 
-    Wenn Sie den Datensatztyp aus einem sekundären Arbeitsbereich löschen, wird er nur aus dem sekundären Arbeitsbereich entfernt. Die Datensätze und Felder, die ihm aus dem sekundären Arbeitsbereich hinzugefügt wurden, werden auch aus dem sekundären Arbeitsbereich gelöscht. Die im sekundären Bereich hinzugefügten Datensätze verbleiben im primären Arbeitsbereich. Dadurch wird der Datensatztyp nicht aus seinem ursprünglichen Arbeitsbereich oder aus anderen sekundären Arbeitsbereichen, in denen er hinzugefügt wurde, gelöscht.
+    Wenn Sie den Datensatztyp aus einem sekundären Arbeitsbereich löschen, wird er nur aus dem sekundären Arbeitsbereich entfernt. Die Datensätze, die ihm aus dem sekundären Arbeitsbereich hinzugefügt wurden, werden auch aus dem sekundären Arbeitsbereich gelöscht. Die im sekundären Bereich hinzugefügten Datensätze verbleiben im primären Arbeitsbereich. Dadurch wird der Datensatztyp nicht aus seinem ursprünglichen Arbeitsbereich oder aus anderen sekundären Arbeitsbereichen, in denen er hinzugefügt wurde, gelöscht.
 
     Weitere Informationen finden Sie unter [Datensatztypen löschen](/help/quicksilver/planning/architecture/delete-record-types.md).
 
@@ -184,18 +185,32 @@ Der als „global“ konfigurierte Datensatztyp hat die folgenden Eigenschaften:
 
     Sie können eine Ansicht nicht öffentlich über einen globalen Datensatztyp in einem sekundären Arbeitsbereich freigeben. Sie können Ansichten nur intern über einen sekundären Arbeitsbereich freigeben. Sie können eine Ansicht intern und öffentlich für einen globalen Datensatztyp in seinem ursprünglichen Arbeitsbereich freigeben.
 
-    Weitere Informationen finden Sie unter [Freigeben von Ansichten](/help/quicksilver/planning/access/share-views.md).
+    Weitere Informationen finden Sie unter [Ansichten freigeben](/help/quicksilver/planning/access/share-views.md).
+
+  <div class="preview">
+
+  * Geschäftsregeln erstellen und verwalten
+
+    Geschäftsregeln, die einem Datensatztyp im sekundären Arbeitsbereich hinzugefügt wurden, gelten nur für Datensätze in diesem Arbeitsbereich.
+
+  </div>
+
+  <!--
+    move the second div below this bullet at release: 
+    * Add new fields
+
+        The fields exist only in the secondary workspace and they are not visible in any other workspace. 
+
+        A view shared from the secondary workspace will not be accessible in any other workspace if it contains fields created in those workspaces. 
+        
+        Only fields created in the primary workspace are visible in other workspaces. 
+    -->
 
 
-<!--
-when they will be able to add fields to the secondary space, this bullet will need this extra information: 
-After adding fields to the global record type in the secondary workspace, shared views might not open for other users in workspaces. The fields exist only in the secondary workspace and they would not be visible in any other workspace. Only fields created in the primary workspace are visible in all secondary workspaces where there the record type is added.
--->
 
 <!--
 These two capabilities will come later - and edit some of the bullets below after these capabilities are released:
-* Add new fields
-    Fields added to a global record from a secondary workspace are visible only from the secondary workspace. 
+ 
 * Add request forms to it
 * Add automations to it
 -->
@@ -209,7 +224,7 @@ These two capabilities will come later - and edit some of the bullets below afte
   * Anfrageformulare erstellen und verwalten
 
     Sie können Datensätze für einen sekundären Datensatztyp mithilfe eines Anfrageformulars auf der Seite „Sekundärer Datensatztyp“ erstellen oder indem Sie explizit angeben, in welchem Arbeitsbereich der Datensatz gespeichert werden soll, wenn Sie ein Anfrageformular ausfüllen, das für den primären globalen Datensatztyp erstellt wurde, und das Workspace-Feld aktualisieren.
-    Weitere Informationen finden Sie unter [Senden von Adobe Workfront-Planungsanfragen zum Erstellen von Datensätzen](/help/quicksilver/planning/requests/submit-requests.md).
+    Weitere Informationen finden Sie unter [Adobe Workfront-Planungsanfragen zum Erstellen von Datensätzen einreichen](/help/quicksilver/planning/requests/submit-requests.md).
 
 
 * Datensätze, die in einem sekundären Arbeitsbereich hinzugefügt wurden, sind in den folgenden Arbeitsbereichen sichtbar, wenn Sie über Anzeigen- oder höhere Berechtigungen für diese Arbeitsbereiche verfügen:
