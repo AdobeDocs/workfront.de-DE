@@ -5,9 +5,9 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: fa8f434c22cccb4d6a9bed2318f0553c6defb812
+source-git-commit: a80733494dbf95ddb5a43b70dd02f2ea6a10038d
 workflow-type: tm+mt
-source-wordcount: '1766'
+source-wordcount: '1837'
 ht-degree: 12%
 ---
 
@@ -30,9 +30,9 @@ Die Verbesserungen auf dieser Seite sind in der Vorschauumgebung verfügbar. Die
 >
 >Funktionen, die diesem Zeitplan nicht entsprechen, weisen eines der folgenden Badges auf:
 >
->* [!BADGE Gleichzeitige Veröffentlichung]{type=Neutral}
+>* [!BADGE Gleichzeitige Version]{type=Neutral}
 >   Diese Funktionen werden aufgrund technischer Situationen, wie z. B. der Veröffentlichungszeitpläne anderer Adobe-Produkte, die Teil der Funktion sind, gleichzeitig in der Vorschau- und Produktionsumgebung veröffentlicht.
->* [!BADGE Aus Zeitplan]{type=Neutral}
+>* [!BADGE Nicht geplant]{type=Neutral}
 >   Diese Funktionen werden außerhalb des standardmäßigen Workfront-Veröffentlichungszeitplans veröffentlicht.
 
 ## Adobe Workfront-Verbesserungen
@@ -119,7 +119,7 @@ Die Verbesserungen auf dieser Seite sind in der Vorschauumgebung verfügbar. Die
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-agile.md">Aktualisiertes Erscheinungsbild für die Bearbeitung von Feldern auf Agile-Karten</a></p>
-                <p>Die Felder, die Sie zum Bearbeiten von Agile-Karten verwenden, haben ein aktualisiertes Erscheinungsbild, das anderen Stilen in Workfront entspricht.</p>
+                <p>Die Felder, die Sie zum Bearbeiten von Agile-Karten verwenden, haben ein aktualisiertes Erscheinungsbild, das mit anderen Stilen in Workfront übereinstimmt.</p>
             </td>
             <td><p>19. November 2026</p></td>
             <td><p>17. Dezember 2026</p></td>
@@ -191,6 +191,16 @@ Die Verbesserungen auf dieser Seite sind in der Vorschauumgebung verfügbar. Die
             <td><strong>Vorschau</strong></td>
             <td><strong>Schnellveröffentlichung</strong></td>
             <td><strong>Vierteljährlich</strong></td>
+        </tr>
+            <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">Bewertung von Workfront Fusion-Szenarien für die Adobe Cloud-Datenspeicherung und einheitliche Überprüfung und Genehmigung</a></p>
+                <p>Sie können jetzt die Fähigkeit zur Bewertung der Fusion-Migration verwenden, um herauszufinden, welche Ihrer Workfront Fusion-Szenarien aktualisiert werden müssen, bevor Sie zu einer Version von Workfront wechseln, die die Cloud-Datenspeicherung von Adobe sowie eine einheitliche Überprüfung und Genehmigung unterstützt. </p>
+                <p>Wichtig: Die Qualifikation ist ein Migrations-Tool und ändert nichts an Workfront oder Ihren Szenarien.</p>
+            </td>
+            <td><p>K. A.</p></td>
+            <td><p>K. A.</p></td>
+            <td><p>K. A.</p></td>
         </tr>
         <tr>
             <td>
@@ -410,7 +420,7 @@ Die Verbesserungen auf dieser Seite sind in der Vorschauumgebung verfügbar. Die
 ## Versionshinweise für andere Bereiche
 
 * [Versionsaktivität von Adobe Workfront Fusion](https://experienceleague.adobe.com/de/docs/workfront-fusion/using/fusion-release-activity/fusion-release-activity).
-* [Adobe Workfront Planning-Versionsaktivität](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md).
+* Aktivität [Adobe Workfront-Planungsversion](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md).
 
 Für folgende Elemente gibt es derzeit keine Updates in der Version:
 
@@ -430,7 +440,7 @@ Der Desktop Proofing Viewer wurde von Version 2.3.0 auf Version 2.4.0 aktualisie
 
 Dieses Update ist sowohl für macOS als auch für Windows.
 
-Informationen zum Herunterladen und Aktualisieren des Desktop Proofing Viewers finden Sie unter [Aktualisieren des Desktop Proofing Viewers](/help/quicksilver/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer.md).
+Informationen zum Herunterladen und Aktualisieren der Desktop Proofing Viewer finden Sie unter [Aktualisieren der Desktop Proofing Viewer](/help/quicksilver/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer.md).
 
 ### Version 2.3.0
 
@@ -445,7 +455,7 @@ Der Desktop Proofing Viewer wurde auf Version 2.3.0 aktualisiert. Dieses Update 
 
 * Das zugrunde liegende Framework (Electron) wurde auf die neueste Version aktualisiert, die auf Chrome Version 156 ausgeführt wird, um Leistungs- und Sicherheitsverbesserungen zu erzielen.
 
-Informationen zum Herunterladen und Aktualisieren des Desktop Proofing Viewers finden Sie unter [Aktualisieren des Desktop Proofing Viewers](https://experienceleague.adobe.com/de/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer).
+Informationen zum Herunterladen und Aktualisieren der Desktop Proofing Viewer finden Sie unter [Aktualisieren der Desktop Proofing Viewer](https://experienceleague.adobe.com/en/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer).
 
 ## Ankündigungen
 
@@ -480,12 +490,12 @@ Im Laufe der Zeit haben wir erweiterte Raten-Management-Funktionen und spezielle
 
 Mit der Version vom Januar 2027 sind die alten Felder **Abrechnung pro Stunde** und **Kosten pro Stunde** nicht mehr in der Workfront-API oder in Aufgabengebiet-Listenansichten verfügbar, einschließlich Filter-/Ansicht-/Gruppierungskonfigurationen (sowohl Direktverweise als auch berechnete Spalten im Textmodus).
 
-Obwohl diese Felder noch bis Januar verfügbar sind, funktionieren sie möglicherweise nicht ordnungsgemäß. Admins, die derzeit die Felder **Abrechnung pro Stunde** und **Kosten pro Stunde** in den Listenansichten für Aufgabengebiete anzeigen, sollten ihre Workflows aktualisieren, um die empfohlenen Erlebnisse bei der Verwaltung und Überprüfung von Aufgabengebieten zu verwenden:
+Obwohl diese Felder noch bis Januar verfügbar sind, funktionieren sie möglicherweise nicht ordnungsgemäß. Admins, die derzeit die Felder **Abrechnung pro Stunde** und **Kosten pro Stunde** in den Listenansichten für Aufgabengebiete anzeigen, sollten ihre Workflows aktualisieren, um die empfohlenen Tarifverwaltungserlebnisse zur Verwaltung und Überprüfung der Vorgangsrollensätze zu verwenden:
 
 * Greifen Sie direkt über die Seite „Aufgabengebiet“ > „Tarife“ auf die Tarife für Aufgabengebiete zu und verwalten Sie sie.
 * Verwenden Sie Tarifberichte, um Tarifinformationen in allen Aufgabengebieten zu überprüfen, zu analysieren und in Berichten zu erfassen.
 
-Als Ersatz in Berichten können Sie den empfohlenen Textmodus-Code verwenden (verwenden Sie nach Bedarf `costRates` oder `billingRates`):
+Als Ersatz können Sie in Berichten den empfohlenen Textmodus-Code verwenden (verwenden Sie `costRates` oder `billingRates` nach Bedarf):
 
     &quot;
     displayName=Test
@@ -496,13 +506,13 @@ Als Ersatz in Berichten können Sie den empfohlenen Textmodus-Code verwenden (ve
     valueFormat=HTML
     &quot;
 
-Informationen zu den Vorgangsrollensätzen finden Sie unter [Erstellen und Verwalten von &#x200B;](/help/quicksilver/administration-and-setup/set-up-workfront/organizational-setup/create-manage-job-roles.md).
+Informationen zu den Vorgangsrollensätzen finden Sie unter [Erstellen und Verwalten von Vorgangsrollen](/help/quicksilver/administration-and-setup/set-up-workfront/organizational-setup/create-manage-job-roles.md).
 
 <!--
 
 ### Workfront Maintenance Updates
 
-For information about the maintenance updates made during the First Quarter 2027 release, see [Workfront Maintenance Updates](https://experienceleague.adobe.com/docs/workfront-known-issues/releases/current-updates.html?lang=de).
+For information about the maintenance updates made during the First Quarter 2027 release, see [Workfront Maintenance Updates](https://experienceleague.adobe.com/docs/workfront-known-issues/releases/current-updates.html).
 
 -->
 

@@ -4,9 +4,9 @@ description: Verbesserungen bei Dokumenten für das erste Quartal 2027
 author: Becky
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 86dd87865046a4f2dc75e13feb370e338bbf4c92
+source-git-commit: a80733494dbf95ddb5a43b70dd02f2ea6a10038d
 workflow-type: tm+mt
-source-wordcount: '409'
+source-wordcount: '548'
 ht-degree: 2%
 ---
 
@@ -15,6 +15,21 @@ ht-degree: 2%
 Auf dieser Seite werden die Verbesserungen beschrieben, die mit der Version vom ersten Quartal 2027 in der Vorschau-Umgebung vorgenommen wurden. Diese Verbesserungen werden wie angegeben in der Produktionsumgebung verfügbar gemacht.
 
 Eine Liste aller Änderungen, die zu diesem Zeitpunkt im ersten Quartal 2027 verfügbar sind, finden Sie unter [Versionsübersicht 1. Quartal 2027](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-release-overview.md).
+
+## Bewertung von Workfront Fusion-Szenarien für die Adobe Cloud-Datenspeicherung und einheitliche Überprüfung und Genehmigung
+
+>[!NOTE]
+>
+>Dies ist ein Self-Service-Migrationsbewertungstool. Es ist nicht die veröffentlichte Workfront-Funktionalität und ändert Workfront oder Ihre Szenarien nicht.
+
+
+Sie können jetzt die Fähigkeit zur Bewertung der Fusion-Migration verwenden, um herauszufinden, welche Ihrer Workfront Fusion-Szenarien aktualisiert werden müssen, bevor Sie zu einer Version von Workfront wechseln, die die Cloud-Datenspeicherung von Adobe sowie eine einheitliche Überprüfung und Genehmigung unterstützt.
+
+Die Kenntnisse werden in einer unterstützten KI-Agentenplattform wie Claude, ChatGPT oder Copilot ausgeführt und lesen Ihre Szenarien über den Adobe Workfront Fusion MCP-Server. Für jedes betroffene Szenario wird erklärt, was sich ändern muss und was als Nächstes zu tun ist.
+
+Wichtig: Die Qualifikation ist ein Migrations-Tool und ändert nichts an Workfront oder Ihren Szenarien.
+
+Weitere Informationen finden Sie unter [Aktualisieren von Workfront Fusion-Szenarien für eine einheitliche Überprüfung und Genehmigung](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md).
 
 ## Neue Funktionen in Adobe Cloud Drive v1.2.0
 
@@ -31,11 +46,11 @@ Adobe Cloud Drive 1.2.0 bietet neue Möglichkeiten zum Hochladen von Dateien, Ve
 * **In Cloud hochladen (direkter Upload):** Klicken Sie im Finder oder Datei-Explorer mit der rechten Maustaste auf eine Datei, um sie direkt in ein Projekt im Adobe Cloud-Speicher hochzuladen, ohne sie zuerst in den Adobe Cloud Drive-Ordner zu kopieren. Überwachen Sie den Fortschritt im Abschnitt „Direkter Upload“ der Synchronisierungsaktivität.
 * **Synchronisierung anhalten und fortsetzen:** Adobe Cloud Drive bei langsamer oder getakteter Verbindung anhalten und dann fortsetzen, wenn Sie bereit sind.
 * **Versionsverlauf:** Durchsuchen gespeicherter Cloud-Versionen einer Datei, Bearbeiten von Versionsnamen und Beschreibungen und Wiederherstellen einer früheren Version.
-* **Lokalen Speicher verwalten:** Überwachen Sie die lokale Festplattenauslastung, legen Sie eine Speicherbegrenzung fest und zeigen Sie die Dateien an, die auf diesem Gerät als „Immer“ markiert sind.
+* **Lokalen Speicher verwalten:** Überwachen Sie die lokale Festplattenauslastung, legen Sie eine Speicherbegrenzung fest und zeigen Sie Dateien an, die auf diesem Gerät als „Immer“ markiert sind.
 * **Synchronisierungsaktivität:** Überprüfen Sie die letzten Uploads, Downloads und Änderungen und identifizieren Sie Elemente, die nicht synchronisiert werden konnten.
-* **In Workfront öffnen** Öffnen Sie den Workfront-Speicherort eines Elements direkt über die Finder-, Datei-Explorer- oder Synchronisierungsaktivität.
+* **In Workfront öffnen:** Öffnen Sie den Workfront-Speicherort eines Elements direkt über die Finder-, Datei-Explorer- oder Synchronisierungsaktivität.
 
-Weitere Informationen finden Sie unter [Verwenden von Adobe Cloud &#x200B;](/help/quicksilver/documents/adobe-cloud-drive/use-adobe-cloud-drive.md) und [Fehlerbehebung in Adobe Cloud Drive](/help/quicksilver/documents/adobe-cloud-drive/troubleshoot-adobe-cloud-drive.md).
+Weitere Informationen finden Sie unter [Verwenden von Adobe Cloud Drive](/help/quicksilver/documents/adobe-cloud-drive/use-adobe-cloud-drive.md) und [Fehlerbehebung in Adobe Cloud Drive](/help/quicksilver/documents/adobe-cloud-drive/troubleshoot-adobe-cloud-drive.md).
 
 <!--
 
@@ -109,6 +124,6 @@ For more information, see [Configure the Approved with changes decision](/help/q
 
 Sie können jetzt einheitliche E-Mail-Benachrichtigungen zur Überprüfung und Genehmigung konfigurieren. Workfront hat diese E-Mails immer gesendet, aber bisher konnten Sie sie nicht konfigurieren. Es gibt jetzt 18 Benachrichtigungen, die als einheitliche Genehmigungen gruppiert sind und standardmäßig aktiv sind. Workfront-Admins können sie für alle Personen im Setup aktivieren oder deaktivieren und Benutzende können sie in ihren Profilen verwalten.
 
-Im Rahmen dieser Aktualisierung ändern sich die Betreffzeilen für diese E-Mail-Benachrichtigungen geringfügig. Betreffzeilen führen jetzt zum Ergebnis, z. B. „Für {Document} ist Ihre Genehmigung erforderlich.“ Benachrichtigungen über das Gesamtergebnis einer Genehmigung beginnen mit „Endgültige Entscheidung“, sodass Sie sie von der Entscheidung einer einzelnen genehmigenden Person unterscheiden können.
+Im Rahmen dieser Aktualisierung ändern sich die Betreffzeilen für diese E-Mail-Benachrichtigungen geringfügig. Die Betreffzeilen führen jetzt zum Ergebnis, z. B. „Ihre Genehmigung ist für {Document} erforderlich“. Benachrichtigungen über das Gesamtergebnis einer Genehmigung beginnen mit „Endgültige Entscheidung“, sodass Sie sie von der Entscheidung einer einzelnen genehmigenden Person unterscheiden können.
 
 Weitere Informationen finden Sie unter [Konfigurieren von Ereignisbenachrichtigungen für alle Personen im System](/help/quicksilver/administration-and-setup/manage-workfront/emails/configure-event-notifications-for-everyone-in-the-system.md).
