@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
 workflow-type: tm+mt
 source-wordcount: '297'
-ht-degree: 19%
+ht-degree: 18%
 ---
 # Hinzufügen zusätzlicher genehmigender Personen zu übermittelten Dokumentengenehmigungen
 
@@ -55,7 +55,7 @@ Sie können einer Dokumentgenehmigung direkt im Bereich Startseite zusätzliche 
   <tr> 
    <td role="rowheader">Adobe Workfront-Lizenz</td> 
    <td> 
-   <p>Mitwirkende oder höher</p> 
+   <p>Licht oder höher</p> 
    <p>Überprüfen oder höher</p> </td> 
   </tr> 
   <tr> 
@@ -75,22 +75,22 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
 ## Hinzufügen zusätzlicher genehmigender Personen zu übermittelten Dokumentengenehmigungen
 
-1. Klicken Sie auf **Startseite**-Symbol ![Startseite](assets/home-icon-30x29.png) in der linken oberen Ecke von Adobe Workfront.
+1. Klicken Sie oben links in Adobe Workfront auf das Symbol **Startseite** ![Startseite](assets/home-icon-30x29.png).
 
    >[!NOTE]
    >
    >Ihr Workfront-Administrator kann die folgenden Änderungen am Startseiten-Symbol in Ihrer Umgebung vornehmen:
    >
    >* Ersetzen Sie sie durch ein Bild, das Ihre Organisation illustriert. In diesem Fall sieht das Symbol anders aus als in diesem Artikel gezeigt.
-   >* Ersetzen Sie die damit verknüpfte Seite durch eine andere Seite. Klicken Sie in diesem Fall auf **Hauptmenü** ![Hauptmenüsymbol](assets/main-menu-icon.png) in der oberen rechten Ecke der Seite und dann auf **Startseite**.
+   >* Ersetzen Sie die damit verknüpfte Seite durch eine andere Seite. Klicken Sie in diesem Fall oben rechts auf der Seite auf das **Hauptmenü** ![Hauptmenüsymbol](assets/main-menu-icon.png) und dann auf **Startseite**.
 
-1. Navigieren Sie im **Arbeitsliste** zur Gruppierung **Genehmigungen, die ich** habe“.
+1. Navigieren Sie im Bereich **Arbeitsliste** zu den von mir übermittelten **Genehmigungen**.
 
-1. Wählen Sie eine **Dokument**-Genehmigung aus.
+1. Eine **Dokument**-Genehmigung auswählen.
 
-1. Klicken **oben** im rechten Bedienfeld auf „Genehmigungen verwalten“.
-1. Geben **in das Feld „Dieses Dokument** genehmigen lassen“ den Namen der genehmigenden Person ein.
+1. Klicken Sie oben rechts im rechten Bedienfeld auf **Genehmigungen verwalten**.
+1. Geben Sie in das Feld **Lassen Sie dieses Dokument genehmigen** den Namen der genehmigenden Person ein.
 
-   Wenn Ihr Adobe Workfront-Administrator die Funktion zur Zusammenarbeit mit Personen aktiviert hat, die Workfront nicht verwenden, wie in [Konfigurieren von Systemsicherheitseinstellungen](../../administration-and-setup/manage-workfront/security/configure-security-preferences.md) beschrieben, können Sie deren E-Mail-Adressen eingeben, um sie einzuschließen.
+   Wenn Ihr Adobe Workfront-Administrator die Funktion zur Zusammenarbeit mit Personen aktiviert hat, die Workfront nicht verwenden, wie in [Konfigurieren der Systemsicherheitseinstellungen](../../administration-and-setup/manage-workfront/security/configure-security-preferences.md) beschrieben, können Sie deren E-Mail-Adressen eingeben, um sie einzuschließen.
 
 1. Klicken Sie auf **Speichern**.

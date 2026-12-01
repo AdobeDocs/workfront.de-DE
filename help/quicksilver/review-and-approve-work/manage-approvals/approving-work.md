@@ -32,7 +32,7 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
 workflow-type: tm+mt
 source-wordcount: '851'
 ht-degree: 6%
@@ -64,7 +64,7 @@ Informationen zum Verknüpfen von Genehmigungen mit Arbeiten in Workfront finden
   <tr> 
    <td role="rowheader">Adobe Workfront-Lizenz</td> 
    <td> 
-   <p>Mitwirkende oder höher</p>
+   <p>Licht oder höher</p>
    <p>Überprüfen oder höher</p> </td> 
   </tr> 
   <tr> 
@@ -86,13 +86,13 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
 Sie können Validierungen in verschiedenen Bereichen von Workfront anzeigen und verwalten.
 
-Weitere Informationen zum Anzeigen von Elementen, die auf Genehmigungen warten, oder von Elementen, die Sie selbst zur Genehmigung eingereicht haben, finden Sie unter [Anzeigen von Genehmigungen](../../review-and-approve-work/manage-approvals/view-approvals.md).
+Weitere Informationen zum Anzeigen von Elementen, die auf eine Genehmigung warten, oder von Elementen, die Sie selbst zur Genehmigung eingereicht haben, finden Sie unter [Genehmigungen anzeigen](../../review-and-approve-work/manage-approvals/view-approvals.md).
 
 ## Genehmigen von Arbeit im Bereich „Startseite“
 
-1. Klicken Sie oben rechts auf **[!UICONTROL Hauptmenü]** ![Hauptmenüsymbol](assets/main-menu-icon.png) und dann auf **[!UICONTROL Startseite]**.
+1. Klicken Sie oben rechts auf das **[!UICONTROL Hauptmenü]** ![Hauptmenüsymbol](assets/main-menu-icon.png) und dann auf **[!UICONTROL Startseite]**.
 1. (Bedingt) Klicken Sie auf **Anpassen**, um das Widget **Meine Genehmigungen** hinzuzufügen.
-1. (Bedingt) Klicken Sie auf das **Filter** Dropdown-Menü und wählen Sie **Alle**, um die Ihnen zugewiesenen und delegierten Genehmigungen anzuzeigen.
+1. (Bedingt) Klicken Sie auf das Dropdown-Menü **Filter** und wählen Sie **Alle** aus, um die Genehmigungen anzuzeigen, die Ihnen zugewiesen und delegiert wurden.
 
    >[!NOTE]
    >
@@ -152,7 +152,7 @@ Weitere Informationen zum Anzeigen von Elementen, die auf Genehmigungen warten, 
          <ul>
          <li>Zum Korrekturabzug gehen</li>
          </ul>
-         Sie treffen Ihre Entscheidung in der Korrekturabzugsansicht. Informationen zur Überprüfung eines Korrekturabzugs finden Sie unter <a href="../../review-and-approve-work/proofing/reviewing-proofs-within-workfront/review-proofs-in-wf.md">Testsendungen in Adobe Workfront </a>.
+         Sie treffen Ihre Entscheidung in der Korrekturabzugsansicht. Informationen zur Überprüfung eines Korrekturabzugs finden Sie unter <a href="../../review-and-approve-work/proofing/reviewing-proofs-within-workfront/review-proofs-in-wf.md">Testsendungen in Adobe Workfront überprüfen</a>.
       </td>
    </tr>
    </table>
@@ -184,7 +184,7 @@ So genehmigen Sie Arbeiten direkt aus einem Projekt, einer Aufgabe oder einem Pr
      </tr> 
      <tr> 
       <td role="rowheader">Genehmigungsphasen</td> 
-      <td>Die Phasen des Genehmigungsprozesses. <br>Die aktuelle Phase, für die die Genehmigung aussteht, wird als Ausstehend angezeigt. Phasen, die bereits genehmigt wurden, werden als genehmigt angezeigt. Phasen, die noch nicht genehmigt wurden, werden als Nicht gestartet angezeigt.</td> 
+      <td>Die Phasen des Genehmigungsprozesses. <br>Das aktuelle Stadium, für das die Genehmigung aussteht, wird als Ausstehend angezeigt. Phasen, die bereits genehmigt wurden, werden als genehmigt angezeigt. Phasen, die noch nicht genehmigt wurden, werden als Nicht gestartet angezeigt.</td> 
      </tr> 
     </tbody> 
    </table>
@@ -197,15 +197,15 @@ So genehmigen Sie Arbeiten direkt aus einem Projekt, einer Aufgabe oder einem Pr
 1. Wechseln Sie zum Bereich Dokumente , der das Dokument enthält, das Ihre Genehmigung erfordert.
 1. Wählen Sie das Dokument aus und klicken Sie dann auf **Genehmigen**, **Änderungen** oder **Ablehnen**.\
    ![Dokument genehmigen](assets/approval-approve-document-350x215.png)\
-   ![Dokumentengenehmigung](assets/document-approval-350x199.png)
+   ![Dokumentgenehmigung](assets/document-approval-350x199.png)
 
-1. (Optional) Wenn ein Korrekturabzug für das Dokument generiert wurde, können Sie das Dokument innerhalb der Proofing-Oberfläche genehmigen, wie in [Genehmigen eines Dokuments aus einem Korrekturabzug](#approve-a-document-from-a-proof) beschrieben.
+1. (Optional) Wenn ein Korrekturabzug für das Dokument generiert wurde, können Sie das Dokument in der Proofing-Oberfläche genehmigen, wie in [Dokument von einem Korrekturabzug aus genehmigen](#approve-a-document-from-a-proof) beschrieben.
 
 ## Genehmigen eines Dokuments über eine Genehmigungsbenachrichtigungs-E-Mail
 
-Abhängig von Ihren Benachrichtigungseinstellungen erhalten Sie möglicherweise E-Mails, die Sie über Dokumente informieren, für die andere Benutzer eine Genehmigungsentscheidung treffen müssen. Wenn Sie eine E-Mail mit der Schaltfläche **Genehmigungsentscheidung treffen** erhalten, können Sie den Genehmigungsprozess direkt aus der E-Mail heraus starten:
+Abhängig von Ihren Benachrichtigungseinstellungen erhalten Sie möglicherweise E-Mails, die Sie über Dokumente informieren, für die andere Benutzer eine Genehmigungsentscheidung treffen müssen. Wenn Sie eine E-Mail mit der Schaltfläche **Validierungsentscheidung treffen** erhalten, können Sie den Validierungsprozess direkt aus der E-Mail heraus starten:
 
-1. Klicken Sie in der E **Mail auf Genehmigungsentscheidung**, um die Dokumentdetailseite für den Korrekturabzug zu öffnen.
+1. Klicken Sie in der E-Mail auf **Genehmigungsentscheidung treffen**, um die Dokumentdetailseite für den Korrekturabzug zu öffnen.
 1. Führen Sie einen der folgenden Schritte aus, um das Dokument zu überprüfen:
 
    * Anzeigen der Metadaten zum Dokument.
@@ -215,10 +215,10 @@ Abhängig von Ihren Benachrichtigungseinstellungen erhalten Sie möglicherweise 
      <span style="color: #ff1493;" data-mc-conditions="QuicksilverOrClassic.Draft mode">[Andrzej, does it make sense to leave this here if it's s document approval?&nbsp;Would there never be a proof in that situation?]</span>   
      -->
 
-     Informationen zur Überprüfung von Testsendungen finden Sie unter [Testsendungen in Adobe Workfront &#x200B;](../../review-and-approve-work/proofing/reviewing-proofs-within-workfront/review-proofs-in-wf.md).
+     Informationen zur Überprüfung von Testsendungen finden Sie unter [Testsendungen in Adobe Workfront überprüfen](../../review-and-approve-work/proofing/reviewing-proofs-within-workfront/review-proofs-in-wf.md).
 
-1. Klicken Sie **oben rechts auf** Option „Entscheidung“, um das Dokument zu genehmigen, mit Änderungen zu genehmigen oder abzulehnen.
+1. Klicken Sie oben rechts auf eine **Entscheidungsoption**, um das Dokument zu genehmigen, mit Änderungen zu genehmigen oder abzulehnen.
 
 ## Genehmigen eines Dokuments aus einem Korrekturabzug {#approve-a-document-from-a-proof}
 
-Sie können ein Dokument in der Proofing-Anzeige genehmigen. Weitere Informationen finden Sie unter [Entscheidung über einen Korrekturabzug in der Korrekturabzugsansicht treffen](../../review-and-approve-work/proofing/reviewing-proofs-within-workfront/make-a-decision-on-a-proof/make-decisions-on-proof.md) im Artikel [Entscheidung über einen Korrekturabzug in der Korrekturabzugsansicht treffen](../../review-and-approve-work/proofing/reviewing-proofs-within-workfront/make-a-decision-on-a-proof/make-decisions-on-proof.md).
+Sie können ein Dokument in der Proofing-Anzeige genehmigen. Weitere Informationen finden Sie unter [Entscheidung über einen Korrekturabzug in der Proofing-Anzeige treffen](../../review-and-approve-work/proofing/reviewing-proofs-within-workfront/make-a-decision-on-a-proof/make-decisions-on-proof.md) im Artikel [Entscheidung über einen Korrekturabzug in der Proofing-Anzeige treffen](../../review-and-approve-work/proofing/reviewing-proofs-within-workfront/make-a-decision-on-a-proof/make-decisions-on-proof.md).

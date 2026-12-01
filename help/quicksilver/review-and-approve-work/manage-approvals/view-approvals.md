@@ -38,7 +38,7 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b449628309a82d7880612ea60dd5ee7de7f37e03
+source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
 workflow-type: tm+mt
 source-wordcount: '772'
 ht-degree: 5%
@@ -68,7 +68,7 @@ Informationen zum Verknüpfen von Genehmigungen mit Arbeiten in Workfront finden
   <tr> 
    <td role="rowheader">Adobe Workfront-Lizenz</td> 
    <td>
-   <p></p>Beitragen oder höher</p>
+   <p></p>Licht oder höher</p>
    <p>Überprüfen oder höher</p>
    </td> 
   </tr> 
@@ -89,15 +89,15 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
 ## Suchen von Validierungen in Adobe Workfront
 
-Sie können Validierungen aus verschiedenen Bereichen von Workfront anzeigen oder verwalten. Informationen zum Verwalten von Validierungen in verschiedenen Bereichen finden Sie unter [Genehmigen von &#x200B;](../../review-and-approve-work/manage-approvals/approving-work.md).
+Sie können Validierungen aus verschiedenen Bereichen von Workfront anzeigen oder verwalten. Informationen zum Verwalten von Validierungen in verschiedenen Bereichen finden Sie unter [Arbeit validieren](../../review-and-approve-work/manage-approvals/approving-work.md).
 
 Sie können Validierungen aus den folgenden Bereichen anzeigen oder verwalten:
 
 * Im Bereich Home
 
-  * Alle Projekte, Aufgaben, Probleme, Arbeitszeittabellen, Dokumente, Zugriffsanfragen und <span class="preview">Workfront-</span>, die auf Ihre Genehmigung warten, werden im Widget Meine Genehmigungen im Bereich Startseite angezeigt.
-  * Genehmigungen, die Sie selbst gesendet haben, werden auch im Widget Meine Genehmigungen im Bereich Startseite angezeigt, wenn Sie die Filteroption Von mir gesendete Genehmigungen auswählen. Weitere Informationen finden Sie im Abschnitt [Prüfungsarbeit, die Sie im Bereich Startseite zur Genehmigung einreichen](#review-work-you-submit-for-approval-in-the-home-area) dieses Artikels.
-  * Arbeitsgenehmigungen werden aus dem Widget Meine Genehmigungen entfernt, wenn das Projekt, die Aufgabe oder das Problem als „Gelöst“, „Gesperrt“, „Geschlossen“ oder „Abgebrochen“ markiert ist.
+  * Alle Projekte, Aufgaben, Probleme, Arbeitszeittabellen, Dokumente, Zugriffe und <span class="preview">Workfront-Planungsanfragen</span>, die auf Ihre Genehmigung warten, werden im Widget Meine Genehmigungen im Bereich Startseite angezeigt.
+  * Genehmigungen, die Sie selbst gesendet haben, werden auch im Widget Meine Genehmigungen im Bereich Startseite angezeigt, wenn Sie die Filteroption Von mir gesendete Genehmigungen auswählen. Weitere Informationen finden Sie im Abschnitt [Prüfungsarbeit, die Sie zur Genehmigung einreichen, im Startseiten-Bereich](#review-work-you-submit-for-approval-in-the-home-area) in diesem Artikel.
+  * Arbeitsgenehmigungen werden aus dem Widget Meine Genehmigungen entfernt, wenn das Projekt, die Aufgabe oder das Problem als „Gelöst“, „Gesperrt“, „Geschlossen“ oder „Abgebrochen“ gekennzeichnet ist.
   * Einheitliche Dokument- und Korrekturabzugs-Genehmigungen werden aus dem Widget Meine Genehmigungen entfernt, wenn der Dokument- oder Korrekturabzugs-Workflow abgeschlossen oder gelöscht ist.
 
   Informationen zur Verwendung der Startseite finden Sie unter [Erste Schritte mit der Startseite](../../workfront-basics/using-home/using-the-home-area/get-started-with-home.md).
@@ -112,13 +112,13 @@ Sie können Validierungen aus den folgenden Bereichen anzeigen oder verwalten:
 
   Sie können einen Projekt-, Aufgaben-, Problem- oder Dokumentgenehmigungsbericht erstellen, der Genehmigungsinformationen enthält.
 
-  Informationen zum Erstellen von Berichten finden Sie [Erstellen eines benutzerdefinierten Berichts](../../reports-and-dashboards/reports/creating-and-managing-reports/create-custom-report.md).
+  Informationen zum Erstellen von Berichten finden Sie unter [Erstellen eines benutzerdefinierten Berichts](../../reports-and-dashboards/reports/creating-and-managing-reports/create-custom-report.md).
 
 ## Prüfungsarbeit, die zur Genehmigung im Bereich Startseite eingereicht wird {#review-work-you-submit-for-approval-in-the-home-area}
 
-1. Klicken Sie oben rechts auf **[!UICONTROL Hauptmenü]** ![Hauptmenüsymbol](assets/main-menu-icon.png) und dann auf **[!UICONTROL Startseite]**.
+1. Klicken Sie oben rechts auf das **[!UICONTROL Hauptmenü]** ![Hauptmenüsymbol](assets/main-menu-icon.png) und dann auf **[!UICONTROL Startseite]**.
 1. (Bedingt) Klicken Sie auf **Anpassen**, um das Widget **Meine Genehmigungen** hinzuzufügen.
-1. (Bedingt) Klicken Sie auf das **Filter** Dropdown-Menü und wählen Sie **Von mir gesendete Genehmigungen** aus, um die von Ihnen gesendeten Genehmigungen anzuzeigen.
+1. (Bedingt) Klicken Sie auf das Dropdown-Menü **Filter** und wählen Sie dann **Von mir gesendete Genehmigungen** aus, um die von Ihnen gesendeten Genehmigungen anzuzeigen.
 
 
 ## Anzeigen des Genehmigungsstatus eines Objekts
@@ -131,7 +131,7 @@ Sie können den Genehmigungsstatus eines Objekts in den folgenden Abschnitten de
  <tbody> 
   <tr> 
    <td role="rowheader">Updates </td> 
-   <td> <p>Zeigt alle Genehmigungsstatus an, wenn sie auftreten. Der Genehmigungsstatus wird zusammen mit anderen Status im Abschnitt <strong>Updates</strong> angezeigt.</p> </td> 
+   <td> <p>Zeigt alle Genehmigungsstatus an, wenn sie auftreten. Der Genehmigungsstatus wird zusammen mit anderen Status im Abschnitt <strong>Aktualisierungen</strong> angezeigt.</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">Genehmigungen</td> 
@@ -169,4 +169,4 @@ So zeigen Sie den aktuellen Status an, in dem sich eine Aufgabe oder ein Problem
 
    ![Registerkarte „Genehmigungen“ erweitert](assets/approvals-tab-expanded-on-issue-nwe-350x320.png)
 
-   Weitere Informationen zum Erstellen eines Genehmigungsprozesses finden Sie unter [Erstellen eines Genehmigungsprozesses für Arbeitselemente](../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-approval-processes.md).
+   Informationen zum Erstellen eines Genehmigungsprozesses finden Sie unter [Erstellen eines Genehmigungsprozesses für Arbeitselemente](../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-approval-processes.md).

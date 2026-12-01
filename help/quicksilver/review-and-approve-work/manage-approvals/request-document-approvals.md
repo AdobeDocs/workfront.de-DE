@@ -30,7 +30,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
 workflow-type: tm+mt
 source-wordcount: '557'
 ht-degree: 5%
@@ -42,7 +42,7 @@ Sie können eine Genehmigung von Managern oder anderen Benutzern für ein Dokume
 >[!NOTE]
 >
 >Die Informationen in diesem Artikel beziehen sich auf ältere Dokumentengenehmigungen. <br>
->Weitere Informationen zur neuen einheitlichen Überprüfung und Genehmigung finden Sie unter [Einheitliche Überprüfung und Genehmigung - Übersicht](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/document-approvals-overview.md).
+>Informationen zur neuen einheitlichen Überprüfung und Genehmigung finden Sie unter [Einheitliche Überprüfung und Genehmigung - Übersicht](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/document-approvals-overview.md).
 
 
 ## Zugriffsanforderungen
@@ -61,7 +61,7 @@ Sie können eine Genehmigung von Managern oder anderen Benutzern für ein Dokume
   <tr> 
    <td role="rowheader">Adobe Workfront-Lizenz</td> 
    <td>
-   <p>Beitragen oder höher</p>
+   <p>Licht oder höher</p>
    <p>Überprüfen oder höher</p>
    </td> 
   </tr> 
@@ -82,12 +82,12 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
 ## Dokumentengenehmigung anfordern
 
-1. Gehen Sie zu dem Projekt, der Aufgabe oder dem Problem, das/das das Dokument enthält, und wählen Sie dann **Dokumente**.
+1. Gehen Sie zu dem Projekt, der Aufgabe oder dem Problem, das/das das Dokument enthält, und wählen Sie dann **Dokumente** aus.
 1. Suchen Sie das Dokument, das Sie benötigen.
 
 1. Scrollen Sie nach unten zum Abschnitt **Genehmigungen** in der Zusammenfassung und beginnen Sie mit der Eingabe in das Textfeld **Genehmigende Person hinzufügen**. Sie können Workfront-Benutzer nach Namen oder externe Benutzer nach E-Mail hinzufügen.
 
-1. Wenn Ihr Adobe Workfront-Administrator die Funktion zur Zusammenarbeit mit Personen aktiviert hat, die Workfront nicht verwenden, wie in [Konfigurieren von Systemsicherheitseinstellungen](../../administration-and-setup/manage-workfront/security/configure-security-preferences.md) beschrieben, können Sie deren E-Mail-Adressen eingeben, um sie einzuschließen.
+1. Wenn Ihr Adobe Workfront-Administrator die Funktion zur Zusammenarbeit mit Personen aktiviert hat, die Workfront nicht verwenden, wie in [Konfigurieren der Systemsicherheitseinstellungen](../../administration-and-setup/manage-workfront/security/configure-security-preferences.md) beschrieben, können Sie deren E-Mail-Adressen eingeben, um sie einzuschließen.
 
    Sie können keine Genehmigung von Teams oder Gruppen anfordern.
 
@@ -97,19 +97,19 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
 Entscheidungen zu Dokumentgenehmigungen werden beim Hochladen einer neuen Version nicht automatisch zurückgesetzt. Wenn Ihr Dokument beispielsweise mit Änderungen genehmigt wurde, zeigt die Entscheidung „Änderungen“ als Entscheidung an, auch wenn Sie eine neue Version mit den angegebenen Änderungen hochladen. Sie können die Entscheidung für eine neue Version löschen, wenn Sie die Genehmigung manuell erneut übermitteln.
 
-1. Gehen Sie zu dem Projekt, der Aufgabe oder dem Problem, das/das das Dokument enthält, und wählen Sie dann **Dokumente**.
+1. Gehen Sie zu dem Projekt, der Aufgabe oder dem Problem, das/das das Dokument enthält, und wählen Sie dann **Dokumente** aus.
 1. Suchen Sie das Dokument, das Sie benötigen.
 
-1. Scrollen Sie nach unten zum Abschnitt **Genehmigungen** in der Zusammenfassung, klicken Sie auf das Symbol Mehr und dann auf Erneut übermitteln .
+1. Scrollen Sie nach unten zum Abschnitt **Genehmigungen** in der Zusammenfassung, klicken Sie auf das Symbol Mehr und dann auf Erneut übermitteln.
 
    ![Genehmigung erneut übermitteln](assets/nwe-resubmit-approval-350x149.png)
 
 ## Löschen einer Dokumentgenehmigungsanfrage
 
-1. Gehen Sie zu dem Projekt, der Aufgabe oder dem Problem, das/das das Dokument enthält, und wählen Sie dann **Dokumente**.
+1. Gehen Sie zu dem Projekt, der Aufgabe oder dem Problem, das/das das Dokument enthält, und wählen Sie dann **Dokumente** aus.
 1. Suchen Sie das Dokument, das Sie benötigen.
 
-1. Scrollen Sie nach unten zum Abschnitt **Genehmigungen** in der Zusammenfassung, klicken Sie dann auf das Menü **Mehr** , das den Namen der genehmigenden Person enthält, und wählen Sie **Löschen**.
+1. Scrollen Sie nach unten zum Abschnitt **Genehmigungen** in der Zusammenfassung, klicken Sie dann auf das Menü **Mehr** inline mit dem Namen der genehmigenden Person und wählen Sie **Löschen**.
 
    Die Genehmigungsanforderung wird entfernt und die genehmigende Person erhält eine Benachrichtigung, dass ihre Genehmigung nicht mehr erforderlich ist. Ihr genehmigungsbezogener Freigabezugang wird ebenfalls entfernt.
 
@@ -117,9 +117,9 @@ Entscheidungen zu Dokumentgenehmigungen werden beim Hochladen einer neuen Versio
 
 Sie können eine Nachricht senden, um eine genehmigende Person daran zu erinnern, dass Sie auf ihr Feedback warten.
 
-1. Gehen Sie zu dem Projekt, der Aufgabe oder dem Problem, das/das das Dokument enthält, und wählen Sie dann **Dokumente**.
+1. Gehen Sie zu dem Projekt, der Aufgabe oder dem Problem, das/das das Dokument enthält, und wählen Sie dann **Dokumente** aus.
 1. Suchen Sie das Dokument, das Sie benötigen.
 
-1. Scrollen Sie nach unten zum Abschnitt **Genehmigungen** in der Zusammenfassung, klicken Sie dann auf das Menü **Mehr** , das den Namen der genehmigenden Person enthält, und wählen Sie **Erinnern** aus.
+1. Scrollen Sie nach unten zum Abschnitt **Genehmigungen** in der Zusammenfassung, klicken Sie dann auf das Menü **Mehr** inline mit dem Namen der genehmigenden Person und wählen Sie **Erinnern**.
 
    Die genehmigende Person erhält eine Benachrichtigung, in der sie darüber informiert wird, dass die Genehmigung noch aussteht. Sie erhalten möglicherweise auch eine E-Mail-Erinnerung, wenn sie diese aktiviert haben.

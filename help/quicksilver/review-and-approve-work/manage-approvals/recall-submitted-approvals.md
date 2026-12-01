@@ -32,7 +32,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
 workflow-type: tm+mt
 source-wordcount: '1202'
 ht-degree: 4%
@@ -63,7 +63,7 @@ Sie können die folgenden Objekte, die zur Genehmigung eingereicht wurden, zurü
   <tr> 
    <td role="rowheader">Adobe Workfront-Lizenz</td> 
    <td>
-   <p>Beitragen oder höher</p>
+   <p>Licht oder höher</p>
    <p>Anfragende oder höher</p>
    </td> 
   </tr> 
@@ -90,28 +90,28 @@ Wenn Sie eine Genehmigung zurückrufen, die mit dem Anfangsstatus des Projekts v
 
 >[!NOTE]
 >
->Sie können den ersten Status eines Projekts oder einer Aufgabe mithilfe einer Vorlage mit einem Genehmigungsprozess verknüpfen. Weitere Informationen zum Hinzufügen von Genehmigungen zu Vorlagen finden Sie unter [Projektvorlagen bearbeiten](../../manage-work/projects/create-and-manage-templates/edit-templates.md).
+>Sie können den ersten Status eines Projekts oder einer Aufgabe mithilfe einer Vorlage mit einem Genehmigungsprozess verknüpfen. Weitere Informationen zum Hinzufügen von Genehmigungen zu einer Vorlage finden Sie unter [Projektvorlagen bearbeiten](../../manage-work/projects/create-and-manage-templates/edit-templates.md).
 
 So rufen Sie eine von Ihnen gesendete Projektgenehmigung ab:
 
-1. Klicken Sie auf **Startseite**-Symbol ![Startseite](assets/home-icon-30x29.png) in der linken oberen Ecke von Adobe Workfront.
+1. Klicken Sie oben links in Adobe Workfront auf das Symbol **Startseite** ![Startseite](assets/home-icon-30x29.png).
 
    >[!NOTE]
    >
    >Ihr Workfront-Administrator kann die folgenden Änderungen am Startseiten-Symbol in Ihrer Umgebung vornehmen:
    >
    >* Ersetzen Sie sie durch ein Bild, das Ihre Organisation illustriert. In diesem Fall sieht das Symbol anders aus als in diesem Artikel gezeigt.
-   >* Ersetzen Sie die damit verknüpfte Seite durch eine andere Seite. Klicken Sie in diesem Fall auf **Hauptmenü** ![Hauptmenüsymbol](assets/main-menu-icon.png) in der oberen rechten Ecke der Seite und dann auf **Startseite**.
+   >* Ersetzen Sie die damit verknüpfte Seite durch eine andere Seite. Klicken Sie in diesem Fall oben rechts auf der Seite auf das **Hauptmenü** ![Hauptmenüsymbol](assets/main-menu-icon.png) und dann auf **Startseite**.
 
-1. Navigieren **im Bereich** Arbeitsliste“ zur Gruppierung **Genehmigungen, die ich** habe“.
+1. Navigieren Sie im Bereich **Arbeitsliste** zu der Gruppierung **Gesendete Genehmigungen**.
 
-1. Klicken Sie in **Arbeitsliste auf** Projekt“-Genehmigung.
+1. Klicken Sie auf eine **Projekt**-Genehmigung in der Arbeitsliste.
 
    Dadurch wird das Projekt rechts neben der Arbeitsliste geöffnet.
 
    ![Projekt noch nicht genehmigt](assets/project-pending-approval-phome-nwe-350x106.png)
 
-1. Klicken **oben rechts** Bereich auf „Rückruf“.
+1. Klicken Sie oben rechts im rechten Bedienfeld auf **Aufrufen**.
 
 ## Aufgaben
 
@@ -121,28 +121,28 @@ Wenn Sie eine Genehmigung zurückrufen, die mit dem Anfangsstatus der Aufgabe ve
 
 >[!NOTE]
 >
->Sie können den ersten Status eines Projekts oder einer Aufgabe mithilfe einer Vorlage mit einem Genehmigungsprozess verknüpfen. Weitere Informationen zum Hinzufügen von Genehmigungen zu Vorlagen finden Sie unter [Projektvorlagen bearbeiten](../../manage-work/projects/create-and-manage-templates/edit-templates.md).
+>Sie können den ersten Status eines Projekts oder einer Aufgabe mithilfe einer Vorlage mit einem Genehmigungsprozess verknüpfen. Weitere Informationen zum Hinzufügen von Genehmigungen zu einer Vorlage finden Sie unter [Projektvorlagen bearbeiten](../../manage-work/projects/create-and-manage-templates/edit-templates.md).
 
 So rufen Sie eine von Ihnen gesendete Aufgabengenehmigung ab:
 
-1. Klicken Sie auf **Startseite**-Symbol ![Startseite](assets/home-icon-30x29.png) in der linken oberen Ecke von Adobe Workfront.
+1. Klicken Sie oben links in Adobe Workfront auf das Symbol **Startseite** ![Startseite](assets/home-icon-30x29.png).
 
    >[!NOTE]
    >
    >Ihr Workfront-Administrator kann die folgenden Änderungen am Startseiten-Symbol in Ihrer Umgebung vornehmen:
    >
    >* Ersetzen Sie sie durch ein Bild, das Ihre Organisation illustriert. In diesem Fall sieht das Symbol anders aus als in diesem Artikel gezeigt.
-   >* Ersetzen Sie die damit verknüpfte Seite durch eine andere Seite. Klicken Sie in diesem Fall auf **Hauptmenü** ![Hauptmenüsymbol](assets/main-menu-icon.png) in der oberen rechten Ecke der Seite und dann auf **Startseite**.
+   >* Ersetzen Sie die damit verknüpfte Seite durch eine andere Seite. Klicken Sie in diesem Fall oben rechts auf der Seite auf das **Hauptmenü** ![Hauptmenüsymbol](assets/main-menu-icon.png) und dann auf **Startseite**.
 
-1. Navigieren **im Bereich** Arbeitsliste“ zur Gruppierung **Genehmigungen, die ich** habe“.
+1. Navigieren Sie im Bereich **Arbeitsliste** zu der Gruppierung **Gesendete Genehmigungen**.
 
-1. Klicken Sie in **Arbeitsliste auf** Aufgabe“-Genehmigung.
+1. Klicken Sie auf eine **Aufgabengenehmigung** in der Arbeitsliste.
 
    Dadurch wird die Aufgabe rechts neben der Arbeitsliste geöffnet.
 
-   ![Aufgabe noch nicht genehmigt](assets/task-pending-approval-home-nwe-350x97.png)
+   ![Aufgabe mit ausstehender Genehmigung](assets/task-pending-approval-home-nwe-350x97.png)
 
-1. Klicken **oben rechts** Bereich auf „Rückruf“.
+1. Klicken Sie oben rechts im rechten Bedienfeld auf **Aufrufen**.
 
 ## Probleme
 
@@ -154,91 +154,91 @@ Wenn Sie sich an eine Genehmigung erinnern, die mit dem Anfangsstatus des Proble
 >
 >Sie können den ersten Status eines Problems mithilfe einer Vorlage mit einem Genehmigungsprozess verknüpfen. Weitere Informationen zum Erstellen einer Anfrage-Warteschlange finden Sie unter [Erstellen einer Anfrage-Warteschlange](../../manage-work/requests/create-and-manage-request-queues/create-request-queue.md).
 
-1. Klicken Sie auf **Startseite**-Symbol ![Startseite](assets/home-icon-30x29.png) in der linken oberen Ecke von Adobe Workfront.
+1. Klicken Sie oben links in Adobe Workfront auf das Symbol **Startseite** ![Startseite](assets/home-icon-30x29.png).
 
    >[!NOTE]
    >
    >Ihr Workfront-Administrator kann die folgenden Änderungen am Startseiten-Symbol in Ihrer Umgebung vornehmen:
    >
    >* Ersetzen Sie sie durch ein Bild, das Ihre Organisation illustriert. In diesem Fall sieht das Symbol anders aus als in diesem Artikel gezeigt.
-   >* Ersetzen Sie die damit verknüpfte Seite durch eine andere Seite. Klicken Sie in diesem Fall auf **Hauptmenü** ![Hauptmenüsymbol](assets/main-menu-icon.png) in der oberen rechten Ecke der Seite und dann auf **Startseite**.
+   >* Ersetzen Sie die damit verknüpfte Seite durch eine andere Seite. Klicken Sie in diesem Fall oben rechts auf der Seite auf das **Hauptmenü** ![Hauptmenüsymbol](assets/main-menu-icon.png) und dann auf **Startseite**.
 
-1. Navigieren **im Bereich** Arbeitsliste“ zur Gruppierung **Genehmigungen, die ich** habe“.
+1. Navigieren Sie im Bereich **Arbeitsliste** zu der Gruppierung **Gesendete Genehmigungen**.
 
-1. Klicken Sie auf **Problem**-Genehmigung in der Arbeitsliste.
+1. Klicken Sie auf eine **Problem**-Genehmigung in der Arbeitsliste.
 
    Dadurch wird das Problem rechts neben der Arbeitsliste geöffnet.
 
    ![Problem mit ausstehender Genehmigung](assets/issue-pending-approval-home-nwe-350x103.png)
 
-1. Klicken **oben rechts** Bereich auf „Rückruf“.
+1. Klicken Sie oben rechts im rechten Bedienfeld auf **Aufrufen**.
 
 ## Arbeitszeittabellen
 
 Wenn Sie eine Arbeitszeittabellen-Genehmigung zurückrufen, kehrt die Arbeitszeittabelle zu dem Status zurück, in dem sie sich befand, bevor sie zur Genehmigung eingereicht wurde.
 
-1. Klicken Sie auf **Startseite**-Symbol ![Startseite](assets/home-icon-30x29.png) in der linken oberen Ecke von Adobe Workfront.
+1. Klicken Sie oben links in Adobe Workfront auf das Symbol **Startseite** ![Startseite](assets/home-icon-30x29.png).
 
    >[!NOTE]
    >
    >Ihr Workfront-Administrator kann die folgenden Änderungen am Startseiten-Symbol in Ihrer Umgebung vornehmen:
    >
    >* Ersetzen Sie sie durch ein Bild, das Ihre Organisation illustriert. In diesem Fall sieht das Symbol anders aus als in diesem Artikel gezeigt.
-   >* Ersetzen Sie die damit verknüpfte Seite durch eine andere Seite. Klicken Sie in diesem Fall auf **Hauptmenü** ![Hauptmenüsymbol](assets/main-menu-icon.png) in der oberen rechten Ecke der Seite und dann auf **Startseite**.
+   >* Ersetzen Sie die damit verknüpfte Seite durch eine andere Seite. Klicken Sie in diesem Fall oben rechts auf der Seite auf das **Hauptmenü** ![Hauptmenüsymbol](assets/main-menu-icon.png) und dann auf **Startseite**.
 
-1. Navigieren **im Bereich** Arbeitsliste“ zur Gruppierung **Genehmigungen, die ich** habe“.
+1. Navigieren Sie im Bereich **Arbeitsliste** zu der Gruppierung **Gesendete Genehmigungen**.
 
-1. Klicken Sie in **Arbeitsliste auf** Arbeitszeittabellen-Genehmigung“.
+1. Klicken Sie auf eine **Arbeitszeittabellen**-Genehmigung in der Arbeitsliste.
 
    Dadurch wird die Arbeitszeittabelle rechts neben der Arbeitsliste geöffnet.
 
    ![Arbeitszeittabelle mit ausstehender Genehmigung](assets/timesheet-pending-approval-home-nwe-350x157.png)
 
-1. Klicken **oben rechts** Bereich auf „Rückruf“.
+1. Klicken Sie oben rechts im rechten Bedienfeld auf **Aufrufen**.
 
 ## Dokumente
 
 Um eine Dokumentengenehmigung zurückzurufen, müssen Sie einen oder alle Benutzer manuell aus der Genehmigung entfernen.
 
-1. Klicken Sie auf **Startseite**-Symbol ![Startseite](assets/home-icon-30x29.png) in der linken oberen Ecke von Adobe Workfront.
+1. Klicken Sie oben links in Adobe Workfront auf das Symbol **Startseite** ![Startseite](assets/home-icon-30x29.png).
 
    >[!NOTE]
    >
    >Ihr Workfront-Administrator kann die folgenden Änderungen am Startseiten-Symbol in Ihrer Umgebung vornehmen:
    >
    >* Ersetzen Sie sie durch ein Bild, das Ihre Organisation illustriert. In diesem Fall sieht das Symbol anders aus als in diesem Artikel gezeigt.
-   >* Ersetzen Sie die damit verknüpfte Seite durch eine andere Seite. Klicken Sie in diesem Fall auf **Hauptmenü** ![Hauptmenüsymbol](assets/main-menu-icon.png) in der oberen rechten Ecke der Seite und dann auf **Startseite**.
+   >* Ersetzen Sie die damit verknüpfte Seite durch eine andere Seite. Klicken Sie in diesem Fall oben rechts auf der Seite auf das **Hauptmenü** ![Hauptmenüsymbol](assets/main-menu-icon.png) und dann auf **Startseite**.
 
-1. Navigieren **im Bereich** Arbeitsliste“ zur Gruppierung **Genehmigungen, die ich** habe“.
+1. Navigieren Sie im Bereich **Arbeitsliste** zu der Gruppierung **Gesendete Genehmigungen**.
 
-1. Klicken Sie in **Arbeitsliste auf** Dokument“-Genehmigung.
+1. Klicken Sie auf eine **Dokument**-Genehmigung in der Arbeitsliste.
 
    Dadurch wird das Dokument rechts neben der Arbeitsliste geöffnet.
 
-   ![document.png](assets/document-350x232.png)
+   ![Document.png](assets/document-350x232.png)
 
-1. Klicken **oben** im rechten Bedienfeld auf „Genehmigungen verwalten“. Dadurch wird das Feld Genehmigungen verwalten geöffnet.
-1. Klicken Sie auf **Symbol** Entfernen“, das den Namen eines Benutzers im Feld Genehmigungen verwalten enthält. Entfernen Sie alle Benutzer, um die Dokumentgenehmigung vollständig zurückzurufen.
+1. Klicken Sie oben rechts im rechten Bedienfeld auf **Genehmigungen verwalten**. Dadurch wird das Feld Genehmigungen verwalten geöffnet.
+1. Klicken Sie auf das Symbol **Entfernen**, das inline mit dem Namen eines Benutzers im Feld Genehmigungen verwalten angezeigt wird. Entfernen Sie alle Benutzer, um die Dokumentgenehmigung vollständig zurückzurufen.
 
-   ![remove_user.png](assets/remove-user-350x41.png)
+   ![Remove_User.png](assets/remove-user-350x41.png)
 
 ## Alle Anforderungen
 
-1. Klicken Sie auf **Startseite**-Symbol ![Startseite](assets/home-icon-30x29.png) in der linken oberen Ecke von Adobe Workfront.
+1. Klicken Sie oben links in Adobe Workfront auf das Symbol **Startseite** ![Startseite](assets/home-icon-30x29.png).
 
    >[!NOTE]
    >
    >Ihr Workfront-Administrator kann die folgenden Änderungen am Startseiten-Symbol in Ihrer Umgebung vornehmen:
    >
    >* Ersetzen Sie sie durch ein Bild, das Ihre Organisation illustriert. In diesem Fall sieht das Symbol anders aus als in diesem Artikel gezeigt.
-   >* Ersetzen Sie die damit verknüpfte Seite durch eine andere Seite. Klicken Sie in diesem Fall auf **Hauptmenü** ![Hauptmenüsymbol](assets/main-menu-icon.png) in der oberen rechten Ecke der Seite und dann auf **Startseite**.
+   >* Ersetzen Sie die damit verknüpfte Seite durch eine andere Seite. Klicken Sie in diesem Fall oben rechts auf der Seite auf das **Hauptmenü** ![Hauptmenüsymbol](assets/main-menu-icon.png) und dann auf **Startseite**.
 
-1. Navigieren **im Bereich** Arbeitsliste“ zur Gruppierung **Genehmigungen, die ich** habe“.
+1. Navigieren Sie im Bereich **Arbeitsliste** zu der Gruppierung **Gesendete Genehmigungen**.
 
-1. Klicken Sie in **Arbeitsliste auf** Zugriffsanforderung“.
+1. Klicken Sie auf eine **Zugriffsanforderung** für Genehmigung in der Arbeitsliste.
 
    Dadurch wird die Zugriffsanfrage rechts neben der Arbeitsliste geöffnet.
 
    ![Zugriffsanforderung mit ausstehender Genehmigung](assets/access-request-pending-approval-nwe-350x104.png)
 
-1. Klicken **oben rechts** Bereich auf „Rückruf“.
+1. Klicken Sie oben rechts im rechten Bedienfeld auf **Aufrufen**.
