@@ -20,7 +20,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 311e830b96b3b2529301f1b8350037928512d411
+source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
 workflow-type: tm+mt
 source-wordcount: '2096'
 ht-degree: 1%
@@ -44,15 +44,15 @@ In Adobe Workfront Planning können Sie Objekte in der Listenansicht in den folg
 
 * Eine Seite mit verbundenen Datensätzen für Projekte im Detailbereich eines Datensatzes
 
-  ![Projekte auf der Seite mit verbundenen Datensätzen in der Listenansicht](assets/projects-on-connected-records-page-list-view.png)
+  ![Projekte auf der Seite „Verbundene Datensätze“ in der Listenansicht](assets/projects-on-connected-records-page-list-view.png)
 
 * Eine Liste von Anfrageformularen auf der Ebene des Datensatztyps
 
-  ![Anforderungsformulare in der Listenansicht](assets/request-forms-in-list-view.png)
+  ![Anfrageformulare in der Listenansicht](assets/request-forms-in-list-view.png)
 
 In diesem Artikel wird beschrieben, wie Sie in Workfront Planning eine Listenansicht navigieren, erstellen oder bearbeiten können.
 
-Weitere Informationen zu allen anderen in Workfront Planning verfügbaren Ansichten finden Sie unter [Verwalten von Datensatzansichten](/help/quicksilver/planning/views/manage-record-views.md).
+Informationen zu allen anderen in Workfront Planning verfügbaren Ansichten finden Sie unter [Datensatzansichten verwalten](/help/quicksilver/planning/views/manage-record-views.md).
 
 ## Zugriffsanforderungen
 
@@ -129,7 +129,7 @@ Weitere Informationen zu Zugriffsanforderungen für Workfront finden Sie unter [
 
 Workfront Planning-Listenansichten ähneln den erweiterten Listen von Workfront. Die meisten Elemente aus erweiterten Ansichten sind auch in Listenansichten in Workfront Planning vorhanden.
 
-Weitere Informationen finden Sie unter [Verwenden erweiterter Listen](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
+Weitere Informationen finden Sie unter [Erweiterte Listen verwenden](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
 
 <!--
 Removed - more direct steps below: 
@@ -165,27 +165,28 @@ Removed - more direct steps below:
 
    >[!TIP]
    >
-   ><span class="preview">Die Anzahl der Elemente in der Liste wird links neben dem Schnellsuchfeld in der oberen rechten Ecke der Liste angezeigt. Die Zahl entspricht der Anzahl der angezeigten Elemente mit Filtern, die auf die Liste angewendet wurden. Elemente, für die Sie keine Anzeigeberechtigung haben, werden nicht gezählt. </span>
+   ><span class="preview">Die Anzahl der Elemente in der Liste wird links neben dem Feld „Schnellsuche“ oben rechts in der Liste angezeigt. Die Zahl entspricht der Anzahl der angezeigten Elemente mit Filtern, die auf die Liste angewendet wurden. Elemente, für die Sie keine Anzeigeberechtigung haben, werden nicht gezählt. </span>
 
 
 1. (Bedingt) Führen Sie einen der folgenden Schritte aus, wenn verfügbar, um die Listenansicht zu ändern:
 
-   1. Erweitern Sie das Dropdown-Menü Ansichten in der linken oberen Ecke der Liste, um eine andere Ansicht auszuwählen, oder klicken Sie auf **Neue Ansicht** und erstellen Sie eine andere.
+   1. Erweitern Sie das Dropdown-Menü „Ansichten“ in der linken oberen Ecke der Liste, um eine andere Ansicht auszuwählen, oder klicken Sie auf **Neue Ansicht** und erstellen Sie eine andere.
 
       Ansichten werden in einem der folgenden Abschnitte angezeigt:
 
       * **Systemansichten**, erstellt von Workfront.
-      * **Freigegebene Ansichten**, von anderen für Sie freigegeben.
+      * **Freigegebene Ansichten**, für Sie von anderen freigegeben.
       * **Meine Ansichten**, von Ihnen erstellt.
 
       >[!TIP]
       >
       >Ansichten werden im gesamten System gemeinsam genutzt. Wenn Sie eine Projektansicht für einen Datensatztyp erstellen, können Sie sie für andere Datensatztypen anzeigen, die verbundene Projekte anzeigen.
+      ><!--<span class="preview">You can create custom sections for your views. For more information, see [Manage record views](/help/quicksilver/planning/views/manage-record-views.md). </span>-->
 
-   1. Bewegen Sie den Mauszeiger über den Namen einer vorhandenen Ansicht und klicken Sie auf das Menü **Mehr** ![Mehr](assets/more-menu.png) und dann auf eine der folgenden Aktionen:
+   1. Bewegen Sie den Mauszeiger über den Namen einer vorhandenen Ansicht und klicken Sie auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png). Klicken Sie dann auf eine der folgenden Optionen:
       * **Umbenennen**, um der Ansicht einen neuen Namen zu geben
-      * **Freigeben**, um die Ansicht für andere freizugeben. Wenn jemand eine Ansicht für Sie freigibt, wird sie im Bereich **Freigegebene Ansichten** des Dropdown-Menüs Ansichten angezeigt.
-      * **Löschen** zum Löschen der Ansicht.
+      * **Freigeben**, um die Ansicht für andere freizugeben. Wenn jemand eine Ansicht für Sie freigibt, wird sie im Bereich **Freigegebene Ansichten** des Dropdown-Menüs „Ansichten“ angezeigt.
+      * **Löschen**, um die Ansicht zu löschen.
       * **Mit Voreinstellungen kopieren** <span class="preview"><!--or **Copy with my changes**</span>-->, um die Ansicht mit den von Ihnen vorgenommenen Änderungen zu kopieren, anstatt die ursprüngliche Ansicht zu kopieren, die für Sie freigegeben wurde. Dies ist nur für Systemansichten und freigegebene Ansichten verfügbar.
         <!--* <span class="preview">**Copy**, to copy the view</span>-->
 
@@ -195,21 +196,21 @@ Removed - more direct steps below:
       >
       >* Sie können keine Systemansichten ändern.
       >
-      >* Sie können eine Ansicht, die für Sie freigegeben wurde und für die Sie nur über die Berechtigung zum Anzeigen verfügen, zurücksetzen, nachdem Sie sie geändert haben, um ihre ursprünglichen Voreinstellungen wiederherzustellen. Alternativ können Sie sie mit Ihren Änderungen kopieren und die Kopie freigeben. Weitere Informationen finden Sie unter [Verwenden erweiterter Listen](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
+      >* Sie können eine Ansicht, die für Sie freigegeben wurde und für die Sie nur über die Berechtigung zum Anzeigen verfügen, zurücksetzen, nachdem Sie sie geändert haben, um ihre ursprünglichen Voreinstellungen wiederherzustellen. Alternativ können Sie sie mit Ihren Änderungen kopieren und die Kopie freigeben. Weitere Informationen finden Sie unter [Erweiterte Listen verwenden](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
 
-   1. Klicken Sie auf **Filter**-Symbol ![Filtersymbol](assets/filter-icon.png), um der Ansicht einen Filter hinzuzufügen. Die Ergebnisse werden sofort in der Liste gefiltert. Filter können nicht gespeichert und benannt werden. Filter werden gespeichert, wenn Sie in Zukunft auf die Seite zugreifen, und sie sind Teil freigegebener Ansichten.
+   1. Klicken Sie auf das Symbol **Filter**![Filtersymbol](assets/filter-icon.png), um einen Filter zur Ansicht hinzuzufügen. Die Ergebnisse werden sofort in der Liste gefiltert. Filter können nicht gespeichert und benannt werden. Filter werden gespeichert, wenn Sie in Zukunft auf die Seite zugreifen, und sie sind Teil freigegebener Ansichten.
 
       >[!TIP]
       >
       >* Um einen personalisierten Filter anzuwenden, wählen Sie eine der folgenden Optionen für einen Feldwert aus:
       >
-      >   * **Ich (angemeldeter Benutzer)** um in Feldern, die auf Benutzer verweisen, auf den angemeldeten Benutzer zu verweisen.
+      >   * **Ich (angemeldeter Benutzer)**, um auf den angemeldeten Benutzer in Feldern zu verweisen, die auf Benutzer verweisen.
       >
-      >   * **Meine Teams** oder **Mein Home-Team**, um auf Ihre Teams in Feldern zu verweisen, die auf Teams verweisen.
+      >   * **Meine Teams** oder **Mein Haupt-Team**, um auf Ihre Teams in Feldern zu verweisen, die auf Teams verweisen.
       >
       >   * **Meine Gruppen** oder **Meine Hauptgruppe**, um auf Ihre Gruppen in Feldern zu verweisen, die auf Gruppen verweisen.
       >
-      >   * **Meine Firma**, um auf Ihre Firma in Feldern zu verweisen, die auf Firmen verweisen.
+      >   * **Mein Unternehmen**, um auf Ihr Unternehmen in Feldern zu verweisen, die auf Unternehmen verweisen.
       > 
       >   * **Meine Rollen** oder **Meine primäre Rolle**, um auf Ihre Aufgabengebiete in Feldern zu verweisen, die auf Rollen verweisen.
       <!--
@@ -227,46 +228,46 @@ Removed - more direct steps below:
         >  </div>
         -->
 
-   1. Klicken Sie auf das **Spalten**-Symbol ![Spalten-Symbol](assets/columns-icon.png), um auszuwählen, welche Spalten in der Ansicht angezeigt oder ausgeblendet werden sollen.
+   1. Klicken Sie auf das Symbol **Spalten** ![Spalten](assets/columns-icon.png), um auszuwählen, welche Spalten in der Ansicht angezeigt oder ausgeblendet werden sollen.
    1. Bewegen Sie den Mauszeiger über den Namen einer Spalte, klicken Sie dann links neben dem Spaltennamen auf den Abwärtspfeil und dann auf eine der folgenden Aktionen:
-      * **Umbenennen**, um eine **benutzerdefinierte Beschriftung** für die Spalte hinzuzufügen. Der Name des Originalfelds in Workfront ändert sich nicht.
+      * **Umbenennen**, um eine **benutzerdefinierte Kennzeichnung** für die Spalte hinzuzufügen. Der Name des Originalfelds in Workfront ändert sich nicht.
       * **Sortieren**, um die Liste nach dem ausgewählten Feld zu sortieren. Ein Sortiersymbol, das die Sortierrichtung angibt, wird der Spaltenüberschrift hinzugefügt.
    1. Klicken Sie auf die Kopfzeile einer Spalte und ziehen Sie sie per Drag-and-Drop an eine andere Position in der Liste.
 
       Die erste Spalte kann nicht verschoben werden.
-   1. Klicken Sie oben rechts in der Liste auf das Symbol **+** , um Spalten zur Liste hinzuzufügen oder daraus zu entfernen, und klicken Sie dann auf **Speichern**.
+   1. Klicken Sie auf das Symbol **+** in der oberen rechten Ecke der Liste, um Spalten zur Liste hinzuzufügen oder daraus zu entfernen, und klicken Sie dann auf **Speichern**.
 
       Der **Spalten-Manager** wird geöffnet.
 
       Sie können der Listenansicht nur vorhandene Felder hinzufügen.
       Sie können das primäre Feld in der Listenansicht, die in der ersten Spalte angezeigt wird, nicht entfernen.
 
-   1. Klicken Sie auf das **Zellen formatieren**-Symbol ![Zellen formatieren-Symbol](assets/format-cells-icon.png). Das Feld **Format** wird geöffnet. <!--change the name of the box when they update it-->
+   1. Klicken Sie auf das Symbol **Zellen formatieren** ![Symbol zum Formatieren von Zellen](assets/format-cells-icon.png). Das Feld **Format** wird geöffnet. <!--change the name of the box when they update it-->
       Gehen Sie folgendermaßen vor:
 
-      1. Klicken Sie **Bedingung hinzufügen**.
-      1. Wählen Sie in der **If**-Zeile ein Feld aus, wählen Sie einen Feldwert aus und fügen Sie einen Modifikator hinzu. Die Modifikatoren ändern sich je nach ausgewähltem Feldtyp.
+      1. Klicken Sie auf **Bedingung hinzufügen**.
+      1. Wählen Sie in der Zeile **If** ein Feld aus, wählen Sie einen Feldwert aus und fügen Sie einen Modifikator hinzu. Die Modifikatoren ändern sich je nach ausgewähltem Feldtyp.
 
          >[!TIP]
          >
          >Für bedingte Formatierung sind nur in der Listenansicht sichtbare Felder verfügbar.
 
-      1. (Optional) Anstatt einen Feldwert hinzuzufügen, klicken Sie auf das Symbol **Mit einem anderen Feld vergleichen** (![&#x200B; mit einem anderen Feld vergleichen](assets/compare-to-another-field-icon.png) und wählen Sie ein Feld aus, dessen Wert Sie mit dem Wert des ausgewählten Felds vergleichen möchten. Sie können beispielsweise die Felder Projektbesitzer und Projektsponsor vergleichen.
+      1. (Optional) Anstatt einen Feldwert hinzuzufügen, klicken Sie auf das Symbol **Mit einem anderen Feld vergleichen**![Mit einem anderen Feld vergleichen](assets/compare-to-another-field-icon.png) und wählen Sie ein Feld aus, dessen Wert Sie mit dem Wert des ausgewählten Felds vergleichen möchten. Sie können beispielsweise die Felder Projektbesitzer und Projektsponsor vergleichen.
 
          >[!TIP]
          >
          >Für bedingte Formatierung sind nur in der Listenansicht sichtbare Felder verfügbar. Die verglichenen Felder müssen vom gleichen Typ sein.
 
-      1. (Optional) Klicken Sie **Bedingung hinzufügen** in der **Wenn**-Zeile, um derselben Regel weitere Bedingungen hinzuzufügen.
+      1. (Optional) Klicken Sie in der Zeile **If** auf **Bedingung hinzufügen**, um derselben Regel weitere Bedingungen hinzuzufügen.
 
          >[!TIP]
          >
          >Sie können einer Bedingungsregel bis zu 10 Bedingungen hinzufügen und Sie können bis zu 20 Regeln für ein Feld hinzufügen.
 
-      1. Klicken Sie auf den **OR**-Connector zwischen Bedingungen, um zu **AND** zu wechseln und anzugeben, dass mehrere Bedingungen gleichzeitig erfüllt sein müssen. **Oder** ist der Standard-Connector.
-      1. Wählen Sie in **Zeile** Format“ ein Feld aus, um anzugeben, welche Spalte formatiert werden soll. <!--edit this area, if it changes names??-->
-      1. (Optional) Klicken Sie auf das Symbol **Farbkreis** Symbol ![Farbkreis](assets/color-circle.png) neben dem ausgewählten Feld, um es zu erweitern und eine andere Farbe im Bereich **Zellenfüllung** auszuwählen, um die Farbe des Hintergrunds in einer Zelle zu ändern, oder wählen Sie eine Farbe aus dem Bereich **Textfarbe** aus, um die Farbe des Textes in einer Zelle zu ändern.
-      1. Klicken Sie auf das Symbol **Textformat** ![&#x200B; (](assets/text-format-icon.png)) und wählen Sie eine der folgenden Optionen aus, um den Text in einer Zelle zu formatieren:
+      1. Klicken Sie auf den **Or**-Connector zwischen den Bedingungen, um zu **And** zu wechseln und anzugeben, dass mehrere Bedingungen gleichzeitig erfüllt sein müssen. **Or** ist der Standard-Connector.
+      1. Wählen Sie in der Zeile **Format** ein Feld aus, um anzugeben, welche Spalte formatiert werden soll. <!--edit this area, if it changes names??-->
+      1. (Optional) Klicken Sie auf das Symbol **Farbkreis** ![Farbkreissymbol](assets/color-circle.png) neben dem ausgewählten Feld, um es zu erweitern und eine andere Farbe im Bereich **Zellfüllung** auszuwählen, um die Farbe des Hintergrunds in einer Zelle zu ändern, oder wählen Sie eine Farbe aus dem Bereich **Textfarbe** aus, um die Farbe des Textes in einer Zelle zu ändern.
+      1. Klicken Sie auf das Symbol **Textformat** ![Textformatsymbol](assets/text-format-icon.png) und wählen Sie eine der folgenden Optionen aus, um den Text in einer Zelle zu formatieren:
          * Fett
          * Kursiv
 
@@ -277,13 +278,13 @@ Removed - more direct steps below:
 
          Dadurch gelangen Sie zurück zur Listenansicht.
          Die Formatierung wird sofort auf die Listenansicht angewendet.
-         Ein blauer Punkt neben dem Symbol **Zellen formatieren** gibt an, dass auf die Ansicht eine besondere Formatierung angewendet wurde.
+         Neben dem Symbol **Zellen formatieren** befindet sich ein blauer Punkt, um anzugeben, dass auf die Ansicht eine besondere Formatierung angewendet wurde.
 
-   1. (Optional) Klicken Sie auf das **Gruppierung**-Symbol ![Gruppierungssymbol](assets/grouping-icon.png), um Elemente in der Liste nach einem gemeinsamen Feld zu gruppieren. Wählen Sie eine der Optionen aus oder verwenden Sie die Suchleiste, um ein Feld zu finden.
+   1. (Optional) Klicken Sie auf das Symbol **Gruppierung** ![Gruppierungssymbol](assets/grouping-icon.png), um Elemente in der Liste nach einem gemeinsamen Feld zu gruppieren. Wählen Sie eine der Optionen aus oder verwenden Sie die Suchleiste, um ein Feld zu finden.
 
       Das Feld muss eine Spalte in der Liste sein, bevor Sie es gruppieren können. Nicht alle Feldtypen können für Gruppierungen verwendet werden.
 
-   1. Klicken Sie auf **Zeilenhöhe**-Symbol ![Zeilenhöhe-Symbol](assets/row-height-icon.png), um die vertikale Länge einer Zeile zu aktualisieren. Wählen Sie aus den folgenden Optionen:
+   1. Klicken Sie auf das Symbol **Zeilenhöhe** ![Zeilenhöhensymbol](assets/row-height-icon.png), um die vertikale Länge einer Zeile zu aktualisieren. Wählen Sie aus den folgenden Optionen:
 
       * Kurz
       * Standard. Dies ist die Standardauswahl.
@@ -298,10 +299,10 @@ Removed - more direct steps below:
 
    <span class="preview">Die Liste wird so gefiltert, dass nur die Elemente angezeigt werden, die der Suche entsprechen. </span>
 
-1. (Optional und bedingt) Führen Sie einen der folgenden Schritte aus, um auf der Seite &quot;<!--change projects to items here when more items will display in the Glist--> verbundene Projekte“ weitere Elemente zur Liste hinzuzufügen und sie automatisch mit dem ausgewählten Datensatz zu verbinden:
+1. (Optional und bedingt) Führen Sie einen der folgenden Schritte aus, um auf der Seite „Mit Projekten <!--change projects to items here when more items will display in the Glist--> verbunden“ weitere Elemente zur Liste hinzuzufügen und sie automatisch mit dem ausgewählten Datensatz zu verbinden:
 
-   * Klicken Sie **Datensätze verbinden** in der oberen rechten Ecke der Liste, um vorhandene Elemente hinzuzufügen.
-   * Klicken Sie **Neue Zeile** unten in der Liste, um neue Elemente hinzuzufügen.
+   * Klicken Sie oben rechts in der Liste auf **Datensätze verbinden**, um vorhandene Elemente hinzuzufügen.
+   * Klicken Sie unten in der Liste auf **Neue Zeile**, um neue Elemente hinzuzufügen.
 1. Klicken Sie auf den Namen eines Elements in der Liste, um es in einer anderen Browser-Registerkarte zu öffnen.
 1. Doppelklicken Sie in eine Zelle der Liste, um die Informationen eines Felds zu bearbeiten, und drücken Sie dann die Eingabetaste, um die Änderungen zu speichern.
 
@@ -309,11 +310,11 @@ Removed - more direct steps below:
 
 1. (Bedingt) Verwenden Sie für Felder vom Typ „Auswählen“ Ihre Tastaturpfeile, um durch die Liste der Optionen zu navigieren, und drücken Sie dann die Leertaste, um die richtige Auswahl auszuwählen.
 
-   Verwenden Sie die **Suche** in Feldtypen auswählen , um die richtige Option zu finden.
+   Verwenden Sie die Zeile **Suchen** in „Feldtypen auswählen“, um die richtige Option zu finden.
 
    Wenn keine Ergebnisse gefunden werden, können Sie neue Optionen direkt aus der Feldzelle hinzufügen. Diese Funktion ist möglicherweise nicht in allen Listen verfügbar.
 
-1. Bewegen Sie den Mauszeiger über den Namen eines Elements in der Liste und klicken Sie auf das Menü **Mehr** [Mehr](assets/more-menu.png) und klicken Sie auf **Anzeigen**, um das Element in einer anderen Registerkarte zu öffnen
+1. Bewegen Sie den Mauszeiger über den Namen eines Elements in der Liste und klicken Sie auf das Menü **Mehr** [Mehr Menü](assets/more-menu.png) und klicken Sie auf **Anzeigen**, um das Element in einer anderen Registerkarte zu öffnen
 
    ODER
 
@@ -321,17 +322,17 @@ Removed - more direct steps below:
 
    Klicken Sie je nachdem, aus welchem Bereich Sie auf die Listenansicht zugreifen, auf eine der folgenden Optionen:
 
-   * **Löschen**, um das Element zu löschen. Durch das Löschen eines Projekts wird es vom Datensatz getrennt und in den Papierkorb von Workfront verschoben. Workfront-Administratoren können gelöschte Projekte bis zu 30 Tage nach dem Löschen wiederherstellen. Beim Löschen eines Formulars werden die Anfragen oder Datensätze, die beim Senden des Formulars erstellt wurden, nicht gelöscht.
-   * **Trennen** auf der Seite „Verbundene Projekte“, um ein Projekt vom Datensatz zu trennen. Wenn Sie ein Projekt trennen, werden es und alle Werte seiner Suchfelder aus dem aktuellen Datensatz entfernt.
+   * **Löschen** zum Löschen des Elements. Durch das Löschen eines Projekts wird es vom Datensatz getrennt und in den Papierkorb von Workfront verschoben. Workfront-Administratoren können gelöschte Projekte bis zu 30 Tage nach dem Löschen wiederherstellen. Beim Löschen eines Formulars werden die Anfragen oder Datensätze, die beim Senden des Formulars erstellt wurden, nicht gelöscht.
+   * **Verbindung trennen** auf der Seite „Verbundene Projekte“, um ein Projekt vom Datensatz zu trennen. Wenn Sie ein Projekt trennen, werden es und alle Werte seiner Suchfelder aus dem aktuellen Datensatz entfernt.
 
      ![Aktionsleiste in der Listenansicht der verbundenen Datensätze](assets/actions-bar-connected-records-page-list-view.png)
 
    * **Formular bearbeiten**: Öffnet ein Planungsanfrageformular und ermöglicht die Bearbeitung.
    * **Veröffentlichung aufheben**: Hebt die Veröffentlichung eines Anfrageformulars auf. Dadurch wird das Formular aus dem Bereich Anfragen entfernt, und Benutzende können diesem Datensatztyp keine Anfragen mehr hinzufügen.
-   * **Freigeben**: Öffnet das Feld Freigeben für ein Anfrageformular, in dem Sie Daten für andere freigeben können.
+   * **Freigeben**: Öffnet das Feld „Freigeben“ für ein Anfrageformular, in dem Sie Daten für andere freigeben können.
    * **Link kopieren**: Kopiert einen Link in ein Planungsanfrageformular, damit Sie ihn für andere Benutzer freigeben können. Wenn das Formular öffentlich freigegeben ist, können Sie den Link für Personen außerhalb von Workfront Planning freigeben.
 
-     ![Aktionsleiste in der Liste „Planungsanfragen“](assets/actions-bar-in-inake-forms-list.png)
+     ![Aktionsleiste in der Liste der Planungsanfragen](assets/actions-bar-in-inake-forms-list.png)
 
 
 

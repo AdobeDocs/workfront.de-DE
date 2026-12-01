@@ -28,7 +28,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f826fcc29be7293fe13b40d8e55e2d412341b615
+source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
 workflow-type: tm+mt
 source-wordcount: '4376'
 ht-degree: 2%
@@ -47,14 +47,14 @@ ht-degree: 2%
 
 Sie können Datensätze und ihre Felder in einer Tabellenansicht anzeigen, wenn Sie in Adobe Workfront Planning auf die Seite „Datensatztyp“ zugreifen.
 
-Weitere Informationen zu Datensatzansichten und deren Verwaltung finden Sie unter [Verwalten von Datensatzansichten](/help/quicksilver/planning/views/manage-record-views.md).
+Informationen zu Datensatzansichten und deren Verwaltung finden Sie unter [Verwalten von Datensatzansichten](/help/quicksilver/planning/views/manage-record-views.md).
 
 In diesem Artikel werden die folgenden Informationen beschrieben:
 
 * [Erstellen oder Bearbeiten von Spalten und Zeilen in einer Tabellenansicht](#manage-a-table-view)
 * [Echtzeit-Präsenzindikatoren für die Tabellenansicht aktivieren](#enable-the-real-time-presence-indicator)
 
-Informationen zum Exportieren der Tabellenansicht in eine Excel- oder CSV-Datei finden Sie unter [Exportieren von Datensätzen aus der Tabellenansicht](/help/quicksilver/planning/records/export-records-from-the-table-view.md).
+Informationen zum Exportieren der Tabellenansicht in eine Excel- oder CSV-Datei finden Sie unter [Datensätze aus der Tabellenansicht exportieren](/help/quicksilver/planning/records/export-records-from-the-table-view.md).
 
 ## Zugriffsanforderungen
 
@@ -214,13 +214,13 @@ Verwalten einer Tabellenansicht:
    * Mittel
    * Groß
 
-1. (Optional) Klicken Sie auf das **Vollbildsymbol**-Symbol ![Vollbildsymbol öffnen](assets/open-full-screen-icon.png) um die Ansicht im Vollbildmodus zu öffnen. Klicken Sie dann auf das **Vollbildsymbol beenden**-Symbol ![Vollbildsymbol beenden](assets/exit-full-screen-icon.png) oder auf der Tastatur auf Esc , um den Vollbildmodus zu verlassen.
+1. (Optional) Klicken Sie auf das Symbol **Vollbild** ![Vollbildsymbol öffnen](assets/open-full-screen-icon.png), um die Ansicht im Vollbildmodus zu öffnen, und dann auf das Symbol **Vollbildmodus beenden** ![Vollbildsymbol beenden](assets/exit-full-screen-icon.png) oder auf der Tastatur auf „Esc“, um den Vollbildmodus zu verlassen.
 
 1. Aktualisieren Sie die folgenden Ansichtselemente wie in den folgenden Unterabschnitten beschrieben:
    * [Spalten (oder Felder)](#add-columns-or-fields)
    * [Zeilen (oder Datensätze)](#add-rows-or-records)
    * [Filter](#add-filters)
-   * [sort](#add-a-sort)
+   * [Sortieren](#add-a-sort)
    * [Gruppierung](#add-groupings)
    * [Zeilenfarben](#add-row-colors)
    * [Echtzeit-Präsenz-Indikator](#enable-the-real-time-presence-indicator)
@@ -236,7 +236,7 @@ Das Hinzufügen von Spalten zu einer Ansicht entspricht dem Hinzufügen von Feld
 
 Sie können bis zu 500 Felder (oder Spalten) in einer Tabellenansicht hinzufügen.
 
-1. Wechseln Sie zu einer Seite vom Typ Datensatz und klicken Sie auf eine Registerkarte Tabellenansicht oder klicken Sie auf **+ Ansicht** um eine neue Ansicht hinzuzufügen, und wählen Sie dann **Tabelle** aus.
+1. Wechseln Sie zu einer Seite vom Typ Datensatz und klicken Sie auf eine Registerkarte Tabellenansicht, oder klicken Sie auf **+ Ansicht**, um eine neue Ansicht hinzuzufügen, und wählen Sie dann **Tabelle** aus.
 
 1. Beginnen Sie mit dem Hinzufügen von Feldern (oder Spalten), wie im Artikel [Erstellen von Feldern](/help/quicksilver/planning/fields/create-fields.md) beschrieben.
 
@@ -244,19 +244,19 @@ Sie können bis zu 500 Felder (oder Spalten) in einer Tabellenansicht hinzufüge
 
    In der Produktionsumgebung werden neu hinzugefügte Felder hinzugefügt, die in allen Ansichten sichtbar sind.
 
-   <span class="preview">In der Vorschau -Umgebung werden neu hinzugefügte Felder in allen Ansichten als ausgeblendete Felder hinzugefügt, mit Ausnahme der Ansicht, in der Sie sie hinzufügen. </span>
+   <span class="preview">In der Vorschau-Umgebung werden neu hinzugefügte Felder in allen Ansichten als ausgeblendete Felder hinzugefügt, mit Ausnahme der Ansicht, in der Sie sie hinzufügen. </span>
 
-1. (Optional) Klicken Sie auf das **Felder**-Symbol ![Felder-Symbol](assets/fields-icon.png) in der Symbolleiste, suchen Sie nach einem Feld und heben Sie dann die Auswahl des Umschalters rechts neben dem Feldnamen auf, um das Feld auszublenden.
+1. (Optional) Klicken Sie auf das Symbol **Felder** ![Felder](assets/fields-icon.png) in der Symbolleiste, suchen Sie nach einem Feld und heben Sie dann die Auswahl des Umschalters rechts neben dem Feldnamen auf, um das Feld auszublenden.
 
 1. Führen Sie einen der folgenden Schritte aus, um die Spalten in der Tabelle neu anzuordnen:
 
    * Nehmen Sie die Spaltenüberschrift und ziehen Sie sie per Drag-and-Drop an die gewünschte Position. Die verschobene Spalte wird kurz mit einem blauen Hintergrund angezeigt, bis Sie andere Anpassungen an der Tabelle vornehmen.
 
-   * Klicken Sie **der Symbolleiste der** auf „Felder“, ziehen Sie die Felder per Drag-and-Drop in die gewünschte Reihenfolge und klicken Sie dann außerhalb des Felds **Sichtbarkeit und Reihenfolge**, um es zu schließen.
+   * Klicken Sie in der Symbolleiste der Tabelle auf **Felder**, ziehen Sie die Felder per Drag-and-Drop in die gewünschte Reihenfolge und klicken Sie dann zum Schließen außerhalb des Felds **Sichtbarkeit und Reihenfolge der Felder**.
 
      <!--update the screen shot without Thumbnail at Production release-->
 
-     ![Symbolleiste für die Tabellenansicht der Feldeinstellungen erweitert](assets/fields-setting-table-view-toolbar-expanded.png)
+     ![Symbolleiste für die Feldeinstellung der Tabellenansicht erweitert](assets/fields-setting-table-view-toolbar-expanded.png)
 
      >[!TIP]
      >
@@ -270,10 +270,10 @@ Sie können bis zu 500 Felder (oder Spalten) in einer Tabellenansicht hinzufüge
 
 1. (Optional) Bewegen Sie den Mauszeiger über einen Feldnamen in der Spaltenüberschrift eines Felds, das nicht in der ersten Spalte der Tabelle angezeigt wird, klicken Sie auf den nach unten zeigenden Pfeil rechts neben dem Feldnamen und dann auf **Als Primärfeld festlegen**.
 
-   ![Option „Als Primärfeld festlegen“ in der Tabellenansicht](assets/set-as-primary-field-option-table-view.png)
+   ![Option „Als primäres Feld festlegen“ in der Tabellenansicht](assets/set-as-primary-field-option-table-view.png)
 
 
-1. Klicken Sie **Bestätigung auf** Feld festlegen“.
+1. Klicken Sie zur Bestätigung auf **Feld festlegen**.
 
    Das Feld wird zu einem primären Feld, d. h. es wird als erste Spalte der Tabellenansicht angezeigt. Das vorherige primäre Feld wird in die zweite Spalte verschoben.
 
@@ -281,7 +281,7 @@ Sie können bis zu 500 Felder (oder Spalten) in einer Tabellenansicht hinzufüge
 
    >[!TIP]
    >
-   >Klicken Sie auf das **information**-Symbol ![information icon](assets/info-icon.png) rechts neben dem Feldnamen in einer Spalte, um deren **anzuzeigen**.
+   >Klicken Sie auf das Symbol **Informationen** ![Informationssymbol](assets/info-icon.png) rechts neben dem Feldnamen in einer Spalte, um die **Beschreibung** anzuzeigen.
 
 1. Klicken und ziehen Sie die Spaltentrennlinien und legen Sie sie an der gewünschten Stelle ab, um die Breite der Spalten zu erhöhen.
 
@@ -293,22 +293,22 @@ Sie können bis zu 500 Felder (oder Spalten) in einer Tabellenansicht hinzufüge
 
    ODER
 
-   Klicken Sie **der** auf „Felder“ und heben Sie die Auswahl der Umschaltfläche auf, die mit den Feldern (oder Spalten) verknüpft ist, die Sie ausblenden möchten. Das Feld **Sichtbarkeit und Reihenfolge** wird angezeigt.
+   Klicken Sie in der Symbolleiste „Tabelle“ auf **Felder** und heben Sie die Auswahl der Felder (oder Spalten) auf, die Sie ausblenden möchten. Das Feld **Sichtbarkeit und Reihenfolge der Felder** wird angezeigt.
 
    >[!TIP]
    >
    >Die Anzahl der ausgeblendeten Felder wird links neben dem Symbol Felder in der Symbolleiste angezeigt.
    >
-   >Standardmäßig werden ausgeblendete Felder nicht im Vorschaufeld (Details **des** angezeigt. Alle Felder werden auf der Detailseite des Datensatzes angezeigt. Weitere Informationen finden Sie unter [Seitenlayout für Einträge verwalten](/help/quicksilver/planning/records/manage-the-record-page.md).
+   >Standardmäßig werden ausgeblendete Felder nicht im Vorschaufeld **Details** des Datensatzes angezeigt. Alle Felder werden auf der Detailseite des Datensatzes angezeigt. Weitere Informationen finden Sie unter [Seiten-Layout für Datensätze verwalten](/help/quicksilver/planning/records/manage-the-record-page.md).
 
 
-1. Klicken Sie auf **Felder** und aktivieren Sie den Umschalter, der mit den Feldern verknüpft ist, die Sie in den Spalten der Tabelle anzeigen möchten. Standardmäßig werden alle Felder angezeigt.
+1. Klicken Sie auf das Symbol **Felder** und aktivieren Sie den Umschalter, der mit den Feldern verknüpft ist, die Sie in den Spalten der Tabelle anzeigen möchten. Standardmäßig werden alle Felder angezeigt.
 
 1. Gehen Sie folgendermaßen vor, um schnell Datensätze zu finden, die einem Keyword entsprechen:
 
-   1. Beginnen Sie im **&#x200B;**&#x200B;Suchfeld![Suchsymbol](assets/search-icon.png) mit der Eingabe eines Keywords, das mit einem beliebigen Feld eines Datensatzes verknüpft ist, der auf dem Bildschirm angezeigt wird. Die Anzahl der richtigen Übereinstimmungen wird neben dem Suchelement angezeigt, und das Feld mit der richtigen Übereinstimmung ist hervorgehoben. <span class="preview">Die Gesamtzahl der links neben dem Suchfeld angezeigten Datensätze wird durch die Anzahl der bei der Suche gefundenen Datensätze ersetzt. Die Tabelle wird so gefiltert, dass nur die Elemente angezeigt werden, die der Suche entsprechen. </span>
+   1. Im Feld **Suche** ![Suchsymbol](assets/search-icon.png) beginnen Sie mit der Eingabe eines Keywords, das mit einem beliebigen Feld eines Datensatzes verknüpft ist, der auf dem Bildschirm angezeigt wird. Die Anzahl der richtigen Übereinstimmungen wird neben dem Suchelement angezeigt, und das Feld mit der richtigen Übereinstimmung ist hervorgehoben. <span class="preview">Die Gesamtzahl der links neben dem Suchfeld angezeigten Datensätze wird durch die Anzahl der bei der Suche gefundenen Datensätze ersetzt. Die Tabelle wird so gefiltert, dass nur die Elemente angezeigt werden, die der Suche entsprechen. </span>
 
-      ![Suchfeld mit Ergebnissen mit blauer Kontur in der Tabellenansicht](assets/search-box-with-results-blue-outline-g-table.png)
+      ![Suchfeld mit Ergebnissen mit blauer Kontur in Tabellenansicht](assets/search-box-with-results-blue-outline-g-table.png)
 
       Sie können jedes Wort oder jedes Sonderzeichen verwenden, das auf dem Bildschirm sichtbar ist.
 
@@ -316,39 +316,39 @@ Sie können bis zu 500 Felder (oder Spalten) in einer Tabellenansicht hinzufüge
 
       >[!TIP]
       >
-      ><span class="preview">Die Schnellsuche funktioniert für alle Datensätze, nicht nur für die in der aktuellen Ansicht angezeigten. Beim Scrollen werden mehr Datensätze geladen. </span>
+      ><span class="preview">Die Schnellsuche funktioniert für alle Datensätze, nicht nur für die, die in der aktuellen Ansicht angezeigt werden. Beim Scrollen werden mehr Datensätze geladen. </span>
 
 
-   1. Drücken Sie **Eingabetaste** auf der Tastatur, um zum nächsten gefundenen Feld zu wechseln.
+   1. Drücken Sie **die Eingabetaste** auf der Tastatur, um zum nächsten gefundenen Feld zu wechseln.
 
    1. (Optional) Wenn mehr als eine Übereinstimmung vorliegt, klicken Sie auf die Pfeile nach oben und unten rechts neben dem Suchbegriff, um alle Übereinstimmungen in der Tabelle zu finden.
 
-   1. Klicken Sie auf das **x**-Symbol im Suchfeld, um den Suchbegriff zu löschen.
+   1. Klicken Sie im Suchfeld auf das Symbol **x**, um den Suchbegriff zu löschen.
 
 
 1. (Bedingt) Führen Sie je nach den angezeigten Feldtypen einen der folgenden Schritte aus:
 
-   * Für Zahlen-, Währungs-, Prozentsatz- und Formelfelder, die als eines dieser Feldtypen formatiert sind, erweitern Sie das Dropdown-Menü Aggregator unten in der <!--<span class="preview">or at the bottom of a grouping</span>--> Spalten und wählen Sie aus den folgenden Optionen aus:
+   * Für Zahlen-, Währungs-, Prozentsatz- und Formelfelder, die als eines dieser Feldtypen formatiert sind, erweitern Sie das Dropdown-Menü Aggregator unten in den Spalten <!--<span class="preview">or at the bottom of a grouping</span>--> und wählen Sie aus den folgenden Optionen aus:
 
-     * **SUM**: Zeigt die Gesamtzahl aller Zellen in der Spalte an.
+     * **SUMME**: Zeigt die Gesamtzahl aller Zellen in der Spalte an.
      * **MIN**: Zeigt den niedrigsten Wert aus allen Zellen in der Spalte an.
      * **MAX**: Zeigt den höchsten Wert aus allen Zellen in der Spalte an.
-     * **AVG**: Zeigt den Durchschnittswert aller Zellen in der Spalte an.
-     * **NONE**: Die Werte der Spalte werden nicht aggregiert. Dies ist die Standardoption.
+     * **DURCHSCHN**: Zeigt den Durchschnittswert aller Zellen in der Spalte an.
+     * **KEINE**: Die Werte der Spalte werden nicht aggregiert. Dies ist die Standardoption.
 
    * Erweitern Sie für Datumsfelder das Dropdown-Menü des Aggregators unten in den Spalten und wählen Sie aus den folgenden Optionen:
 
-     * **NONE**: Die Werte der Spalte werden nicht aggregiert. Dies ist die Standardoption.
+     * **KEINE**: Die Werte der Spalte werden nicht aggregiert. Dies ist die Standardoption.
      * **LEER**: Zeigt die Anzahl der Felder an, die keine Werte haben.
-     * **NICHT LEER**: Zeigt die Anzahl der Felder an, die Werte aufweisen.
+     * **NICHT LEER**: Zeigt die Anzahl der Felder mit Werten an.
      * **MIN**: Zeigt das früheste Datum an.
      * **MAX**: Zeigt das letzte Datum an.
 
    * Wählen Sie für die Felder Text, Boolescher Wert, Personen das Dropdown-Menü des Aggregators am unteren Rand der Spalten aus und wählen Sie aus den folgenden Optionen:
 
-     * **NONE**: Die Werte der Spalte werden nicht aggregiert. Dies ist die Standardoption.
+     * **KEINE**: Die Werte der Spalte werden nicht aggregiert. Dies ist die Standardoption.
      * **LEER**: Zeigt die Anzahl der Felder an, die keine Werte haben.
-     * **NICHT LEER**: Zeigt die Anzahl der Felder an, die Werte aufweisen.
+     * **NICHT LEER**: Zeigt die Anzahl der Felder mit Werten an.
 
    Beachten Sie beim Arbeiten mit Aggregatoren Folgendes:
 
@@ -362,7 +362,7 @@ Sie können bis zu 500 Felder (oder Spalten) in einer Tabellenansicht hinzufüge
      * Zuletzt geändert von
      * Eintrags-ID
    * Formelfelder und Lookup-Felder verfügen über die Aggregatoren, die ihrem Feldformat entsprechen.
-   * Die Aggregatoren zeigen die Ergebnisse bei der Berechnung aller auf dem Bildschirm geladenen Datensätze an und nicht aller verfügbaren Datensätze.
+   * Die <!--column-level <span class="preview">or group-level</span>--> Aggregatoren zeigen die Ergebnisse bei der Berechnung aller auf dem Bildschirm geladenen Datensätze an, und nicht aller verfügbaren Datensätze.
 
 
 
@@ -399,7 +399,7 @@ Die Zeilen einer Tabellenansicht zeigen einzelne Datensätze des ausgewählten D
 Sie können bis zu 50.000 Datensätze (oder Zeilen) für einen Datensatztyp haben. <span class="preview">Standardmäßig werden nur 500 Zeilen angezeigt. Mehr laden beim Scrollen der Seite.</span>
 <span class="preview">Die Gesamtzahl der Datensätze wird links neben dem Feld „Schnellsuche“ in der oberen rechten Ecke der Tabelle angezeigt.</span>
 
-1. Wechseln Sie zu einer Seite vom Typ Datensatz und wählen Sie eine Tabellenansicht aus, oder klicken Sie auf **+ Ansicht** um eine neue Ansicht hinzuzufügen, und wählen Sie dann **Tabelle** aus.
+1. Wechseln Sie zu einer Seite vom Typ Datensatz und wählen Sie eine Tabellenansicht aus, oder klicken Sie auf **+ Ansicht**, um eine neue Ansicht hinzuzufügen, und wählen Sie dann **Tabelle** aus.
 
 1. Beginnen Sie mit dem Hinzufügen von Datensätzen (oder Zeilen), wie im Artikel [Erstellen von Datensätzen](/help/quicksilver/planning/records/create-records.md) beschrieben.
 
@@ -409,12 +409,12 @@ Sie können bis zu 50.000 Datensätze (oder Zeilen) für einen Datensatztyp habe
 
    >[!TIP]
    >
-   >Wenn ein Datensatz ungelesene Kommentare enthält **wird oben rechts im Primärfeld des Datensatzes** Indikator „Neuer Kommentar“ angezeigt.
+   >Wenn ein Datensatz ungelesene Kommentare enthält, wird oben rechts im Primärfeld des Datensatzes die Anzeige **Neuer Kommentar** angezeigt.
    >
-   >![Neues Kommentarsymbol in der Tabellenansicht](assets/new-comment-icon-in-table-view-highlighted.png)
+   >![Symbol für neuen Kommentar in Tabellenansicht](assets/new-comment-icon-in-table-view-highlighted.png)
 
 
-1. (Optional) Wählen Sie einen oder mehrere Datensätze oder Zeilen aus und ziehen Sie dann das **handle**-Symbol ![handle-Symbol](assets/handle-icon.png) auf die linke Seite des Datensatzes, um die Zeilen neu anzuordnen.
+1. (Optional) Wählen Sie einen oder mehrere Datensätze oder Zeilen aus und ziehen Sie dann das **handle**-Symbol ![handle-Symbol](assets/handle-icon.png) per Drag-and-Drop nach links vom Datensatz, um die Zeilen neu anzuordnen.
 
    >[!NOTE]
    >
@@ -424,16 +424,16 @@ Sie können bis zu 50.000 Datensätze (oder Zeilen) für einen Datensatztyp habe
    >
    >In der Drag-and-Drop-Zeile zeigt ein Zahlenindikator die Anzahl der ausgewählten Datensätze an, wenn mehrere Datensätze vorhanden sind.
 
-1. (Optional) Klicken Sie auf das **Mehr** Menü ![Mehr](assets/more-menu.png) rechts neben dem Datensatz und dann auf **Miniaturansicht bearbeiten**, um die Miniaturansicht zu bearbeiten.
-1. Bewegen Sie den Mauszeiger über die Kopfzeile des Primärfelds und wählen Sie dann den Umschalter für **Feld** Miniatur“, um es links neben dem Primärfeld anzuzeigen. Diese Option ist standardmäßig deaktiviert.
+1. (Optional) Klicken Sie auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png) rechts neben dem Datensatz und dann auf **Miniaturansicht bearbeiten**, um die Miniaturansicht zu bearbeiten.
+1. Bewegen Sie den Mauszeiger über die Kopfzeile des Primärfelds und wählen Sie dann den Umschalter für das Feld **Miniaturansicht**, um es links neben dem Primärfeld anzuzeigen. Diese Option ist standardmäßig deaktiviert.
 
    Weitere Informationen finden Sie unter [Hinzufügen einer Miniaturansicht zu einem Datensatz](/help/quicksilver/planning/records/add-thumbnails-to-records.md).
 
-1. Bewegen Sie den Mauszeiger über die Kopfzeile des Primärfelds und wählen Sie dann den Umschalter für **Feld** Farbe“, um es links neben dem Primärfeld anzuzeigen. Diese Option ist standardmäßig deaktiviert.
+1. Bewegen Sie den Mauszeiger über die Kopfzeile des Primärfelds und wählen Sie dann den Umschalter für das Feld **Farbe**, um es links neben dem Primärfeld anzuzeigen. Diese Option ist standardmäßig deaktiviert.
 
-1. (Optional und bedingt) Wenn Sie die Einstellung **Farbe** aktiviert haben, klicken Sie auf die Farbleiste links neben dem Primärfeld des Datensatzes und wählen Sie eine Farbe aus den Registerkarten **Farbfelder** oder **Benutzerdefiniert** aus und klicken Sie dann auf eine Stelle außerhalb des Felds, um es zu schließen. Die Farbe wird sofort aufgetragen.
+1. (Optional und bedingt) Wenn Sie die Einstellung **Farbe** aktiviert haben, klicken Sie auf die Farbleiste links neben dem Primärfeld des Datensatzes und wählen Sie eine Farbe aus den Registerkarten **Farbfelder** oder **Benutzerdefiniert** aus. Klicken Sie dann außerhalb des Felds, um sie zu schließen. Die Farbe wird sofort aufgetragen.
 
-![Farbauswahlfeld „Farbcodierung aufzeichnen“](assets/color-picker-for-record-color-coding.png)
+![Farbauswahlfeld zur Farbcodierung aufzeichnen](assets/color-picker-for-record-color-coding.png)
 
 Weitere Informationen finden Sie unter [Erstellen von Einträgen](/help/quicksilver/planning/records/create-records.md).
 
@@ -463,12 +463,12 @@ Beachten Sie beim Arbeiten mit Filtern in der Tabellenansicht Folgendes:
 So fügen Sie einen Filter zu einer Tabellenansicht hinzu:
 
 1. Erstellen Sie eine Tabellenansicht für eine Seite vom Typ Datensatz, wie im Artikel [Verwalten von Datensatzansichten](/help/quicksilver/planning/views/manage-record-views.md) beschrieben.
-1. Wählen Sie eine Tabellenansicht aus und klicken **oben** auf „Filter“.
-1. Klicken Sie **Bedingung hinzufügen** und fügen Sie die folgenden Informationen hinzu:
+1. Wählen Sie eine Tabellenansicht aus und klicken Sie dann oben rechts in der Tabelle auf **Filter**.
+1. Klicken Sie auf **Bedingung hinzufügen** und fügen Sie die folgenden Informationen hinzu:
 
    * Suchen Sie nach einem Feld und wählen Sie es aus, wenn es in der Liste angezeigt wird.
 
-   * **Wählen Sie eine Option** oder einen Filtermodifikator), um festzulegen, welche Art von Bedingung das Feld erfüllen muss
+   * **Option auswählen** (oder einen Filtermodifikator), um festzulegen, welche Art von Bedingung das Feld erfüllen muss
 
      In der folgenden Tabelle werden die verfügbaren Modifikatoren für jeden Feldtyp angezeigt.
 
@@ -544,9 +544,9 @@ So fügen Sie einen Filter zu einer Tabellenansicht hinzu:
 1. Klicken Sie auf die folgenden Operatoren, um anzugeben, wie die Filterbedingungen verbunden werden und angewendet werden sollen:
 
    * **AND**: Alle angegebenen Bedingungen müssen erfüllt sein.
-   * **OR**: Jede der angegebenen Bedingungen muss erfüllt sein. Dies ist die Standardoption.
+   * **ODER**: Eine der angegebenen Bedingungen muss erfüllt sein. Dies ist die Standardoption.
 
-   1. (Optional) Fügen Sie zusätzliche Operatoren **AND** oder **OR** zwischen mehreren Bedingungsgruppierungen hinzu.
+   1. (Optional) Fügen Sie zusätzliche **AND**- oder **OR**-Operatoren zwischen mehreren Bedingungsgruppierungen hinzu.
 
       ![Mehrstufige Filter in Ansichten](assets/multi-tiered-filters-in-views.png)
 
@@ -586,20 +586,20 @@ Beachten Sie beim Sortieren von Datensätzen in der Tabellenansicht die folgende
 Gehen Sie wie folgt vor, um Datensätze zu sortieren:
 
 1. Erstellen Sie eine Tabellenansicht, wie im Artikel [Verwalten von Datensatzansichten](/help/quicksilver/planning/views/manage-record-views.md) beschrieben.
-1. Klicken Sie auf **Symbol** Sortieren![&#x200B; (](assets/sort-icon.png)) oben in der Tabelle
+1. Klicken Sie oben in der Tabelle auf das Symbol **Sortieren**![Sortieren](assets/sort-icon.png)
 
    ODER
 
    Bewegen Sie den Mauszeiger über den Namen einer Spalte in der Tabellenansicht, klicken Sie auf den nach unten zeigenden Pfeil rechts neben dem Namen der Spaltenüberschrift und dann auf **Sortieren**.
 
-1. (Bedingt) Wenn Sie oben in **Tabelle auf** Sortieren“ klicken, wird das Feld **Datensätze sortieren nach** geöffnet. Klicken Sie auf eines der vorgeschlagenen Felder oder klicken Sie auf **Anderes Feld auswählen** und suchen Sie nach einem anderen Feld. Klicken Sie dann auf das Feld, wenn es in der Liste angezeigt wird.
+1. (Bedingt) Wenn Sie oben in der Tabelle auf **Sortieren** klicken, wird das Feld **Datensätze sortieren nach** geöffnet. Klicken Sie auf eines der vorgeschlagenen Felder, oder klicken Sie auf **Anderes Feld auswählen**, suchen Sie nach einem anderen Feld und klicken Sie dann auf das Feld, wenn es in der Liste angezeigt wird.
 
    Die Sortierung wird automatisch auf die Tabellenansicht angewendet und die Datensätze werden nach den von Ihnen ausgewählten Kriterien sortiert angezeigt.
 
 1. (Optional) Klicken Sie auf **Bedingung hinzufügen** und wiederholen Sie die obigen Schritte, um nach zusätzlichen Feldern zu sortieren.
 
    Die Anzahl der Felder, nach denen Sie sortieren, wird links neben dem Sortierungssymbol in der oberen rechten Ecke der Symbolleiste angezeigt. Sie können nur Felder auswählen, die in den Spalten der Tabellenansicht angezeigt werden.
-1. (Bedingt) Wenn Sie auf das Symbol **Sortieren** oben in der Tabelle geklickt haben, wählen Sie die Reihenfolge aus, in der das Feld im Feld **Datensätze sortieren nach** sortiert werden soll. Die Optionen für die Sortierreihenfolge hängen vom Typ des Felds ab, nach dem Sie sortieren.
+1. (Bedingt) Wenn Sie oben in der Tabelle auf das Symbol **Sortieren** geklickt haben, wählen Sie im Feld **Sortieren von Datensätzen nach** die Reihenfolge aus, in der das Feld sortiert werden soll. Die Optionen für die Sortierreihenfolge hängen vom Typ des Felds ab, nach dem Sie sortieren.
 
    >[!TIP]
    >
@@ -622,11 +622,11 @@ Gehen Sie wie folgt vor, um Datensätze zu sortieren:
 
    Das Feld wird als Sortierauswahl im Symbol **Sortieren** oben in der Tabelle hinzugefügt.
 
-1. (Optional) Klicken Sie im Feld **Datensätze sortieren nach** auf das Symbol **x** rechts neben einem Sortierfeld, um die Sortierung aufzuheben
+1. (Optional) Klicken Sie im Feld **Datensätze sortieren nach** auf das Symbol **x** rechts neben einem Sortierfeld, um die Sortierung zu entfernen
 
    ODER
 
-   Klicken Sie **Alle löschen**, um alle Felder aus der Sortierung zu entfernen.
+   Klicken Sie auf **Alle löschen**, um alle Felder aus der Sortierung zu entfernen.
 
 1. Klicken Sie außerhalb des Felds **Datensätze sortieren nach**, um es zu schließen.
 
@@ -648,7 +648,7 @@ Beachten Sie Folgendes:
 
 * Sie können Gruppierungen sowohl in der Tabellen- als auch in der Zeitleisten-Ansicht anwenden. Die Gruppierungen der Tabellenansicht sind unabhängig von denen in der Zeitleisten -Ansicht desselben Datensatztyps.
 * Sie können in einer Ansicht drei Gruppierungsebenen anwenden. Die Datensätze werden in der Reihenfolge der ausgewählten Gruppierungen gruppiert.
-&lt;!—!—**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;*** * Bei Verwendung der API können Sie bis zu 4 Gruppierungsebenen anwenden. —Diese wird vorerst überprüft &#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**—>
+&lt;!—!—*************** * Bei Verwendung der API können Sie bis zu 4 Gruppierungsebenen anwenden. —Diese wird vorerst überprüft ******************—>
 * Die Gruppierungen sind für die ausgewählte Ansicht eindeutig. Auf zwei Tabellenansichten desselben Datensatztyps können unterschiedliche Gruppierungen angewendet werden. Zwei Benutzende, die dieselbe Tabellenansicht betrachten, sehen dieselbe Gruppierung, die derzeit angewendet wird.
 * Die von Ihnen erstellten Gruppierungen können nicht für eine Tabellenansicht benannt werden.
 * Das Entfernen von Gruppierungen entfernt sie von allen Benutzern, die auf denselben Datensatztyp zugreifen wie Sie und die dieselbe Ansicht anzeigen wie Sie.
@@ -667,11 +667,11 @@ Beachten Sie Folgendes:
 Um eine Gruppierung hinzuzufügen:
 
 1. Erstellen Sie eine Tabellenansicht für einen Datensatztyp, wie im Artikel [Verwalten von Datensatzansichten](/help/quicksilver/planning/views/manage-record-views.md) beschrieben.
-1. Klicken **oben** der Tabellenansicht auf „Gruppierung“.
+1. Klicken Sie oben rechts in der Tabellenansicht auf **Gruppierung**.
 
-   ![Gruppieren der Tabellenansicht der Benutzeroberfläche mit verknüpften Feldern](assets/grouping-ui-table-view-with-linked-fields.png)
+   ![Tabellenansicht der Gruppierungs-Benutzeroberfläche mit verknüpften Feldern](assets/grouping-ui-table-view-with-linked-fields.png)
 
-1. Klicken Sie auf eines der vorgeschlagenen Felder oder klicken Sie auf **Anderes Feld auswählen** suchen Sie nach einem anderen Feld und klicken Sie dann auf das Feld, wenn es in der Liste angezeigt wird.
+1. Klicken Sie auf eines der vorgeschlagenen Felder, oder klicken Sie auf **Anderes Feld auswählen**, suchen Sie nach einem anderen Feld und klicken Sie dann auf das Feld, wenn es in der Liste angezeigt wird.
 
    Die Gruppierung wird automatisch auf die Tabelle angewendet, und die Datensätze werden unter der Gruppierungstrennlinie angezeigt.
 
@@ -687,14 +687,14 @@ Um eine Gruppierung hinzuzufügen:
 
    Die Anzahl der für die Gruppierung ausgewählten Felder wird neben dem Gruppierungssymbol angezeigt.
 
-   ![Gruppierung in Tabellenansicht angewendet](assets/grouping-applied-in-table-view.png)
+   ![In der Tabellenansicht angewendete Gruppierung](assets/grouping-applied-in-table-view.png)
 
-1. (Optional) Klicken Sie innerhalb des **Datensätze gruppieren nach** auf das Symbol **x** rechts neben einem Feld, das für die Gruppierung ausgewählt wurde, um die Gruppierung zu entfernen.
+1. (Optional) Klicken Sie innerhalb des Felds **Datensätze gruppieren nach** auf das Symbol **x** rechts neben einem Feld, das für die Gruppierung ausgewählt wurde, um die Gruppierung zu entfernen.
 
-1. Klicken Sie außerhalb des Felds **Datensätze gruppieren nach**, um es zu schließen.
+1. Klicken Sie auf eine Stelle außerhalb des Felds **Datensätze gruppieren nach**, um es zu schließen.
 1. (Optional) Klicken Sie auf **+ Neuer Datensatz** am Ende einer Gruppierung, um neue Datensätze hinzuzufügen, und aktualisieren Sie dann Ihre Seite, um den neuen Datensatz zur entsprechenden Gruppierung hinzuzufügen.
 
-1. Um Gruppierungen zu erweitern oder zu reduzieren, klicken Sie auf das **Gruppierung**-Symbol und dann auf **Alle erweitern** oder **Alle reduzieren**. Dadurch werden alle Gruppierungen und Untergruppierungen in der Tabellenansicht erweitert.
+1. Um Gruppierungen zu erweitern oder zu reduzieren, klicken Sie auf das Symbol **Gruppierung** und dann auf **Alle erweitern** oder **Alle reduzieren**. Dadurch werden alle Gruppierungen und Untergruppierungen in der Tabellenansicht erweitert.
 
    ![Alle Schaltflächen in der Tabellenansicht des Gruppierungsfelds erweitern und reduzieren](assets/expand-collapse-all-buttons-on-grouping-box-table-view.png)
 
@@ -715,19 +715,19 @@ Um eine Gruppierung hinzuzufügen:
 
 1. (Optional) Klicken Sie auf **Zeilenfarben**, um Bedingungen zu definieren und verschiedene Farben für Tabellenzeilen zu konfigurieren.
 
-1. Klicken Sie **Farbe hinzufügen** suchen Sie nach einem Feld und wählen Sie es aus, wenn es in der Liste angezeigt wird. Dies ist das Feld, für dessen Wert Sie die Farbe einer Zeile oder des Primären Felds definieren möchten.
+1. Klicken Sie auf **Farbe hinzufügen**, suchen Sie nach einem Feld und wählen Sie es aus, wenn es in der Liste angezeigt wird. Dies ist das Feld, für dessen Wert Sie die Farbe einer Zeile oder des Primären Felds definieren möchten.
 
    Um beispielsweise Kampagnen mit dem Status Aktiv in Grün anzuzeigen, wählen Sie **Status** und wählen Sie dann einen Modifikator und einen Wert für das Feld aus.
 
 1. Klicken Sie auf das Dropdown-Menü für die Farbauswahl in der oberen linken Ecke der ausgewählten Bedingung, um die Farbe für die Bedingung auszuwählen, und klicken Sie dann außerhalb des Farbauswahlfelds, um es zu schließen.
 
-   ![Feld „Zeilenfarben“ mit ausgewähltem Status „Aktiv“ und Standardfarbauswahl](assets/row-colors-box-with-active-status-selected-default-color-choice-gtable.png)
+   Feld für ![Zeilenfarben mit ausgewähltem Status Aktiv und Standardfarbauswahl](assets/row-colors-box-with-active-status-selected-default-color-choice-gtable.png)
 
-1. (Optional) Klicken Sie **Bedingung hinzufügen**, um dem ersten Satz von Bedingungen weitere Felder und Werte hinzuzufügen
+1. (Optional) Klicken Sie auf **Bedingung hinzufügen**, um dem ersten Satz von Bedingungen weitere Felder und Werte hinzuzufügen
 
    ODER
 
-   Klicken Sie **Farbe hinzufügen**, um einen neuen Satz von Bedingungen hinzuzufügen und eine neue Farbe zu identifizieren.
+   Klicken Sie auf **Farbe hinzufügen**, um einen neuen Satz von Bedingungen hinzuzufügen und eine neue Farbe zu identifizieren.
 
    Sie können beispielsweise Kampagnen in einem Planungsstatus in Gelb anzeigen, indem Sie einen neuen Satz von Bedingungen definieren.
 
@@ -746,7 +746,7 @@ Um eine Gruppierung hinzuzufügen:
    >
    >* Die Einstellung Auf die gesamte Zeile anwenden ist abgeblendet, wenn Sie Gruppierungen auf die Tabelle anwenden.
 
-1. Klicken Sie auf eine Stelle außerhalb des **Zeilenfarben**-Felds, um es zu schließen. Die Farben werden automatisch angewendet.
+1. Klicken Sie auf eine Stelle außerhalb des Felds **Zeilenfarben**, um es zu schließen. Die Farben werden automatisch angewendet.
 
    >[!TIP]
    >
@@ -761,19 +761,19 @@ Wenn Sie die Tabellenansicht anzeigen, können Sie auch anzeigen, welches Feld e
 
 1. Wechseln Sie zu einer Datensatztypseite und öffnen Sie eine beliebige Ansicht.
 1. (Bedingt) Wenn andere Benutzer die Datensätze des ausgewählten Typs gleichzeitig bearbeiten, werden ihre Avatare in der rechten oberen Ecke der Ansicht angezeigt.
-1. Klicken Sie auf das Dropdown-Menü neben den Avataren und aktivieren Sie die Einstellung **Mitarbeiter anzeigen**. Die Einstellung ist standardmäßig an .
+1. Klicken Sie auf das Dropdown-Menü neben den Avataren und aktivieren Sie dann die Einstellung **Mitarbeiter anzeigen**. Die Einstellung ist standardmäßig an .
 
-   ![Umschalter „Mitarbeiter anzeigen“ ausgewählt](assets/show-collaborators-toggle-selected.png)
+   ![Auswahl des Umschalters „Mitarbeiter anzeigen“](assets/show-collaborators-toggle-selected.png)
 
    >[!TIP]
    >
-   >Sie können den Umschalter **Mitarbeiter anzeigen** in jeder Ansicht auswählen. Das Feld, das derzeit von anderen bearbeitet wird, ist nur in der Tabellenansicht umrandet.
+   >Sie können den Umschalter **Mitwirkende anzeigen** in jeder Ansicht auswählen. Das Feld, das derzeit von anderen bearbeitet wird, ist nur in der Tabellenansicht umrandet.
 
 1. (Bedingt) Öffnet eine Tabellenansicht, und das Feld, das eine andere Person aktiv bearbeitet, wird in der Farbe hervorgehoben, die dem Umriss des Avatars in der Tabellenansicht entspricht.
 
    Wenn die Hervorhebungsfarbe des Avatars grau ist, hat der Benutzer die aktive Bearbeitung des Datensatzes vor mehr als 30 Sekunden gestoppt.
 
-   ![Echtzeit-Kennzeichnungstabellenfeld und Avatar-Verbindung](assets/real-time-indicator-table-field-and-avatar-connection.png)
+   ![Echtzeit-Indikatoren-Tabellenfeld und Avatar-Verbindung](assets/real-time-indicator-table-field-and-avatar-connection.png)
 
    <!--maybe include a screen shot after release if they update the UI text in this list of users-->
 
@@ -781,7 +781,7 @@ Wenn Sie die Tabellenansicht anzeigen, können Sie auch anzeigen, welches Feld e
 
 >[!TIP]
 >
->In Echtzeit-Präsenzindikatoren werden Benutzende angezeigt, die derzeit ein Feld an einer beliebigen Stelle in Workfront Planning bearbeiten. Dazu gehören entweder die Tabellenansicht oder der Detailbereich des Datensatzes.
+>In Echtzeit-Präsenzindikatoren werden Benutzende angezeigt, die derzeit ein Feld an einer beliebigen Stelle in Workfront Planning bearbeiten. Dazu gehören entweder die Tabellenansicht oder der Bereich Details des Datensatzes.
 
 <!--*********** at production, paste here the information from the Production section above ****************-->
 

@@ -30,7 +30,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
 workflow-type: tm+mt
 source-wordcount: '2016'
 ht-degree: 1%
@@ -182,7 +182,7 @@ Old:
   * Intern mit Workfront-Benutzern, -Gruppen, -Teams, -Unternehmen und -Aufgabengebieten
   * Öffentlich, mit Benutzern außerhalb von Workfront
   * Durch Kopieren und anschließendes Freigeben eines Links zu einer Ansicht
-  * Durch Exportieren in eine Excel- oder CSV-Datei. Sie können nur die Tabellenansicht in eine Datei exportieren. Weitere Informationen finden Sie unter [Verwalten der Tabellenansicht](/help/quicksilver/planning/views/manage-the-table-view.md).
+  * Durch Exportieren in eine Excel- oder CSV-Datei. Sie können nur die Tabellenansicht in eine Datei exportieren. Weitere Informationen finden Sie unter [Tabellenansicht verwalten](/help/quicksilver/planning/views/manage-the-table-view.md).
 
 * Allgemeine Informationen zum Freigeben von Objekten in Workfront Planning finden Sie auch unter [Übersicht über Freigabeberechtigungen in Adobe Workfront Planning](/help/quicksilver/planning/access/sharing-permissions-overview.md).
 * Sie können internen Workfront-Benutzern Berechtigungen zum Anzeigen oder Verwalten für eine Ansicht erteilen.
@@ -218,17 +218,17 @@ Sie können von Ihnen erstellte Ansichten oder Ansichten, für die Sie über Ver
 
 1. Führen Sie auf der Registerkarte der Ansicht eine der folgenden Aktionen aus:
 
-   * Klicken Sie auf die Registerkarte der Ansicht, bewegen Sie den Mauszeiger über die Ansicht im Dropdown-Menü, klicken Sie auf das Menü **Mehr** ![Mehr](assets/more-menu.png) und klicken Sie dann auf **Freigeben**.
+   * Klicken Sie auf die Registerkarte der Ansicht, bewegen Sie den Mauszeiger über die Ansicht im Dropdown-Menü, klicken Sie auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png) und klicken Sie dann auf **Freigeben**.
 
      ![Menü „Mehr“ für eine Ansicht](assets/more-menu-for-views-expanded-with-share-option.png)
 
-   * Klicken **oben rechts** Bildschirm auf „Freigeben“ und **Aktuelle Ansicht freigeben**.
+   * Klicken Sie oben rechts im Bildschirm auf **Freigeben** und dann auf **Aktuelle Ansicht freigeben**.
 
-     ![Freigabeschaltfläche mit Datensatztyp- und Ansichtsfreigabeoptionen](assets/share-button-with-record-type-and-view-sharing-options.png)
+     ![Freigabeschaltfläche mit Datensatztyp und Freigabeoptionen für die Ansicht](assets/share-button-with-record-type-and-view-sharing-options.png)
 
    Das Feld **Ansicht freigeben** wird geöffnet und die Registerkarte **Interne Freigabe** sollte standardmäßig ausgewählt sein.
 
-1. (Optional) Wählen Sie im Bereich **Wer hat Zugriff** eine der folgenden Optionen aus:
+1. (Optional) Wählen Sie im Bereich **Wer Zugriff hat** eine der folgenden Optionen aus:
 
    * **Nur eingeladene Personen können zugreifen**: Sie müssen Benutzer, Gruppen, Teams, Unternehmen oder Aufgabengebiete angeben, für die Sie die Ansicht freigeben möchten. Dies ist die Standardoption.
 
@@ -238,11 +238,11 @@ Sie können von Ihnen erstellte Ansichten oder Ansichten, für die Sie über Ver
    >
    >* Wenn Sie eine Ansicht für einen Benutzer freigeben, werden dessen primäres Aufgabengebiet und dessen E-Mail-Adresse ebenfalls im Feld angezeigt. Damit Sie die E-Mail-Adresse des Benutzers anzeigen können, muss für das Benutzerobjekt in Ihrer Zugriffsebene die Einstellung „Kontaktinformationen anzeigen“ aktiviert sein.
 
-   * **Jeder Benutzer im Arbeitsbereich kann Folgendes anzeigen** Alle Benutzer mit Ansichts- oder höheren Berechtigungen für Arbeitsbereiche können auf die Ansicht zugreifen.
+   * **Jeder Benutzer im Arbeitsbereich kann** anzeigen: Alle Benutzer mit Ansichts- oder höheren Berechtigungen für Arbeitsbereiche können auf die Ansicht zugreifen.
 
-1. Beginnen Sie im Feld **Zugriff auf diese Ansicht gewähren** mit der Eingabe des Namens eines Benutzers, einer Gruppe, eines Teams, eines Unternehmens oder eines Aufgabengebiets und klicken Sie dann auf das Feld, wenn es in der Liste angezeigt wird.
+1. Beginnen Sie im Feld **Zugriff auf diese Ansicht gewähren** mit der Eingabe des Namens eines Benutzers, einer Gruppe, eines Teams, einer Firma oder eines Aufgabengebiets und klicken Sie auf den Namen, wenn er in der Liste angezeigt wird.
 
-   ![Freigeben einer Ansicht für Gruppen](assets/sharing-a-view-ui-with-groups.png)
+   ![Ansicht für Gruppen freigeben](assets/sharing-a-view-ui-with-groups.png)
 
 1. (Optional) Wenn Sie eine Freigabe für eine Gruppe, ein Team, eine Rolle oder ein Unternehmen durchführen, bewegen Sie den Mauszeiger über den Namen der Entität und klicken Sie auf den Pfeil nach rechts, um eine Liste der Benutzer zu erweitern, die die Berechtigungen erhalten.
 
@@ -258,7 +258,7 @@ Sie können von Ihnen erstellte Ansichten oder Ansichten, für die Sie über Ver
 
 1. Klicken Sie auf **Speichern**.
 
-   Die Benutzenden, für die Sie die Ansicht freigegeben haben, erhalten sowohl eine In-App- als auch eine E-Mail-Benachrichtigung über die entsprechenden Berechtigungen.
+   Die Benutzenden, für die Sie die Ansicht freigegeben haben, erhalten sowohl eine In-App- als auch eine E-Mail-Benachrichtigung über die entsprechenden Berechtigungen. <!--<span class="preview">Shared views display in users' **Shared views** section. </span>-->
 
 1. Geben Sie den kopierten Link für andere frei. Benutzer, die den Link erhalten, müssen aktive Benutzer sein und sich bei Workfront anmelden, um auf die Seite für den Datensatztyp zugreifen und sie in der ausgewählten Ansicht anzeigen zu können.
 
@@ -266,12 +266,12 @@ Sie können von Ihnen erstellte Ansichten oder Ansichten, für die Sie über Ver
 
    Die folgenden Bezeichnungen sind vorhanden:
 
-   * **Public**: Die Ansicht wird öffentlich freigegeben. Weitere Informationen finden Sie im Abschnitt [Freigeben von Berechtigungen für eine öffentliche Ansicht](#share-permissions-to-a-view-publicly) in diesem Artikel.
+   * **Öffentlich**: Die Ansicht wird öffentlich freigegeben. Weitere Informationen finden Sie im Abschnitt [Freigabeberechtigungen für eine öffentliche Ansicht](#share-permissions-to-a-view-publicly) in diesem Artikel.
    * **In Ihrem Besitz**: Die Ansicht wird von Ihnen erstellt.
    * **Für Sie freigegeben**: Die Ansicht wird von anderen erstellt und für Sie freigegeben. Der Name des Inhabers wird ebenfalls angezeigt.
    * **Privat**: Sie haben die Ansicht erstellt oder andere haben sie erstellt, sie wird jedoch nicht öffentlich freigegeben.
 
-   ![Privat freigegebene Ansicht Bewegen Sie den Mauszeiger über die Bezeichnung](assets/privately-shared-view-hover-over-label.png)
+   ![Privat freigegebene Ansicht: Bewegen Sie den Mauszeiger über Bezeichnung](assets/privately-shared-view-hover-over-label.png)
 
 ## Berechtigungen für eine Ansicht öffentlich freigeben
 
@@ -294,12 +294,12 @@ So geben Sie eine Ansicht in Workfront Planning öffentlich frei:
 
 1. Führen Sie auf der Registerkarte Ansicht eine der folgenden Aktionen aus:
 
-   * Bewegen Sie den Mauszeiger über den Namen der Registerkarte der Ansicht, die Sie freigeben möchten, und klicken Sie auf das Menü **Mehr** ![Mehr &#x200B;](assets/more-menu.png) rechts neben dem Namen der Ansicht und klicken Sie dann auf **Freigeben**.
+   * Bewegen Sie den Mauszeiger über den Registerkartennamen der Ansicht, die Sie freigeben möchten, und klicken Sie auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png) rechts neben dem Ansichtsnamen. Klicken Sie dann auf **Freigeben**.
 
    ![Mehr Menü für Ansichten mit Freigabeoption erweitert](assets/more-menu-for-views-expanded-with-share-option.png)
-   * Klicken Sie **Freigeben** > **Aktuelle Ansicht freigeben**
+   * Klicken Sie auf **Freigeben** > **Aktuelle Ansicht freigeben**
 
-   Das **Ansicht freigeben** wird geöffnet.
+   Das Feld **Ansicht freigeben** wird geöffnet.
 
 1. Klicken Sie auf **Öffentliche Freigabe**.
 
@@ -311,18 +311,18 @@ So geben Sie eine Ansicht in Workfront Planning öffentlich frei:
 
    >[!TIP]
    >
-   >Die **Öffentliche Freigabe**-Registerkarte wurde für einen globalen Datensatztyp im sekundären Arbeitsbereich entfernt.
+   >Die Registerkarte **Öffentliche Freigabe** wurde für einen globalen Datensatztyp im sekundären Arbeitsbereich entfernt.
 
 
-1. Klicken Sie auf das **Link kopieren**-Symbol ![Link-Ansicht kopieren](assets/copy-link-view.png), um den Link in die Zwischenablage zu kopieren.
+1. Klicken Sie auf das Symbol **Link kopieren**![Link-Ansicht kopieren](assets/copy-link-view.png), um den Link in die Zwischenablage zu kopieren.
 
-1. Geben Sie manuell ein Datum ein oder verwenden Sie den Kalender im Feld **Link-**), um ein Ablaufdatum für den öffentlichen Link auszuwählen. Die Datensatz-Seitenansicht ist nach dem ausgewählten Datum nicht mehr zugänglich.
+1. Geben Sie manuell ein Datum ein, oder verwenden Sie den Kalender im Feld **Ablaufdatum des Links**, um ein Ablaufdatum für den öffentlichen Link auszuwählen. Die Datensatz-Seitenansicht ist nach dem ausgewählten Datum nicht mehr zugänglich.
 
 1. Klicken Sie auf **Speichern**.
 
 1. (Optional) Bewegen Sie den Mauszeiger über den Namen der Ansicht in der Liste der Ansichten, und beachten Sie, dass die Ansicht anzeigt, dass sie jetzt öffentlich freigegeben ist.
 
-   ![Öffentlich freigegebene Ansicht - Bewegen Sie den Mauszeiger über eine Bezeichnung](assets/publicly-shared-view-hover-over-label.png)
+   ![Öffentlich freigegebene Ansicht: Bewegen Sie den Mauszeiger über Bezeichnung](assets/publicly-shared-view-hover-over-label.png)
 
 1. (Optional) Fügen Sie den Link ein, den Sie in eine E-Mail, eine Chat-Nachricht, ein Dokument oder einen Workfront-Kommentar kopiert haben, um ihn für andere freizugeben.
 
@@ -335,7 +335,7 @@ So geben Sie eine Ansicht in Workfront Planning öffentlich frei:
 
 Sie können einen Link zu einer Ansicht in die Zwischenablage kopieren und in andere Anwendungen einfügen oder für andere freigeben.
 
-Informationen zum Kopieren eines Links in eine öffentlich freigegebene Ansicht finden Sie im Abschnitt [Freigeben von Berechtigungen für eine öffentliche Ansicht](#share-permissions-to-a-view-publicly) in diesem Artikel.
+Informationen zum Kopieren eines Links in eine öffentlich freigegebene Ansicht finden Sie im Abschnitt [Freigeben von Berechtigungen für eine öffentlich freigegebene Ansicht](#share-permissions-to-a-view-publicly) in diesem Artikel.
 
 In diesem Abschnitt wird beschrieben, wie Sie eine Ansicht intern freigeben.
 
@@ -352,8 +352,8 @@ In diesem Abschnitt wird beschrieben, wie Sie eine Ansicht intern freigeben.
 
 1. Führen Sie auf der Registerkarte einer Ansicht einen der folgenden Schritte aus:
 
-   * Bewegen Sie den Mauszeiger über die Registerkarte der Ansicht, die Sie freigeben möchten, und klicken Sie auf das Menü **Mehr** ![Mehr](assets/more-menu.png) rechts neben dem Ansichtsnamen. Klicken Sie dann **Freigeben** > **Link kopieren** im **&#x200B;**&#x200B;Ansicht freigeben.
-   * Klicken Sie **Freigeben** > **Link „Ansicht kopieren** auf der Seite „Datensatztyp“.
+   * Bewegen Sie den Mauszeiger über die Registerkarte der Ansicht, die Sie freigeben möchten, und klicken Sie auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png) rechts neben dem Ansichtsnamen. Klicken Sie dann auf **Freigeben** > **Link kopieren** im Feld **Ansicht freigeben**.
+   * Klicken Sie auf **Freigeben** > **Link anzeigen** von der Seite „Datensatztyp“ kopieren.
 
    Ein Link zur Ansicht wird in die Zwischenablage kopiert und Sie erhalten eine Bestätigung am unteren Bildschirmrand.
 
@@ -371,16 +371,16 @@ Benutzende, die auf einen Link zu einer Ansicht zugreifen, für die sie keine Be
      ![In-App-Benachrichtigung über Zugriffsanfrage für Ansicht](assets/in-app-notification-for-access-request-for-view.png)
 1. (Bedingt) Klicken Sie im Benachrichtigungsbereich in Workfront auf die In-App-Benachrichtigung
 ODER
-Klicken Sie in der E-Mail-Benachrichtigung **Alle Benachrichtigungen anzeigen** und klicken Sie dann auf die Benachrichtigung in der Liste.
+Klicken Sie in der E-Mail-Benachrichtigung auf **Alle Benachrichtigungen anzeigen** und klicken Sie dann auf die Benachrichtigung in der Liste.
 
-   Das **Ausstehende**&quot; wird angezeigt.
+   Das Feld **Ausstehende Zugriffsanfragen** wird angezeigt.
 
-   ![Benachrichtigungslisten-Genehmigungsfeld](assets/notifications-list-approval-box.png)
+   ![Genehmigungsbox für Benachrichtigungsliste](assets/notifications-list-approval-box.png)
 1. (Optional) Wählen Sie für den Benutzer, dessen Berechtigungen Sie genehmigen möchten, eine der folgenden Optionen aus dem Dropdown-Menü rechts neben dem Namen des Benutzers aus:
    * **Anzeigen**
    * **Verwalten**
 1. Wählen Sie den Benutzer aus, für den Sie die Berechtigung genehmigen oder ablehnen möchten, und klicken Sie dann auf **Alle genehmigen** oder **Alle ablehnen**.
-1. Klicken Sie auf den nach links zeigenden Pfeil links neben **Ausstehende**) und dann auf **Speichern**.
+1. Klicken Sie links neben **Ausstehende Zugriffsanfragen** auf den nach links zeigenden Pfeil und dann auf **Speichern**.
 
    Wenn Sie die Anfrage genehmigt haben, werden die Benutzer zum Freigabefeld der Ansicht hinzugefügt. Der Benutzer, der die Berechtigung anfordert, erhält eine E-Mail-Bestätigung, dass seine Anforderung genehmigt wurde. <!--will they also get an in-app notification??-->
 
@@ -391,19 +391,19 @@ Klicken Sie in der E-Mail-Benachrichtigung **Alle Benachrichtigungen anzeigen** 
 1. Öffnen Sie den Arbeitsbereich, dessen Ansicht Sie nicht mehr freigeben möchten, und klicken Sie dann auf eine Karte vom Typ Datensatz . Dadurch wird die Seite „Datensatztyp“ geöffnet.
 1. Führen Sie auf der Registerkarte Ansicht eine der folgenden Aktionen aus:
 
-   * Bewegen Sie den Mauszeiger über den Namen der Registerkarte der Ansicht, die Sie freigeben möchten, und klicken Sie auf das Menü **Mehr** ![Mehr &#x200B;](assets/more-menu.png) rechts neben dem Namen der Ansicht und klicken Sie dann auf **Freigeben**.
+   * Bewegen Sie den Mauszeiger über den Registerkartennamen der Ansicht, die Sie freigeben möchten, und klicken Sie auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png) rechts neben dem Ansichtsnamen. Klicken Sie dann auf **Freigeben**.
 
-   * Klicken Sie **Freigeben** > **Aktuelle Ansicht freigeben**
+   * Klicken Sie auf **Freigeben** > **Aktuelle Ansicht freigeben**
 
-   Das **Ansicht freigeben** wird geöffnet.
+   Das Feld **Ansicht freigeben** wird geöffnet.
 1. Gehen Sie wie folgt vor, um die interne Freigabe einer Ansicht zu entfernen:
 
-   1. Stellen Sie sicher **dass die Registerkarte** Interne Freigabe“ ausgewählt ist.
+   1. Stellen Sie sicher, dass die Registerkarte **Interne Freigabe** ausgewählt ist.
    1. Suchen Sie den/die Benutzende(n), die/die Gruppe, das Team, das Unternehmen oder das Aufgabengebiet, das/die Sie entfernen möchten, erweitern Sie das Dropdown-Menü Berechtigungen rechts neben dem Namen der Entität, für die Sie die Ansicht freigeben, und klicken Sie dann auf **Entfernen**.
 
 1. Gehen Sie wie folgt vor, um die öffentliche Freigabe einer Ansicht zu entfernen:
 
-   1. Klicken Sie auf die **Öffentliche Freigabe**.
+   1. Klicken Sie auf die Registerkarte **Öffentliche Freigabe**.
    1. Deaktivieren Sie die Option **Öffentlichen Link erstellen**.
 
 1. Klicken Sie auf **Speichern**.
