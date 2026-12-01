@@ -39,7 +39,7 @@ Eine Zusammenfassung der Änderungen, die auftreten, wenn Ihr Unternehmen zu Ado
 
 Bevor Sie die Kenntnisse verwenden können, müssen Sie:
 
-* Verbinden Sie Fusion mit Ihrer KI-Agentenplattform mithilfe des Adobe Workfront Fusion MCP-Servers. Weitere Informationen finden Sie unter [Konfigurieren des Adobe Workfront Fusion MCP-Servers](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/set-up-and-manage-fusion/use-fusion-mcp-server/configure-fusion-mcp-server) in der Dokumentation zu Workfront Fusion.
+* Verbinden Sie Fusion mit Ihrer KI-Agentenplattform mithilfe des Adobe Workfront Fusion MCP-Servers. Weitere Informationen finden Sie unter [Konfigurieren des Adobe Workfront Fusion MCP-Servers](https://experienceleague.adobe.com/de/docs/workfront-fusion/using/set-up-and-manage-fusion/use-fusion-mcp-server/configure-fusion-mcp-server) in der Dokumentation zu Workfront Fusion.
 * Sie besitzen eine aktive Adobe Workfront Fusion-Lizenz und Zugriff auf die Fusion-Organisation, die Sie überprüfen möchten.
 * Verwenden Sie eine Benutzerrolle und Teamrollen von Fusion, die Zugriff auf die Szenarien gewähren, die Sie überprüfen möchten.
 * Zugriff auf eine MCP-kompatible KI-Agent-Plattform, die Fähigkeiten unterstützt, wie Claude, ChatGPT oder Copilot.
@@ -79,7 +79,7 @@ Bitten Sie den Agenten nach der Installation der Kenntnisse, Ihre Szenarien in n
 
 Wenn Sie Zugriff auf mehr als eine Fusion-Organisation haben, können Sie während des Gesprächs zwischen Organisationen wechseln. Bitten Sie den Agenten, Ihre Organisationen aufzulisten, und wechseln Sie dann zu der Organisation, die Sie überprüfen möchten. Beispiel: _Wechseln Sie zur Organisation der Marketing-Vorgänge_.
 
-Beim Neuerstellen eines Szenarios wird empfohlen, den einheitlichen Überprüfungs- und Genehmigungs-Connector von Adobe Workfront zu verwenden. Weitere Informationen finden Sie unter [Einheitliche Prüfungs- und Genehmigungsmodule für Adobe Workfront](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/references/apps-and-their-modules/adobe-connectors/workfront-review-and-approvals-modules) in der Dokumentation zu Workfront Fusion.
+Beim Neuerstellen eines Szenarios wird empfohlen, den einheitlichen Überprüfungs- und Genehmigungs-Connector von Adobe Workfront zu verwenden. Weitere Informationen finden Sie unter [Einheitliche Prüfungs- und Genehmigungsmodule für Adobe Workfront](https://experienceleague.adobe.com/de/docs/workfront-fusion/using/references/apps-and-their-modules/adobe-connectors/workfront-review-and-approvals-modules) in der Dokumentation zu Workfront Fusion.
 
 >[!NOTE]
 >
@@ -91,7 +91,7 @@ Beim Neuerstellen eines Szenarios wird empfohlen, den einheitlichen Überprüfun
 
 ## Verwandte Artikel
 
-* [Konfigurieren des Adobe Workfront Fusion MCP-Servers](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/set-up-and-manage-fusion/use-fusion-mcp-server/configure-fusion-mcp-server)
+* [Konfigurieren des Adobe Workfront Fusion MCP-Servers](https://experienceleague.adobe.com/de/docs/workfront-fusion/using/set-up-and-manage-fusion/use-fusion-mcp-server/configure-fusion-mcp-server)
 * [Wechseln zu Workfront auf Adobe Cloud-Speicher](/help/quicksilver/review-and-approve-work/workfront-storage.md)
 * [Einheitliche Prüfung und Genehmigung - Übersicht](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/document-approvals-overview.md)
 * [Erste Schritte mit der einheitlichen Überprüfung und Genehmigung](/help/quicksilver/review-and-approve-work/get-started-with-unified-approvals.md)
