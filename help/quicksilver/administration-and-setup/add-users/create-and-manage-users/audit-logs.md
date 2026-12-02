@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: aa951653bbba2ceb5089f5533ef1391f64d10410
 workflow-type: tm+mt
-source-wordcount: '1485'
+source-wordcount: '1537'
 ht-degree: 3%
 ---
 # Überblick über Auditprotokolle
@@ -37,7 +37,7 @@ ht-degree: 3%
 
 Als Adobe Workfront-Admin können Sie anhand der unten beschriebenen Auditprotokolle benutzerseitig ausgelöste Änderungen verfolgen, die in den letzten 90 Tagen im System ausgelöst wurden.
 
-Anweisungen zum Anzeigen und Filtern der gewünschten Informationen in diesen Auditprotokollen finden Sie unter [Anzeigen und Exportieren von Auditprotokollen](../../../administration-and-setup/add-users/create-and-manage-users/view-and-export-audit-logs.md).
+Anweisungen zum Anzeigen und Filtern dessen, was Sie in diesen Audit-Protokollen sehen möchten, finden Sie unter [Anzeigen und Exportieren von Audit-Protokollen](../../../administration-and-setup/add-users/create-and-manage-users/view-and-export-audit-logs.md).
 
 ## Informationen, die Sie in einem Auditprotokoll finden
 
@@ -83,7 +83,7 @@ Die folgenden Felder werden in jedem Auditprotokolleintrag aufgezeichnet:
 * [Zugriffsebene](#access-level)
 * [Unternehmensprofile](#business-profiles)
 * [Geschäftsregeln](#business-rules)
-* [Firma](#company)
+* [Unternehmen](#company)
 * [Bedingung](#condition)
 * [Benutzerdefiniertes Feld](#custom-field)
 * [Benutzerdefiniertes Formular](#custom-forms)
@@ -95,7 +95,7 @@ Die folgenden Felder werden in jedem Auditprotokolleintrag aufgezeichnet:
 * [Projektvoreinstellung](#project-preference)
 * [Schweregrad](#severity)
 * [Status](#status)
-* [Voreinstellungen für Aufgaben und Probleme](#tasks-issues-preferences)
+* Voreinstellungen für [Aufgaben und Probleme](#tasks-issues-preferences)
 * [Benutzerin oder Benutzer](#user)
 <!--* [Login Attempt](#login-attempt) -->
 
@@ -248,7 +248,7 @@ Das System generiert einen Wechselkurs-Auditprotokolleintrag, wenn ein Benutzer 
 
 * Löscht einen Wechselkurs
 
-Weitere Informationen zum Konfigurieren von Wechselkursen finden Sie unter [Einrichten von Wechselkursen](../../../administration-and-setup/manage-workfront/exchange-rates/set-up-exchange-rates.md).
+Weitere Informationen zum Konfigurieren von Wechselkursen finden Sie unter [Wechselkurse einrichten](../../../administration-and-setup/manage-workfront/exchange-rates/set-up-exchange-rates.md).
 
 ### Gruppe {#group}
 
@@ -282,20 +282,25 @@ Weitere Informationen zum Konfigurieren von Aufgabengebieten finden Sie unter [E
 <!--Delete me October 2026-->
 
 <!--
-
-The system generates a Login Attempt audit log entry when a user does one of the following actions:
-
-* Logs in, logs out, or fails a login attempt in Workfront (in a browser and in the mobile app)
-* Logs in, logs out, or fails a login attempt in any Workfront integration (such as Workfront for Slack)
-* Logs in or logs out of the Workfront API
-
-Login Attempt Logs do not record when a Workfront administrator uses the Log In As feature.
-
+I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this is still working, so I made the note available again
 -->
+
+Das System generiert einen Prüfprotokolleintrag für den Anmeldeversuch, wenn ein Benutzer eine der folgenden Aktionen ausführt:
+
+* Anmelden, Abmelden oder Fehlschlagen eines Anmeldeversuchs in Workfront (im Browser und in der Mobile App)
+* Meldet sich bei einer Workfront-Integration (z. B. Workfront für Slack) an, meldet sich ab oder schlägt einen Anmeldeversuch fehl
+* Anmelden bei oder Abmelden von der Workfront-API
+
+Wenn ein Workfront-Administrator die Funktion „Anmelden als“ verwendet, werden keine Anmeldeversuche aufgezeichnet.
+
+<!--
+
+I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this is still working, so I made the note available again (above) and I hid this note because they said this is inaccurate: 
 
 >[!NOTE]
 >
->Da alle Unternehmen in die Adobe Admin Console integriert wurden, ist diese Funktion nicht mehr verfügbar.Wenden Sie sich an Ihren Netzwerk- oder IT-Administrator, wenn Sie weitere Informationen benötigen.
+>Because all organizations have been onboarded to the Adobe Admin Console, this feature is no longer available.See your network or IT administrator if you need more information.
+-->
 
 ### Priorität {#priority}
 
@@ -312,7 +317,7 @@ Das System generiert einen Eintrag im Auditprotokoll „Priorität“, wenn ein 
 
 * Löscht eine Priorität
 
-Weitere Informationen zum Konfigurieren von Prioritäten finden Sie unter [Erstellen und Anpassen von Prioritäten](../../../administration-and-setup/customize-workfront/creating-custom-status-and-priority-labels/create-customize-priorities.md).
+Weitere Informationen zum Konfigurieren von Prioritäten finden Sie unter [Prioritäten erstellen und anpassen](../../../administration-and-setup/customize-workfront/creating-custom-status-and-priority-labels/create-customize-priorities.md).
 
 ### Projektpräferenz {#project-preference}
 
@@ -345,7 +350,7 @@ Das System generiert einen Protokolleintrag für den Schweregrad , wenn ein Benu
 
 * Löscht einen Problemschweregrad
 
-Weitere Informationen zum Konfigurieren von Aufgabengebieten finden Sie unter [Erstellen oder Anpassen von Problemschweregraden](../../../administration-and-setup/customize-workfront/creating-custom-status-and-priority-labels/create-customize-issue-severities.md).
+Weitere Informationen zum Konfigurieren von Aufgabengebieten finden Sie unter [Problemschweregrade erstellen oder anpassen](../../../administration-and-setup/customize-workfront/creating-custom-status-and-priority-labels/create-customize-issue-severities.md).
 
 ### Status {#status}
 
