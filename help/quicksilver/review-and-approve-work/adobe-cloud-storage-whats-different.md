@@ -6,9 +6,9 @@ description: Machen Sie sich mit den wichtigsten Unterschieden bei Adobe Cloud-S
 author: Courtney
 feature: System Setup and Administration, Work Management, Digital Content and Documents
 role: Admin
-source-git-commit: 090bfa3ad1685d5f760abd7ddb0763290a4e9304
+source-git-commit: cfb774ed82c0d5c0dc8fccd6e64dfd280cf82be3
 workflow-type: tm+mt
-source-wordcount: '1714'
+source-wordcount: '1744'
 ht-degree: 0%
 ---
 # Unterschiede im Adobe Cloud-Speicher
@@ -39,7 +39,7 @@ Die größte tägliche Änderung mit Adobe Cloud Storage ist der neue Dokumentbe
 | [Dokumentberechtigungen](#document-permissions) | Dokumente übernehmen Berechtigungen aus dem Projekt, der Aufgabe oder dem Problem, mit dem bzw. dem sie verknüpft sind. | Sie können keine Berechtigungen für einzelne Dokumente freigeben oder festlegen. Sie verwalten den gesamten Zugriff über das Modal „Objektfreigabe“ in Workfront, das an systemgenerierte Dokumentordner kaskadiert wird. |
 | [Objektberechtigungszuordnung](#object-permissions-mapping) | Berechtigungen zum Verwalten und Beitragen sind beide in Frame.io den Optionen Bearbeiten und Freigeben zugeordnet. Karten nur zu Kommentaren anzeigen. | Berechtigungen werden in Workfront verwaltet. Benutzer von „Verwalten“ und „Beitragen“ erhalten in Frame.io externe Freigabefunktionen. |
 | [Prüfungs- und Genehmigungs-Viewer](#review-and-approval-viewer) | Der Frame.io-Viewer ersetzt den Workfront Proofing Viewer. | Sie ist für alle Workfront-Benutzer enthalten, einschließlich externer Benutzer, die einer Überprüfung oder Genehmigung zugewiesen sind. Es unterstützt Markup, Kommentare mit Zeitstempel, Versionsverlauf, Mobile, 40+ Formate und Dateien mit bis zu 500 GB. |
-| [Regeln für die Objektbenennung](#object-naming-rules) | Es gelten strenge Benennungsregeln: eindeutige Namen innerhalb eines Portfolios oder Projekts, keine Sonderzeichen, kein Punkt oder Leerzeichen am Ende und eine Beschränkung auf 255 Zeichen. | Workfront benennt Objekte bei Konflikten automatisch um. Prüfen Sie die Vorlagen, die neue Projektnamen und -strukturen generieren. |
+| [Regeln für die Objektbenennung](#object-naming-rules) | Es gelten strenge Benennungsregeln: eindeutige Namen innerhalb eines Portfolios oder Projekts, keine Sonderzeichen, kein Punkt oder Leerzeichen am Ende und eine Beschränkung auf 255 Zeichen. | Workfront benennt ungültige Zeichen in Portfolio- und Projektnamen automatisch um. Es wird ein Fehler für Programme, Aufgaben, Probleme und Anfragen angezeigt. Prüfen Sie die Vorlagen, die neue Projektnamen und -strukturen generieren. |
 | [Objektportabilität](#object-portability) | In den meisten Szenarien können Sie Objekte nur zwischen Speichermodellen verschieben, kopieren und konvertieren. | Sie können ein älteres Objekt in drei bestimmte Fälle in den Adobe-Cloud-Speicher konvertieren. Dokumente und Dokumentordner werden während der Konvertierung nicht aus dem alten Speicher verschoben. |
 | [Funktionen nicht verfügbar](#capabilities-not-available-on-adobe-cloud-storage-objects) | Workfront Proof, der Workfront-Dokument-Viewer, Favoriten-Dokumente und Anfragedokumente sind nicht Teil des Erlebnisses. | Ältere Objekte behalten diese Funktionen bei. Workfront Proof erhält keine neuen Investitionen und wird in einer zukünftigen Version eingestellt. |
 | [Speicherkontingent](#storage-quota) | Der Speicher wird für ältere Workfront-Projekte und Adobe-Cloud-Speicherprojekte mit 60 GB pro lizenziertem Anwender ohne feste Obergrenze gepoolt. | Systemadministratoren können die Speichernutzung auf der Seite „Kundeninformationen“ im Setup einsehen. |
@@ -111,7 +111,7 @@ Die folgenden Regeln gelten für Adobe Cloud-Speicherprojekte:
 | Nachfolgende Zeichen | Programme, Portfolios, Projekte, Vorlagen, Aufgaben, Probleme und Dokumentordner dürfen keine Namen haben, die mit einem Punkt oder einer Leerstelle enden. |
 | Längenlimit für Namen | Objektnamen sind auf 255 Zeichen beschränkt. |
 
-Wenn ein Name mit diesen Regeln in Konflikt steht, benennt Workfront das Objekt automatisch um, um den Konflikt zu lösen.
+Wenn Sie ungültige Zeichen in einen Portfolio- oder Projektnamen eingeben, benennt Workfront den Namen automatisch um. Wenn Sie ungültige Zeichen in ein Programm, eine Aufgabe, ein Problem oder einen Anforderungsnamen eingeben, zeigt Workfront einen Fehler an.
 
 >[!TIP]
 >

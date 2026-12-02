@@ -11,17 +11,17 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: b836c42f007e31be8533e89cb0c2f3095c9ace9a
+source-git-commit: 13131dd1a22f35a1ff6700575fd3b02c1bdfcf34
 workflow-type: tm+mt
-source-wordcount: '3801'
-ht-degree: 4%
+source-wordcount: '3627'
+ht-degree: 3%
 ---
 
 # Adobe Workfront MCP-Server-Tools
 
 {{preview-fast-release-general}}
 
-In diesem Artikel werden die Tools aufgelistet, die der [!DNL Adobe Workfront] MCP-Server für eine verbundene KI-Agentenplattform bereitstellt. Die -Plattform ruft diese Tools in Ihrem Namen auf, wenn Sie sie zum Suchen, Erstellen, Aktualisieren oder Löschen von Workfront-Elementen auffordern.
+In diesem Artikel werden die Tools aufgelistet, die der [!DNL Adobe Workfront] MCP-Server für eine verbundene KI-Agent-Plattform bereitstellt. Die -Plattform ruft diese Tools in Ihrem Namen auf, wenn Sie sie zum Suchen, Erstellen, Aktualisieren oder Löschen von Workfront-Elementen auffordern.
 
 Informationen zur Verwendung dieser Tools über eine KI-Agentenplattform finden Sie unter [Verwenden des Adobe Workfront MCP-Servers](/help/quicksilver/workfront-basics/workfront-mcp-server/use-workfront-mcp-server.md). Informationen zum Einrichten der Verbindung finden Sie unter [Konfigurieren des Adobe Workfront MCP-Servers](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md).
 
@@ -51,7 +51,7 @@ In den folgenden Tabellen wird angegeben, zu welchem Produktbereich die einzelne
 
 Mit Toolsets können Sie die Workfront-Funktionen auswählen, die Ihr KI-Client benötigt, anstatt den vollständigen MCP-Katalog bereitzustellen. Dies ist nützlich für Clients, die alle Tool-Definitionen im Voraus laden, innerhalb der Tool-Anzahl bleiben oder von einer fokussierteren Tool-Liste profitieren müssen.
 
-Sie können Toolsets angeben, indem Sie den `toolsets` Abfrageparameter zur Workfront MCP-Server-URL hinzufügen.
+Sie können Toolsets angeben, indem Sie den Abfrageparameter `toolsets` zur Workfront MCP-Server-URL hinzufügen.
 
 >[!BEGINSHADEBOX]
 
@@ -61,21 +61,21 @@ Beispiel:
 https://mcp.workfront.adobe.com/mcp/v1/workfront?toolsets=core,comment-stream
 ```
 
-In diesem Beispiel werden die `core` und `comment-stream` Funktionen verfügbar gemacht. Die `core` wird automatisch einbezogen, wenn eine Teilmenge ausgewählt wird.
+Dieses Beispiel stellt die Funktionen `core` und `comment-stream` bereit. Die Gruppe `core` wird automatisch eingeschlossen, wenn eine Teilmenge ausgewählt wird.
 
 >[!ENDSHADEBOX]
 
 Zu den verfügbaren Toolsets gehören:
 
-* `core`: Das Workfront-Basis-Toolset, das automatisch bei der Auswahl einer Untergruppe von Toolsets enthalten ist.
-* `comment-stream`: Tools für Kommentare und Diskussionen in Workflows.
+* `core`: Das Workfront-Basis-Toolset, das automatisch einbezogen wird, wenn Sie eine Untergruppe von Toolsets auswählen.
+* `comment-stream`: Tools für Kommentar- und Diskussions-Workflows.
 * `planning`: Tools für Workfront-Planungsfunktionen.
 * `approvals`: Tools für Genehmigungs-Workflows.
 * `reporting`: Tools für das Reporting.
 
-Um den vollständigen autorisierten Katalog offenzulegen, lassen Sie den Parameter weg oder verwenden Sie `toolsets=all`.
+Um den vollständigen autorisierten Katalog anzuzeigen, lassen Sie den Parameter weg oder verwenden Sie `toolsets=all`.
 
-Sie können optionale Gruppen mit Kommas wie `toolsets=core,planning,approvals` kombinieren.
+Sie können optionale Gruppen mit Kommas kombinieren, z. B. `toolsets=core,planning,approvals`.
 
 Die Auswahl gilt für Tools, Ressourcen und Ressourcenvorlagen, Eingabeaufforderungen und MCP-Apps, die Workfront-Tools in ihrer Benutzeroberfläche anzeigen. Backend-spezifische Server-Anweisungen folgen ebenfalls der ausgewählten Toolset-Konfiguration.
 
@@ -89,14 +89,14 @@ Wenn der KI-Client auf eine andere Domain zugreifen soll, aktualisieren Sie die 
 Jedes Tool in den folgenden Tabellen wird in der Spalte Aktion entweder als Lese- oder Schreibaktion klassifiziert:
 
 * **Lesen**: Ruft Informationen aus Workfront ab, ohne die Daten zu ändern. Zum Beispiel, um ein Projekt zu finden, Dokumente aufzulisten oder die Details eines Datensatzes abzurufen.
-* **Write**: Erstellt, aktualisiert oder löscht Workfront-Daten. Beispielsweise beim Erstellen eines Projekts, Aktualisieren eines Datensatzes oder Löschen einer Ansicht.
+* **Schreiben**: Erstellt, aktualisiert oder löscht Workfront-Daten. Beispielsweise beim Erstellen eines Projekts, Aktualisieren eines Datensatzes oder Löschen einer Ansicht.
 
 Ihr Workfront-Administrator steuert über zwei Umschalter in den Systemeinstellungen, welche Toolkategorien die KI-Agentenplattform verwenden kann:
 
 * **Schreibgeschützte MCP-Tools** (standardmäßig aktiviert)
 * **MCP-Tools schreiben** (standardmäßig deaktiviert)
 
-Wenn die KI-Agentenplattform Workfront-Elemente finden, diese jedoch nicht erstellen, aktualisieren oder löschen kann, bitten Sie Ihren Workfront-Administrator, Schreibaktionen zu aktivieren. Weitere Informationen finden Sie unter [Administratorvoraussetzungen](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md#admin-prerequisites) in *Konfigurieren des Adobe Workfront MCP-Servers*.
+Wenn die KI-Agentenplattform Workfront-Elemente finden, diese jedoch nicht erstellen, aktualisieren oder löschen kann, bitten Sie Ihren Workfront-Administrator, Schreibaktionen zu aktivieren. Weitere Informationen finden Sie unter [Voraussetzungen für den Administrator](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md#admin-prerequisites) in *Konfigurieren des Adobe Workfront MCP-Servers*.
 
 ## Validierungs-Tools
 
@@ -115,7 +115,7 @@ Es gibt derzeit keine Berechtigungsbeschränkungen für Genehmigungs-Tools.
 | Auflisten von mit AEM verknüpften Ordnern* | `approvals_list_aem_linked_folders` | Listet Workfront-Dokumentordner auf, die mit Adobe Experience Manager verknüpft sind. | Lesen |
 | Senden von Dokumenten an den AEM-Ordner* | `approvals_send_documents_to_aem_folder` | Verschiebt ein oder mehrere Workfront-Dokumente in einen mit AEM verknüpften Ordner. | Schreiben |
 
-* Für die Verwendung dieser Tools muss in Ihrer Workfront-Instanz eine native [!DNL Adobe Experience Manager]-Integration konfiguriert sein. Weitere Informationen finden Sie unter [Übersicht über Adobe Experience Manager Assets-Integrationen](/help/quicksilver/documents/adobe-workfront-for-experience-manager-assets-essentials/aem-asset-integrations.md).
+*Für die Verwendung dieser Tools muss in Ihrer Workfront-Instanz eine native Integration von [!DNL Adobe Experience Manager] konfiguriert sein. Weitere Informationen finden Sie unter [Übersicht über Adobe Experience Manager Assets-Integrationen](/help/quicksilver/documents/adobe-workfront-for-experience-manager-assets-essentials/aem-asset-integrations.md).
 
 
 * Das Senden von Dokumenten an einen AEM-Ordner wird für Projekte im Adobe Cloud-Speicher noch nicht unterstützt. Unterstützung wird in einer zukünftigen Version erwartet.
@@ -125,14 +125,14 @@ Es gibt derzeit keine Berechtigungsbeschränkungen für Genehmigungs-Tools.
 
 | Titel | Tool-Name | Funktion | Aktion |
 | --- | --- | --- | --- |
-| Informationen zum Genehmigungs-Workflow abrufen | `approvals_get_approval_info` | Gibt den aktuellen Genehmigungs-Workflow (Phasen, Teilnehmer, Status) für eine Dokumentversion aus. <span class="preview">Bei Validierungen mit mehreren Pfaden werden jeder Pfad und dessen Phasen angezeigt.</span> | Lesen |
+| Informationen zum Genehmigungs-Workflow abrufen | `approvals_get_approval_info` | Gibt den aktuellen Genehmigungs-Workflow (Phasen, Teilnehmer, Status) für eine Dokumentversion aus. <span class="preview">Bei Validierungen mit mehreren Pfaden werden jeder Pfad und seine Phasen angezeigt.</span> | Lesen |
 | Genehmigungs-Workflow erstellen oder aktualisieren | `approvals_create_or_update_approval_workflow` | Erstellt oder aktualisiert die Genehmigungs-Workflow-Phasen für eine Dokumentversion. <span class="preview">Unterstützt eine einzelne Spur von Phasen oder mehrere parallele Überprüfungspfade.</span> | Schreiben |
-| Genehmigung aus Vorlage erstellen | `approvals_create_approval_from_template` | Erstellt einen Genehmigungs-Workflow für ein Dokument mithilfe einer vorhandenen Vorlage <span class="preview">einschließlich Vorlagen, die mehrere parallele Pfade definieren)</span> | Schreiben |
+| Genehmigung aus Vorlage erstellen | `approvals_create_approval_from_template` | Erstellt einen Genehmigungs-Workflow für ein Dokument unter Verwendung einer vorhandenen Vorlage, <span class="preview">einschließlich Vorlagen, die mehrere parallele Pfade definieren.</span> | Schreiben |
 | Genehmigungsphase löschen | `approvals_delete_approval_stage` | Löscht eine einzelne Phase aus einem Genehmigungs-Workflow nach Name oder Position. Nur nicht gestartete Stadien können gelöscht werden. | Schreiben |
 | <span class="preview">Pfad zur Genehmigung hinzufügen</span> | <span class="preview">`approvals_add_path_to_approval`</span> | <span class="preview">Fügt einem vorhandenen Genehmigungs-Workflow einen neuen parallelen Überprüfungspfad hinzu, sodass mehrere Überprüfungsspuren gleichzeitig auf einer Dokumentversion ausgeführt werden.</span> | <span class="preview">Write</span> |
-| <span class="preview">Pfad aus Genehmigung entfernen</span> | <span class="preview">`approvals_remove_path_from_approval`</span> | <span class="preview">Entfernt einen parallelen Pfad aus einem Genehmigungs-Workflow. Der erste Pfad kann nicht entfernt werden, und Pfade, die abgeschlossene oder gesperrte Phasen enthalten, sind geschützt.</span> | <span class="preview">Write</span> |
+| <span class="preview">Pfad von Genehmigung entfernen</span> | <span class="preview">`approvals_remove_path_from_approval`</span> | <span class="preview">Entfernt einen parallelen Pfad aus einem Genehmigungs-Workflow. Der erste Pfad kann nicht entfernt werden, und Pfade, die abgeschlossene oder gesperrte Phasen enthalten, sind geschützt.</span> | <span class="preview">Write</span> |
 | <span class="preview">Schritt zum Pfad hinzufügen</span> | <span class="preview">`approvals_add_stage_to_path`</span> | <span class="preview">Fügt am Ende eines bestimmten Pfads innerhalb eines parallelen Genehmigungs-Workflows eine Überprüfungsphase hinzu.</span> | <span class="preview">Write</span> |
-| <span class="preview">Phase aus Pfad entfernen</span> | <span class="preview">`approvals_remove_stage_from_path`</span> | <span class="preview">Entfernt einen nicht gestarteten Schritt aus einem bestimmten Pfad in einem parallelen Genehmigungs-Workflow. Jeder Pfad muss mindestens ein Stadium enthalten.</span> | <span class="preview">Write</span> |
+| <span class="preview">Stadium aus Pfad entfernen</span> | <span class="preview">`approvals_remove_stage_from_path`</span> | <span class="preview">Entfernt einen nicht gestarteten Schritt aus einem bestimmten Pfad in einem parallelen Genehmigungs-Workflow. Jeder Pfad muss mindestens ein Stadium enthalten.</span> | <span class="preview">Write</span> |
 | <span class="preview">Stadien im Pfad neu anordnen</span> | <span class="preview">`approvals_reorder_stages_in_path`</span> | <span class="preview">Ändert die Reihenfolge der Phasen innerhalb eines einzelnen Pfads eines parallelen Genehmigungs-Workflows.</span> | <span class="preview">Write</span> |
 
 
@@ -160,9 +160,9 @@ Es gibt derzeit keine Berechtigungsbeschränkungen für Genehmigungs-Tools.
 
 | Titel | Tool-Name | Funktion | Aktion |
 | --- | --- | --- | --- |
-| Projekt nach Namen suchen | `approvals_find_project_by_name` | Entfernt am 13. August 2026. Verwenden Sie stattdessen `insights_find_id_by_name` . Dieses Tool suchte Workfront-Projekte nach einer teilweisen Namensübereinstimmung im gesamten System. | Lesen |
-| Projekte nach Besitzer abrufen | `approvals_get_projects_by_owner` | Entfernt am 13. August 2026. Verwenden Sie stattdessen `insights_find_workfront_data` . In diesem Tool wurden Workfront-Projekte aufgelistet, deren Besitzer der aufrufende Benutzer war. | Lesen |
-| Aktuellen Benutzer abrufen | `approvals_get_current_user` | Entfernt am 13. August 2026. Dieses Tool hat die Workfront-Identität des aufrufenden Benutzers zurückgegeben, einschließlich Name, Benutzer-ID, Name des Home-Teams und ID des Home-Teams. Eine ähnliche Funktion finden Sie unter [Abrufen des aktuellen Benutzers](#insights-tools) unter Einblicke-Tools. | Lesen |
+| Projekt nach Namen suchen | `approvals_find_project_by_name` | Entfernt am 13. August 2026. `insights_find_id_by_name` stattdessen verwenden. Dieses Tool suchte Workfront-Projekte nach einer teilweisen Namensübereinstimmung im gesamten System. | Lesen |
+| Projekte nach Besitzer abrufen | `approvals_get_projects_by_owner` | Entfernt am 13. August 2026. `insights_find_workfront_data` stattdessen verwenden. In diesem Tool wurden Workfront-Projekte aufgelistet, deren Besitzer der aufrufende Benutzer war. | Lesen |
+| Aktuellen Benutzer abrufen | `approvals_get_current_user` | Entfernt am 13. August 2026. Dieses Tool hat die Workfront-Identität des aufrufenden Benutzers zurückgegeben, einschließlich Name, Benutzer-ID, Name des Home-Teams und ID des Home-Teams. Eine ähnliche Funktion finden Sie unter [Abrufen des aktuellen Benutzers](#insights-tools) unter den Insights-Tools. | Lesen |
 
 ## Planungstools
 
@@ -282,8 +282,8 @@ Durch Verschieben wird ein Arbeitselement an Ort und Stelle neu übergeordnet. D
 
 Beispiel-Eingabeaufforderungen:
 
-* „Aufgabe *Wireframes* in das Projekt *Neugestaltung von Mobile Apps* verschieben.“
-* „Verschieben Sie diese Anfrage in das *Q4 Launch*-Projekt.“
+* „Aufgabe *Wireframes* in das Projekt *Neugestaltung der Mobile App* verschieben.“
+* „Verschieben Sie diese Anfrage in das Projekt *Launch4*.“
 
 #### Anfrage oder Aufgabe in ein Projekt konvertieren
 
@@ -291,22 +291,22 @@ Beispiel-Eingabeaufforderungen:
 >
 >Die Konvertierung erzeugt ein neues -Objekt. Das Quellelement wird im Prozess verwendet.
 
-* **Aufgabe in ein Projekt konvertieren**: Erstellt ein neues Projekt auf Basis der Aufgabe. Sie können optional die benutzerdefinierten Daten der Aufgabe kopieren und das neue Projekt auf einer Projektvorlage basieren.
+* **Aufgabe in ein Projekt konvertieren**: Erstellt ein neues Projekt aus der Aufgabe. Sie können optional die benutzerdefinierten Daten der Aufgabe kopieren und das neue Projekt auf einer Projektvorlage basieren.
 * **Problem (Anfrage) in ein Projekt konvertieren**: Erstellt ein neues Projekt auf Basis des Problems. Sie können optional die benutzerdefinierten Daten des Problems kopieren, die nativen Feldwerte kopieren und eine Projektvorlage anwenden.
-* **Problem (Anfrage) in eine Aufgabe konvertieren**: Erstellt eine Aufgabe für ein vorhandenes Projekt auf Basis des Problems.
+* **Problem (Anfrage) in eine Aufgabe konvertieren**: Erstellt eine Aufgabe für ein vorhandenes Projekt ausgehend vom Problem.
 
 Jede Konvertierung gibt das neu erstellte -Objekt zusammen mit einem Link zurück, damit Sie es direkt in Workfront öffnen können.
 
 Beispiel-Eingabeaufforderungen:
 
-* „Konvertieren Sie die Aufgabe *Website-Aktualisierung* mithilfe unserer Standardvorlage in *Projekt Website-Aktualisierung 2026*&quot;.
+* „Konvertieren Sie die Aufgabe *Website-Aktualisierung* mithilfe unserer Standardvorlage in ein Projekt mit dem Namen *Website-Aktualisierung 2026*.“
 * „Diese Anfrage in ein Projekt umwandeln und über die benutzerdefinierten Felder kopieren.“
 
 #### Festlegen von Aufgabenvorgängern (Abhängigkeiten)
 
 Sie können die Vorgänger einer Aufgabe definieren. Vorgänger unterstützen die folgenden Abhängigkeitstypen plus optionaler Verzögerungszeit:
 
-* **Beenden-Start (FS)**: Die Aufgabe beginnt, wenn ihr Vorgänger beendet ist. (Standard)
+* **Start beenden (FS)**: Die Aufgabe beginnt, wenn ihr Vorgänger abgeschlossen ist. (Standard)
 * **Start-Start (SS)**: Die Aufgabe beginnt, wenn ihr Vorgänger beginnt.
 * **Beenden-Beenden (FF)**: Die Aufgabe wird beendet, wenn ihr Vorgänger abgeschlossen ist.
 * **Start-Ende (SF)**: Die Aufgabe wird beendet, wenn ihr Vorgänger beginnt.
@@ -315,9 +315,9 @@ Sie können eine Verzögerung (eine Verzögerung) oder einen Lead (eine negative
 
 Beispiel-Eingabeaufforderungen:
 
-* „Make *Development* start after *Design* findes.“
-* „Legen Sie *QA* so fest, dass *Development* mit einer Verzögerung von zwei Tagen beginnt.“
-* „Fügen Sie #3 und #5 als Vorgänger von &quot;*&quot;*.“
+* „Make *development* start after *Design* findes.“
+* „Legen Sie *QA* so fest, dass sie mit einer Verzögerung von zwei Tagen beginnt, wenn die *Entwicklung* beginnt.“
+* „Fügen Sie #3 und #5 als Vorgänger von *Launch* hinzu.“
 
 ### Kommentare
 
@@ -359,34 +359,37 @@ Insights-Tools rufen Informationen zu Workfront-Objekten ab.
 
 Produktanforderung: Workfront Workflow oder Workfront Planning.
 
-<span class="preview">Mit Feedback-Tools können Sie Ihre Erfahrungen mit dem Workfront MCP-Server direkt über Ihre KI-Agentenplattform berichten.</span>
+<span class="preview">Mit Feedback-Tools können Sie Ihre Erfahrungen mit dem Workfront MCP-Server direkt über Ihre KI-Agentenplattform melden.</span>
 
 | Titel | Tool-Name | Funktion | Aktion |
 | --- | --- | --- | --- |
-| <span class="preview">Feedback geben</span> | <span class="preview">`share_feedback`</span> | <span class="preview">Zeichnet Ihre gemeldeten Sentiment und die Ereignisse während des Gesprächs auf, sodass die MCP-Tools von Workfront verbessert werden können. Wird nur verwendet, wenn Sie ausdrücklich dazu auffordern, Feedback zu geben (z. B. „Feedback geben“ oder „Fehler melden„).</span> | <span class="preview">Write</span> |
+| <span class="preview">Feedback geben</span> | <span class="preview">`share_feedback`</span> | <span class="preview">Zeichnet Ihre gemeldeten Sentiment-Daten und die Ereignisse während des Gesprächs auf, sodass die MCP-Tools von Workfront verbessert werden können. Wird nur verwendet, wenn Sie ausdrücklich darum bitten, Feedback zu geben (z. B. „Feedback geben“ oder „Fehler melden„).</span> | <span class="preview">Write</span> |
 
 ## Reporting-Tools
 
 Produktanforderung: Alle Kunden
 
-### Pinnwände
+<!--
 
-| Titel | Tool-Name | Funktion | Aktion |
+### Boards
+
+| Title | Tool name | What it does | Action |
 | --- | --- | --- | --- |
-| Board abrufen | `boards_get_board` | Ruft Board-Daten mit unterschiedlichen Detailstufen ab. | Lesen |
-| Karte abrufen | `boards_get_card` | Ruft eine einzelne Karte nach Pinnwand-ID und Karten-ID ab. | Lesen |
-| Karte erstellen | `boards_create_card` | Erstellt eine neue Karte auf einer Pinnwand in einer bestimmten Spalte. | Schreiben |
-| Karte aktualisieren | `boards_update_card` | Aktualisiert eine Karte, einschließlich Skalarfeldern, Verschiebungen, Archivierungsstatus, Tags, Mitgliedern oder trennt sie von Workfront. | Schreiben |
-| Karte verbinden | `boards_connect_card` | Erstellt eine Workfront-Aufgabe oder -Anfrage und verknüpft sie mit einer -Karte. | Schreiben |
-| Pinnwand-Tag erstellen | `boards_create_board_tag` | Erstellt ein neues Tag im Tag-Katalog einer Pinnwand. | Schreiben |
-| Checklisten-Element erstellen | `boards_create_checklist_item` | Fügt einer Karte ein Checklistenelement oder eine Teilaufgabe hinzu. | Schreiben |
-| Checklisten-Element aktualisieren | `boards_update_checklist_item` | Aktualisiert den Namen, die Beschreibung, das Fälligkeitsdatum, den Status oder die Schätzung eines Checklisten-Elements. | Schreiben |
-| Checklisten-Element löschen | `boards_delete_checklist_item` | Löscht ein Checklisten-Element von der übergeordneten Karte. | Schreiben |
-| Spalte erstellen | `boards_create_column` | Fügt einer Pinnwand eine neue Spalte hinzu. | Schreiben |
-| Spalte aktualisieren | `boards_update_column` | Benennt eine Pinnwand-Spalte um. | Schreiben |
-| Spalte löschen | `boards_delete_column` | Löscht eine Pinnwand-Spalte und verschiebt bei Bedarf zuerst die Karten. | Schreiben |
-| Pinnwand erstellen | `boards_create_board` | Erstellt eine neue Basis-Pinnwand, optional innerhalb eines Arbeitsbereichs. | Schreiben |
+| Get board | `boards_get_board` | Fetches board data at varying detail levels. | Read |
+| Get card | `boards_get_card` | Fetches a single card by board ID and card ID. | Read |
+| Create card | `boards_create_card` | Creates a new card on a board in a given column. | Write |
+| Update card | `boards_update_card` | Updates a card, including scalar fields, moves, archive state, tags, members, or disconnecting it from Workfront. | Write |
+| Connect card | `boards_connect_card` | Creates a Workfront task or issue and links it to a card. | Write |
+| Create board tag | `boards_create_board_tag` | Creates a new tag in a board's tag catalog. | Write |
+| Create checklist item | `boards_create_checklist_item` | Adds a checklist item or subtask to a card. | Write |
+| Update checklist item | `boards_update_checklist_item` | Updates a checklist item's name, description, due date, status, or estimate. | Write |
+| Delete checklist item | `boards_delete_checklist_item` | Deletes a checklist item from its parent card. | Write |
+| Create column | `boards_create_column` | Adds a new plain column to a board. | Write |
+| Update column | `boards_update_column` | Renames a board column. | Write |
+| Delete column | `boards_delete_column` | Deletes a board column, moving cards first if needed. | Write |
+| Create board | `boards_create_board` | Creates a new basic board, optionally inside a workspace. | Write |
 
+-->
 
 ### Dashboards für die Arbeitsfläche
 
@@ -398,13 +401,13 @@ Mit den Tools für Arbeitsflächen-Dashboards können Sie über den Chat Arbeits
 | Dashboard abrufen | `reporting_get_dashboard` | Ruft ein Arbeitsflächen-Dashboard nach ID ab, einschließlich Metadaten, Layout, Eingabeaufforderungen, Filter und Widget-IDs. Widget-Daten sind nicht hydriert. | Lesen |
 | Widget abrufen | `reporting_get_widget` | Ruft eine Widget-Shell und ihre reduzierte Inhaltskonfiguration ab. Feldverweise werden als `{id, label, dataType}` zurückgegeben, damit sie direkt in den `reporting_update_*_widget`-Tools wiederverwendet werden können. Unterstützte Inhaltstypen sind „Table“, „KPI“ und „MultiSeries“. | Lesen |
 | Dashboard erstellen | `reporting_create_dashboard` | Erstellt ein leeres Reporting-Dashboard. Gibt das vollständige erstellte Dashboard zurück, einschließlich ID, Titel, Beschreibung, Währung, Ersteller-ID, Erstellungsdatum und leeres Widget, Eingabeaufforderung und Filtersammlungen. | Schreiben |
-| Dashboard aktualisieren | `reporting_update_dashboard` | Aktualisiert teilweise den Titel, die Beschreibung, die Währung, die Eingabeaufforderung, den Filter und die `ignoreDashboardFilters`- und Layout-Einstellungen eines Dashboards. Ausgelassene Felder bleiben unverändert und Eingabeaufforderung und Filter werden vollständig ersetzt, wenn sie angegeben werden. | Schreiben |
-| Tabellen-Widget erstellen | `reporting_create_table_widget` | Erstellt ein Tabellen-Widget und dessen Berichtskonfiguration in einem Dashboard. Gibt das vollständig erstellte Widget in der reduzierten `get_widget` zurück. | Schreiben |
+| Dashboard aktualisieren | `reporting_update_dashboard` | Aktualisiert teilweise den Titel, die Beschreibung, die Währung, die Eingabeaufforderung, den Filter und die Layout-Einstellungen pro Widget `ignoreDashboardFilters`. Ausgelassene Felder bleiben unverändert und Eingabeaufforderung und Filter werden vollständig ersetzt, wenn sie angegeben werden. | Schreiben |
+| Tabellen-Widget erstellen | `reporting_create_table_widget` | Erstellt ein Tabellen-Widget und dessen Berichtskonfiguration in einem Dashboard. Gibt das vollständig erstellte Widget in der reduzierten `get_widget`-Form zurück. | Schreiben |
 | Tabellen-Widget aktualisieren | `reporting_update_table_widget` | Aktualisiert ein vorhandenes Tabellen-Widget und seine Berichtskonfiguration. Ersetzt die gespeicherte Tabellenkonfiguration, einschließlich Spalten, Buckets, Zeilenbegrenzung, Beschriftung, Beschreibung, Bedingung und Run-as-User-Einstellungen. | Schreiben |
-| KPI-Widget erstellen | `reporting_create_kpi_widget` | Erstellt ein KPI-Widget und dessen Berichtskonfiguration in einem Dashboard. Gibt das vollständig erstellte Widget in der reduzierten `get_widget` zurück. | Schreiben |
+| KPI-Widget erstellen | `reporting_create_kpi_widget` | Erstellt ein KPI-Widget und dessen Berichtskonfiguration in einem Dashboard. Gibt das vollständig erstellte Widget in der reduzierten `get_widget`-Form zurück. | Schreiben |
 | KPI-Widget aktualisieren | `reporting_update_kpi_widget` | Aktualisiert ein vorhandenes KPI-Widget und dessen Berichtskonfiguration. `fieldId` und `aggregation` sind erforderlich, und der zugrunde liegende Bericht wird vollständig ersetzt. | Schreiben |
 | Diagramm-Widget erstellen | `reporting_create_chart_widget` | Erstellt ein Diagramm-Widget und dessen Berichtskonfiguration. Unterstützte Diagrammtypen sind BALKEN, SPALTEN, LINIEN und TORTEN, einschließlich SIMPLE, MULTI_SERIES und STACKED-Varianten, sofern unterstützt. | Schreiben |
-| Diagramm-Widget aktualisieren | `reporting_update_chart_widget` | Aktualisiert ein vorhandenes Diagramm-Widget und seine Berichtskonfiguration. `aggregationFieldId`, `aggregationType`, `groupByFields` und `chartType` sind erforderlich und der zugrunde liegende Bericht wird vollständig ersetzt. | Schreiben |
+| Diagramm-Widget aktualisieren | `reporting_update_chart_widget` | Aktualisiert ein vorhandenes Diagramm-Widget und seine Berichtskonfiguration. `aggregationFieldId`, `aggregationType`, `groupByFields` und `chartType` sind erforderlich, und der zugrunde liegende Bericht wird vollständig ersetzt. | Schreiben |
 | Widget kopieren | `reporting_copy_widget` | Kopiert ein vorhandenes Widget in dasselbe Dashboard oder in ein anderes Dashboard und dupliziert damit das Widget und seine Berichtskonfiguration. | Schreiben |
 | Dashboard kopieren | `reporting_copy_dashboard` | Kopiert ein Dashboard in ein neues Dashboard, einschließlich seiner Widgets und Berichtskonfigurationen. Sie können optional nur eine Untergruppe von Widgets kopieren und auswählen, ob die Eingabeaufforderung und der Filter einbezogen werden sollen. | Schreiben |
 | Objekt löschen | `reporting_delete_object` | Löscht dauerhaft ein Reporting-Dashboard und alle zugehörigen Widgets oder ein einzelnes Widget. Diese Aktion kann nicht rückgängig gemacht werden. | Schreiben |
