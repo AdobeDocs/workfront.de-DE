@@ -682,7 +682,7 @@ Aktualisieren Sie die Einstellungen für die Zeitleisten-Ansicht, um anzugeben, 
 
 1. <span class="preview">Wählen Sie aus den folgenden Optionen:</span>
 
-   * <span class="preview">Benutzerdefinierte Select-Ereignisse **** zur Anzeige von Ereignissen</span>
+   * <span class="preview">Benutzerdefinierte Select-Ereignisse **&#x200B;**&#x200B;zur Anzeige von Ereignissen</span>
    * <span class="preview">Select einen Kalender unter **Feiertage**, um die Feiertage dieses Landes anzuzeigen</span>
 
    <span class="preview">Standardmäßig sind beide Optionen ausgewählt, falls verfügbar.</span>

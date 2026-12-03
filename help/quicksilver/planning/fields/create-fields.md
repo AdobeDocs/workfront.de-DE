@@ -524,7 +524,7 @@ Zahlenfeldtypen erfassen Informationen in einem Zahlenformat.
 
 1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Felder von Grund auf neu erstellen](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Zahl** aus.
 
-   ![Feldtyp ](assets/number-field-type.png)
+   ![Feldtyp &#x200B;](assets/number-field-type.png)
 1. Fügen Sie in die Registerkarte **Neues Feld** folgende Informationen ein:
 
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Datensatzseite angezeigt wird.
@@ -672,7 +672,7 @@ Weitere Informationen finden Sie unter Übersicht über [Formelfelder](/help/qui
    >
    >* Sie können auf ein Feld verweisen, das bis zu vier Felder (und Objekte) vom aktuellen Datensatztyp entfernt ist. Wenn Sie z. B. ein Formelfeld für eine Aktivitätsdatensatzart (1) erstellen und die Aktivität mit der Kampagnendatensatzart (2) verknüpft ist, die mit einem Workfront-Projekt (3) verbunden ist, können Sie in der Formel, die Sie für die Aktivitätsdatensatzart erstellen, auf das Budgetfeld (4) des Projekts verweisen.
    >
-   >![Beispiel für ein Formelprojekt: Vier Felder für Budget entfernt ](assets/formula-example-project-budget-four-fields-removed.png)
+   >![Beispiel für ein Formelprojekt: Vier Felder für Budget entfernt &#x200B;](assets/formula-example-project-budget-four-fields-removed.png)
    >
 
 1. (Optional) Klicken Sie auf **Maximieren**, um das Feld Formel in einem größeren Bereich zu öffnen.
