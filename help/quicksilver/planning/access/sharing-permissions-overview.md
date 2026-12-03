@@ -23,9 +23,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '1396'
+source-wordcount: '1479'
 ht-degree: 5%
 ---
 <!--over time, this article should look like this one does: https://eperienceleague.adobe.com/docs/workfront/using/basics/grant-request-object-permissions/sharing-permissions-on-objects-overview.html?lang=en-->
@@ -34,17 +34,17 @@ ht-degree: 5%
 
 # Überblick über das Freigeben von Berechtigungen in Adobe Workfront-Planung
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">Die hervorgehobenen Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Sie ist nur in der Vorschau -Umgebung für alle Kunden verfügbar. Nach der Veröffentlichung in der Vorschau sind dieselben Funktionen auch monatlich in der Produktionsumgebung für Kunden verfügbar, die schnelle Versionen aktiviert haben. </span>
+
+<span class="preview">Informationen zu Schnellversionen finden Sie unter [Aktivieren oder Deaktivieren von Schnellversionen für Ihre Organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
 
 {{planning-important-intro}}
 
 Sie können Berechtigungen für einen Adobe Workfront Planning-Arbeitsbereich, einen Datensatztyp oder eine Ansicht freigeben oder entfernen.
 
-Sie können auch Planungsanfrageformulare freigeben. Weitere Informationen finden Sie unter [Erstellen und Verwalten eines Anfrageformulars in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
+Sie können auch Planungsanfrageformulare freigeben. Weitere Informationen finden Sie unter [Anforderungsformular erstellen und verwalten in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
 
 In diesem Artikel werden die Berechtigungsebenen für Workfront Planning-Arbeitsbereiche, Datensatztypen, Datensätze, Felder und Ansichten beschrieben.
 
@@ -76,7 +76,7 @@ Sie können die folgenden Objekte in Workfront Planning manuell freigeben:
   * Benutzer erben standardmäßig Berechtigungen vom Arbeitsbereich und vom Datensatztyp.
   * Sie können einen Datensatz nicht mit einer höheren oder niedrigeren Berechtigungsstufe freigeben, als der Benutzer für den Datensatztyp hat.
 
-  Weitere Informationen finden Sie unter [Freigeben von Datensätzen](/help/quicksilver/planning/access/share-records.md).
+  Weitere Informationen finden Sie unter [Datensätze freigeben](/help/quicksilver/planning/access/share-records.md).
 
 <!--
 * Fields
@@ -108,14 +108,14 @@ Sie können die folgenden Objekte in Workfront Planning manuell freigeben:
   * Wenn Sie eine Ansicht freigeben, werden die in der Ansicht sichtbaren Datensätze nicht freigegeben. Datensätze müssen durch die Freigabe von Arbeitsbereichen freigegeben werden.
   * Sie können eine Ansicht öffentlich für Personen außerhalb Ihrer Organisation freigeben, wenn Sie einen öffentlichen Link für eine Ansicht generieren. Personen, die über einen öffentlichen Link auf die Datensatzseite zugreifen, können alle Datensätze und ihre Felder anzeigen, einschließlich der verbundenen Datensätze und Felder.
 
-  Weitere Informationen finden Sie unter [Freigeben von Ansichten](/help/quicksilver/planning/access/share-views.md).
+  Weitere Informationen finden Sie unter [Ansichten freigeben](/help/quicksilver/planning/access/share-views.md).
 
 
 ## Überlegungen zur Freigabe von Objekten in Adobe Workfront Planning
 
 * Ihr Adobe Workfront-Lizenztyp arbeitet mit Ihren Workfront Planning-Berechtigungen zusammen, um Ihnen Zugriff zum Anzeigen, Bereitstellen oder Verwalten von Arbeitsbereichen und deren Objekten zu gewähren.
 
-  Informationen dazu, wie sich Lizenztypen auf Berechtigungsebenen für Workfront Planning auswirken, finden Sie [Lizenztypübersicht bei Verwendung von Adobe Workfront Planning](/help/quicksilver/planning/access/license-type-overview.md).
+  Informationen dazu, wie sich Lizenztypen auf Berechtigungsebenen für Workfront Planning auswirken, finden Sie unter [Übersicht über Lizenztypen bei Verwendung von Adobe Workfront Planning](/help/quicksilver/planning/access/license-type-overview.md).
 * Systemadministratoren können alle Arbeitsbereiche im System verwalten, einschließlich der Arbeitsbereiche, die sie nicht erstellt haben.
 * Andere Benutzende, einschließlich Systemadministratoren, können nur auf Ansichten zugreifen, die sie erstellt haben oder die für sie freigegeben wurden. Systemadministratoren können nur Berechtigungen zum Verwalten einer Ansicht erteilen.
 
@@ -136,7 +136,7 @@ Sie können die folgenden Objekte in Workfront Planning manuell freigeben:
   * Intern durch die Freigabe eines Links zu einem Arbeitsbereich oder einer Ansicht mit anderen Planning-Benutzern. Die folgenden Szenarien sind vorhanden:
 
     * Benutzer, die den Link zu einem Arbeitsbereich erhalten, müssen aktive Benutzer sein und sich bei Workfront anmelden, um auf den Arbeitsbereich zuzugreifen.
-    * Benutzende, die einen internen Freigabelink für eine Ansicht erhalten, müssen aktive Benutzende sein und sich bei Workfront anmelden, um auf die Ansicht zuzugreifen.
+    * Benutzer, die einen internen Freigabelink für eine Ansicht erhalten, müssen aktive Benutzer sein und sich bei Workfront anmelden, um auf die Ansicht zuzugreifen.
   * Extern durch Freigeben eines öffentlichen Freigabe-Links zu einer Ansicht für externe Benutzer, die kein Workfront-Konto haben.
 
 ## Freigeben von Berechtigungen für Adobe Workfront Planning-Objekte
@@ -151,7 +151,7 @@ Die Tabellen in den folgenden Abschnitten veranschaulichen die Berechtigungseben
 > 
 >Benutzer mit allen anderen Lizenztypen können Ansichtsberechtigungen für Arbeitsbereiche und Ansichten haben.
 >
->Weitere Informationen finden Sie unter [Lizenztyp - Übersicht bei Verwendung von Adobe Workfront Planning](/help/quicksilver/planning/access/license-type-overview.md).
+>Weitere Informationen finden Sie unter [Übersicht über den Lizenztyp bei Verwendung von Adobe Workfront Planning](/help/quicksilver/planning/access/license-type-overview.md).
 
 
 ### Berechtigungen für Arbeitsbereiche
@@ -305,6 +305,12 @@ Sie können den Feldwerten die folgenden Berechtigungen erteilen, indem Sie ein 
 | Ansicht | ✓ | ✓ |
 
 Benutzer müssen mindestens über Anzeigeberechtigungen für den Datensatztyp verfügen, um auf die Felder zugreifen zu können.
+
+<div class="preview">
+
+Möglicherweise ist zusätzlicher Zugriff auf Finanzdaten in der Zugriffsebene eines Benutzers erforderlich, um auf Felder vom Typ Währung zuzugreifen. Weitere Informationen finden Sie unter [Felder erstellen](/help/quicksilver/planning/fields/create-fields.md).
+
+</div>
 
 ### Berechtigungen für Ansichten
 

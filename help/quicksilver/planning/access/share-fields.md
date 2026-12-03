@@ -19,9 +19,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '1436'
+source-wordcount: '1654'
 ht-degree: 2%
 ---
 
@@ -29,11 +29,11 @@ ht-degree: 2%
 
 {{planning-important-intro}}
 
-<!--
-<span class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">Die Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Sie ist nur in der Vorschau -Umgebung für alle Kunden verfügbar. Nach der Veröffentlichung in der Vorschau sind dieselben Funktionen auch monatlich in der Produktionsumgebung für Kunden verfügbar, die schnelle Versionen aktiviert haben. </span>
+
+<span class="preview">Informationen zu Schnellversionen finden Sie unter [Aktivieren oder Deaktivieren von Schnellversionen für Ihre Organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
 
 Sie können das Feld eines Workfront-Planungsdatensatzes für andere freigeben, um die Zusammenarbeit bei der Verwendung von Adobe Workfront Planning sicherzustellen.
 
@@ -104,14 +104,14 @@ Weitere Informationen zu Zugriffsanforderungen für Workfront finden Sie unter [
 * Der Zugriff auf ein Feld erfolgt durch die Kombination der folgenden Einstellungen:
 
   * **Geerbte Berechtigungen**: Standardmäßig erbt ein Feld den gleichen Zugriff, den jemand auf den Datensatztyp hat. Sie können geerbte Berechtigungen deaktivieren und Benutzern einen geringeren Zugriff auf das Feld gewähren, als sie ihn für den Datensatztyp haben.
-  * Die Auswahl **Alle mit Zugriff auf den Datensatztyp können anzeigen** oder **Nur eingeladene Personen können zugreifen**. Sie können entweder zulassen, dass jeder Benutzer mit Berechtigungen für den Arbeitsbereich das Feld anzeigen kann, oder Berechtigungen nur für einzelne Entitäten erteilen.
+  * Die **Benutzer mit Zugriff auf den Datensatztyp können** anzeigen oder **Nur eingeladene Benutzer können auf die**-Auswahl zugreifen. Sie können entweder zulassen, dass jeder Benutzer mit Berechtigungen für den Arbeitsbereich das Feld anzeigen kann, oder Berechtigungen nur für einzelne Entitäten erteilen.
 
   Wenn mehrere Regeln für dieselbe Person gelten, erhalten sie die höchste Berechtigung, die ihnen von einer der Regeln zur Verfügung steht.
 * Sie müssen sowohl über Datensatz- als auch über Feldberechtigungen verfügen, um die Werte eines Felds für einen Datensatz anzuzeigen.
 * Damit ein Feld für alle Benutzer in einem Arbeitsbereich schreibgeschützt ist, müssen Sie sicherstellen, dass die folgende Einrichtung vorhanden ist:
 
   * Übernommene Berechtigungen deaktivieren
-  * Beibehalten der Einstellung **Jeder Benutzer mit Zugriff auf den Datensatztyp kann anzeigen**
+  * **Einstellung beibehalten, wenn jeder Benutzer Zugriff auf den Datensatztyp hat**
   * Fügen Sie keine einzelnen Entitäten hinzu.
 
 * Je nach den Berechtigungen des Datensatztyps können Benutzende die folgenden Feldberechtigungen erhalten:
@@ -130,6 +130,25 @@ Weitere Informationen zu Zugriffsanforderungen für Workfront finden Sie unter [
 * Bei Berechtigungsänderungen für Felder werden keine Trigger-Benachrichtigungen erstellt.
 * Für globale Datensatztypen gelten Feldberechtigungen für alle sekundären Arbeitsbereiche und können nicht lokal angepasst werden.
 * Wenn jemand ein Feld zu einem globalen Datensatztyp im Hauptarbeitsbereich hinzufügt, wird eine private Ansicht erstellt.  Auf diese Ansicht kann nicht über den sekundären Arbeitsbereich für globale Einträge zugegriffen werden. Sie müssen den globalen Datensatz im sekundären Arbeitsbereich in einer neuen Ansicht öffnen, in der das hinzugefügte Feld, wenn die Berechtigungen nicht eingeschränkt sind, als ausgeblendetes Feld angezeigt wird.
+
+<div class="preview">
+
+* Sie können festlegen, dass Benutzer auf ihrer Zugriffsebene Zugriff auf Finanzdaten haben müssen, bevor sie auf ein Feld vom Typ Währung zugreifen können.
+
+  Im Folgenden finden Sie eine Liste darüber, welchen Zugriff sie auf Finanzdaten benötigen und welche Berechtigungen sie für das Feld erhalten:
+
+  * **Keine Berechtigungen erforderlich**: Sie benötigen keinen Zugriff auf Finanzdaten, um auf das Feld zugreifen zu können.
+  * **Allgemein**: Wenn der Benutzer **Zugriff auf allgemeine Finanzen anzeigen** hat, kann er das Feld anzeigen. Wenn der Benutzer **allgemeine Finanzen bearbeiten** hat, kann er die Feldwerte bearbeiten.
+  * **Abrechnung**: Wenn er Zugriff auf **Abrechnungssätze anzeigen** hat, kann er das Feld anzeigen. Wenn er **Abrechnungssätze bearbeiten** hat, kann er die Feldwerte bearbeiten.
+  * **Kosten**: Wenn sie **Zugriff auf Kostensätze anzeigen**, können sie das Feld anzeigen. Wenn sie **Kostensätze bearbeiten**, können sie die Feldwerte bearbeiten.
+
+  >[!NOTE]
+  >
+  >Nur Felder vom Typ Währung erfordern Berechtigungen für Finanzdaten. Weitere Informationen finden Sie unter [Zugriff auf Finanzdaten gewähren](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md).
+
+  Weitere Informationen finden Sie unter [Erstellen von Feldern](/help/quicksilver/planning/fields/create-fields.md).
+
+  </div>
 
 
 <!--
@@ -180,13 +199,13 @@ Als Workspace-Manager können Sie Berechtigungen an einzelne Felder anpassen.
 
 1. Öffnen Sie den Arbeitsbereich und dann den Datensatztyp, dessen Felder Sie freigeben möchten.
 
-1. Bewegen Sie in der Tabellenansicht den Mauszeiger über den Namen der Spaltenüberschrift eines Felds und klicken Sie auf das Menü **Mehr** ![Mehr](assets/more-menu.png) und dann auf **Feld freigeben**.
+1. Bewegen Sie in der Tabellenansicht den Mauszeiger über den Namen der Spaltenüberschrift eines Felds und klicken Sie auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png). Klicken Sie dann auf **Feld freigeben**.
 
    Das Feld **Freigeben** wird geöffnet.
 
-1. (Optional) Im Bereich **Zugriff gewähren** ist die Option **Jeder, der Zugriff auf den Datensatztyp hat, kann** anzeigen) standardmäßig ausgewählt. Alle Benutzer mit **Anzeigen** oder höheren Berechtigungen für den Arbeitsbereich und den Datensatztyp haben dieselben Berechtigungen für das Feld.
+1. (Optional) Im Bereich **Zugriff gewähren** ist die Option **Alle mit Zugriff auf den Datensatztyp, die anzeigen können** standardmäßig ausgewählt. Alle Benutzer mit **Anzeigen** oder höheren Berechtigungen für den Arbeitsbereich und den Datensatztyp haben dieselben Berechtigungen für das Feld.
 
-1. (Optional) Klicken Sie unter der Option **Vererbte Berechtigungen von** auf die Avatare von Benutzern, um Benutzer, Teams, Gruppen, Unternehmen oder Aufgabengebiete anzuzeigen, die Berechtigungen vom Arbeitsbereich erben.
+1. (Optional) Klicken Sie unter der Option **Geerbte Berechtigungen von** auf die Avatare von Benutzern, um Benutzer, Teams, Gruppen, Unternehmen oder Aufgabengebiete anzuzeigen, die Berechtigungen vom Arbeitsbereich erben.
 
    Die Berechtigungen des Benutzers für den Datensatztyp werden angezeigt, wenn Sie die geerbten Berechtigungen erweitern.
 
@@ -196,7 +215,7 @@ Als Workspace-Manager können Sie Berechtigungen an einzelne Felder anpassen.
 
 1. (Optional und bedingt) Wenn Sie das Feld für bestimmte Entitäten freigeben und ihnen einen anderen Zugriff auf das Feld gewähren möchten, als sie bereits für den Datensatztyp haben, gehen Sie wie folgt vor:
 
-   1. Deaktivieren Sie die **Aktiviert** unter **Vererbte Berechtigungen**. Er ist standardmäßig ausgewählt.
+   1. Heben Sie die Auswahl der Option **Aktiviert** aus **Geerbte Berechtigungen** auf. Er ist standardmäßig ausgewählt.
 
       Die Option ändert sich in **Deaktiviert**.
 
@@ -204,11 +223,11 @@ Als Workspace-Manager können Sie Berechtigungen an einzelne Felder anpassen.
       >
       >Workspace-Manager verfügen weiterhin über Verwaltungsberechtigungen für den Datensatztyp und das Feld.
 
-   1. (Optional) Klicken Sie auf das **Alle Personen mit Zugriff auf den Datensatztyp können anzeigen** Dropdown-Menü und wählen Sie **Nur eingeladene Personen können darauf zugreifen**. Die Option **Nur eingeladene Personen können zugreifen** ist für primäre Felder nicht verfügbar.
+   1. (Optional) Klicken Sie auf das Dropdown-Menü **Jeder Benutzer mit Zugriff auf den Datensatztyp kann** anzeigen und **Nur eingeladene Benutzer können zugreifen**. Die Option **Nur eingeladene Personen können zugreifen** ist für primäre Felder nicht verfügbar.
 
       >[!IMPORTANT]
       >
-      >Diese Änderung in Verbindung mit dem Deaktivieren **Vererbte Berechtigungen** entfernt den Zugriff für alle Personen, die den Datensatztyp anzeigen können und nur bestimmten Personen Zugriff gewähren. Workspace-Manager und -Administratoren haben immer Zugriff auf alle Felder.
+      >Diese Änderung in Verbindung mit dem Deaktivieren von **geerbten Berechtigungen** entfernt den Zugriff für alle Personen, die den Datensatztyp anzeigen können und nur bestimmten Personen Zugriff gewähren. Workspace-Manager und -Administratoren haben immer Zugriff auf alle Felder.
 
 
    1. Fügen Sie im Feld **Zugriff gewähren** die Benutzer, Teams, Gruppen, Unternehmen oder Aufgabengebiete hinzu, denen Sie eine andere Berechtigungsstufe gewähren möchten als für den Arbeitsbereich oder den Datensatztyp.
@@ -248,10 +267,10 @@ Sie können einen Benutzer nicht aus geerbten Berechtigungen entfernen.
 {{step1-to-planning}}
 
 1. Öffnen Sie den Arbeitsbereich, dessen Felder Sie nicht mehr freigeben möchten, und klicken Sie dann auf eine Karte vom Typ Datensatz . Dadurch wird die Seite „Datensatztyp“ geöffnet.
-1. Bewegen Sie in der Tabellenansicht den Mauszeiger über den Namen der Spaltenüberschrift eines Felds und klicken Sie auf das Menü **Mehr** ![Mehr](assets/more-menu.png) und dann auf **Feld freigeben**.
+1. Bewegen Sie in der Tabellenansicht den Mauszeiger über den Namen der Spaltenüberschrift eines Felds und klicken Sie auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png). Klicken Sie dann auf **Feld freigeben**.
 
    Das Feld **Freigeben** wird geöffnet.
-1. Suchen Sie die Person, Gruppe, Team, Firma oder Aufgabengebiet, deren Berechtigungen Sie entfernen möchten, erweitern Sie das Dropdown-Menü Berechtigungen rechts neben ihrem Namen und klicken Sie auf **Entfernen**.
+1. Suchen Sie den Benutzer, die Gruppe, das Team, das Unternehmen oder das Aufgabengebiet, dessen Berechtigungen Sie entfernen möchten, erweitern Sie das Dropdown-Menü Berechtigungen rechts neben seinem Namen und klicken Sie dann auf **Entfernen**.
 
 1. Klicken Sie auf **Speichern**.
 

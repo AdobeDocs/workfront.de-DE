@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
+source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
 workflow-type: tm+mt
-source-wordcount: '1974'
+source-wordcount: '2078'
 ht-degree: 0%
 ---
 # Übersicht über Workspace-übergreifende Datensatztypen
@@ -153,13 +153,15 @@ Der als „global“ konfigurierte Datensatztyp hat die folgenden Eigenschaften:
 
 * Felder, die für einen globalen Datensatztyp aus dem ursprünglichen Arbeitsbereich erstellt wurden, sind in allen Arbeitsbereichen sichtbar, in denen der Datensatztyp hinzugefügt wird.
 
+  Sie können einem Datensatztyp im primären Arbeitsbereich bis zu 500 Felder hinzufügen.
+
   Sie können Feldeinstellungen nur über den ursprünglichen Arbeitsbereich bearbeiten.
 
   Die Einstellungen der im ursprünglichen Arbeitsbereich erstellten Felder sind in den sekundären Arbeitsbereichen für alle Mitglieder schreibgeschützt, unabhängig von ihren Berechtigungen für den sekundären Arbeitsbereich.
 
   Sekundär Workspace-Manager können die Feldeinstellungen für Felder, die im ursprünglichen Workspace konfiguriert wurden, nicht ändern. Nur die Workspace-Manager des ursprünglichen Workspace können die Feldeinstellungen im ursprünglichen Workspace ändern.
 
-  <!--<span class="preview">Fields created for the global record types in their secondary workspaces are not visible in the primary workspace.</span>-->
+  <span class="preview">Felder, die für die globalen Datensatztypen in ihren sekundären Arbeitsbereichen erstellt wurden, sind im primären Arbeitsbereich nicht sichtbar.</span>
 
 ### Überlegungen zu globalen Datensatztypen in einem sekundären Arbeitsbereich
 
@@ -193,18 +195,17 @@ Der als „global“ konfigurierte Datensatztyp hat die folgenden Eigenschaften:
 
     Geschäftsregeln, die einem Datensatztyp im sekundären Arbeitsbereich hinzugefügt wurden, gelten nur für Datensätze in diesem Arbeitsbereich.
 
+  * Neue Felder hinzufügen
+
+    Die Felder sind nur im sekundären Arbeitsbereich vorhanden und in keinem anderen Arbeitsbereich sichtbar.
+
+    Sie können einem Datensatztyp im sekundären Arbeitsbereich bis zu 100 lokale Felder hinzufügen.
+
+    Auf eine freigegebene Ansicht aus dem sekundären Arbeitsbereich kann in keinem anderen Arbeitsbereich zugegriffen werden, wenn sie Felder enthält, die in diesen Arbeitsbereichen erstellt wurden.
+
+    In anderen Arbeitsbereichen sind nur Felder sichtbar, die im primären Arbeitsbereich erstellt wurden.
+
   </div>
-
-  <!--
-    move the second div below this bullet at release: 
-    * Add new fields
-
-        The fields exist only in the secondary workspace and they are not visible in any other workspace. 
-
-        A view shared from the secondary workspace will not be accessible in any other workspace if it contains fields created in those workspaces. 
-        
-        Only fields created in the primary workspace are visible in other workspaces. 
-    -->
 
 
 

@@ -17,18 +17,16 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '707'
-ht-degree: 4%
+source-wordcount: '973'
+ht-degree: 3%
 ---
 
 # Festlegen von Standardberechtigungen für Datensätze
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">Die hervorgehobenen Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Sie ist nur in der Vorschau -Umgebung für alle Kunden verfügbar. Nach der Veröffentlichung in der Vorschau sind dieselben Funktionen auch monatlich in der Produktionsumgebung für Kunden verfügbar, die schnelle Versionen aktiviert haben. </span>\
+<span class="preview">Informationen zu Schnellversionen finden Sie unter [Aktivieren oder Deaktivieren von Schnellversionen für Ihre Organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
 
 {{planning-important-intro}}
 
@@ -104,21 +102,26 @@ Beachten Sie Folgendes bei der Konfiguration von standardmäßigen Datensatzbere
 
 ## Konfigurieren von standardmäßigen Datensatzberechtigungen für einen Arbeitsbereich
 
-1. Wechseln Sie zu einem Arbeitsbereich > **Mehr** Menü ![Mehr Menü](assets/more-menu.png) > **Einstellungen** > **Datensatztypen**.
+>[!IMPORTANT]
+>
+><span class="preview">Es ist nicht mehr möglich, die standardmäßigen Datensatzberechtigungen für einen Arbeitsbereich in der Vorschau-Umgebung zu konfigurieren.</span>
+
+
+1. Wechseln Sie zu einem Arbeitsbereich > **Menü Mehr** ![Menü Mehr](assets/more-menu.png) > **Einstellungen** > **Datensatztypen**.
 
    ![Einstellungsbereich für Workspace-Datensatztypen](assets/workspace-record-types-settings-area.png)
 
 1. (Optional) Klicken Sie in die Zelle eines **Datensatztyps**, um Namen von Datensatztypen zu bearbeiten.
 
-1. Klicken Sie in **Spalte „Standardeinstellung für neue**&quot; auf die Zelle für den Datensatztyp, dessen Berechtigungen Sie aktualisieren möchten.
+1. Klicken Sie in der Spalte „Standardeinstellung für neue Eintragsberechtigung **&quot; auf die Zelle für den Datensatztyp, dessen Berechtigungen Sie aktualisieren möchten.**
 
 1. Wählen Sie aus den folgenden Optionen:
 
-   * **Öffnen**: Alle Mitwirkenden am Arbeitsbereich können einen neu erstellten Datensatz verwalten. Dies ist das aktuelle Standardverhalten für alle vorhandenen und neuen Datensatztypen.
-   * **Eingeschränkt**: Nur der Ersteller des Datensatzes und alle explizit hinzugefügten Benutzer können neu erstellte Datensätze bearbeiten. Alle anderen erhalten schreibgeschützten Zugriff.
+   * **Öffnen**: Alle Mitwirkenden am Arbeitsbereich können den neu erstellten Datensatz verwalten. Dies ist das aktuelle Standardverhalten für alle vorhandenen und neuen Datensatztypen.
+   * **Eingeschränkt**: Nur der Ersteller des Datensatzes und jeder, den Sie explizit hinzufügen, kann neu erstellte Datensätze bearbeiten. Alle anderen erhalten schreibgeschützten Zugriff.
 
-1. (Bedingt) Wenn Sie die Standardberechtigungen von **Eingeschränkt** in **Öffnen** ändern, klicken Sie im Feld **Wechseln zu Öffnen** auf **Umschalten**, um Ihre Auswahl zu bestätigen.
-1. (Bedingt) Wenn Sie **Eingeschränkt** ausgewählt haben, fügen Sie in der Spalte **Wer kann Datensätze bearbeiten** zusätzliche Editoren hinzu. Sie können Benutzer, Gruppen, Teams, Rollen oder Unternehmen hinzufügen.
+1. (Bedingt) Wenn Sie die Standardberechtigungen von **Eingeschränkt** in **Öffnen** ändern, klicken Sie im Feld **Zum Öffnen wechseln** auf **Umschalten**, um Ihre Auswahl zu bestätigen.
+1. (Bedingt) Wenn Sie **Eingeschränkt** ausgewählt haben, fügen Sie zusätzliche Editoren in die Spalte **Wer kann Datensätze bearbeiten** hinzu. Sie können Benutzer, Gruppen, Teams, Rollen oder Unternehmen hinzufügen.
 
    >[!NOTE]
    >
@@ -129,16 +132,20 @@ Beachten Sie Folgendes bei der Konfiguration von standardmäßigen Datensatzbere
 
 ## Konfigurieren von Standardeintragsberechtigungen für einen Datensatztyp
 
-1. Navigieren Sie zu Datensatztyp > **Mehr** Menü ![Mehr &#x200B;](assets/more-menu.png) > **Einstellungen** > **Datensatzeinstellungen**.
+Je nachdem, in welcher Umgebung auf Datensätze zugegriffen wird, variiert die Konfiguration der standardmäßigen Datensatzberechtigungen für einen Datensatztyp.
 
-   ![Registerkarte Datensatzeinstellungen im Bereich Datensatztypeinstellungen](assets/record-settings-tab-in-record-type-settings-area.png)
+### Konfigurieren von standardmäßigen Datensatzberechtigungen für einen Datensatztyp in der Produktion
 
-1. Klicken **im Feld** Datensatzberechtigungstyp“ auf eine der folgenden Optionen:
+1. Navigieren Sie zu einem Datensatztyp > **Menü Mehr** ![Menü Mehr](assets/more-menu.png) > **Einstellungen** > **Datensatzeinstellungen**.
 
-   * **Öffnen**: Alle Mitwirkenden am Arbeitsbereich können einen neu erstellten Datensatz verwalten. Dies ist das aktuelle Standardverhalten für alle vorhandenen und neuen Datensatztypen.
-   * **Eingeschränkt**: Nur der Ersteller des Datensatzes und alle explizit hinzugefügten Benutzer können neu erstellte Datensätze bearbeiten. Alle anderen erhalten schreibgeschützten Zugriff.
-1. (Bedingt) Wenn Sie die Standardberechtigungen von **Eingeschränkt** in **Öffnen** ändern, klicken Sie im Feld **Wechseln zu Öffnen** auf **Umschalten**, um Ihre Auswahl zu bestätigen.
-1. (Bedingt) Wenn Sie **Eingeschränkt** ausgewählt haben, fügen Sie im Feld **Wer kann Datensätze bearbeiten** zusätzliche Editoren hinzu. Sie können Benutzer, Gruppen, Teams, Rollen oder Unternehmen hinzufügen.
+   ![Registerkarte „Datensatzeinstellungen“ im Bereich „Einstellungen für Datensatztyp“](assets/record-settings-tab-in-record-type-settings-area.png)
+
+1. Klicken Sie im Feld **Datensatzberechtigungstyp** auf eine der folgenden Optionen:
+
+   * **Öffnen**: Alle Mitwirkenden am Arbeitsbereich können den neu erstellten Datensatz verwalten. Dies ist das aktuelle Standardverhalten für alle vorhandenen und neuen Datensatztypen.
+   * **Eingeschränkt**: Nur der Ersteller des Datensatzes und jeder, den Sie explizit hinzufügen, kann neu erstellte Datensätze bearbeiten. Alle anderen erhalten schreibgeschützten Zugriff.
+1. (Bedingt) Wenn Sie die Standardberechtigungen von **Eingeschränkt** in **Öffnen** ändern, klicken Sie im Feld **Zum Öffnen wechseln** auf **Umschalten**, um Ihre Auswahl zu bestätigen.
+1. (Bedingt) Wenn Sie **Eingeschränkt** ausgewählt haben, fügen Sie zusätzliche Editoren in das Feld **Wer kann Datensätze bearbeiten** hinzu. Sie können Benutzer, Gruppen, Teams, Rollen oder Unternehmen hinzufügen.
 
    >[!NOTE]
    >
@@ -146,3 +153,27 @@ Beachten Sie Folgendes bei der Konfiguration von standardmäßigen Datensatzbere
    >* Sie können nur Entitäten auswählen, die bereits über die Berechtigung Beitragen oder Verwalten für den Datensatztyp verfügen.
 
    Änderungen werden automatisch gespeichert. Nach dem Speichern wird die Regel sofort wirksam und gilt automatisch für alle Datensätze, die für diesen Datensatztyp erstellt wurden.
+
+
+<div class="preview">
+
+### Konfigurieren von Standardeintragsberechtigungen für einen Datensatztyp in der Vorschau
+
+1. Navigieren Sie zu einem Datensatztyp > **Menü Mehr** ![Menü Mehr](assets/more-menu.png) > **Einstellungen** > **Datensatzeinstellungen**.
+
+   ![Registerkarte „Datensatzeinstellungen“ im Bereich „Einstellungen für Datensatztyp“](assets/record-settings-tab-in-record-type-settings-area-with-only-invited-drop-down.png)
+1. Select **Alle Personen mit Zugriff auf den Datensatztyp können** im Dropdown-Menü „Berechtigungen“ anzeigen, um allen Personen Zugriff zum Anzeigen aller Datensätze in diesem Datensatztyp zu gewähren.
+1. (Optional) Deaktivieren Sie die Einstellung **Deaktiviert** für **Geerbte Berechtigungen** vom Datensatztyp. Wenn diese Option deaktiviert ist, erbt kein Benutzer die Berechtigungen vom Datensatztyp.
+
+   Datensatzersteller sind immer berechtigt, ihre Datensätze zu verwalten.
+
+1. Wählen Sie aus dem Dropdown-Menü Berechtigungen die Option **Nur eingeladene Personen können zugreifen** und fügen Sie dann Benutzer, Gruppen, Teams, Rollen oder Unternehmen in das Feld **Select-Personen** ein.
+1. Passen Sie die Berechtigungen für jede Entität an, die Sie hinzugefügt haben.
+
+   >[!NOTE]
+   >
+   >Der Ersteller des Datensatzes ist immer enthalten und kann nicht entfernt werden.
+
+   Änderungen werden automatisch gespeichert. Nach dem Speichern wird die Regel sofort wirksam und gilt automatisch für alle Datensätze, die für diesen Datensatztyp erstellt wurden.
+
+</div>
