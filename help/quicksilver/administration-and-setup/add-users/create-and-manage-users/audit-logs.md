@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: aa951653bbba2ceb5089f5533ef1391f64d10410
+source-git-commit: 8e8deaaa9d038d89357106662ce041c56feb0b51
 workflow-type: tm+mt
-source-wordcount: '1537'
+source-wordcount: '1589'
 ht-degree: 3%
 ---
 # Überblick über Auditprotokolle
@@ -80,6 +80,7 @@ Die folgenden Felder werden in jedem Auditprotokolleintrag aufgezeichnet:
 
 ## Prüfprotokolltypen und die Aktionen, durch die sie Trigger werden
 
+* [Alle Protokolltypen](#all-log-types)
 * [Zugriffsebene](#access-level)
 * [Unternehmensprofile](#business-profiles)
 * [Geschäftsregeln](#business-rules)
@@ -98,6 +99,20 @@ Die folgenden Felder werden in jedem Auditprotokolleintrag aufgezeichnet:
 * Voreinstellungen für [Aufgaben und Probleme](#tasks-issues-preferences)
 * [Benutzerin oder Benutzer](#user)
 <!--* [Login Attempt](#login-attempt) -->
+
+### Alle Protokolltypen
+
+Die Auditprotokolle zeichnen Folgendes auf:
+
+* Erfolgreiche Anmeldung
+* Explizite Abmeldung
+* Ein von Workfront verarbeitetes Ereignis mit fehlgeschlagener Anmeldung, einschließlich der Ereignisse, die nach dem Onboarding von Adobe Admin Console von seinem Authentifizierungsdienst empfangen wurden.
+
+Die Abdeckung hängt vom Authentifizierungsfluss ab. Diese Protokolle sind keine vollständigen Aufzeichnungen über fehlgeschlagene Authentifizierungsversuche von Adobe IMS oder externen Identitätsanbietern, und nicht jeder Sitzungsablauf oder -abbruch wird notwendigerweise aufgezeichnet.
+
+Einträge unterscheiden nicht zwischen Browser- und Mobilgeräteaktivität und stellen nicht unbedingt eine neue interaktive Anmeldung dar.
+
+Wenn ein Workfront-Administrator Anmelden als verwendet, wird für den resultierenden Anmelde-Überwachungseintrag System im Feld Benutzername anstelle des Namens eines einzelnen Benutzers angezeigt. Die Systemzuordnung wird auch für andere Systemkontextereignisse verwendet und identifiziert für sich genommen keine „Anmelden als“-Aktion.
 
 ### Zugriffsebene {#access-level}
 
@@ -277,21 +292,29 @@ Das System generiert einen Eintrag im Administratorprotokoll für Aufgabengebiet
 
 Weitere Informationen zum Konfigurieren von Aufgabengebieten finden Sie unter [Erstellen und Verwalten von Aufgabengebieten](../../../administration-and-setup/set-up-workfront/organizational-setup/create-manage-job-roles.md).
 
-### Anmeldeversuch {#login-attempt}
-
-<!--Delete me October 2026-->
-
 <!--
-I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this is still working, so I made the note available again
+
+### Login Attempt {#login-attempt}
+
+this filter was removed, no longer visible in the UI; however this information is still visible if you choose "All Log Types", so I moved what Garnik Nersisyan told me to update here to that section instead - see slack - https://workfront.slack.com/archives/CK10D8X53/p1795437469739109?thread_ts=1795162441.606009&cid=CK10D8X53
 -->
 
-Das System generiert einen Prüfprotokolleintrag für den Anmeldeversuch, wenn ein Benutzer eine der folgenden Aktionen ausführt:
+<!--
+Old note for this section:
+Delete me October 2026
+-->
 
-* Anmelden, Abmelden oder Fehlschlagen eines Anmeldeversuchs in Workfront (im Browser und in der Mobile App)
-* Meldet sich bei einer Workfront-Integration (z. B. Workfront für Slack) an, meldet sich ab oder schlägt einen Anmeldeversuch fehl
-* Anmelden bei oder Abmelden von der Workfront-API
+<!--
+Old text, Garnik asked me to replace it with the below text instead:
 
-Wenn ein Workfront-Administrator die Funktion „Anmelden als“ verwendet, werden keine Anmeldeversuche aufgezeichnet.
+The system generates a Login Attempt audit log entry when a user does one of the following actions:
+
+* Logs in, logs out, or fails a login attempt in Workfront (in a browser and in the mobile app)
+* Logs in, logs out, or fails a login attempt in any Workfront integration (such as Workfront for Slack)
+* Logs in or logs out of the Workfront API
+
+Login Attempt Logs do not record when a Workfront administrator uses the Log In As feature.
+-->
 
 <!--
 
@@ -301,6 +324,23 @@ I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this 
 >
 >Because all organizations have been onboarded to the Adobe Admin Console, this feature is no longer available.See your network or IT administrator if you need more information.
 -->
+
+<!-- 
+this info is valid, per Garnik, but needs to be under All Log Types; I moved it there: 
+
+The audit logs record the following: 
+
+* A successful login
+* An explicit logout
+* A failed-login event processed by Workfront, including events received from its authentication service after Adobe Admin Console onboarding.
+
+Coverage depends on the authentication flow. These logs are not a complete record of failed Adobe IMS or external identity-provider authentication attempts, and not every session expiration or termination is necessarily recorded. 
+
+Entries do not distinguish browser from mobile activity and do not necessarily represent a fresh interactive login.
+
+When a Workfront administrator uses Log In As, the resulting login audit entry displays System in the User Name field rather than an individual user's name. System attribution is also used for other system-context events and does not, by itself, identify a Log In As action.
+-->
+
 
 ### Priorität {#priority}
 

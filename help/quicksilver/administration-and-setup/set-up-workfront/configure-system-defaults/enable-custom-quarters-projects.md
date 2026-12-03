@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '543'
+source-wordcount: '550'
 ht-degree: 7%
 ---
 # Benutzerdefinierte Quartale für Workfront-Projekte aktivieren
@@ -140,7 +140,7 @@ When we release fiscal weeks, replace the table above with this:
 
 1. Klicken Sie in der Produktionsumgebung auf **[!UICONTROL Benutzerdefinierte Quartale]**.
 
-1. <span class="preview">(Bedingt) Klicken Sie in der Vorschau-Umgebung auf **[!UICONTROL Daten und Ereignisse]**</span>
+1. <span class="preview">(Bedingt) Klicken Sie in der Vorschau-Umgebung auf **[!UICONTROL Daten und Ereignisse]**.</span>
 
    <span class="preview">Die Seite **Benutzerdefinierte Quartale** wird im Abschnitt **Daten und Ereignisse** geöffnet.</span>
 
@@ -157,7 +157,7 @@ When we release fiscal weeks, replace the table above with this:
    >
    > Wenn Ihr Unternehmen [!DNL Workfront Planning] gekauft hat, können Sie Ihre benutzerdefinierten Quartale nicht speichern, wenn es Lücken oder Überschneidungen zwischen den Quartalen gibt.
    >![Benutzerdefinierte Quartale mit Überschneidungswarnung](assets/custom-quarters-with-overlap-warning.png)
-   >Lücken und Überschneidungen zwischen den Quartalen sind nur für [!DNL Workfront] Kunden zulässig.
+   >Lücken und Überschneidungen zwischen den Quartalen sind nur für [!DNL Workfront] Kunden zulässig, die kein Planungspaket haben.
 
 1. (Optional und bedingt) Wenn Ihr Unternehmen nur [!DNL Workfront], aber nicht [!DNL Workfront Planning] gekauft hat, erstellen Sie ein Berichterstellungselement, das sich auf das Geschäftsquartal bezieht.
 

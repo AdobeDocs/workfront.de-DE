@@ -5,9 +5,9 @@ feature: Workfront Planning
 role: User, Admin
 author: Alina
 recommendations: noDisplay, noCatalog
-source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '1376'
+source-wordcount: '1495'
 ht-degree: 6%
 ---
 <!--add to TOC-->
@@ -133,13 +133,17 @@ Je nachdem auf welche Umgebung Sie zugreifen, variiert die Konfiguration benutze
 
 1. (Optional und bedingt) Um benutzerdefinierte Quartale und Wochen in Workfront Planning anzuzeigen, gehen Sie zu einer Datensatztypseite und öffnen Sie eine Zeitleisten -Ansicht. Die Ansicht zeigt die neuen benutzerdefinierten Quartale und Wochen an.
 
+   >[!TIP]
+   >
+   >Wenn Sie sie gerade konfiguriert haben, müssen Sie die Seite möglicherweise aktualisieren.
+
+
    Weitere Informationen finden Sie unter [Verwalten der Timeline-Ansicht](/help/quicksilver/planning/views/manage-the-timeline-view.md).
 
    >[!IMPORTANT]
    >
    > Benutzerdefinierte Quartale können nicht gespeichert werden, wenn es Lücken oder Überschneidungen zwischen den Quartalen gibt.
    >![Benutzerdefinierte Quartale mit Überschneidungswarnung](assets/custom-quarters-with-overlap-warning-red-outline.png)
-   >Lücken und Überschneidungen zwischen den Quartalen sind nur für [!DNL Workfront] Kunden zulässig.
 
    <!--
     1. (Optional and conditional) If your company purchased only [!DNL Workfront], without [!DNL Workfront Planning], create a reporting element that refers to the fiscal quarters.
@@ -174,6 +178,8 @@ Zusätzlich zu benutzerdefinierten Quartalen und Wochen können Sie benutzerdefi
 #### Benutzerdefinierte Quartale konfigurieren
 
 1. Konfigurieren Sie **Daten und Ereignisse** wie oben beschrieben und klicken Sie dann auf **Benutzerdefinierte Quartale**.
+
+   ![Benutzerdefinierte Quartale für Planung](assets/custom-quarters-in-setup-dates-and-times-for-planning.png)
 
 1. Geben Sie einen Namen für das benutzerdefinierte Quartal ein. Beispiel: „Geschäftsjahr 1 2021“.
 1. Start- und Enddatum von Select für das benutzerdefinierte Quartal.
@@ -221,11 +227,14 @@ Zusätzlich zu benutzerdefinierten Quartalen und Wochen können Sie benutzerdefi
 
    ![Regionale Feiertage im Setup](assets/regional-holidays-in-setup.png)
 
-1. Geben Sie den Namen eines Landes in das Suchfeld **Nicht ausgewählte Kalender** ein und klicken Sie dann auf das Symbol + , um es der Liste Ausgewählte Kalender hinzuzufügen.
+1. Geben Sie den Namen eines Landes in das Suchfeld **Nicht ausgewählte Kalender** ein und klicken Sie dann auf das Symbol + , um es der Liste **Ausgewählte Kalender** hinzuzufügen, oder wählen Sie einzelne Feiertage aus, die dem Kalender hinzugefügt werden sollen.
 
-   In der Kalendervorschau rechts sehen Sie erste Feiertage, die mit diesem Kalender verknüpft sind.
+   In der Kalendervorschau rechts sehen Sie erste Feiertage, die mit dem ausgewählten Kalender oder den ausgewählten Feiertagen verknüpft sind.
 
    Workfront konfiguriert die verfügbaren Kalender, sodass sie nicht bearbeitet werden können.
+1. (Optional) Erweitern Sie einen der ausgewählten Kalender und heben Sie die Auswahl der Feiertage auf, die Sie nicht einbeziehen möchten.
+
+   Der Kalender wird automatisch gespeichert.
 
 1. Wechseln Sie zum **Hauptmenü** > **Planung** > einem Arbeitsbereich > einem Datensatztyp > einer Zeitleisten-Ansicht, um den Abschnitt **Feiertage und Ereignisse** oben in der Zeitleisten-Ansicht anzuzeigen. Sie müssen auswählen, um diesen Abschnitt in den **Einstellungen** Ihrer Ansicht anzuzeigen.
 
@@ -246,8 +255,13 @@ Zusätzlich zu benutzerdefinierten Quartalen und Wochen können Sie benutzerdefi
      >Der Kalender für benutzerdefinierte Ereignisse ist standardmäßig verfügbar, aber ein Administrator kann ihn umbenennen.
    * Wählen Sie aus dem Dropdown-Menü **1 einen anderen Kalender aus oder klicken Sie auf** Neuer Ereigniskalender **, um einen zu erstellen.** Fügen Sie einen **Namen** hinzu und klicken Sie dann auf **Erstellen**.
    * Klicken Sie auf **Datei hochladen**, um eine CSV-, Excel- oder iCalendar-Datei (.ics) hinzuzufügen, die Ihre Ereignisse enthält.
+   * Doppelklicken Sie auf einen Tag im Kalender, um das Feld **Neues Ereignis** zu öffnen und ein benutzerdefiniertes Ereignis hinzuzufügen. Wählen Sie einen **Namen**, einen **Ereigniskalender**, eine **Farbe**, ein **Startdatum** und ein **Enddatum** aus, um es zu speichern.
 
    In der Kalendervorschau rechts sehen Sie Ereignisse aus Ihrem ausgewählten Kalender.
+
+   Der Kalender wird automatisch gespeichert.
+1. (Optional) Um ein Ereignis aus dem Kalender zu entfernen, bewegen Sie den Mauszeiger über den Namen des Ereignisses in der Liste links im Kalender und klicken Sie dann auf **Mehr** > **Löschen**. Das Ereignis wird sofort aus dem Kalender entfernt und kann nicht wiederhergestellt werden.
+
 1. Wechseln Sie zum **Hauptmenü** > **Planung** > einem Arbeitsbereich > einem Datensatztyp > einer Zeitleisten-Ansicht, um den Abschnitt **Feiertage und Ereignisse** oben in der Zeitleisten-Ansicht anzuzeigen. Sie müssen auswählen, um diesen Abschnitt in den **Einstellungen** Ihrer Ansicht anzuzeigen.
 
    Weitere Informationen finden Sie unter [Verwalten der Timeline-Ansicht](/help/quicksilver/planning/views/manage-the-timeline-view.md).

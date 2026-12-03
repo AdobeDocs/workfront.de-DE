@@ -28,7 +28,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
 source-wordcount: '5209'
 ht-degree: 2%
@@ -682,15 +682,19 @@ Aktualisieren Sie die Einstellungen für die Zeitleisten-Ansicht, um anzugeben, 
 
 1. <span class="preview">Wählen Sie aus den folgenden Optionen:</span>
 
-   * <span class="preview">Benutzerdefinierte Select-Ereignisse **&#x200B;**&#x200B;zur Anzeige von Ereignissen</span>
+   * <span class="preview">Benutzerdefinierte Select-Ereignisse **** zur Anzeige von Ereignissen</span>
    * <span class="preview">Select einen Kalender unter **Feiertage**, um die Feiertage dieses Landes anzuzeigen</span>
 
    <span class="preview">Standardmäßig sind beide Optionen ausgewählt, falls verfügbar.</span>
 
 1. <span class="preview">(Bedingt und optional) Wenn Sie Systemadministrator sind, klicken Sie auf eine der folgenden Optionen, um den Bereich „Setup“ aufzurufen und Ereignisse oder Ferienkalender einzurichten:</span>
 
-   * <span class="preview">**Ereigniskalender bearbeiten**</span>
-   * <span class="preview">**Ferienkalender bearbeiten**</span>
+   <div class="preview">
+
+   * **Ereigniskalender bearbeiten**
+   * **Ferienkalender bearbeiten**
+
+   </div>
 
    Weitere Informationen finden Sie unter [Benutzerdefinierte Quartale für Adobe Workfront Planning konfigurieren](/help/quicksilver/planning/architecture/configure-dates-and-events-for-planning.md).
 
