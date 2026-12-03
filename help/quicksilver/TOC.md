@@ -3,9 +3,9 @@ user-guide-title: Handbuch für Workfront
 user-guide-description: Nutzen Sie die Dokumente, Tutorials und zusätzlichen Ressourcen, um zu erfahren, wie Sie Adobe Workfront in Ihrem Unternehmen implementieren und effektiv nutzen können.
 role: User
 feature-set: Workfront
-source-git-commit: d1b135e77f5cc702d46306c7dd7efaba08fb58b1
+source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
 workflow-type: tm+mt
-source-wordcount: '14779'
+source-wordcount: '14786'
 ht-degree: 90%
 ---
 # Handbuch für Workfront {#using}
@@ -2252,6 +2252,7 @@ ht-degree: 90%
     * [Überblick über arbeitsbereichsübergreifende Eintragstypen](planning/architecture/cross-workspace-record-types-overview.md)
     * [Konfigurieren von arbeitsbereichsübergreifenden Funktionen für Eintragstypen](planning/architecture/configure-record-type-cross-workspace-capabilities.md)
     * [Konfigurieren von Geschäftsregeln für Datensatztypen](planning/architecture/configure-business-rules.md)
+    * [Benutzerdefinierte Quartale für Adobe Workfront Planning konfigurieren](planning/architecture/configure-dates-and-events-for-planning.md)
     * [Konfigurieren des Bereichs „Einstellungen“ eines Eintragstyps](planning/architecture/configure-record-type-settings.md)
     * [Hinzufügen vorhandener Eintragstypen aus einem anderen Arbeitsbereich](planning/architecture/add-existing-record-types-from-another-workspace.md)
     * [Überblick über das Verbinden von Eintragstypen](planning/architecture/connect-record-types-overview.md)

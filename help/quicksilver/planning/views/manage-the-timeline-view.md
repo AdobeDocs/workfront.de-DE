@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 16e4d70d45e4f312d31f3cd491754820ef0c9b9d
+source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
 workflow-type: tm+mt
-source-wordcount: '5111'
+source-wordcount: '5209'
 ht-degree: 2%
 ---
 # Verwalten der Timeline-Ansicht
@@ -189,11 +189,11 @@ So verwalten Sie eine Zeitleisten -Ansicht:
 1. Navigieren Sie zur Seite für den Datensatztyp, für den Sie die Zeitleiste anzeigen möchten.
 1. Erstellen Sie eine Zeitleisten -Ansicht, wie im Artikel [Verwalten von Datensatzansichten](/help/quicksilver/planning/views/manage-record-views.md) beschrieben.
 
-   ![Beispiel für Zeitleisten-Ansicht](assets/timeline-view-example.png)
+   Beispiel für eine ![Zeitleisten-Ansicht](assets/timeline-view-example.png)
 
    Die Datensätze, die mit dem ausgewählten Datensatztyp verknüpft sind, werden als Balken in einer Zeitleiste angezeigt und standardmäßig in chronologischer Reihenfolge ihres Startdatums sortiert.
 
-   <span class="preview">Die ersten 1.000 Datensätze werden standardmäßig angezeigt. Beim Scrollen durch die Seite werden weiterhin zusätzliche Datensätze in Stapeln von 1.000,</span> angezeigt
+   <span class="preview">Die ersten 1.000 Datensätze werden standardmäßig angezeigt. Beim Scrollen durch die Seite werden weiterhin zusätzliche Datensätze in 1.000-Batches angezeigt.</span>
 
    <span class="preview">Die Gesamtzahl der Datensätze wird links neben dem Feld „Schnellsuche“ in der oberen rechten Ecke der Tabelle angezeigt.</span>
 
@@ -207,9 +207,9 @@ So verwalten Sie eine Zeitleisten -Ansicht:
 
    Die folgenden Szenarien sind vorhanden:
 
-   * Wenn zwischen den Datumsangaben der Quartale Lücken oder Überschneidungen festgestellt wurden, erhalten Sie möglicherweise eine Benachrichtigung, dass benutzerdefinierte Quartale jetzt eingerichtet werden können und bearbeitet werden müssen.
+   * Wenn zwischen den Daten der Quartale Lücken oder Überschneidungen festgestellt wurden, erhalten Sie möglicherweise eine Benachrichtigung, dass benutzerdefinierte Quartale jetzt eingerichtet werden können und möglicherweise bearbeitet werden müssen.
 
-     ![Benachrichtigung für benutzerdefinierte Quartale fehlt oder Lücken zwischen Quartalen](assets/custom-quarter-notification-missing-or-gaps.png)
+     ![Benachrichtigung über benutzerdefinierte Quartale fehlt oder Lücken zwischen Quartalen](assets/custom-quarter-notification-missing-or-gaps.png)
 
      >[!TIP]
      >
@@ -227,21 +227,21 @@ So verwalten Sie eine Zeitleisten -Ansicht:
    >Nach der Einrichtung von benutzerdefinierten Quartalen im Bereich „Setup“ werden in der Ansicht „Timeline“ die benutzerdefinierten Quartale anstelle der klassischen Quartale angezeigt.
    >Weitere Informationen finden Sie unter [Benutzerdefinierte Quartale und Wochen aktivieren](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md).
 
-1. (Bedingt) Wenn Sie Workfront-Administrator sind, klicken Sie auf **Zum Setup wechseln**, um Ihr Quartal einzurichten. Wenn nicht, klicken Sie **OK** und bitten Sie Ihren Workfront-Administrator, die benutzerdefinierten Quartale einzurichten.
+1. (Bedingt) Wenn Sie Workfront-Administrator sind, klicken Sie auf **Gehen Sie zum Setup**, um Ihre Quartale einzurichten. Wenn nicht, klicken Sie auf **OK** und bitten Sie Ihren Workfront-Administrator, die benutzerdefinierten Quartale einzurichten.
 
    >[!TIP]
    >
    >Die Schaltfläche Zum Setup gehen wird nur für Workfront-Admins angezeigt.
 
-1. (Optional und bedingt) Wenn der Datensatzname abgeschnitten ist, bewegen Sie den Mauszeiger über eine Datensatzleiste, um den vollständigen Namen des Datensatzes und zusätzliche Informationen anzuzeigen. Informationen dazu, wie Sie das Abschneiden der Datensatzleiste in der Zeitleiste einrichten, finden Sie im Abschnitt [Bearbeiten der Zeitleisten-Anzeigeeinstellungen](#edit-the-timeline-view-settings) in diesem Artikel.
+1. (Optional und bedingt) Wenn der Datensatzname abgeschnitten ist, bewegen Sie den Mauszeiger über eine Datensatzleiste, um den vollständigen Namen des Datensatzes und zusätzliche Informationen anzuzeigen. Informationen zum Einrichten des Abschneidens der Datensatzleiste in der Zeitleiste finden Sie im Abschnitt [Bearbeiten der Zeitleisten-Anzeigeeinstellungen](#edit-the-timeline-view-settings) in diesem Artikel.
 
 1. Führen Sie einen der folgenden Schritte aus, um durch die Zeitleiste zu navigieren:
 
    * Klicken Sie auf das linke und rechte Symbol in der oberen linken Ecke oder verwenden Sie den horizontalen Bildlauf, um sich in der Zeitleiste vor- und rückwärts zu bewegen. Beim Aktualisieren der Seite wird der ausgewählte Zeitrahmen beibehalten.
-   * Klicken **oben** auf „Heute“, um die Zeitleiste auf das heutige Datum zu zentrieren.
-   * Wählen Sie eine der folgenden Optionen aus dem Dropdown-Menü Zeitrahmen aus, um die Zeitinkremente zu aktualisieren und die Ansicht zu aktualisieren:
+   * Klicken Sie oben rechts auf **Heute**, um die Zeitleiste auf das heutige Datum zu zentrieren.
+   * Select bietet eine der folgenden Optionen aus dem Dropdown-Menü „Zeitrahmen“, um die Zeitinkremente zu aktualisieren und die Ansicht zu aktualisieren:
 
-     * **Year**: Zeigt Quartale und Monate mit Jahresangabe an.
+     * **Jahr**: Zeigt Quartale und Monate mit Jahresangabe an.
      * **Quartal**: Zeigt Monate und Wochen mit Quartalsangabe an.
      * **Monat**: Zeigt Wochen und Tage an.
 
@@ -251,18 +251,18 @@ So verwalten Sie eine Zeitleisten -Ansicht:
 
 
 
-1. (Optional) Klicken Sie **Zur Kompaktansicht wechseln**, um die Datensätze anzuzeigen, deren Daten sich nicht in derselben Zeile schneiden. <!--check to see if they updated the name of the setting here-->
-1. (Bedingt) Wenn Sie den Modus auf **Kompakt** geändert haben, klicken Sie auf **Zur Standardansicht wechseln**, um Datensätze in separaten Zeilen anzuzeigen. Die **Standard**-Option ist die Standardeinstellung.  <!--check to see if they updated the name of the setting here-->
+1. (Optional) Klicken Sie auf **Zur kompakten Ansicht wechseln**, um die Datensätze anzuzeigen, deren Daten sich nicht in derselben Zeile schneiden. <!--check to see if they updated the name of the setting here-->
+1. (Bedingt) Wenn Sie den Modus in **Kompakt** geändert haben, klicken Sie auf **Zur Standard**-Ansicht wechseln, um Datensätze in separaten Zeilen anzuzeigen. Die Option **Standard** ist die Standardoption.  <!--check to see if they updated the name of the setting here-->
 
 1. Gehen Sie folgendermaßen vor, um schnell Datensätze zu finden, die einem Keyword entsprechen:
 
-   1. Klicken Sie auf **Suche**-Symbol ![Suchsymbol](assets/search-icon.png) und geben Sie einen Suchbegriff ein, der mit einem beliebigen Feld eines Datensatzes verknüpft ist, der auf dem Bildschirm angezeigt wird.
+   1. Klicken Sie auf das Symbol **Suchen** ![Suchsymbol](assets/search-icon.png) und geben Sie einen Suchbegriff ein, der mit einem beliebigen Feld eines Datensatzes verknüpft ist, der auf dem Bildschirm angezeigt wird.
 
       Die Anzahl der richtigen Übereinstimmungen wird neben dem Suchelement angezeigt, und der Datensatz mit der richtigen Übereinstimmung wird hervorgehoben.
 
       <span class="preview">Die Gesamtzahl der links neben dem Suchfeld angezeigten Datensätze wird durch die Anzahl der bei der Suche gefundenen Datensätze ersetzt. </span>
 
-      ![Suchfeld und Timeline-Ansicht der Ergebnisse](assets/search-box-and-results-timeline-view.png)
+      ![Suchfeld- und Ergebnis-Zeitleisten-Ansicht](assets/search-box-and-results-timeline-view.png)
 
       Sie können jedes Wort oder jedes Sonderzeichen verwenden, das auf dem Bildschirm sichtbar ist.
 
@@ -270,22 +270,22 @@ So verwalten Sie eine Zeitleisten -Ansicht:
 
       >[!TIP]
       >
-      ><span class="preview">Die Schnellsuche funktioniert für alle Datensätze, nicht nur für die, die derzeit auf der Seite angezeigt werden. Standardmäßig werden 1.000 Datensätze angezeigt. Klicken Sie **Mehr laden**, um weitere bei der Schnellsuche gefundene Datensätze anzuzeigen. </span>
+      ><span class="preview">Die Schnellsuche funktioniert für alle Datensätze, nicht nur für die, die derzeit auf der Seite angezeigt werden. Standardmäßig werden 1.000 Datensätze angezeigt. Klicken Sie auf **Mehr laden**, um weitere bei der Schnellsuche gefundene Datensätze anzuzeigen. </span>
 
    1. Drücken Sie die Eingabetaste auf der Tastatur, um zum nächsten gefundenen Feld zu wechseln.
    1. (Optional) Wenn mehr als eine Übereinstimmung vorliegt, klicken Sie auf die Pfeile nach oben und unten rechts neben dem Suchbegriff, um alle Übereinstimmungen in der Tabelle zu finden.
-   1. Klicken Sie auf das **x**-Symbol im Suchfeld, um den Suchbegriff zu löschen.
+   1. Klicken Sie im Suchfeld auf das Symbol **x**, um den Suchbegriff zu löschen.
 
-1. (Optional) Klicken Sie auf das **Vollbildsymbol**-Symbol ![Vollbildsymbol öffnen](assets/open-full-screen-icon.png) um die Ansicht im Vollbildmodus zu öffnen. Klicken Sie dann auf das **Vollbildsymbol beenden**-Symbol ![Vollbildsymbol beenden](assets/exit-full-screen-icon.png) oder auf der Tastatur auf Esc , um den Vollbildmodus zu verlassen.
+1. (Optional) Klicken Sie auf das Symbol **Vollbild** ![Vollbildsymbol öffnen](assets/open-full-screen-icon.png), um die Ansicht im Vollbildmodus zu öffnen, und dann auf das Symbol **Vollbildmodus beenden** ![Vollbildsymbol beenden](assets/exit-full-screen-icon.png) oder auf der Tastatur auf „Esc“, um den Vollbildmodus zu verlassen.
 
 1. (Optional) Klicken Sie auf **Aufschlüsselung**, um verbundene Datensätze in der Zeitleiste anzuzeigen.
 
-   Weitere Informationen finden Sie im Abschnitt [Verwenden der Aufschlüsselungsfunktion zum Anzeigen verbundener Datensätze in der Zeitleisten](#break-down-connected-records-in-the-timeline-view) in diesem Artikel.
+   Weitere Informationen finden Sie im Abschnitt [Verwenden der Aufschlüsselungsfunktion zum Anzeigen verbundener Datensätze in der Zeitleisten-Ansicht](#break-down-connected-records-in-the-timeline-view) in diesem Artikel.
 1. Führen Sie einen der folgenden Schritte aus, um Datensätze in der Zeitleisten-Ansicht zu erstellen oder ihre Daten zu bearbeiten:
 
    * Doppelklicken Sie auf eine beliebige Stelle in der Zeitleiste, um einen Datensatz zu erstellen.
 
-     Weitere Informationen finden Sie unter [Erstellen von Datensätzen](/help/quicksilver/planning/records/create-records.md).
+     Weitere Informationen finden Sie unter [Einträge erstellen](/help/quicksilver/planning/records/create-records.md).
 
    >[!TIP]
    >
@@ -327,18 +327,18 @@ Beachten Sie beim Arbeiten mit Filtern in der Zeitleisten -Ansicht Folgendes:
 
 * Sie können nach verbundenen Datensatzfeldern oder Suchfeldern filtern.
 * Sie können nach Suchfeldern filtern, die mehrere Werte anzeigen.
-* <span class>Sie können nach den Datensatztypen in der Zeitleisten -Ansicht oder nach allen verbundenen Datensatztypen filtern, die Teil der Aufschlüsselungsstruktur in der Ansicht sind. </span>
+* <span class>Sie können nach den Datensatztypen in der Zeitleisten-Ansicht oder nach allen verbundenen Datensatztypen filtern, die Teil der Aufschlüsselungsstruktur in der Ansicht sind. </span>
 
 So fügen Sie einen Filter zu einer Zeitleisten -Ansicht hinzu:
 
-1. Erstellen Sie eine Zeitleisten -Ansicht für eine Seite vom Typ Datensatz, wie im Artikel [Verwalten von Datensatzansichten](/help/quicksilver/planning/views/manage-record-views.md) beschrieben.
-1. Wählen Sie eine Zeitleisten -Ansicht aus **klicken Sie dann** oben links in der Tabelle auf „Filter“.
-1. <span class>(Bedingt) Wenn Sie der Zeitleisten -Ansicht eine Aufschlüsselungsstruktur hinzugefügt haben, erweitern Sie den Datensatztyp in der ersten Dropdown-Liste im Filterfeld. Dies ist der Datensatztyp, dessen Zeitleisten-Ansicht Sie anzeigen. </span>
-1. Klicken Sie **Bedingung hinzufügen** und fügen Sie die folgenden Informationen hinzu:
+1. Erstellen Sie eine Zeitleisten-Ansicht für eine Seite vom Typ Datensatz, wie im Artikel [Verwalten von Datensatzansichten](/help/quicksilver/planning/views/manage-record-views.md) beschrieben.
+1. Zeigen Sie eine Zeitleisten -Ansicht an und klicken Sie dann links oben in der Tabelle auf **Filter**.
+1. <span class>(Bedingt)Wenn Sie der Zeitleisten-Ansicht eine Aufschlüsselungsstruktur hinzugefügt haben, erweitern Sie den Datensatztyp in der ersten Dropdown-Liste im Filterfeld. Dies ist der Datensatztyp, dessen Zeitleisten-Ansicht Sie anzeigen. </span>
+1. Klicken Sie auf **Bedingung hinzufügen** und fügen Sie die folgenden Informationen hinzu:
 
-   * **Feld auswählen**, um nach einem Feld zu suchen und es aus der Liste auszuwählen.
+   * **Select ein Feld**, um nach einem Feld zu suchen und es aus der Liste auszuwählen.
 
-   * **Wählen Sie eine Option** oder einen Filtermodifikator), um festzulegen, welche Art von Bedingung das Feld erfüllen muss.
+   * **Select hat eine Option** (oder einen Filtermodifikator), um zu definieren, welche Art von Bedingung das Feld erfüllen muss.
 
      In der folgenden Tabelle werden die verfügbaren Modifikatoren für jeden Feldtyp angezeigt.
 
@@ -404,7 +404,7 @@ So fügen Sie einen Filter zu einer Zeitleisten -Ansicht hinzu:
         </tbody>
         </table>
 
-   * Einen Wert für das ausgewählte Feld auswählen.
+   * Select : Ein Wert für das ausgewählte Feld.
 
    ![Tabellenansicht der Filter-Benutzeroberfläche](assets/filter-ui-table-view.png)
 
@@ -414,7 +414,7 @@ So fügen Sie einen Filter zu einer Zeitleisten -Ansicht hinzu:
 1. Klicken Sie links auf die folgenden Operatoren, um anzugeben, wie die Filterbedingungen verbunden werden und angewendet werden sollen:
 
    * **AND**: Alle angegebenen Bedingungen müssen erfüllt sein.
-   * **OR**: Jede der angegebenen Bedingungen muss erfüllt sein.
+   * **ODER**: Eine der angegebenen Bedingungen muss erfüllt sein.
      Dies ist die Standardoption.
 
 1. (Optional) Fügen Sie zusätzliche Filtergruppierungen hinzu und verbinden Sie sie mit den Operatoren **AND** oder **OR**.
@@ -430,7 +430,7 @@ So fügen Sie einen Filter zu einer Zeitleisten -Ansicht hinzu:
    ![Mehrstufiger Filter mit Aufschlüsselung für die Zeitleisten-Ansicht](assets/multi-tiered-filters-with-breakdown-for-timeline-view.png)
 
    Sie können nur in der Zeitleisten -Ansicht nach Aufschlüsselungs-Datensatztypen filtern.
-1. (Optional) Klicken Sie auf **Filter** oder an einer anderen Stelle auf der Seite, um das Feld „Filter“ zu schließen. <!--right now you cannot "clear all" for filters, but this might come later-->
+1. (Optional) Klicken Sie auf **Filter** oder eine andere Stelle auf der Seite, um das Feld „Filter“ zu schließen. <!--right now you cannot "clear all" for filters, but this might come later-->
 
 
 ### Gruppierung hinzufügen
@@ -457,22 +457,22 @@ Beachten Sie beim Arbeiten mit Gruppierungen in der Zeitleisten -Ansicht Folgend
 
 So fügen Sie eine Gruppierung in der Zeitleisten -Ansicht hinzu:
 
-1. Erstellen Sie eine Zeitleisten -Ansicht für einen Datensatztyp, wie im Artikel [Verwalten von Datensatzansichten](/help/quicksilver/planning/views/manage-record-views.md) beschrieben.
-1. Klicken Sie **Gruppierung** in der oberen rechten Ecke der Zeitleisten -Ansicht.
+1. Erstellen Sie eine Zeitleisten-Ansicht für einen Datensatztyp, wie im Artikel [Verwalten von Datensatzansichten](/help/quicksilver/planning/views/manage-record-views.md) beschrieben.
+1. Klicken Sie oben rechts in der Zeitleisten-Ansicht auf **Gruppierung**.
 
-   ![Zeitleisten-Ansicht der Gruppierungs-Benutzeroberfläche mit verknüpften Feldern](assets/grouping-ui-timeline-view-with-linked-fields.png)
+   ![Zeitleisten-Ansicht der Gruppierungsbenutzeroberfläche mit verknüpften Feldern](assets/grouping-ui-timeline-view-with-linked-fields.png)
 
-1. Klicken Sie auf eines der vorgeschlagenen Felder oder klicken Sie auf **Anderes Feld auswählen** und suchen Sie nach einem anderen Feld. Klicken Sie dann auf das Feld, wenn es in der Liste angezeigt wird.
+1. Klicken Sie auf eines der vorgeschlagenen Felder, oder klicken Sie auf **Anderes Feld auswählen**, suchen Sie nach einem anderen Feld und klicken Sie dann auf das Feld, wenn es in der Liste angezeigt wird.
 
    Die Gruppierung wird automatisch auf die Zeitleiste angewendet und die Datensätze werden im Gruppierungsfeld angezeigt.
 1. (Optional) Klicken Sie auf **Bedingung hinzufügen**, um bis zu drei Felder zur Gruppierung hinzuzufügen.
 1. (Optional und bedingt) Wählen Sie je nach Feldtyp, nach dem Sie gruppieren möchten, eine der folgenden Sortieroptionen, um die Gruppierungen entweder in auf- oder absteigender Reihenfolge zu sortieren:
 
-   * **A -> Z** oder **Z -> A** für Felder, Textfelder, Absatzfelder, verbundene Datensätze oder Objekte, Personenfelder auswählen
-   * **0 -> 9** oder **9 -> 0** für Felder vom Typ Zahl, Währung oder Prozentsatz.
+   * **A -> Z** oder **Z -> A** für Select-Felder, Textfelder, Absatzfelder, verbundene Datensätze oder Objekte, Personenfelder
+   * **0 -> 9** oder **9 -> 0** für Zahlen-, Währungs- oder Prozentfelder.
    * **früheste -> neueste** oder **neueste -> früheste** für Datumsfelder
 
-   Die Gruppierungen in der Zeitleisten -Ansicht werden entsprechend sortiert. Die Datensätze innerhalb der Gruppierungen werden in der Reihenfolge ihres **Startdatums) sortiert** was die Standardsortierung ist.
+   Die Gruppierungen in der Zeitleisten -Ansicht werden entsprechend sortiert. Die Datensätze innerhalb der Gruppierungen werden in der Reihenfolge ihres **Startdatums** sortiert, was die Standardsortierung ist.
 
 1. (Optional) Wiederholen Sie die obigen Schritte, um bis zu 3 Gruppierungen hinzuzufügen.
 
@@ -480,16 +480,16 @@ So fügen Sie eine Gruppierung in der Zeitleisten -Ansicht hinzu:
 
    ![Angewendete Gruppierung in der Timeline-Ansicht](assets/grouping-applied-in-timeline-view.png)
 
-1. Ziehen Sie **Feld Datensätze gruppieren nach** Gruppierungen in die richtige Reihenfolge.
+1. Ziehen Sie die Gruppierungen im Feld **Datensätze gruppieren nach** in die richtige Reihenfolge.
 
-1. Wählen Sie **Bereich** Layout“ des Felds **Datensätze gruppieren nach** eine der folgenden Optionen aus:
+1. Wählen Sie im Bereich **Layout** des Felds **Datensätze gruppieren nach** eine der folgenden Optionen aus:
 
    * **Gestapelt**: Gruppierungen werden ohne eingefrorene linke Spalte angezeigt und entsprechen der Breite der Timelines ihrer Elemente.
 
      ![Gestapelte Gruppierung in der Zeitleisten-Ansicht](assets/stacked-grouping-in-timeline-view.png)
    * **Swimlane**: Gruppierungen werden mit einem eingefrorenen linken Bereich angezeigt, der die gruppierten Elemente auflistet und die Gruppierungen entsprechen der Breite der Zeitleisten-Ansicht.
 
-     ![Swimlane-Gruppierung in der Zeitleisten-Ansicht](assets/swimlane-grouping-in-timeline-view.png)
+     ![Gruppierung „Verantwortlicher“ in der Zeitleisten-Ansicht](assets/swimlane-grouping-in-timeline-view.png)
 
    Gruppierungen werden sofort angewendet.
 
@@ -503,27 +503,27 @@ So fügen Sie eine Gruppierung in der Zeitleisten -Ansicht hinzu:
     500 records display by default. There might be more records that belong to the groupings visible on the screen that are not uploaded. Click **Load more** to load all records. 
     </div>
     -->
-1. (Optional) Klicken Sie auf das Symbol **Gruppierung** ![Gruppierungssymbol](assets/grouping-icon.png) in der Symbolleiste, um das **&quot;** Datensätze gruppieren nach“ zu öffnen. Klicken Sie dann auf **Alle erweitern**, um alle Gruppierungen zu erweitern, oder **Alle reduzieren**, um alle Gruppierungen zu reduzieren und nur die benötigten Gruppierungen manuell auszublenden.
+1. (Optional) Klicken Sie auf das Symbol **Gruppierung** ![Gruppierungssymbol](assets/grouping-icon.png) in der Symbolleiste, um das Feld **Datensätze gruppieren nach** zu öffnen. Klicken Sie dann auf **Alle erweitern**, um alle Gruppierungen zu erweitern, oder auf **Alle reduzieren**, um alle Gruppierungen zu reduzieren und nur die benötigten Gruppierungen manuell auszublenden.
 1. (Optional und bedingt) Ziehen Sie die Trennlinie für das linke Bedienfeld per Drag-and-Drop in die Anzeige des Navigationsbereichs, um ihre Breite anzupassen. Die Breite des Bedienfelds jedes Benutzers wird sitzungsübergreifend gespeichert, mit einer Standardbreite für Erstbenutzer.
 1. (Optional) Bewegen Sie bei langen Gruppierungsnamen den Mauszeiger über die Zeile einer Gruppierung, um den vollständigen Namen der Gruppierung in einer QuickInfo anzuzeigen.
 
-1. (Optional) Klicken Sie innerhalb des **Datensätze gruppieren nach** auf das Symbol **x** rechts neben einem Feld, das für die Gruppierung ausgewählt wurde, um die Gruppierung zu entfernen
+1. (Optional) Klicken Sie innerhalb des Felds **Datensätze gruppieren nach** auf das Symbol **x** rechts neben einem Feld, das für die Gruppierung ausgewählt wurde, um die Gruppierung zu entfernen
 
    ODER
 
    Klicken Sie auf **Alle löschen**, um alle Felder zu entfernen.
 
-1. Klicken Sie außerhalb des Felds **Datensätze gruppieren nach**, um es zu schließen.
+1. Klicken Sie auf eine Stelle außerhalb des Felds **Datensätze gruppieren nach**, um es zu schließen.
 1. (Optional) Ziehen Sie Elemente per Drag-and-Drop in die Zeitleisten -Ansicht, um ihre Daten anzupassen.
 
    >[!TIP]
    >
    >Wenn Sie Datensätze von einer Gruppierung in eine andere ziehen, aktualisieren die in der Gruppierung ausgewählten Felder automatisch die Werte der verschobenen Datensätze.
-1. (Optional) Klicken Sie auf **Einstellungen** und dann **Farbe**, um Gruppierungen mit Farbcode zu kennzeichnen. Weitere Informationen finden Sie [&#x200B; Abschnitt „Bearbeiten der Zeitleisten](#edit-the-timeline-view-settings)Anzeigeeinstellungen in diesem Artikel.
+1. (Optional) Klicken Sie auf **Einstellungen** und dann auf **Farbe**, um die Gruppierungen zu farbcodieren. Weitere Informationen finden Sie im Abschnitt [Einstellungen für die Zeitleisten-Ansicht bearbeiten](#edit-the-timeline-view-settings) in diesem Artikel.
 
-1. <span class="preview">(Optional) Nehmen Sie eine Gruppierung in der **Swimlane**- oder **Stacked** Anordnung auf und legen Sie sie an einer anderen Position ab.</span>
+1. <span class="preview">(Optional) Nehmen Sie eine Gruppierung in der Zeitleisten-Ansicht und legen Sie sie an einer anderen Position ab, entweder aus der **Bahn** oder aus der **Gestapelten** Anordnung.</span>
 
-   <span class="preview">Dadurch wird die Gruppierungsreihenfolge geändert und die Sortierung der Gruppierung in &quot;**&quot;**. Weitere Informationen finden Sie im Abschnitt [Sortierung hinzufügen](#add-sort) in diesem Artikel.</span>
+   <span class="preview">Hiermit wird die Gruppierungsreihenfolge geändert und die Sortierung der Gruppierung in **Benutzerdefiniert** geändert. Weitere Informationen finden Sie im Abschnitt [Sortierung hinzufügen](#add-sort) in diesem Artikel.</span>
 
 ### Sortierung hinzufügen
 
@@ -542,31 +542,31 @@ Beachten Sie beim Arbeiten mit der Datensatzsortierung in der Zeitleisten -Ansic
 
 So fügen Sie eine Sortierung in der Zeitleisten -Ansicht hinzu:
 
-1. Erstellen Sie eine Zeitleisten -Ansicht für einen Datensatztyp, wie im Artikel [Verwalten von Datensatzansichten](/help/quicksilver/planning/views/manage-record-views.md) beschrieben.
-1. Klicken Sie **der Symbolleiste** Ansicht auf „Sortieren“.
+1. Erstellen Sie eine Zeitleisten-Ansicht für einen Datensatztyp, wie im Artikel [Verwalten von Datensatzansichten](/help/quicksilver/planning/views/manage-record-views.md) beschrieben.
+1. Klicken Sie in der Symbolleiste der Ansicht auf **Sortieren**.
 
    Der Sortierkasten wird geöffnet.
 
-   ![Sortieren Sie in der Zeitleiste mit Gruppierungssortierung](assets/sort-in-timeline.png)
-1. Wählen Sie aus dem Dropdown-Menü **Datensätze sortieren** und klicken Sie dann entweder auf ein Feld, das in der Liste **Mit einem vorgeschlagenen Feld beginnen** aufgeführt ist, oder klicken Sie auf **Anderes Feld auswählen**, suchen Sie nach dem Feld und klicken Sie auf es, wenn es in der Liste angezeigt wird.
-1. Auswählen der Richtung, in der die Datensatzsortierung angewendet werden soll (alphabetisch, untergeordnet in umgekehrter Reihenfolge usw.)
+   ![In Zeitleiste nach Gruppierungssortierung sortieren](assets/sort-in-timeline.png)
+1. Wählen Sie aus dem Dropdown-Menü **Datensätze sortieren**, klicken Sie dann entweder auf ein Feld, das in der Liste **Mit einem vorgeschlagenen Feld beginnen** aufgeführt ist, oder klicken Sie auf **Anderes Feld auswählen**, suchen Sie dann nach dem Feld und klicken Sie darauf, wenn es in der Liste angezeigt wird.
+1. Select : Die Richtung, in der die Datensatzsortierung angewendet werden soll (alphabetisch, untergeordnet rückwärts usw.).
 
    Die Sortierung eines Textfelds kann beispielsweise A -> Z oder Z -> A lauten.
 
    >[!TIP]
    >
-   ><span class="preview">Wenn die Zeitleisten -Ansicht Gruppierungen enthält und Sie die Gruppierungsreihenfolge manuell neu angeordnet haben, wird die Sortierrichtung als &quot;**&quot;**. </span>
+   ><span class="preview">Wenn die Zeitleisten-Ansicht Gruppierungen enthält und Sie die Gruppierungsreihenfolge manuell neu angeordnet haben, wird die Sortierrichtung als **Benutzerdefiniert** angezeigt. </span>
 
    Die Richtung, in der eine Sortierung angewendet wird, hängt vom Format des ausgewählten Felds ab.
 1. (Optional) Klicken Sie auf **Bedingung hinzufügen**, um bis zu 10 Bedingungen hinzuzufügen.
-1. (Optional) Klicken Sie auf **Alle löschen** um alle Bedingungen zu entfernen.
-1. Wählen Sie aus dem Dropdown-Menü in der oberen linken Ecke des Sortierfelds die Option **Gruppierungen sortieren**.
+1. (Optional) Klicken Sie auf **Alle löschen**, um alle Bedingungen zu entfernen.
+1. Wählen Sie aus dem Dropdown-Menü in der oberen linken Ecke des Sortierfeldes **Gruppierungen sortieren**.
 
    >[!TIP]
    >
-   >Wenn keine Gruppierungen auf die Zeitleisten-Ansicht angewendet werden, ist die Option **Gruppierungen sortieren** nicht verfügbar.
-1. (Optional) Wählen Sie die Richtung aus, in der die Gruppierungssortierung angewendet werden soll (alphabetisch, untergeordnet umgekehrt usw.). Die Richtung, in der eine Sortierung angewendet wird, hängt vom Format des ausgewählten Felds ab.
-1. (Bedingt) Klicken Sie auf **Alle zurücksetzen**, um die Sortierrichtung zurückzusetzen, wenn Sie sie von der Standardeinstellung abgeändert haben.
+   >Wenn auf die Zeitleisten-Ansicht keine Gruppierungen angewendet werden, ist die Option **Gruppierungen sortieren** nicht verfügbar.
+1. (Optional) Select gibt die Richtung an, in der die Gruppierungssortierung angewendet werden soll (alphabetisch, untergeordnet rückwärts usw.). Die Richtung, in der eine Sortierung angewendet wird, hängt vom Format des ausgewählten Felds ab.
+1. (Bedingt) Klicken Sie auf **Alle zurücksetzen**, um die Sortierrichtung zurückzusetzen, wenn Sie sie von der Standardeinstellung aus geändert haben.
 1. Um die Sortierreihenfolge der Felder neu anzuordnen, klicken Sie in der Symbolleiste auf **Gruppierung** und ordnen Sie die Gruppierungen neu an. Die Sortierfeldreihenfolge ändert sich ebenfalls.
 1. (Optional) Um die Gruppierungssortierung zu entfernen, entfernen Sie die Gruppierungen aus der Zeitleisten -Ansicht.
 
@@ -577,9 +577,9 @@ So fügen Sie eine Sortierung in der Zeitleisten -Ansicht hinzu:
 
 Aktualisieren Sie die Einstellungen für die Zeitleisten-Ansicht, um anzugeben, welche Informationen wie im Abschnitt „Zeitleiste“ der Ansicht angezeigt werden sollen.
 
-1. Erstellen Sie eine Zeitleisten -Ansicht für einen Datensatztyp, wie im Artikel [Verwalten von Datensatzansichten](/help/quicksilver/planning/views/manage-record-views.md) beschrieben.
+1. Erstellen Sie eine Zeitleisten-Ansicht für einen Datensatztyp, wie im Artikel [Verwalten von Datensatzansichten](/help/quicksilver/planning/views/manage-record-views.md) beschrieben.
 1. Klicken Sie auf **Einstellungen**.
-1. Klicken Sie **linken Bereich auf** Datum und Uhrzeit“ und wählen Sie dann ein **Startdatum** und ein **Enddatum** aus, die in der Zeitleiste angezeigt werden sollen. Sie können das standardmäßige Start- und Enddatum oder ein beliebiges verfügbares Datumsfeld auswählen.
+1. Klicken Sie im linken Bedienfeld auf **Datum und Uhrzeit** und wählen Sie dann ein **Startdatum** und ein **Enddatum** aus, die auf der Zeitleiste angezeigt werden sollen. Sie können das standardmäßige Start- und Enddatum oder ein beliebiges verfügbares Datumsfeld auswählen.
 
    Die Balken, die die Datensätze darstellen, beginnen an dem Datum, das Sie als Startdatum angeben, und enden an dem Datum, das dem Enddatum entspricht.
 
@@ -589,30 +589,30 @@ Aktualisieren Sie die Einstellungen für die Zeitleisten-Ansicht, um anzugeben, 
    >
    >* Wenn Sie zusätzliche Datensätze mithilfe der Option Aufschlüsselung anzeigen, sind das Start- und Enddatum die Daten des Hauptdatensatzes. Start- und Enddatum für die verbundenen Datensätze in diesem Bereich können nicht ausgewählt werden.
 
-1. (Bedingt und optional) Wenn Sie Workfront-Administrator sind, klicken Sie im Feld „Benutzerdefinierte Quartale verwenden **auf** Zum Setup wechseln **,** den Bereich „Setup“ zu wechseln und benutzerdefinierte Quartale einzurichten. Nach der Einrichtung benutzerdefinierter Quartale können Sie diese in der Ansicht „Zeitleiste“ anstelle der klassischen Quartale anzeigen. Wenn Sie kein Workfront-Administrator sind, können Sie von einem Administrator anfordern, dass die benutzerdefinierten Quartale für Ihr Unternehmen aktiviert werden.
+1. (Bedingt und optional) Wenn Sie Workfront-Administrator sind, klicken Sie im Feld **Benutzerdefinierte Quartale verwenden** auf **Wechseln Sie zu Setup**, um den Bereich „Setup“ aufzurufen und benutzerdefinierte Quartale einzurichten. Nach der Einrichtung benutzerdefinierter Quartale können Sie diese in der Ansicht „Zeitleiste“ anstelle der klassischen Quartale anzeigen. Wenn Sie kein Workfront-Administrator sind, können Sie von einem Administrator anfordern, dass die benutzerdefinierten Quartale für Ihr Unternehmen aktiviert werden.
 
    Weitere Informationen finden Sie unter [Benutzerdefinierte Quartale und Wochen aktivieren](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md).
 
-   ![Benutzerdefinierte Quartale in den Zeitleisten-Anzeigeeinstellungen verwenden](assets/use-custom-quarters-warning-inside-timelive-view-settings.png)
+   ![Warnungen für benutzerdefinierte Quartale in den Zeitleisten-Anzeigeeinstellungen verwenden](assets/use-custom-quarters-warning-inside-timelive-view-settings.png)
 
    >[!TIP]
    >
    >Die Schaltfläche Zum Setup gehen wird nur für Workfront-Admins angezeigt.
 
-1. Klicken Sie **linken** auf „Balkenstil“, um anzugeben, welche Informationen in den Datensatzleisten angezeigt werden sollen.
+1. Klicken Sie im linken Bedienfeld auf **Balkenstil**, um anzugeben, welche Informationen in den Datensatzbalken angezeigt werden sollen.
 
    Mit der Option Aufschlüsselung in der Standardansicht können Sie den Balkenstil des Hauptdatensatzes sowie der verbundenen Datensätze definieren.
 
    Das primäre Feld (oder der Titel) des Datensatzes, wie in der Tabellenansicht des Datensatzes definiert, ist standardmäßig ausgewählt.
    <!--adjust this when the primary field is released??-->
 
-1. (Optional und bedingt) Wenn Sie den Datensätzen Miniaturen hinzugefügt haben, wählen Sie die Option **Miniatur**, um das mit den Datensätzen verknüpfte Bild in der Datensatzleiste anzuzeigen.
+1. (Optional und bedingt) Wenn Sie Datensätzen Miniaturen hinzugefügt haben, wählen Sie die Option **Miniatur**, um das Bild anzuzeigen, das den Datensätzen in der Datensatzleiste zugeordnet ist.
 
    >[!NOTE]
    >
    >    Sie müssen zunächst Miniaturen in der Tabellenansicht hinzufügen, bevor Sie sie in der Zeitleisten -Ansicht anzeigen können. Weitere Informationen finden Sie unter [Hinzufügen einer Miniaturansicht zu einem Datensatz](/help/quicksilver/planning/records/add-thumbnails-to-records.md).
 
-1. Klicken Sie **Feld hinzufügen**, klicken Sie dann in das Feld **Suchfelder** und klicken Sie auf das Feld, das Sie hinzufügen möchten.
+1. Klicken Sie auf **Feld hinzufügen**, klicken Sie dann in das Feld **Suchfelder** und klicken Sie auf das Feld, das Sie hinzufügen möchten.
 
    >[!TIP]
    >
@@ -628,22 +628,22 @@ Aktualisieren Sie die Einstellungen für die Zeitleisten-Ansicht, um anzugeben, 
 
 1. (Optional und bedingt) Wenn die Zeitleiste im Standardmodus angezeigt wird, wählen Sie die Einstellung **Balkendetails abschneiden**. Wenn diese Option aktiviert ist, werden die Informationen in den Datensatzleisten abgeschnitten und nur dann vollständig angezeigt, wenn Sie den Mauszeiger über die Balken bewegen. Diese Einstellung ist standardmäßig deaktiviert und die Datensatzinformationen werden vollständig auf den Balken angezeigt.
 
-   ![Einstellung „Abschneiden aktiviert“ im Feld „Zeitleisten-Einstellungen“ hervorgehoben](assets/truncate-setting-enabled-on-timeline-settings-highlighted.png)
+   ![Einstellung für „Abschneiden“ aktiviert im hervorgehobenen Feld „Zeitleisten-Einstellungen“](assets/truncate-setting-enabled-on-timeline-settings-highlighted.png)
 
    >[!TIP]
    >
    >Die Einstellung Balkendetails abschneiden ist nicht verfügbar, wenn die Zeitleisten -Ansicht im kompakten Modus angezeigt wird.
    >
 
-1. Klicken Sie **linken** auf „Farbe“, um die Farben der Datensätze und Gruppierungen in der Zeitleiste anzupassen.
+1. Klicken Sie im linken Bereich auf **Farbe**, um die Farben der Datensätze und Gruppierungen in der Zeitleiste anzupassen.
 
-   ![Ansicht der Farbregisterkarte „Timeline“](assets/color-tab-timeline-view.png)
+   ![Zeitleisten-Ansicht der Farbregisterkarte](assets/color-tab-timeline-view.png)
 
    Sie können die Farbe des Hauptdatensatzes sowie der verbundenen Datensätze definieren, wenn Sie die Option Aufschlüsselung in der Standardansicht verwenden.
 
-1. (Bedingt und optional) Wenn Sie der Zeitleisten -Ansicht eine Gruppierung hinzugefügt haben, wählen Sie eine der folgenden Optionen aus, um eine Farbe für die Gruppierung im Abschnitt **Gruppierungsfarbe festlegen** festzulegen:
+1. (Bedingt und optional) Wenn Sie der Zeitleisten -Ansicht eine Gruppierung hinzugefügt haben, wählen Sie im Abschnitt **Gruppierungsfarbe festlegen** eine der folgenden Optionen, um eine Farbe für die Gruppierung festzulegen:
 
-   * **Standard (Grau)**: Die Farbe der Gruppierungen wird als Grau festgelegt. Dies ist der Standardwert.
+   * **Standard (grau)**: Für die Gruppierungen ist „grau“ festgelegt. Dies ist der Standardwert.
    * **Feldwerte**: Die Farbe der Gruppierungen entspricht der Farbe des Felds, nach dem Sie gruppieren.
 
    >[!NOTE]
@@ -659,16 +659,16 @@ Aktualisieren Sie die Einstellungen für die Zeitleisten-Ansicht, um anzugeben, 
    >
    >Wenn Sie in der Zeitleisten -Ansicht keine Gruppierungen hinzugefügt haben, wird dieser Abschnitt nicht angezeigt.
 
-1. Wählen Sie im **Datensatzfarbe festlegen** eine der folgenden Optionen aus, um eine Farbe für die Datensätze festzulegen:
+1. Wählen Sie im Abschnitt **Datensatzfarbe festlegen** eine der folgenden Optionen, um eine Farbe für die Datensätze festzulegen:
 
    * **Datensatztyp**: Die Farbe der Datensätze entspricht der Farbe des ausgewählten Datensatztyps. Dies ist die Standardoption.
    * **Feldwerte**: Die Farbe der Datensätze entspricht der Farbe eines von Ihnen angegebenen Felds. Fahren Sie mit Schritt 10 fort. <!--ensure this stays accurate-->
    * **Datensatz**: Die Farbe entspricht den Farben der Datensätze.
    * **Gruppierung**: Die Farbe der Datensätze entspricht der Farbe, die Sie für die Gruppierungen angegeben haben. Diese Option ist abgeblendet, wenn auf die Zeitleisten -Ansicht keine Gruppierungen angewendet wurden.
 
-1. (Bedingt) Wenn Sie **Feldwerte** für die Datensatzfarben ausgewählt haben, wählen Sie ein Feld aus dem Dropdown-Menü **Übereinstimmung der Datensatzfarbe mit** aus.
+1. (Bedingt) Wenn Sie **Feldwerte** für die Datensatzfarben ausgewählt haben, wählen Sie ein Feld aus dem Dropdown-Menü **Datensatzfarbe an** anpassen .
 
-   ![Dropdown-Menü zur Feldauswahl in der Zeitleisten-Ansicht](assets/field-selector-drop-down-menu-timeline-view.png)
+   ![Dropdown-Menü für die Feldauswahl in der Zeitleisten-Ansicht](assets/field-selector-drop-down-menu-timeline-view.png)
 
    Nur Felder mit farbcodierten Optionen werden im Dropdown-Menü angezeigt.
 
@@ -677,6 +677,22 @@ Aktualisieren Sie die Einstellungen für die Zeitleisten-Ansicht, um anzugeben, 
    Wenn Sie kein Feld mit farbcodierten Optionen für den ausgewählten Datensatztyp haben, ist diese Option abgeblendet.
 
 1. (Optional) Wenn Sie die Option **Aufschlüsselung** verwenden, wiederholen Sie die Schritte ab Schritt 4 für jeden in der Zeitleiste angezeigten verbundenen Datensatz.
+
+1. <span class="preview">Klicken Sie auf **Feiertage und Ereignisse**. Wenn Ihr Workfront-Administrator Ihrem System Feiertags- und Ereigniskalender hinzugefügt hat, wählen Sie aus, welche Kalender Sie in Ihrer Zeitleiste sehen möchten.</span>
+
+1. <span class="preview">Wählen Sie aus den folgenden Optionen:</span>
+
+   * <span class="preview">Benutzerdefinierte Select-Ereignisse **&#x200B;**&#x200B;zur Anzeige von Ereignissen</span>
+   * <span class="preview">Select einen Kalender unter **Feiertage**, um die Feiertage dieses Landes anzuzeigen</span>
+
+   <span class="preview">Standardmäßig sind beide Optionen ausgewählt, falls verfügbar.</span>
+
+1. <span class="preview">(Bedingt und optional) Wenn Sie Systemadministrator sind, klicken Sie auf eine der folgenden Optionen, um den Bereich „Setup“ aufzurufen und Ereignisse oder Ferienkalender einzurichten:</span>
+
+   * <span class="preview">**Ereigniskalender bearbeiten**</span>
+   * <span class="preview">**Ferienkalender bearbeiten**</span>
+
+   Weitere Informationen finden Sie unter [Benutzerdefinierte Quartale für Adobe Workfront Planning konfigurieren](/help/quicksilver/planning/architecture/configure-dates-and-events-for-planning.md).
 
 1. Klicken Sie auf **Speichern**.
 
@@ -704,7 +720,7 @@ Beachten Sie Folgendes, wenn Sie die Timeline der Datensätze nach ihren verbund
   Beispielsweise sind Aufgaben mit Projekten in Workfront verbunden. Mit der Aufschlüsselungsfunktion können Sie Projekte anzeigen, die mit Kampagnen in Planning verbunden sind, aber keine Aufgaben, die mit Projekten in Workfront verbunden sind.
 
   Wenn Sie sowohl Portfolios als auch Projekte in der Zeitleistenansicht eines Workfront Planning-Datensatztyps anzeigen möchten, müssen sowohl die Portfolios als auch die Projekte mit dem Planning-Datensatz oder mit einem Datensatz verbunden sein, der mit dem Planning-Datensatz verknüpft ist, dessen Zeitleistenansicht Sie verwalten.
-* Sie können keine Adobe GenStudio Brands anzeigen, die mit Planning-Datensatztypen verbunden sind.
+* Es können keine Adobe GenStudio-Marken angezeigt werden, die mit Planning-Datensatztypen verbunden sind.
 Weitere Informationen finden Sie unter [Verbinden von Datensatztypen](/help/quicksilver/planning/architecture/connect-record-types.md).
 * Sie können nur Datensatztypen anzeigen, die mit mindestens zwei Datumsfeldern verknüpft sind.
 * Die Datumsfelder für die Datensatztypen, die in der Zeitleisten -Ansicht angezeigt werden sollen, müssen in der Tabellenansicht des ausgewählten Datensatztyps als Nachschlagefelder sichtbar sein.
@@ -713,17 +729,17 @@ Weitere Informationen finden Sie unter [Verbinden von Datensatztypen](/help/quic
 
 #### Aufschlüsseln verbundener Datensätze
 
-1. Erstellen Sie eine Zeitleisten -Ansicht für einen Datensatztyp, wie im Artikel [Verwalten von Datensatzansichten](/help/quicksilver/planning/views/manage-record-views.md) beschrieben.
-1. Klicken Sie in den **&#x200B;**- oder **Compact** **-Modi oben rechts in der Zeitleisten** Ansicht auf „Aufschlüsselung“.
-1. Erweitern Sie das **Verknüpften Datensatztyp auswählen** und wählen Sie einen verbundenen Datensatztyp aus. <!--add a new screen shot - submitted a bug to remove the "the"-->
+1. Erstellen Sie eine Zeitleisten-Ansicht für einen Datensatztyp, wie im Artikel [Verwalten von Datensatzansichten](/help/quicksilver/planning/views/manage-record-views.md) beschrieben.
+1. Klicken Sie in den Modi **Standard** oder **Kompakt** oben rechts in der Zeitleisten-Ansicht auf **Aufschlüsselung**.
+1. Erweitern Sie das Feld **Select a linked record type** und wählen Sie einen verbundenen Datensatztyp aus. <!--add a new screen shot - submitted a bug to remove the "the"-->
 
    ![Aufschlüsselungsauswahl und Schaltfläche in der Zeitleisten-Ansicht](assets/breakdown-picker-and-button-on-timeline.png)
 
    >[!TIP]
    >
-   >    Wenn Sie keine verbundenen Datensätze haben oder die verbundenen Datensätze nicht über mindestens zwei Datumsfelder verfügen, ist das Feld **Verknüpften Datensatztyp auswählen** nicht verfügbar.
+   >    Wenn Sie keine verbundenen Datensätze haben oder die verbundenen Datensätze nicht über mindestens zwei Datumsfelder verfügen, ist das Feld **Select a Verknüpfter Datensatztyp** nicht verfügbar.
 
-1. Wählen Sie ein **Startdatum** und ein **Enddatumsfeld**.
+1. Wählen Sie ein **Startdatum** und ein **Enddatumsfeld** aus.
 
    >[!TIP]
    >
@@ -732,7 +748,7 @@ Weitere Informationen finden Sie unter [Verbinden von Datensatztypen](/help/quic
    Ein nach rechts zeigender Pfeil wird auf der Leiste des ausgewählten Datensatzes in der Zeitleiste angezeigt, wenn sie mit anderen Datensätzen verbunden sind.
 1. Klicken Sie auf den nach rechts zeigenden Pfeil, um einen Datensatztyp zu erweitern und seine Verbindungen anzuzeigen. <!--update screen shot at production-->
 
-   ![Kampagnen, die in der Ansicht „Zeitleiste“ nach Programmen aufgeschlüsselt sind](assets/campaigns-broken-down-by-programs-in-timeline-highlighted.png)
+   ![Kampagnen, aufgeschlüsselt nach Programmen in der Ansicht „Zeitleiste“](assets/campaigns-broken-down-by-programs-in-timeline-highlighted.png)
 
    >[!IMPORTANT]
    >
@@ -746,7 +762,7 @@ Weitere Informationen finden Sie unter [Verbinden von Datensatztypen](/help/quic
 
    >[!TIP]
    >
-   >Wählen **Nicht mehr anzeigen** in der **Zur Standardansicht wechseln?** vor dem Wechseln der Ansicht.
+   >Select **Nicht mehr anzeigen** in der **Zur Standardansicht wechseln?** vor dem Wechseln der Ansicht.
    >
    >Diese Einstellung wird nur für den aktuellen Browser gespeichert. Wenn Sie Browser oder Computer wechseln, müssen Sie diese Einstellung erneut auswählen.
    >

@@ -11,10 +11,10 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 13131dd1a22f35a1ff6700575fd3b02c1bdfcf34
+source-git-commit: 11925c0d9486b2714e0e33b99866fcdd45a536c3
 workflow-type: tm+mt
-source-wordcount: '3627'
-ht-degree: 3%
+source-wordcount: '3776'
+ht-degree: 4%
 ---
 
 # Adobe Workfront MCP-Server-Tools
@@ -249,6 +249,31 @@ Produktanforderung: Workfront Planning
 | Ressourcen durchsuchen | `planning_search_resources` | Sucht nach Arbeitsbereichen, Datensatztypen und Ansichten nach Namen. | Lesen |
 | Daten zur Suchfreigabe | `planning_search_sharing_data` | Sucht Benutzende, Gruppen, Teams, Rollen und Unternehmen nach Namen für Freigabe und Berechtigungen. | Lesen |
 | Benutzende suchen | `planning_search_users` | Sucht nach Benutzern mit Paginierungsunterstützung. | Lesen |
+
+<div class="preview">
+
+### Planungskalender
+
+Die Tools beziehen sich auf die regionalen Feiertage und benutzerspezifischen Ereignisse von Planning im Abschnitt Datum und Uhrzeit von Setup.
+
+| Titel | Tool-Name | Funktion | Aktion |
+| ------- | ----------- | -------------- | -------- |
+| Kalenderliste | Planning_GET_CALENDER_LIST | Gibt die Kalenderliste aus. | Lesen |
+| Länder mit einem Urlaubskalender suchen | Planning_GET_HOLIDAY_COUNTRIES | Gibt die für Ferienkalender verfügbaren Länder aus. | Lesen |
+| Urlaubsvorschau | Planning_Preview_Holidays | Zeigen Sie eine Vorschau der Feiertage an, bevor sie einem Kalender hinzugefügt werden. | Lesen |
+| Feiertage suchen | Planning_GET_CALENDER_HOLIDAYS | Gibt die Feiertage in einem Kalender zurück. | Lesen |
+| Kalender-Zeitleiste suchen | Planning_GET_CALENDER_TIMELINE | Gibt die Zeitleiste eines Kalenders zurück. | Lesen |
+| Kalenderereignisse suchen | Planning_Search_Calendar_Events | Sucht nach Ereignissen in einem Kalender. | Lesen |
+| Kalender erstellen | Planning_Create_Calendar | Erstellt einen Kalender. | Schreiben |
+| Kalender aktualisieren | Planning_Update_Calendar | Aktualisiert einen Kalender. | Schreiben |
+| Kalender löschen | Planning_Delete_Calendar | Löscht einen Kalender. | Schreiben |
+| Kalenderereignisse erstellen | Planning_Create_Calendar_Events | Erstellt ein oder mehrere Kalenderereignisse. | Schreiben |
+| Aktualisieren von Kalenderereignissen | Planning_Update_Calendar_Event | Aktualisiert ein Kalenderereignis | Schreiben |
+| Kalenderereignisse löschen | Planning_Delete_Calendar_Events | Löscht ein oder mehrere Kalenderereignisse. | Schreiben |
+
+</div>
+
+
 
 ## Workflow-Tools
 
