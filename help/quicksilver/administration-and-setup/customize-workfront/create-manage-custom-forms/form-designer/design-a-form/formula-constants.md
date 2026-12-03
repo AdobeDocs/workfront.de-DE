@@ -95,14 +95,14 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen in der Dokumentati
 >**Beispiel:** Mit der folgenden Formelkonstanten wird die Anzahl der Tage zwischen dem geplanten Startdatum eines Projekts und einem benutzerdefinierten Veröffentlichungsdatum berechnet.
 >
 ><table style="table-layout:auto">
-&gt; <col>
-&gt; <col>
-&gt; <tbody>
-&gt;  <tr><td role="rowheader">Name</td><td>DaysUntilRelease</td></tr>
-&gt;  <tr><td role="rowheader">Ausdruck</td><td><code>DATEDIFF({DE:releaseDate}, {plannedStartDate})</code></td></tr>
-&gt;  <tr><td role="rowheader">Beschreibung</td><td>Berechnet die Anzahl der Tage zwischen dem geplanten Startdatum und dem Veröffentlichungsdatum.</td></tr>
-&gt; </tbody>
-&gt;</table>
+>&gt; <col>
+>&gt; <col>
+>&gt; <tbody>
+>&gt;  <tr><td role="rowheader">Name</td><td>DaysUntilRelease</td></tr>
+>&gt;  <tr><td role="rowheader">Ausdruck</td><td><code>DATEDIFF({DE:releaseDate}, {plannedStartDate})</code></td></tr>
+>&gt;  <tr><td role="rowheader">Beschreibung</td><td>Berechnet die Anzahl der Tage zwischen dem geplanten Startdatum und dem Veröffentlichungsdatum.</td></tr>
+>&gt; </tbody>
+>&gt;</table>
 >
 >Dieser Ausdruck kombiniert ein natives Feld (`plannedStartDate`) und ein benutzerdefiniertes Feld (`releaseDate`).
 
