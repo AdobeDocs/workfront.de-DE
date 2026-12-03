@@ -5,9 +5,9 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 9a7d78f5d4d248a7335e9ae53e72c42b5eb2a9f0
+source-git-commit: 08273a42d24aa68533cc5c2034a09e85e61e5627
 workflow-type: tm+mt
-source-wordcount: '2682'
+source-wordcount: '2723'
 ht-degree: 9%
 ---
 
@@ -211,8 +211,8 @@ Die Verbesserungen auf dieser Seite sind in der Vorschauumgebung verfügbar. Die
         </tr>
         <tr>
             <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Planungskalender und Timeline-Ereignisse sind jetzt über den Workfront MCP-Server verfügbar</a></p>
-                <p>Sie können jetzt Workfront-Planungskalender, Feiertage und benutzerdefinierte Ereignisse mithilfe der Planungskalendertools im Workfront MCP-Server erstellen und verwalten.</p>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Neue Seite „Mitarbeiter hinzufügen“ für KI-Mitwirkende</a></p>
+                <p>Wenn Sie einen KI-Mitwirkenden hinzufügen, organisiert die neue Seite Mitwirkenden hinzufügen benutzerdefinierte, native und einsatzbereite Adobe-Mitwirkende und fügt einen Bereich Trigger hinzu.</p>
             </td>
             <td><p>3. Dezember 2026</p></td>
             <td><p>17. Dezember 2026</p></td>
@@ -220,8 +220,17 @@ Die Verbesserungen auf dieser Seite sind in der Vorschauumgebung verfügbar. Die
         </tr>
         <tr>
             <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Konfigurieren des vordefinierten KI-Mitarbeiters des Produktionsspezialisten</a></p>
-                <p>Administratoren können jetzt den Produktionsspezialisten, einen vordefinierten KI-Mitwirkenden, als Arbeitsagenten konfigurieren, der Bilder in jeder benötigten Größe erstellt.</p>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Neue einsatzbereite, vordefinierte KI-Mitwirkende</a></p>
+                <p>Sie können jetzt die vordefinierten KI-Mitarbeiter „Metadaten-Manager“, „Produktionsspezialist“, „Versionsvergleich“ und „Kontextzusammenfasser“ über die Seite „Mitarbeiter hinzufügen“ aktivieren.</p>
+            </td>
+            <td><p>3. Dezember 2026</p></td>
+            <td><p>17. Dezember 2026</p></td>
+            <td><p>21. Januar 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Planungskalender und Timeline-Ereignisse sind jetzt über den Workfront MCP-Server verfügbar</a></p>
+                <p>Sie können jetzt Workfront-Planungskalender, Feiertage und benutzerdefinierte Ereignisse mithilfe der Planungskalendertools im Workfront MCP-Server erstellen und verwalten.</p>
             </td>
             <td><p>3. Dezember 2026</p></td>
             <td><p>17. Dezember 2026</p></td>
@@ -693,7 +702,7 @@ Der Desktop Proofing Viewer wurde auf Version 2.3.0 aktualisiert. Dieses Update 
 
 * Das zugrunde liegende Framework (Electron) wurde auf die neueste Version aktualisiert, die auf Chrome Version 156 ausgeführt wird, um Leistungs- und Sicherheitsverbesserungen zu erzielen.
 
-Informationen zum Herunterladen und Aktualisieren der Desktop Proofing Viewer finden Sie unter [Aktualisieren der Desktop Proofing Viewer](https://experienceleague.adobe.com/de/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer).
+Informationen zum Herunterladen und Aktualisieren der Desktop Proofing Viewer finden Sie unter [Aktualisieren der Desktop Proofing Viewer](https://experienceleague.adobe.com/en/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer).
 
 ## Ankündigungen
 
@@ -750,7 +759,7 @@ Informationen zu den Vorgangsrollensätzen finden Sie unter [Erstellen und Verwa
 
 ### Workfront Maintenance Updates
 
-For information about the maintenance updates made during the First Quarter 2027 release, see [Workfront Maintenance Updates](https://experienceleague.adobe.com/docs/workfront-known-issues/releases/current-updates.html?lang=de).
+For information about the maintenance updates made during the First Quarter 2027 release, see [Workfront Maintenance Updates](https://experienceleague.adobe.com/docs/workfront-known-issues/releases/current-updates.html).
 
 -->
 
