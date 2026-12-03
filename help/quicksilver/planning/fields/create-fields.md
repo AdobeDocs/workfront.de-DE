@@ -32,13 +32,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
+source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
 workflow-type: tm+mt
-source-wordcount: '5688'
-ht-degree: 2%
+source-wordcount: '6105'
+ht-degree: 1%
 ---
 <!--
-Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=de ??
+Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=en ??
 -->
 
 <!--
@@ -340,9 +340,9 @@ Einzeilige Textfelder erfassen begrenzte alphanumerische Informationen. Sie kön
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Detailseite des Datensatzes angezeigt wird. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spaltenüberschrift des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
 
-   <!--
-    * <span class="preview">**Make this field's values unique for all records**: Activate this setting if you want the field values for all record of this type to be unique. For example, if this field stores a unique text identifier like Serial code, the code must be unique for each record. If the field is imported in a secondary record space of a global record type, the field restriction applies in the secondary workspace as well. However, the values are restricted only for records that belong to the same workspace. As you create or edit records, any duplicate values are highlighted with a warning. The warning applies for all records, regardless how you create or edit them (manually, through importing them, using  request form, or using the Workfront MCP server). </span>
-    -->
+   * <span class="preview">**Die Werte dieses Felds für alle Datensätze eindeutig machen**: Aktivieren Sie diese Einstellung, wenn alle Feldwerte für alle Datensätze dieses Typs eindeutig sein sollen. Wenn dieses Feld beispielsweise eine eindeutige Textkennung wie Seriencode speichert, muss der Code für jeden Datensatz eindeutig sein. Wenn das Feld in einen sekundären Datensatzbereich eines globalen Datensatztyps importiert wird, gilt die Feldbeschränkung auch im sekundären Arbeitsbereich. Die Werte sind jedoch nur auf Datensätze beschränkt, die zum selben Arbeitsbereich gehören. Beim Erstellen oder Bearbeiten von Datensätzen werden alle doppelten Werte mit einer Warnung hervorgehoben. Die Warnung gilt für alle Datensätze, unabhängig davon, wie Sie sie erstellen oder bearbeiten (manuell, durch Importieren, mithilfe eines Anfrageformulars oder mithilfe des Workfront MCP-Servers). </span>
+
+   * **Feldzugriff**: Geben Sie die Berechtigungen an, die andere Benutzer für dieses Feld haben sollen.
 1. Klicken Sie auf **Erstellen**.
 
    Das neue einzeilige Feld wird dem Datensatztyp als Spalte hinzugefügt und seine Werte können Datensätzen zugeordnet werden.
@@ -369,6 +369,7 @@ Absatzfelder erfassen zusätzliche alphanumerische Informationen über einen Dat
 1. Fügen Sie in die Registerkarte **Neues Feld** folgende Informationen ein:
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Detailseite des Datensatzes angezeigt wird. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
+   * **Feldzugriff**: Geben Sie die Berechtigungen an, die andere Benutzer für dieses Feld haben sollen.
 1. Klicken Sie auf **Erstellen**.
 
    Das neue Absatzfeld wird dem Datensatztyp als Spalte hinzugefügt und seine Werte können Datensätzen zugeordnet werden.
@@ -425,6 +426,7 @@ Sie können ein Feld mit Mehrfachauswahl verwenden, um zusätzliche Informatione
    > ![Umschalter für Wert anzeigen](assets/show-values-toggle-and-choices-with-values.png)
 
 1. (Optional) Verwenden Sie die Auswahlwerte in Ihren API-Aufrufen und anderen Integrationen.
+1. Aktualisieren Sie das Feld **Feldzugriff**, um die Berechtigungen anzugeben, die andere Benutzer für dieses Feld haben sollen.
 
 ### Einzelauswahl {#single-select}
 
@@ -475,6 +477,7 @@ Mit Einzelauswahlfeldern können Sie zusätzliche Informationen in jedem beliebi
    > ![Umschalter für Wert anzeigen](assets/show-values-toggle-and-choices-with-values.png)
 
 1. (Optional) Verwenden Sie die Auswahlwerte in Ihren API-Aufrufen und anderen Integrationen.
+1. Aktualisieren Sie den **Feldzugriff**, um die Berechtigungen anzugeben, die andere Benutzer für dieses Feld haben sollen.
 
 ### Datum {#date}
 
@@ -501,6 +504,7 @@ Sie können ein Datumsfeld verwenden, um zusätzliche Informationen im Datums- u
      * **24hr**: Beispiel: 18:00
      * **12hr**: Beispiel: 18:00 Uhr
      * **Allen Benutzern dieselbe Zeitzone anzeigen**, und dann eine **Zeitzone auswählen**: Wählen Sie diese Option aus, wenn Sie allen Benutzern, die sich das Feld ansehen, denselben Zeitstempel anzeigen möchten, unabhängig von der Zeitzone ihrer Benutzer. Die ausgewählte Zeitzone wird der Spaltenüberschrift für dieses Feld hinzugefügt.
+   * **Feldzugriff**: Geben Sie die Berechtigungen an, die andere Benutzer für dieses Feld haben sollen.
 
 1. Klicken Sie auf **Erstellen**.
 
@@ -520,16 +524,17 @@ Zahlenfeldtypen erfassen Informationen in einem Zahlenformat.
 
 1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Felder von Grund auf neu erstellen](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Zahl** aus.
 
-   ![Feldtyp &#x200B;](assets/number-field-type.png)
+   ![Feldtyp ](assets/number-field-type.png)
 1. Fügen Sie in die Registerkarte **Neues Feld** folgende Informationen ein:
 
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Datensatzseite angezeigt wird.
    * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
-   <!--
-    * <span class="preview">**Make this field's values unique for all records**: Activate this setting if you want the field values for all record of this type to be unique. For example, if this field stores a unique number identifier like Serial number, the number must be unique for each record. If the field is imported in a secondary record space of a global record type, the field restriction applies in the secondary workspace as well. However, the values are restricted only for records that belong to the same workspace. As you create or edit records, any duplicate values are highlighted with a warning. The warning applies for all records, regardless how you create or edit them (manually, through importing them, using  request form, or using the Workfront MCP server). </span>
-    -->
+
+   * <span class="preview">**Die Werte dieses Felds für alle Datensätze eindeutig machen**: Aktivieren Sie diese Einstellung, wenn alle Feldwerte für alle Datensätze dieses Typs eindeutig sein sollen. Wenn dieses Feld beispielsweise eine eindeutige Zahlenkennung wie Seriennummer speichert, muss die Nummer für jeden Datensatz eindeutig sein. Wenn das Feld in einen sekundären Datensatzbereich eines globalen Datensatztyps importiert wird, gilt die Feldbeschränkung auch im sekundären Arbeitsbereich. Die Werte sind jedoch nur auf Datensätze beschränkt, die zum selben Arbeitsbereich gehören. Beim Erstellen oder Bearbeiten von Datensätzen werden alle doppelten Werte mit einer Warnung hervorgehoben. Die Warnung gilt für alle Datensätze, unabhängig davon, wie Sie sie erstellen oder bearbeiten (manuell, durch Importieren, mithilfe eines Anfrageformulars oder mithilfe des Workfront MCP-Servers). </span>
+
    * **Genauigkeit**: Die Anzahl der Dezimalstellen, die Sie für das Feld aufzeichnen möchten. Sie können bis zu 6 Dezimalstellen anzeigen.
    * **Negative Zahlen zulassen**: Wählen Sie diese Option aus, wenn Sie negative Zahlen in diesem Feld zulassen möchten. Diese Option ist standardmäßig deaktiviert.
+   * **Feldzugriff**: Geben Sie die Berechtigungen an, die andere Benutzer für dieses Feld haben sollen.
 
    >[!NOTE]
    >
@@ -569,6 +574,7 @@ Prozentuale Feldtypen erfassen Informationen in einem Zahlenformat, gefolgt von 
      * **Zahl**: Der Prozentwert wird als Zahl angezeigt, gefolgt vom Prozentzeichen.
      * **Balken**: Der Prozentwert wird als Balken neben der Prozentzahl angezeigt. Die Füllfarbe des Balkens gibt den Prozentwert an. Dies ist die Standardauswahl.
      * **Kreis**: Der Prozentwert wird als Umriss eines Kreises neben der Prozentzahl angezeigt. Die Füllfarbe des Umrisses des Kreises gibt den Prozentwert an.
+   * **Feldzugriff**: Geben Sie die Berechtigungen an, die andere Benutzer für dieses Feld haben sollen.
 
    >[!NOTE]
    >
@@ -599,7 +605,8 @@ Währungs -Feldtypen erfassen Informationen in einem Zahlenformat mit vorangeste
    * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
    * **Währung**: Der Währungstyp, den Sie in diesem Feld anzeigen möchten. Dies ist eine Liste der Währungen nach der Internationalen Organisation für Normung (ISO).
    * **Genauigkeit**: Die Anzahl der Dezimalstellen, die Sie für das Feld aufzeichnen möchten. Es können bis zu 6 Dezimalstellen angezeigt werden.
-   * **Negative Zahlen zulassen**: Wählen Sie diese Option aus, wenn Sie negative Währungswerte in diesem Feld zulassen möchten. Diese Option ist standardmäßig deaktiviert.
+   * **Negative Zahlen zulassen**: Verwenden Sie diese Option, wenn Sie negative Währungswerte in diesem Feld zulassen möchten. Diese Option ist standardmäßig deaktiviert.
+   * **Feldzugriff**: Geben Sie die Berechtigungen an, die andere Benutzer für dieses Feld haben sollen.
 
    >[!NOTE]
    >
@@ -620,6 +627,7 @@ Sie können den Feldtyp Kontrollkästchen verwenden, um einem Datensatz eine ein
 1. Fügen Sie in die Registerkarte **Neues Feld** folgende Informationen ein:
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Datensatzseite angezeigt wird. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
+   * **Feldzugriff**: Geben Sie die Berechtigungen an, die andere Benutzer für dieses Feld haben sollen.
 1. Klicken Sie auf **Erstellen**.
 
    Das neue Kontrollkästchen-Feld wird dem Datensatztyp als Spalte hinzugefügt und seine Werte können Datensätzen zugeordnet werden.
@@ -639,6 +647,7 @@ Weitere Informationen finden Sie unter Übersicht über [Formelfelder](/help/qui
    * **Name**: Geben Sie einen Namen für das neue Feld ein.
    * **Beschreibung**: Fügen Sie Informationen über das neue Feld hinzu. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
    * **Formel**: Beginnen Sie mit der Eingabe mindestens eines Zeichens, um auf einen Ausdruck zuzugreifen, und wählen Sie diesen aus, wenn er in der Liste angezeigt wird.
+   * **Feldzugriff**: Geben Sie die Berechtigungen an, die andere Benutzer für dieses Feld haben sollen.
 
 1. Klicken Sie auf den ausgewählten Ausdruck, um die Definition anzuzeigen und ihre Formatierung anzuzeigen.
 
@@ -663,7 +672,7 @@ Weitere Informationen finden Sie unter Übersicht über [Formelfelder](/help/qui
    >
    >* Sie können auf ein Feld verweisen, das bis zu vier Felder (und Objekte) vom aktuellen Datensatztyp entfernt ist. Wenn Sie z. B. ein Formelfeld für eine Aktivitätsdatensatzart (1) erstellen und die Aktivität mit der Kampagnendatensatzart (2) verknüpft ist, die mit einem Workfront-Projekt (3) verbunden ist, können Sie in der Formel, die Sie für die Aktivitätsdatensatzart erstellen, auf das Budgetfeld (4) des Projekts verweisen.
    >
-   >![Beispiel für ein Formelprojekt: Vier Felder für Budget entfernt &#x200B;](assets/formula-example-project-budget-four-fields-removed.png)
+   >![Beispiel für ein Formelprojekt: Vier Felder für Budget entfernt ](assets/formula-example-project-budget-four-fields-removed.png)
    >
 
 1. (Optional) Klicken Sie auf **Maximieren**, um das Feld Formel in einem größeren Bereich zu öffnen.
@@ -733,6 +742,8 @@ Mit dem Feldtyp Personen können Sie einen Benutzer zu einem Datensatz hinzufüg
    >[!TIP]
    >
    >Wenn Sie in dieser Einstellung Benutzer deaktivieren, die als Standardbenutzer ausgewählt wurden, werden die Namen der Benutzer als Standard beibehalten. Der deaktivierte Benutzer wird nicht aus dem Feldwert entfernt, und es gibt für andere keinen Hinweis darauf, dass der Benutzer deaktiviert wurde.
+
+1. Aktualisieren Sie das Feld **Feldzugriff**, um die Berechtigungen anzugeben, die andere Benutzer für dieses Feld haben sollen.
 
 1. Klicken Sie auf **Erstellen**.
 
@@ -819,14 +830,14 @@ Mit dem Feldtyp Datum der letzten Änderung können Sie einem Datensatz das Datu
 
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Datensatzseite angezeigt wird. <!--this might change and they might prepopulate it with "Created date"-->
    * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
-   * **Datumsformat**: Wählen Sie aus den folgenden Formaten:
+   * **Datumsformat**: Select in den folgenden Formaten:
 
      * **Gebietsschema**: Entspricht dem Gebietsschema Ihres Browsers.
      * **Standard**: 05/16/2023
      * **Lang**: 16. Mai 2023
      * **Europäisch**: 16/05/2023
      * **ISO**: 16.05.2023
-   * **Uhrzeit einschließen**: Wählen Sie diese Option aus, wenn Sie einen Zeitstempel einbeziehen möchten. Diese Option ist standardmäßig deaktiviert. Nach dem Speichern des Felds kann keine Zeit eingeschlossen werden.
+   * **Uhrzeit einbeziehen**: Select verwendet diese Option, wenn Sie einen Zeitstempel einbeziehen möchten. Diese Option ist standardmäßig deaktiviert. Nach dem Speichern des Felds kann keine Zeit eingeschlossen werden.
 
      Wählen Sie aus den folgenden Optionen aus:
 

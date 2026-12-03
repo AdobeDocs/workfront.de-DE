@@ -3,9 +3,9 @@ user-guide-title: Handbuch für Workfront
 user-guide-description: Nutzen Sie die Dokumente, Tutorials und zusätzlichen Ressourcen, um zu erfahren, wie Sie Adobe Workfront in Ihrem Unternehmen implementieren und effektiv nutzen können.
 role: User
 feature-set: Workfront
-source-git-commit: d1b135e77f5cc702d46306c7dd7efaba08fb58b1
+source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
 workflow-type: tm+mt
-source-wordcount: '14779'
+source-wordcount: '14786'
 ht-degree: 90%
 ---
 # Handbuch für Workfront {#using}
@@ -2252,6 +2252,7 @@ ht-degree: 90%
     * [Überblick über arbeitsbereichsübergreifende Eintragstypen](planning/architecture/cross-workspace-record-types-overview.md)
     * [Konfigurieren von arbeitsbereichsübergreifenden Funktionen für Eintragstypen](planning/architecture/configure-record-type-cross-workspace-capabilities.md)
     * [Konfigurieren von Geschäftsregeln für Datensatztypen](planning/architecture/configure-business-rules.md)
+    * [Benutzerdefinierte Quartale für Adobe Workfront Planning konfigurieren](planning/architecture/configure-dates-and-events-for-planning.md)
     * [Konfigurieren des Bereichs „Einstellungen“ eines Eintragstyps](planning/architecture/configure-record-type-settings.md)
     * [Hinzufügen vorhandener Eintragstypen aus einem anderen Arbeitsbereich](planning/architecture/add-existing-record-types-from-another-workspace.md)
     * [Überblick über das Verbinden von Eintragstypen](planning/architecture/connect-record-types-overview.md)
@@ -2370,7 +2371,7 @@ ht-degree: 90%
       * [Erfassen der Zeit mit dem Adobe Workfront-Plug-in](workfront-integrations-and-apps/adobe-workfront-for-creative-cloud/wf-cc-log-time.md)
       * [Verwalten von  [!DNL Adobe Workfront] -Benachrichtigungen über Adobe Creative Cloud](/help/quicksilver/workfront-integrations-and-apps/adobe-workfront-for-creative-cloud/wf-cc-notifications.md)
     * Hochladen von Dokumenten und Korrekturabzügen mit dem Adobe Workfront-Plug-in für Creative Cloud-Anwendungen {#upload-docs-proofs-wf-cc}
-      * {hide-from-toc}[Dokumente und Korrekturabzüge von der  [!DNL Adobe Workfront plugin]  in die  [!DNL Creative Cloud] hochladen](workfront-integrations-and-apps/adobe-workfront-for-creative-cloud/upload-documents-and-proofs.md)
+      * {hide-from-toc}[Dokumente und Korrekturabzüge von der  [!DNL Adobe Workfront plugin]  in die  [!DNL Creative Cloud]](workfront-integrations-and-apps/adobe-workfront-for-creative-cloud/upload-documents-and-proofs.md) hochladen
       * [Hochladen von Dokumenten und Korrekturabzügen mit dem Adobe Workfront-Plug-in für Creative Cloud-Anwendungen](workfront-integrations-and-apps/adobe-workfront-for-creative-cloud/wf-cc-docs-proofs-toc.md)
       * [Hochladen von Korrekturabzügen aus Photoshop](workfront-integrations-and-apps/adobe-workfront-for-creative-cloud/wf-cc-proofs-ps.md)
       * [Hochladen von Dokumenten aus Photoshop](workfront-integrations-and-apps/adobe-workfront-for-creative-cloud/wf-cc-docs-ps.md)

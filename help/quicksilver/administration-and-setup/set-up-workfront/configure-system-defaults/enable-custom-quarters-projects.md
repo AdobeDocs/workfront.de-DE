@@ -27,32 +27,37 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
 workflow-type: tm+mt
-source-wordcount: '615'
-ht-degree: 6%
+source-wordcount: '543'
+ht-degree: 7%
 ---
-# Benutzerdefinierte Quartale und Wochen aktivieren
+# Benutzerdefinierte Quartale für Workfront-Projekte aktivieren
 
 <!--Audited: 03/2026-->
 
+<!-- NEW NOTE IN DECEMBER 2026: LEAVE THIS JUST AS A WORKFRONT ARTICLE, TAKE PLANNING OUT! AND LINK THE PLANNING ARTICLE TO IT-->
+
 <!--remove Production and Preview references at release-->
 
-<!--
+<span class="preview">Die hervorgehobenen Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Sie ist nur in der Vorschau -Umgebung für alle Kunden verfügbar. Nach den monatlichen Releases in der Produktion stehen dieselben Funktionen auch in der Produktionsumgebung für Kunden zur Verfügung, die schnelle Releases aktiviert haben. </span>
 
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the monthly releases to Production, the same features are also available in the Production environment for customers who enabled fast releases. </span>   
+<span class="preview">Informationen zu Schnellversionen finden Sie unter [Aktivieren oder Deaktivieren von Schnellversionen für Ihre Organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
 
 Zu Berichtszwecken können Sie benutzerdefinierte Quartale erstellen, wenn die Quartale Ihres Unternehmens auf bestimmten Kriterien basieren, die keine Kalenderdaten sind (z. B. Geschäftstage oder Einkaufstage).
 
 Je nachdem, welche Produkte Ihr Unternehmen gekauft hat, können Sie die folgende Anzahl von Quartalen in Ihrem Workfront-Setup-Bereich konfigurieren:
 
-* Kunden, die nur [!DNL Workfront] erworben haben, können bis zu acht benutzerdefinierte Quartale für ihr [!DNL Adobe Workfront] konfigurieren.
-* Kunden, die [!DNL Workfront] und [!DNL Workfront Planning] erworben haben, können bis zu 100 Quartale für ihr [!DNL Workfront] konfigurieren, die auch in [!DNL Planning] verfügbar sind.
+* Kunden, die nur [!DNL Workfront] erworben haben, können bis zu acht benutzerdefinierte Quartale für ihr [!DNL Adobe Workfront]-System konfigurieren.
+* Kunden, die [!DNL Workfront] und [!DNL Workfront Planning] erworben haben, können bis zu 100 Quartale für ihr [!DNL Workfront]-System konfigurieren, die auch in [!DNL Planning] verfügbar sind.
 
-* Kunden, die [!DNL Workfront] und [!DNL Workfront Planning] erworben haben, können benutzerdefinierte Wochen für jedes benutzerdefinierte Quartal konfigurieren. Die benutzerdefinierten Wochen sind in den [!DNL Planning] Zeitleisten-Ansichten sichtbar.
+* Kunden, die [!DNL Workfront] und [!DNL Workfront Planning] erworben haben, können benutzerdefinierte Wochen für jedes benutzerdefinierte Quartal konfigurieren. Die benutzerdefinierten Wochen sind in den Zeitleisten-Ansichten [!DNL Planning] sichtbar.
+
+>[!IMPORTANT]
+>
+>In diesem Artikel wird beschrieben, wie Sie benutzerdefinierte Quartale konfigurieren können, wenn Ihr Unternehmen ein Adobe Workfront-Paket ohne Planungspaket erworben hat. Informationen zum Einrichten benutzerdefinierter Quartale, wenn Ihr Unternehmen Workfront Planning erworben hat, finden Sie unter [Benutzerdefinierte Quartale für Adobe Workfront Planning konfigurieren](/help/quicksilver/planning/architecture/configure-dates-and-events-for-planning.md).
+
 
 ## Zugriffsanforderungen
 
@@ -129,111 +134,45 @@ When we release fiscal weeks, replace the table above with this:
 
 -->
 
-
-## Benutzerdefinierte Quartale für Ihr [!DNL Workfront] einrichten
-
-<!--
-Setting up custom quarters differs depending on which environment you use. 
-
-### Set up custom quarters for your [!DNL Workfront] system in the Production environment
+## Benutzerdefinierte Quartale für Ihr [!DNL Workfront]-System einrichten
 
 {{step-1-to-setup}}
 
-1. Click **[!UICONTROL Custom Quarters]**.
+1. Klicken Sie in der Produktionsumgebung auf **[!UICONTROL Benutzerdefinierte Quartale]**.
 
-1. Select **[!UICONTROL Enable Custom Quarters]**.
+1. <span class="preview">(Bedingt) Klicken Sie in der Vorschau-Umgebung auf **[!UICONTROL Daten und Ereignisse]**</span>
 
-1. Type a name for the custom quarter, such as "Fiscal Q1 2021."
-1. Select start and end dates for the custom quarter.
+   <span class="preview">Die Seite **Benutzerdefinierte Quartale** wird im Abschnitt **Daten und Ereignisse** geöffnet.</span>
 
-   ![Custom quarters](assets/custom-quarters-nwe.png)
+1. Select **[!UICONTROL Benutzerdefinierte Quartale aktivieren]**.
 
-1. (Optional) Click **[!UICONTROL Add Custom Quarter]** to add additional custom quarters to the system.
+1. Geben Sie einen Namen für das benutzerdefinierte Quartal ein, z. B. „Geschäftsjahr 1 2021“.
+1. Start- und Enddatum von Select für das benutzerdefinierte Quartal.
 
-      >[!IMPORTANT]
-      >
-      > If your company purchased [!DNL Workfront Planning], you cannot save your custom quarters if there are gaps or overlaps between the quarters. 
-      >![Custom quarters with overlap warning](assets/custom-quarters-with-overlap-warning.png)
-      >Gaps and overlaps between the quarters are allowed for [!DNL Workfront] only customers. 
+   ![Benutzerdefinierte Quartale](assets/custom-quarters-nwe.png)
 
-1. (Optional and conditional) If your company purchased only [!DNL Workfront], without [!DNL Workfront Planning], create a reporting element that refers to the fiscal quarters.
-
-   **Example:** Create a filter for a [!UICONTROL project] list and include the Planned Completion Date of a project referencing the custom quarters.
-
-   ![Project filter with custom quarters](assets/example-of-project-filter-with-custom-quarters.png)
-
-   The references to "This Quarter", "Next Quarter", and "Last Quarter" are replaced with new references to the custom quarters.
-
-   For information about reporting elements, see [Reporting elements: filters, views, and groupings](../../../reports-and-dashboards/reports/reporting-elements/reporting-elements-filters-views-groupings.md).
-
-   For information about creating filters, see [Create or edit filters in [!DNL Adobe Workfront]](../../../reports-and-dashboards/reports/reporting-elements/create-filters.md).
-1. (Optional and conditional) If your company purchased Workfront Planning and you have access to [!DNL Workfront Planning], go to a record type page and open a timeline view. The view displays the new custom quarters. 
-For information, see [Manage the timeline view](/help/quicksilver/planning/views/manage-the-timeline-view.md). 
-
-<div class="preview">
-
-### Set up custom quarters for your [!DNL Workfront] system in the Preview environment
-
--->
-
->[!NOTE]
->
->Wenn Ihr Unternehmen ein Planungspaket zusätzlich zu einem Workflow-Paket erworben hat oder wenn es Workfront Planning als eigenständiges Paket erworben hat, können Sie zusätzlich zu benutzerdefinierten Quartalen benutzerdefinierte Wochen konfigurieren.
-> 
->Benutzerdefinierte Wochen sind für Workfront-Berichte und -Listen nicht verfügbar.
-
-{{step-1-to-setup}}
-
-1. Klicken Sie auf **[!UICONTROL Benutzerdefinierte Quartale]**.
-
-1. Wählen Sie **[!UICONTROL Benutzerdefinierte Quartale aktivieren]** aus.
-
-1. Geben Sie einen Namen für das benutzerdefinierte Quartal ein. Beispiel: „Geschäftsjahr 1 2021“.
-1. Wählen Sie das Start- und Enddatum für das benutzerdefinierte Quartal aus.
-
-1. (Optional) Wählen Sie die Option **Startet eine neue benutzerdefinierte**.
-
-   Wenn diese Option ausgewählt ist, wird der Beginn des benutzerdefinierten Quartals als der Beginn der ersten benutzerdefinierten Woche des Quartals in der Ansicht „Planning-Zeitleiste“ festgelegt.
-1. (Optional) Wählen Sie im Bereich **Benutzerdefiniertes Wochen** Label-Format **Format** für die benutzerdefinierten Wochen-Labels aus. Wählen Sie aus den folgenden Optionen:
-
-   * **W1, W2, W3 …** . Dies ist das Standardformat.
-   * **FW1, FW2, FW3 …**
-   * **Woche1, Woche 2, Woche 3, …**
-   * **Benutzerspezifisch**
-
-1. (Bedingt) Wenn Sie **Benutzerdefiniert** für das Feld **Format** ausgewählt haben, geben Sie einen **benutzerdefinierten Titel** ein, um die benutzerdefinierten Wochen anzugeben.
-
-   Benutzerdefinierte Wochen werden in Zeitleisten-Ansichten für die Planung angezeigt.
-
-   >[!TIP]
-   >
-   >Beim Hinzufügen einer benutzerdefinierten Beschriftung können Sie bis zu 100 Zeichen eingeben.
-   >
-   >Sie können den Namen der ersten Woche angeben, und in den folgenden Wochen wird dieselbe Bezeichnung gefolgt von einer fortlaufenden Nummer verwendet.
-   >
-   >Beispiel: Bei einer **benutzerdefinierten Beschriftung** „Geschäftswoche“ werden die Beschriftungen „Geschäftswoche 1, Geschäftswoche 2, Geschäftswoche 3 …“ hinzugefügt für den Rest der Wochen in der Sequenz.
-
-1. (Optional) Klicken Sie **[!UICONTROL Benutzerdefiniertes Quartal hinzufügen]**, um dem System zusätzliche benutzerdefinierte Quartale hinzuzufügen.
+1. (Optional) Klicken Sie auf **[!UICONTROL Benutzerdefiniertes Quartal hinzufügen]**, um dem System zusätzliche benutzerdefinierte Quartale hinzuzufügen.
 
    >[!IMPORTANT]
    >
    > Wenn Ihr Unternehmen [!DNL Workfront Planning] gekauft hat, können Sie Ihre benutzerdefinierten Quartale nicht speichern, wenn es Lücken oder Überschneidungen zwischen den Quartalen gibt.
-   >![Benutzerdefinierte Quartale mit Überschneidungswarnung](assets/custom-quarters-with-overlap-warning-red-outline.png)
+   >![Benutzerdefinierte Quartale mit Überschneidungswarnung](assets/custom-quarters-with-overlap-warning.png)
    >Lücken und Überschneidungen zwischen den Quartalen sind nur für [!DNL Workfront] Kunden zulässig.
 
-1. (Optional und bedingt) Um die benutzerdefinierten Quartale in Workfront anzuzeigen, erstellen Sie ein Berichterstellungselement, das auf die benutzerdefinierten Quartale verweist.
+1. (Optional und bedingt) Wenn Ihr Unternehmen nur [!DNL Workfront], aber nicht [!DNL Workfront Planning] gekauft hat, erstellen Sie ein Berichterstellungselement, das sich auf das Geschäftsquartal bezieht.
 
-   **Beispiel** Erstellen Sie einen Filter für eine [!UICONTROL Projekt]Liste und geben Sie das geplante Abschlussdatum eines Projekts an, das auf die benutzerdefinierten Quartale verweist.
+   **Beispiel:** Erstellen Sie einen Filter für eine [!UICONTROL Projekt]-Liste und geben Sie das geplante Abschlussdatum eines Projekts an, das auf die benutzerdefinierten Quartale verweist.
 
    ![Projektfilter mit benutzerdefinierten Quartalen](assets/example-of-project-filter-with-custom-quarters.png)
 
    Die Verweise auf „Dieses Quartal“, „Nächstes Quartal“ und „Letztes Quartal“ werden durch neue Verweise auf die benutzerdefinierten Quartale ersetzt.
 
-   Informationen zu Berichtselementen finden Sie unter [Berichtselemente: Filter, Ansichten und Gruppierungen](../../../reports-and-dashboards/reports/reporting-elements/reporting-elements-filters-views-groupings.md).
+   Informationen zu Berichterstellungselementen finden Sie unter [Berichterstellungselemente: Filter, Ansichten und Gruppierungen](../../../reports-and-dashboards/reports/reporting-elements/reporting-elements-filters-views-groupings.md).
 
    Informationen zum Erstellen von Filtern finden Sie unter [Erstellen oder Bearbeiten von Filtern in [!DNL Adobe Workfront]](../../../reports-and-dashboards/reports/reporting-elements/create-filters.md).
-1. (Optional und bedingt) Um benutzerdefinierte Quartale und Wochen in Workfront Planning anzuzeigen, gehen Sie zu einer Datensatztypseite und öffnen Sie eine Zeitleisten -Ansicht. Die Ansicht zeigt die neuen benutzerdefinierten Quartale und Wochen an.
+1. (Optional und bedingt) Wenn Ihr Unternehmen Workfront Planning erworben hat und Sie Zugriff auf [!DNL Workfront Planning] haben, navigieren Sie zu einer Datensatztypseite und öffnen Sie eine Zeitleisten -Ansicht. Die Ansicht zeigt die neuen benutzerdefinierten Quartale an.
+Weitere Informationen finden Sie unter [Verwalten der Timeline-Ansicht](/help/quicksilver/planning/views/manage-the-timeline-view.md).
 
-   Weitere Informationen finden Sie unter [Verwalten der Timeline-Ansicht](/help/quicksilver/planning/views/manage-the-timeline-view.md).
+
 
 
