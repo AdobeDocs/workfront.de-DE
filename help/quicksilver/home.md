@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e6e1bd35cc525995ea48509b48640fb9f24a6c23
+source-git-commit: 21c508e2d95c9b73d1ffeaf2f5c701b9e3ef7a9b
 workflow-type: tm+mt
 source-wordcount: '481'
 ht-degree: 93%
@@ -46,16 +46,16 @@ Willkommen auf der Homepage für Adobe Workfront und zugehörige technische Doku
 * [Veröffentlichungen von Adobe Workfront-Planung](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-26-q4.md)
 * [Veröffentlichungen von Adobe Workfront Fusion](https://experienceleague.adobe.com/de/docs/workfront-fusion/using/fusion-release-activity/fusion-release-activity)
 
->[!TAB Versionen  2027]
+>[!TAB Versionen 2027]
 
 * [Übersicht über die Version im ersten Quartal 2027](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-release-overview.md)
 * [Veröffentlichungen von Adobe Workfront-Planung](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md)
 * [Adobe Workfront Fusion-Veröffentlichungen](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md)
 
 
->[!TAB Versionen  2026]
+>[!TAB Versionen 2026]
 
-* [Versionsübersicht für das vierte Quartal 2026](/help/quicksilver/product-announcements/product-releases/26-q4-release-activity/26-q4-release-overview.md)
+* [Versionsübersicht 4. Quartal 2026](/help/quicksilver/product-announcements/product-releases/26-q4-release-activity/26-q4-release-overview.md)
 * [Versionsübersicht für das dritte Quartal 2026](/help/quicksilver/product-announcements/product-releases/26-q3-release-activity/26-q3-release-overview.md)
 * [Übersicht über die Version 2026 im zweiten Quartal](/help/quicksilver/product-announcements/product-releases/26-q2-release-activity/26-q2-release-overview.md)
 * [Überblick über die Version vom ersten Quartal 2026](/help/quicksilver/product-announcements/product-releases/26-q1-release-activity/26-q1-release-overview.md)
@@ -157,4 +157,7 @@ Die Suche in der Dokumentation kann bei strategischer Vorgehensweise effizienter
 ### Antwortsuche in Community-Foren
 
 * **Fragen stellen**: Wenn Sie in der Dokumentation keine Antwort auf Ihre Frage finden, versuchen Sie es mit einem Beitrag in den [Workfront Community-Foren](https://experienceleaguecommunities.adobe.com/t5/workfront/ct-p/workfront?profile.language=de), wo Ihnen andere Benutzende und Fachleute weiterhelfen können.
+
+
+
 

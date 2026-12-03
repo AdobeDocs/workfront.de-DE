@@ -28,12 +28,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 039e2feb5b235023f23405bc17f098cf0872e294
+source-git-commit: 7da34e4e87518dc88dab658c9cc198ca9eef4c0a
 workflow-type: tm+mt
-source-wordcount: '3574'
+source-wordcount: '3612'
 ht-degree: 2%
 ---
 # Hinzufügen von Logikregeln zu benutzerdefinierten Formularen und Feldern
+
+{{preview-fast-release-general}}
 
 Mit logischen Regeln können Sie die Felder in Ihrem Formular weiter anpassen.
 
@@ -76,15 +78,15 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen in der Dokumentati
 
 Benutzerdefinierte Formulare zeigen Symbole an, um anzugeben, wann die Logik auf die Felder angewendet wird.
 
-Klicken Sie **der Kopfzeile** Formular-Designer auf „Logik anzeigen“, um die Symbole für die verschiedenen Feldlogiktypen ein- oder auszublenden.
+Klicken Sie auf **Logik anzeigen** in der Kopfzeile von Form Designer, um die Symbole für die verschiedenen Feldlogiktypen ein- oder auszublenden.
 
 | Symbol | Definition |
 | --- | --- |
-| ![Anzeigelogik für Zielfeld](assets/display-logic-bottom-right.png) | Das Feld ist das Zielfeld, auf das die Anzeigelogik angewendet wird. Wenn eine bestimmte Auswahl im Formular vorgenommen wird, wird dieses Feld angezeigt. |
+| ![Logik für Zielfeld anzeigen](assets/display-logic-bottom-right.png) | Das Feld ist das Zielfeld, auf das die Anzeigelogik angewendet wird. Wenn eine bestimmte Auswahl im Formular vorgenommen wird, wird dieses Feld angezeigt. |
 | ![Logiksymbol für Referenzfeld anzeigen](assets/display-logic-bottom-left.png) | Das Feld ist das Referenzfeld für die Anzeigelogik. Eine bestimmte Auswahl oder ein bestimmter Wert in diesem Feld zeigt das Zielfeld an. |
 | ![Logik für Zielfeld überspringen](assets/skip-logic-bottom-right.png) | Das Feld ist das Zielfeld, auf das die Logik zum Überspringen angewendet wird. Eine bestimmte Auswahl oder ein bestimmter Wert in diesem Feld überspringt andere Felder und wechselt direkt zum Referenzfeld. |
 | ![Logiksymbol für Referenzfeld überspringen](assets/skip-logic-bottom-left.png) | Das Feld ist das Referenzfeld für die Logik zum Überspringen . Wenn für das Zielfeld eine bestimmte Auswahl getroffen wurde, springt das Formular zu diesem Feld weiter und die Felder dazwischen werden ausgeblendet. |
-| ![Validierungslogik für das Zielfeld](assets/validation-logic-icon.png) | Das Feld ist das Zielfeld, auf das die Validierungslogik angewendet wird. Eine bestimmte Auswahl oder ein bestimmter Wert im Referenzfeld bestimmt, ob die Validierung fehlschlägt. Zielfeld und Referenzfeld können für die Validierungslogik identisch sein. |
+| ![Validierungslogik für Zielfeld](assets/validation-logic-icon.png) | Das Feld ist das Zielfeld, auf das die Validierungslogik angewendet wird. Eine bestimmte Auswahl oder ein bestimmter Wert im Referenzfeld bestimmt, ob die Validierung fehlschlägt. Zielfeld und Referenzfeld können für die Validierungslogik identisch sein. |
 | ![Validierungslogik für Referenzfeld](assets/validation-logic-reference-field.png) | Das Feld ist das Referenzfeld für die Validierungslogik. Eine bestimmte Auswahl oder ein bestimmter Wert in diesem Feld bestimmt, ob die Validierung im Zielfeld fehlschlägt. Zielfeld und Referenzfeld können für die Validierungslogik identisch sein. |
 | ![Standardwertlogik für Zielfeld](assets/default-value-logic-icon.png) | Das Feld ist das Zielfeld, auf das die Standardwertlogik angewendet wird. Eine bestimmte Auswahl oder ein bestimmter Wert im Referenzfeld bestimmt den Standardwert. Das Zielfeld und das Referenzfeld können für die Standardwertlogik identisch sein. |
 | ![Standardwertlogik für Referenzfeld](assets/default-value-logic-reference-field.png) | Das Feld ist das Referenzfeld für die Standardwertlogik. Eine bestimmte Auswahl oder ein bestimmter Wert in diesem Feld bestimmt den Standardwert im Zielfeld. Das Zielfeld und das Referenzfeld können für die Standardwertlogik identisch sein. |
@@ -97,7 +99,7 @@ Klicken Sie **der Kopfzeile** Formular-Designer auf „Logik anzeigen“, um die
 
 Wählen Sie nur zur Anzeige und zum Überspringen der Logik ein Feld aus, um die vorhandenen Logikregeln in den Feldeinstellungen anzuzeigen.
 
-![Logische Regeln](assets/form-designer-view-only-logic.png)
+![Logikregeln](assets/form-designer-view-only-logic.png)
 
 ## Überlegungen zur Verwendung der Anzeigelogik und zum Überspringen der Logik
 
@@ -130,27 +132,27 @@ Die Anzeigelogik definiert, welche benutzerdefinierten Felder im Formular angeze
 
 {{step-1-to-setup}}
 
-1. Klicken Sie **Benutzerdefinierte Forms**.
-1. Ein neues benutzerdefiniertes Formular erstellen oder ein vorhandenes Formular öffnen. Siehe [Erstellen eines benutzerdefinierten Formulars](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md) für Details.
+1. Klicken Sie auf **Benutzerdefinierte Forms**.
+1. Ein neues benutzerdefiniertes Formular erstellen oder ein vorhandenes Formular öffnen. Detaillierte Informationen finden Sie unter [Erstellen eines benutzerdefinierten Formulars](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
 1. Fügen Sie dem Formular nach Bedarf Felder hinzu. Mindestens ein Multiple-Choice-Feld (Optionsfeld, Dropdown oder Kontrollkästchen) muss vor dem Zielfeld positioniert werden, das angezeigt wird.
-1. Wählen Sie das Zielfeld aus und klicken Sie auf **Logik**.
-1. Wählen Sie die **Anzeige** im Logikgenerator aus.
-1. Klicken Sie **Anzeigeregel hinzufügen**.
+1. Fügen Sie das Zielfeld in Select ein und klicken Sie auf **Logik hinzufügen**.
+1. Select zeigt die Registerkarte **Anzeigen** im Logikgenerator an.
+1. Klicken Sie auf **Anzeigeregel hinzufügen**.
 
-   ![Display Logic Builder](assets/simple-display-logic1.png)
+   ![Logik-Builder anzeigen](assets/simple-display-logic1.png)
 
 1. Gehen Sie wie folgt vor, um die Logikanweisung im Builder zu erstellen.
 
    1. Die erste Option besteht darin, das definierende Feld auszuwählen. Dies ist das Feld mit dem Auswahlwert, der die Zielgruppe anzeigt. Es muss ein Multiple-Choice-Feld sein.
    1. Die zweite Option besteht darin, den Auswahlwert auszuwählen. Nur die für dieses Feld bereits definierten Werte sind verfügbar.
-   1. Die dritte Option ist **Ausgewählt** oder **Nicht ausgewählt**. Die Auswahl **Ausgewählt** bedeutet, dass bei Auswahl des Werts das Zielfeld angezeigt wird. Die Auswahl **Nicht ausgewählt** bedeutet, dass das Zielfeld angezeigt wird, wenn ein anderer Wert im definierenden Feld ausgewählt wird.
-   1. Um eine Und **Regel** die Logikanweisung hinzuzufügen, klicken Sie **Regel hinzufügen** direkt unter der soeben erstellten Regel. Befolgen Sie die gleichen Anweisungen, um die Regel zu erstellen. Alle - und -Regeln müssen erfüllt sein, damit das Zielfeld angezeigt wird.
+   1. Die dritte Option ist **Ausgewählt** oder **Nicht ausgewählt**. Die Auswahl von **Ausgewählt** bedeutet, dass bei Auswahl des Werts das Zielfeld angezeigt wird. Das Auswählen von **Nicht ausgewählt** bedeutet, dass das Zielfeld angezeigt wird, wenn ein anderer Wert im definierenden Feld ausgewählt wird.
+   1. Um eine **Und**-Regel zur Logikanweisung hinzuzufügen, klicken Sie auf **Regel hinzufügen** direkt unter der soeben erstellten Regel. Befolgen Sie die gleichen Anweisungen, um die Regel zu erstellen. Alle - und -Regeln müssen erfüllt sein, damit das Zielfeld angezeigt wird.
 
-      ![Display Logic Builder](assets/simple-display-logic2.png)
+      ![Logik-Builder anzeigen](assets/simple-display-logic2.png)
 
-   1. Um eine **OR**-Regel zur Logikanweisung hinzuzufügen, klicken Sie **Regel hinzufügen** unten im Logik-Builder. Klicken Sie dann im Bereich **auf „Regel hinzufügen** und folgen Sie denselben Anweisungen, um die Regel zu erstellen. Wenn eine OR-Regel erfüllt ist, wird das Zielfeld angezeigt.
+   1. Um eine **Or**-Regel zur Logikanweisung hinzuzufügen, klicken Sie auf **Regel hinzufügen** am unteren Rand des Logikgenerators. Klicken Sie dann im Bereich „Oder“ auf **Regel** hinzufügen und folgen Sie denselben Anweisungen, um die Regel zu erstellen. Wenn eine OR-Regel erfüllt ist, wird das Zielfeld angezeigt.
 
-1. Klicken Sie **Anwenden** wenn Sie mit dem Erstellen der Logikanweisung fertig sind.
+1. Klicken Sie auf **Anwenden**, wenn Sie mit dem Erstellen der logischen Anweisung fertig sind.
 
    Die Logik wird angewendet, und die Logiksymbole werden dem Zielfeld und dem Referenzfeld im Formular-Designer hinzugefügt.
 
@@ -160,7 +162,7 @@ Mit der erweiterten Anzeigelogik für benutzerdefinierte Formularfelder können 
 
 >[!NOTE]
 >
->Dieses Verfahren beschreibt den erweiterten Modus für die Anzeigelogik. Eine grundlegende Anzeigelogik ist ebenfalls verfügbar. Weitere Informationen finden Sie unter [Anzeigelogik zu einem benutzerdefinierten Formular hinzufügen](#add-display-logic-to-a-custom-form) in diesem Artikel.
+>Dieses Verfahren beschreibt den erweiterten Modus für die Anzeigelogik. Eine grundlegende Anzeigelogik ist ebenfalls verfügbar. Weitere Informationen finden Sie unter [Anzeigelogik zu einem benutzerdefinierten Formular hinzufügen](#add-display-logic-to-a-custom-form), in diesem Artikel.
 
 ### Beispiele
 
@@ -174,7 +176,7 @@ Unter Verwendung der folgenden Bedingung wird der Abschnitt Erforderliche Ressou
 
 Beachten Sie, dass `123abc` die Rollen-ID des Ressourcen-Managers darstellt.
 
-![Formularabschnitt wird für Rolle angezeigt](assets/advanced-display-on-form1.png)
+![Formularabschnitt für Rolle angezeigt](assets/advanced-display-on-form1.png)
 
 Dieselbe Bedingung mit einer anderen Rollen-ID wird auf den Abschnitt „Projekt-KPIs“ angewendet, um festzulegen, dass nur die Rolle „Finanzberater“ den Abschnitt anzeigen kann.
 
@@ -182,26 +184,30 @@ Unter Verwendung der folgenden Bedingung wird das Feld Verkaufs-KPI erst angezei
 
 `IF({status}="CPL", true)`
 
-![Feld ist beim vollständigen Projekt sichtbar](assets/advanced-display-on-form2.png)
+![Feld ist im vollständigen Projekt sichtbar](assets/advanced-display-on-form2.png)
 
 ### Erweiterte Anzeigelogik definieren
 
 {{step-1-to-setup}}
 
-1. Klicken Sie **Benutzerdefinierte Forms**.
-1. Ein neues benutzerdefiniertes Formular erstellen oder ein vorhandenes Formular öffnen. Siehe [Erstellen eines benutzerdefinierten Formulars](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md) für Details.
+1. Klicken Sie auf **Benutzerdefinierte Forms**.
+1. Ein neues benutzerdefiniertes Formular erstellen oder ein vorhandenes Formular öffnen. Detaillierte Informationen finden Sie unter [Erstellen eines benutzerdefinierten Formulars](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
 1. Fügen Sie dem Formular nach Bedarf Felder hinzu.
-1. Wählen Sie das Feld aus, auf das Logik angewendet werden soll, und klicken Sie auf **Logik hinzufügen**.
-1. Wählen Sie die **Anzeige** im Logikgenerator aus.
-1. Aktivieren Sie **Erweiterter Modus**.
+1. Select legt das Feld fest, auf das die Logik angewendet werden soll, und klickt auf **Logik hinzufügen**.
+1. Select zeigt die Registerkarte **Anzeigen** im Logikgenerator an.
+1. **Erweiterten Modus aktivieren**.
 
    Diese Option kann für Feldtypen, die den einfachen Modus der Anzeigelogik nicht unterstützen, automatisch aktiviert werden.
+
+   >[!NOTE]
+   >
+   ><span class="preview">Wenn bereits eine grundlegende Anzeigelogik auf das Feld angewendet wurde, wird die vorhandene grundlegende Logik automatisch in eine erweiterte Anzeigelogik-Formel umgewandelt, wenn Sie den erweiterten Modus aktivieren. Die Logik muss nicht neu erstellt werden.</span>
 
    ![Erweiterter Modus für Anzeigelogik](assets/advanced-display-logic-blank-editor.png)
 
 1. Erstellen Sie die Anzeigebedingung im Editor.
 
-   Weitere Informationen zu Berechnungen und Ausdrücken finden Sie unter [Hinzufügen berechneter Felder zu einem &#x200B;](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/add-a-calculated-field.md) und [Übersicht über berechnete Datenausdrücke](/help/quicksilver/reports-and-dashboards/reports/calc-cstm-data-reports/calculated-data-expressions.md).
+   Weitere Informationen zu Berechnungen und Ausdrücken finden Sie unter [Hinzufügen berechneter Felder zu einem Formular](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/add-a-calculated-field.md) und [Übersicht über berechnete Datenausdrücke](/help/quicksilver/reports-and-dashboards/reports/calc-cstm-data-reports/calculated-data-expressions.md).
 
 1. Klicken Sie auf **Übernehmen**.
 
@@ -213,12 +219,12 @@ Die Überspringen-Logik definiert benutzerdefinierte Formularfelder, die übersp
 
 {{step-1-to-setup}}
 
-1. Klicken Sie **Benutzerdefinierte Forms**.
-1. Ein neues benutzerdefiniertes Formular erstellen oder ein vorhandenes Formular öffnen. Siehe [Erstellen eines benutzerdefinierten Formulars](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md) für Details.
+1. Klicken Sie auf **Benutzerdefinierte Forms**.
+1. Ein neues benutzerdefiniertes Formular erstellen oder ein vorhandenes Formular öffnen. Detaillierte Informationen finden Sie unter [Erstellen eines benutzerdefinierten Formulars](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
 1. Fügen Sie dem Formular nach Bedarf Felder hinzu. Das definierende Feld für die Logik zum Überspringen muss ein Multiple-Choice-Feld sein (Optionsfeld, Dropdown oder Kontrollkästchen).
-1. Wählen Sie das definierende Feld aus und klicken **unten links** Bildschirm auf „Logik hinzufügen“.
-1. Wählen Sie die **Überspringen** im Logikgenerator.
-1. Klicken Sie **Regel zum Überspringen hinzufügen**.
+1. Select definiert das Feld und klickt unten links im Bildschirm auf **Logik hinzufügen**.
+1. Select: Registerkarte **Überspringen** im Logikgenerator.
+1. Klicken Sie auf **Regel zum Überspringen hinzufügen**.
 
    ![Logikgenerator überspringen](assets/skip-logic1.png)
 
@@ -226,14 +232,14 @@ Die Überspringen-Logik definiert benutzerdefinierte Formularfelder, die übersp
 
    1. Das definierende Feld wird im Builder angezeigt. Dies ist das Feld, auf das Sie die Logik zum Überspringen angewendet haben.
    1. Die erste Option besteht darin, den Auswahlwert auszuwählen. Nur die bereits für das Feld definierten Werte sind verfügbar.
-   1. Die zweite Option ist **Ausgewählt** oder **Nicht ausgewählt**. Die Auswahl **Ausgewählt** bedeutet, dass bei Auswahl des Werts das Zielfeld angezeigt wird und die Felder dazwischen übersprungen werden. Die Auswahl **Nicht ausgewählt** bedeutet, dass, wenn ein anderer Wert im definierenden Feld ausgewählt ist, das Zielfeld angezeigt wird und die Felder dazwischen übersprungen werden.
-   1. Die dritte Option ist das Zielfeld oder der Ort, zu dem Sie wechseln möchten. Wählen Sie einen Feldnamen oder &quot;**des Formulars“**. Möglicherweise müssen Sie zuerst auf das Wort „leer“ klicken, bevor Sie eine Option auswählen.
+   1. Die zweite Option ist **Ausgewählt** oder **Nicht ausgewählt**. Das Auswählen von **Ausgewählt** bedeutet, dass bei Auswahl des Werts das Zielfeld angezeigt wird und die Felder dazwischen übersprungen werden. Das Auswählen von **Nicht ausgewählt** bedeutet, dass, wenn ein anderer Wert im definierenden Feld ausgewählt ist, das Zielfeld angezeigt wird und die Felder dazwischen übersprungen werden.
+   1. Die dritte Option ist das Zielfeld oder der Ort, zu dem Sie wechseln möchten. Select hat einen Feldnamen oder das **Ende des Formulars**. Möglicherweise müssen Sie zuerst auf das Wort „leer“ klicken, bevor Sie eine Option auswählen.
 
       ![Logikgenerator überspringen](assets/skip-logic2.png)
 
-   1. Um eine **OR**-Regel zur Logikanweisung hinzuzufügen, klicken Sie **Regel hinzufügen** unten im Logik-Builder. Wählen Sie dann die Optionen aus, die denselben Aufforderungen folgen, um die Regel zu erstellen. Wenn eine **Oder**-Regel erfüllt ist, wird das Zielfeld angezeigt.
+   1. Um eine **Or**-Regel zur Logikanweisung hinzuzufügen, klicken Sie auf **Regel hinzufügen** am unteren Rand des Logikgenerators. Wählen Sie dann die Optionen aus, die denselben Aufforderungen folgen, um die Regel zu erstellen. Wenn eine **Or**-Regel erfüllt ist, wird das Zielfeld angezeigt.
 
-1. Klicken Sie **Anwenden** wenn Sie mit dem Erstellen der Logikanweisung fertig sind.
+1. Klicken Sie auf **Anwenden**, wenn Sie mit dem Erstellen der logischen Anweisung fertig sind.
 
    Die Logik wird angewendet, und die Logiksymbole werden dem Zielfeld und dem Referenzfeld im Formular-Designer hinzugefügt.
 
@@ -249,7 +255,7 @@ Sie können eine erweiterte Standardwertlogik auf die folgenden Feldtypen anwend
 
 >[!NOTE]
 >
->Die Standardwertlogik im Formular-Designer ist weiterhin vorhanden. Wenn beide Typen auf dasselbe Feld angewendet werden, hat die erweiterte Logik Vorrang. Informationen zur standardmäßigen Standardwertlogik finden Sie unter [Hinzufügen von Optionsschaltflächen, Kontrollkästchen und Dropdown](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md#add-radio-buttons-checkbox-groups-and-drop-downs) in [Erstellen eines benutzerdefinierten Formulars](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
+>Die Standardwertlogik im Formular-Designer ist weiterhin vorhanden. Wenn beide Typen auf dasselbe Feld angewendet werden, hat die erweiterte Logik Vorrang. Informationen zur standardmäßigen Standardwertlogik finden Sie unter [Optionsschaltflächen, Kontrollkästchen-Gruppen und Dropdown-Listen hinzufügen](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md#add-radio-buttons-checkbox-groups-and-drop-downs) in [Erstellen eines benutzerdefinierten Formulars](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
 >
 >Für native Referenzfelder ist die Standardwertlogik nur in der Benutzeroberfläche und nicht in der Workfront-API verfügbar.
 
@@ -265,17 +271,17 @@ Wenn das benutzerdefinierte Formular mit einem Projekt verknüpft ist und der Pr
 
 ### Standardwertlogik definieren
 
-1. Klicken Sie **Benutzerdefinierte Forms**.
-1. Ein neues benutzerdefiniertes Formular erstellen oder ein vorhandenes Formular öffnen. Siehe [Erstellen eines benutzerdefinierten Formulars](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md) für Details.
+1. Klicken Sie auf **Benutzerdefinierte Forms**.
+1. Ein neues benutzerdefiniertes Formular erstellen oder ein vorhandenes Formular öffnen. Detaillierte Informationen finden Sie unter [Erstellen eines benutzerdefinierten Formulars](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
 1. Fügen Sie dem Formular nach Bedarf Felder hinzu.
-1. Wählen Sie das Feld aus, auf das Logik angewendet werden soll, und klicken Sie auf **Logik hinzufügen**.
-1. Wählen Sie im **-Builder** Registerkarte „Standardwert“ aus.
+1. Select legt das Feld fest, auf das die Logik angewendet werden soll, und klickt auf **Logik hinzufügen**.
+1. Select die Registerkarte **Standardwert** im Logikgenerator.
 
    ![Standardwert für Logic Builder](assets/default-value-blank-editor.png)
 
 1. Erstellen Sie die Standardwertbedingung im Editor.
 
-   Weitere Informationen zu Berechnungen und Ausdrücken finden Sie unter [Hinzufügen berechneter Felder zu einem &#x200B;](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/add-a-calculated-field.md) und [Übersicht über berechnete Datenausdrücke](/help/quicksilver/reports-and-dashboards/reports/calc-cstm-data-reports/calculated-data-expressions.md).
+   Weitere Informationen zu Berechnungen und Ausdrücken finden Sie unter [Hinzufügen berechneter Felder zu einem Formular](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/add-a-calculated-field.md) und [Übersicht über berechnete Datenausdrücke](/help/quicksilver/reports-and-dashboards/reports/calc-cstm-data-reports/calculated-data-expressions.md).
 
 1. Klicken Sie auf **Übernehmen**.
 
@@ -310,17 +316,17 @@ Weitere Beispiele für Validierungslogik finden Sie unter [Beispiele für erweit
 
 {{step-1-to-setup}}
 
-1. Klicken Sie **Benutzerdefinierte Forms**.
-1. Ein neues benutzerdefiniertes Formular erstellen oder ein vorhandenes Formular öffnen. Siehe [Erstellen eines benutzerdefinierten Formulars](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md) für Details.
+1. Klicken Sie auf **Benutzerdefinierte Forms**.
+1. Ein neues benutzerdefiniertes Formular erstellen oder ein vorhandenes Formular öffnen. Detaillierte Informationen finden Sie unter [Erstellen eines benutzerdefinierten Formulars](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
 1. Fügen Sie dem Formular nach Bedarf Felder hinzu.
-1. Wählen Sie das Feld aus, auf das Logik angewendet werden soll, und klicken Sie auf **Logik hinzufügen**.
-1. Wählen Sie die **Validierung** im Logikgenerator aus.
+1. Select legt das Feld fest, auf das die Logik angewendet werden soll, und klickt auf **Logik hinzufügen**.
+1. Select die Registerkarte **Validierung** im Logikgenerator.
 
    ![Validierungslogik-Builder](assets/validation-logic-blank-editor.png)
 
 1. Erstellen Sie die Validierungsbedingung im Editor, einschließlich der Fehlermeldung, die angezeigt werden soll, wenn die Validierung nicht erfüllt ist.
 
-   Weitere Informationen zu Berechnungen und Ausdrücken finden Sie unter [Hinzufügen berechneter Felder zu einem &#x200B;](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/add-a-calculated-field.md) und [Übersicht über berechnete Datenausdrücke](/help/quicksilver/reports-and-dashboards/reports/calc-cstm-data-reports/calculated-data-expressions.md).
+   Weitere Informationen zu Berechnungen und Ausdrücken finden Sie unter [Hinzufügen berechneter Felder zu einem Formular](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/add-a-calculated-field.md) und [Übersicht über berechnete Datenausdrücke](/help/quicksilver/reports-and-dashboards/reports/calc-cstm-data-reports/calculated-data-expressions.md).
 
 1. Klicken Sie auf **Übernehmen**.
 
@@ -352,13 +358,13 @@ IF(
 
 {{step-1-to-setup}}
 
-1. Klicken Sie **Benutzerdefinierte Forms**.
-1. Ein neues benutzerdefiniertes Formular erstellen oder ein vorhandenes Formular öffnen. Siehe [Erstellen eines benutzerdefinierten Formulars](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md) für Details.
+1. Klicken Sie auf **Benutzerdefinierte Forms**.
+1. Ein neues benutzerdefiniertes Formular erstellen oder ein vorhandenes Formular öffnen. Detaillierte Informationen finden Sie unter [Erstellen eines benutzerdefinierten Formulars](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
 1. Fügen Sie dem Formular nach Bedarf Felder hinzu.
-1. Wählen Sie das Feld aus, auf das Logik angewendet werden soll, und klicken Sie auf **Logik hinzufügen**.
-1. Wählen Sie die **Formatierung** im Logikgenerator aus.
+1. Select legt das Feld fest, auf das die Logik angewendet werden soll, und klickt auf **Logik hinzufügen**.
+1. Select: Registerkarte **Formatierung** im Logikgenerator.
 
-   ![Formatierungslogik-Builder](assets/formatting-logic-blank-editor.png)
+   ![Logik-Builder formatieren](assets/formatting-logic-blank-editor.png)
 
 1. Erstellen Sie die Formatierungsbedingung im Editor.
 
@@ -379,7 +385,7 @@ IF(
 
    Pro Funktion kann nur eine Farboption zusammen mit bis zu drei zusätzlichen Textformatierungsoptionen verwendet werden. Wenn keine Farboption angegeben wird, wird die Standardfarbe des Systems angewendet.
 
-   Weitere Informationen zu Berechnungen und Ausdrücken finden Sie unter [Hinzufügen berechneter Felder zu einem &#x200B;](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/add-a-calculated-field.md) und [Übersicht über berechnete Datenausdrücke](/help/quicksilver/reports-and-dashboards/reports/calc-cstm-data-reports/calculated-data-expressions.md).
+   Weitere Informationen zu Berechnungen und Ausdrücken finden Sie unter [Hinzufügen berechneter Felder zu einem Formular](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/add-a-calculated-field.md) und [Übersicht über berechnete Datenausdrücke](/help/quicksilver/reports-and-dashboards/reports/calc-cstm-data-reports/calculated-data-expressions.md).
 
 1. Klicken Sie auf **Übernehmen**.
 
@@ -415,17 +421,17 @@ IF($$USER.{role}.{name}="Resource Manager", true)
 
 {{step-1-to-setup}}
 
-1. Klicken Sie **Benutzerdefinierte Forms**.
-1. Ein neues benutzerdefiniertes Formular erstellen oder ein vorhandenes Formular öffnen. Siehe [Erstellen eines benutzerdefinierten Formulars](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md) für Details.
+1. Klicken Sie auf **Benutzerdefinierte Forms**.
+1. Ein neues benutzerdefiniertes Formular erstellen oder ein vorhandenes Formular öffnen. Detaillierte Informationen finden Sie unter [Erstellen eines benutzerdefinierten Formulars](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
 1. Fügen Sie dem Formular nach Bedarf Felder hinzu.
-1. Wählen Sie das Feld aus, auf das Logik angewendet werden soll, und klicken Sie auf **Logik hinzufügen**.
-1. Wählen Sie im **-Builder** Registerkarte „Bearbeitbarkeit“ aus.
+1. Select legt das Feld fest, auf das die Logik angewendet werden soll, und klickt auf **Logik hinzufügen**.
+1. Select die Registerkarte **Bearbeitbarkeit** im Logikgenerator.
 
-   ![Editierbarer Logik-Builder](assets/editability-blank-editor.png)
+   ![Bearbeitbarkeitslogik-Builder](assets/editability-blank-editor.png)
 
 1. Erstellen Sie die Bearbeitbarkeitsbedingung im Editor.
 
-   Weitere Informationen zu Berechnungen und Ausdrücken finden Sie unter [Hinzufügen berechneter Felder zu einem &#x200B;](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/add-a-calculated-field.md) und [Übersicht über berechnete Datenausdrücke](/help/quicksilver/reports-and-dashboards/reports/calc-cstm-data-reports/calculated-data-expressions.md).
+   Weitere Informationen zu Berechnungen und Ausdrücken finden Sie unter [Hinzufügen berechneter Felder zu einem Formular](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/add-a-calculated-field.md) und [Übersicht über berechnete Datenausdrücke](/help/quicksilver/reports-and-dashboards/reports/calc-cstm-data-reports/calculated-data-expressions.md).
 
 1. Klicken Sie auf **Übernehmen**.
 

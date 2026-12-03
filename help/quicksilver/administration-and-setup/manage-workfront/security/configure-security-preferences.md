@@ -38,9 +38,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d00e08bb44ff533f6bbdbbe6f932a85533514269
+source-git-commit: 79d16240fafd23700fc6dcfb297aad66747ad7cc
 workflow-type: tm+mt
-source-wordcount: '1543'
+source-wordcount: '1642'
 ht-degree: 10%
 ---
 # Systemvoreinstellungen konfigurieren
@@ -50,6 +50,8 @@ DON'T DELETE, DRAFT OR HIDE THIS ARTICLE. IT IS LINKED TO THE PRODUCT, THROUGH T
 -->
 
 <!--Audited: 05/2024-->
+
+{{preview-fast-release-general}}
 
 {{important-admin-console-onboard}}
 
@@ -95,7 +97,7 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
 1. Klicken Sie im linken Bedienfeld auf **System** > **Voreinstellungen**.
 
-1. Wählen Sie eines der folgenden Felder aus, um die Einstellungen für Ihre Organisation festzulegen:
+1. Verwenden Sie eines der folgenden Felder, um die Einstellungen für Ihr Unternehmen festzulegen:
 
    <table style="table-layout:auto"> 
     <col> 
@@ -103,7 +105,7 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
     <tbody> 
      <tr> 
          <td role="rowheader"> <p>Schnellen Release-Prozess aktivieren</p> </td> 
-         <td>Ermöglicht die Aktivierung monatlicher Workfront-Versionen für Ihr Unternehmen anstelle vierteljährlicher Versionen.</p><p>Weitere Informationen zum Schnellveröffentlichungsprozess finden Sie unter <a href="/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md" class="MCXref xref">Aktivieren oder Deaktivieren von Schnellversionen für Ihre Organisation</a>.</p></td> 
+         <td>Ermöglicht die Aktivierung monatlicher Workfront-Versionen für Ihr Unternehmen anstelle vierteljährlicher Versionen.</p><p>Weitere Informationen zum Schnellfreigabeprozess finden Sie unter <a href="/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md" class="MCXref xref">Aktivieren oder Deaktivieren von Schnellversionen für Ihre Organisation</a>.</p></td> 
         </tr> 
         <tr> 
          <td role="rowheader"> <p>Einbetten von Workfront in einen iframe zulassen</p> </td> 
@@ -111,7 +113,7 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
         </tr> 
         <tr> 
          <td role="rowheader">SAML 2.0-Authentifizierung in Office 365-Add-ins zulassen.</td> 
-         <td> <p>Ermöglicht das Einbetten von Workfront in einen iframe nur für Office 365-Add-Ins, wenn Workfront mit einer SAML 2.0-Lösung für einmaliges Anmelden integriert ist. </p> <p>Standardmäßig ist diese Option aktiviert.</p> <p><b>HINWEIS</b>: Wenn Sie die obige Option <strong>Einbetten von Workfront in einen iframe zulassen</strong> aktivieren, wird die Option <strong>SAML 2.0-Authentifizierung in Office 365-Add-</strong> zulassen) aktiviert und abgeblendet.</p> </td> 
+         <td> <p>Ermöglicht das Einbetten von Workfront in einen iframe nur für Office 365-Add-Ins, wenn Workfront mit einer SAML 2.0-Lösung für einmaliges Anmelden integriert ist. </p> <p>Standardmäßig ist diese Option aktiviert.</p> <p><b>HINWEIS</b>: Wenn Sie die obige Option <strong>Einbetten von Workfront in einen iframe zulassen</strong> aktivieren, ist die Option <strong>SAML 2.0-Authentifizierung in Office 365-Add-ins zulassen</strong> aktiviert und abgeblendet.</p> </td> 
         </tr> 
         <tr> 
          <td role="rowheader">Verwendung von Sitzungsinformationen beim Erstellen von URLs für externe Seiten aktivieren</td> 
@@ -129,7 +131,7 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
         <li>Dokumentanforderung<br></li>
         <li>Dokumentengenehmigung</li>
         <li>Kalender</li>
-       </ul><p>Standardmäßig ist diese Option aktiviert.</p> <p><b>WICHTIG</b>: Die Zugriffsebene Externe Benutzer ist in Ihrer Workfront-Instanz nicht verfügbar, wenn diese Option deaktiviert ist. Weitere Informationen finden Sie <a href="../../../administration-and-setup/add-users/access-levels-and-object-permissions/default-access-levels-in-workfront.md" class="MCXref xref">Integrierte Zugriffsebenen</a>.</p> </td> 
+       </ul><p>Standardmäßig ist diese Option aktiviert.</p> <p><b>WICHTIG</b>: Die Zugriffsebene Externer Benutzer ist in Ihrer Workfront-Instanz nicht verfügbar, wenn diese Option deaktiviert ist. Weitere Informationen finden Sie unter <a href="../../../administration-and-setup/add-users/access-levels-and-object-permissions/default-access-levels-in-workfront.md" class="MCXref xref">Integrierte Zugriffsebenen</a>.</p> </td> 
      </tr> 
      <!--
      <tr> 
@@ -162,6 +164,10 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
       <td><p>Hier können Sie auswählen, ob Benutzer bei der Massenbearbeitung von Objekten zur Eingabe von Informationen in erforderliche Felder gezwungen werden sollen.</p> <p>Wenn diese Option ausgewählt ist, müssen die erforderlichen Felder vor dem Speichern im Massenbearbeitungsmodus Werte aufweisen. Wenn im erforderlichen Feld ein Wert für mindestens ein Massenobjekt fehlt, ist das Speichern nicht zulässig.</p> <p>Wenn diese Option nicht ausgewählt ist, werden erforderliche Felder nur erzwungen, wenn ein Benutzer das Feld ändert. Wenn ein Feld nicht geändert wird, wird es als optional behandelt und nicht validiert.</p></td>
      </tr>
      <tr>
+      <td><span class="preview">Erweiterte Anzeigelogik in Massenbearbeitung aktivieren</span></td>
+      <td><span class="preview"><p>Hier können Sie auswählen, ob beim Massenbearbeiten von Objekten eine erweiterte Anzeigelogik angewendet werden soll. (Beachten Sie, dass die Option nur für erweiterte Anzeigelogik gilt. Ihr Unternehmen muss mit einem Workflow-Prime-Paket oder höher verknüpft sein, um Zugriff auf diesen Logiktyp zu erhalten.)</p> <p>Wenn diese Option ausgewählt ist, wird die erweiterte Anzeigelogik während der Massenbearbeitung von Objekten ausgewertet und angewendet. Die Sichtbarkeit und das Verhalten von Feldern werden basierend auf den konfigurierten Regeln und Bedingungen dynamisch gesteuert.</p> <p>Wenn diese Option nicht ausgewählt ist, wird die Logik nicht auf Felder in Massenobjekten angewendet.</p></span></td>
+     </tr>
+     <tr>
       <td role="rowheader">Zugriffsebene für in Admin Console erstellte Benutzende</td>
       <td>Ermöglicht die Auswahl einer standardmäßigen Zugriffsebene, die Benutzern automatisch zugewiesen wird, die in Workfront über die Adobe Admin Console erstellt wurden. Wenn Sie keinen Standardwert festlegen, erhalten diese Benutzer weiterhin eine Zugriffsebene für Mitwirkende oder Anfordernde. Die Zugriffsebenen „Systemadministrator“ und „Externe Benutzer“ sind nicht standardmäßig verfügbar, und diese Einstellung ist nicht für Organisationen verfügbar, die Workfront Planning als eigenständiges Produkt verwenden.<p><b>HINWEIS</b>: Eine Zugriffsebene kann nicht gelöscht werden, während sie als Standard festgelegt ist. Um die Standardzugriffsebene zu löschen, wählen Sie zuerst eine andere Standardzugriffsebene aus.</p></td>
      </tr>
@@ -169,33 +175,33 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
       <td role="rowheader">Speichereinstellungen </td> 
       <td>In diesem Abschnitt können Sie die Adobe-Cloud-Voreinstellungen aktivieren. Ermöglicht die Aktivierung oder Deaktivierung der Adobe-Cloud-Datenspeicherung für das gesamte Unternehmen oder für bestimmte Gruppen. 
       <p>Aktualisieren Sie die folgenden Informationen:</p>
-      <ul><li><b>Standard</b>: Wählen Sie Legacy Workfront-Speicher oder Adobe Cloud-Speicher aus</li>
+      <ul><li><b>Standard</b>: Wählen Sie Legacy-Workfront-Speicher oder Adobe-Cloud-Speicher aus</li>
       <li><b>Auswahl des Speicheranbieters durch Benutzer zulassen</b>: Beim Erstellen von Workfront-Objekten können Benutzer somit zwischen den beiden Speichertypen wählen.</li>
       <li><b>Gilt für</b>: Wählen Sie aus, ob die Standardeinstellungen für die gesamte Organisation oder für bestimmte Gruppen gelten sollen</li>
-      <li><b>Portfolios auswählen, die in den Adobe-Cloud-Speicher konvertiert werden sollen</b>: Wählen Sie Portfolios aus, die automatisch aus dem alten Workfront-Speicher in den Adobe-Cloud-Speicher konvertiert werden sollen. Die Portfolios werden konvertiert, wenn Sie die Systemeinstellungen speichern.</li></ul>     
+      <li><b>Select-Portfolios zur Konvertierung in den Adobe-Cloud-Speicher</b>: Select-Portfolios, die automatisch vom Workfront-Legacy-Speicher in den Adobe-Cloud-Speicher konvertiert werden sollen. Die Portfolios werden konvertiert, wenn Sie die Systemeinstellungen speichern.</li></ul>     
     Weitere Informationen zu Adobe Cloud-Speicher finden Sie unter <a href="/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-esm.md">Aktivieren von Adobe Cloud-Speicher für Ihr Unternehmen</a>.</td></tr>
     <tr> 
       <td role="rowheader">Portfolios zur Konvertierung in Cloud-Speicher von Adobe auswählen </td> 
-      <td>Ermöglicht die Konvertierung vorhandener Workfront-Speicherportfolios in Adobe Cloud-Speicher. Weitere Informationen finden Sie unter <a href="/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/convert-portfolios-to-acs.md">Ältere Portfolios in Adobe Cloud-Speicher </a>.</td> 
+      <td>Ermöglicht die Konvertierung vorhandener Workfront-Speicherportfolios in Adobe Cloud-Speicher. Weitere Informationen finden Sie unter <a href="/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/convert-portfolios-to-acs.md">Ältere Portfolios in Adobe Cloud-Speicher konvertieren</a>.</td> 
      </tr>
      <tr> 
       <td role="rowheader">KI aktivieren </td> 
-      <td>Durch Aktivieren der Einstellungen im Bereich KI-Voreinstellungen können Sie KI aktivieren, einschließlich KI-Assistent. <p><b>HINWEIS</b>: Ihr Unternehmen muss bestimmte Anforderungen erfüllen, um KI zu aktivieren. Weitere Informationen zu KI, einschließlich der Anforderungen, finden Sie unter <a href="/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md">KI-Assistent - Übersicht</a>.</p></td> 
+      <td>Durch Aktivieren der Einstellungen im Bereich KI-Voreinstellungen können Sie KI aktivieren, einschließlich KI-Assistent. <p><b>HINWEIS</b>: Ihre Organisation muss bestimmte Anforderungen erfüllen, um KI zu aktivieren. Weitere Informationen zu KI, einschließlich der Anforderungen, finden Sie unter Übersicht über den <a href="/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md">KI-Assistenten</a>.</p></td> 
      </tr>
     <tr> 
       <td role="rowheader">KI-gestützte Formularausfüllung </td> 
-      <td>Benutzern erlauben, das Ausfüllen eines Formulars mit KI automatisch durchzuführen. Weitere Informationen finden Sie unter <a href="/help/quicksilver/manage-work/requests/create-requests/autofill-from-prompt-document.md">Verwenden von Formularausfüllen mit KI zum Ausfüllen einer Anfrage mithilfe von Eingabeaufforderungen oder Dokumenten</a>.</p></td> 
+      <td>Benutzern erlauben, das Ausfüllen eines Formulars mit KI automatisch durchzuführen. Weitere Informationen finden Sie unter <a href="/help/quicksilver/manage-work/requests/create-requests/autofill-from-prompt-document.md">Verwenden von Form Fill powered by AI zum Ausfüllen einer Anfrage mithilfe von Eingabeaufforderungen oder Dokumenten</a>.</p></td> 
      </tr>
      <tr> 
       <td role="rowheader">Intelligente automatische Vervollständigung in Anfrageformularen </td> 
-      <td>Ermöglicht die Auswahl der Möglichkeit, Anfrageformulare basierend auf den Daten einer vorherigen Anfrage automatisch auszufüllen. Weitere Informationen zum automatischen Vervollständigen von Formularen finden Sie unter <a href="/help/quicksilver/manage-work/requests/create-requests/autofill-suggestions-from-previous.md">Automatisches Ausfüllen einer Anfrage aus vorherigen Daten</a>.</td> 
+      <td>Ermöglicht die Auswahl der Möglichkeit, Anfrageformulare basierend auf den Daten einer vorherigen Anfrage automatisch auszufüllen. Weitere Informationen zum automatischen Ausfüllen von Formularen finden Sie unter <a href="/help/quicksilver/manage-work/requests/create-requests/autofill-suggestions-from-previous.md">Anfragen aus vorherigen Daten automatisch ausfüllen</a>.</td> 
      </tr>
      <tr> 
       <td role="rowheader">Opt-in für KI-Betaversionen </td> 
       <td>Ermöglicht die Auswahl von KI-Funktionen, die sich derzeit in Beta befinden. Wenn Sie diese Option aktivieren, können Sie auswählen, welche KI-Beta-Funktionen aktiviert werden sollen. Um weitere Informationen zu den einzelnen KI-Beta-Funktionen zu erhalten, klicken Sie auf das Informationssymbol neben dieser Funktion
     <tr> 
       <td role="rowheader">Planungs-Designer</td> 
-      <td>Dies ist nur für Kunden verfügbar, die ein Workfront Planning-Paket erworben haben. Wenn Sie diese Einstellung aktivieren, können Ihre Benutzerinnen und Benutzer mit der Planning-Designer Arbeitsbereiche erstellen und bearbeiten. Weitere Informationen finden Sie <a href="/help/quicksilver/planning/general/planning-ai-designer.md">Erste Schritte mit der Adobe Workfront Planning Designer</a>.</td> 
+      <td>Dies ist nur für Kunden verfügbar, die ein Workfront Planning-Paket erworben haben. Wenn Sie diese Einstellung aktivieren, können Ihre Benutzerinnen und Benutzer mit der Planning-Designer Arbeitsbereiche erstellen und bearbeiten. Weitere Informationen finden Sie unter <a href="/help/quicksilver/planning/general/planning-ai-designer.md">Erste Schritte mit der Adobe Workfront Planning Designer</a>.</td> 
      </tr>
      <tr> 
       <td role="rowheader">Schreibgeschützte MCP-Tools</td> 
@@ -207,7 +213,7 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
      </tr>
      <tr> 
       <td role="rowheader">Autorisierte Umleitungs-URLs</td> 
-      <td>Steuert, welche Callback-(Umleitungs-)URLs die Anmeldung für die MCP-Agenten Ihres Unternehmens abschließen können, die über benutzerdefinierte KI-Agentplattformen eine Verbindung herstellen.<p>Anweisungen zum Hinzufügen von Umleitungs-URLs für MCP-Server finden Sie <a href="#add-or-remove-an-authorized-redirect-url">Hinzufügen oder Entfernen einer autorisierten Umleitungs-URL</a> in diesem Artikel.</p></td> 
+      <td>Steuert, welche Callback-(Umleitungs-)URLs die Anmeldung für die MCP-Agenten Ihres Unternehmens abschließen können, die über benutzerdefinierte KI-Agentplattformen eine Verbindung herstellen.<p>Anweisungen zum Hinzufügen von Umleitungs-URLs für MCP-Server finden Sie unter <a href="#add-or-remove-an-authorized-redirect-url">Hinzufügen oder Entfernen einer autorisierten Umleitungs-URL</a> in diesem Artikel.</p></td> 
      </tr>
      <tr> 
       <td role="rowheader">Testumgebungen</td> 
@@ -223,19 +229,19 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
 Mit autorisierten Umleitungs-URLs können Sie eine benutzerdefinierte KI-Agent-Plattform verbinden, deren OAuth-Rückruf-URL für Ihre Organisation eindeutig ist, z. B. eine URL, die eine Verbindung oder eine Mandanten-ID enthält.
 
-Weitere Informationen dazu, wann Sie möglicherweise eine autorisierte Umleitungs-URL benötigen, finden Sie unter [Verbindung mit OAuth](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md#connect-with-oauth) in [Konfigurieren des Adobe Workfront MCP-Servers](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md).
+Weitere Informationen dazu, wann Sie möglicherweise eine autorisierte Umleitungs-URL benötigen, finden Sie unter [Verbindung mit OAuth herstellen](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md#connect-with-oauth) in [Konfigurieren des Adobe Workfront MCP-Servers](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md).
 
 +++ Erweitern Sie , um schrittweise Anweisungen zum Verwalten autorisierter Umleitungs-URLs für MCP anzuzeigen.
 
 Hinzufügen einer URL:
 
-1. Wenn Sie sich noch nicht auf der Seite „Systemeinstellungen“ befinden, klicken Sie auf das **Hauptmenü**-Symbol oben links in Workfront, klicken Sie auf **Setup** und dann im linken Bereich auf **System** > **Einstellungen**.
-1. Klicken Sie im Bereich **MCP** Voreinstellungen“ neben **Autorisierte Umleitungs-** URLs auf **URLs verwalten**.
-1. Geben Sie einen **Titel** ein, um die Integration zu identifizieren.
-1. Geben Sie den Callback **URL** ein.
+1. Wenn Sie sich noch nicht auf der Seite „Systemeinstellungen“ befinden, klicken Sie auf das **Hauptmenüsymbol** oben links in Workfront, klicken Sie auf **Setup** und dann im linken Bereich auf **System** > **Voreinstellungen**.
+1. Klicken Sie im Bereich **MCP-Voreinstellungen** neben **Autorisierte Umleitungs-URLs** auf **URLs verwalten**.
+1. Geben Sie eine **Bezeichnung** ein, um die Integration zu identifizieren.
+1. Geben Sie die Callback-URL **ein**.
 1. Klicken Sie auf **Hinzufügen**.
 1. Klicken Sie auf **Speichern**.
-1. Um eine URL zu entfernen, öffnen Sie **URL verwalten** entfernen Sie den Eintrag und klicken Sie dann auf **Speichern**. Dies kann erforderlich sein, wenn eine zugehörige Integration eingestellt oder beeinträchtigt wird.
+1. Um eine URL zu entfernen, öffnen Sie **URLs verwalten**, entfernen Sie den Eintrag und klicken Sie dann auf **Speichern**. Dies kann erforderlich sein, wenn eine zugehörige Integration eingestellt oder beeinträchtigt wird.
 
 >[!IMPORTANT]
 >

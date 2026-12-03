@@ -32,9 +32,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a9ad793f64b8a9399ba158a49adfff62de076bfa
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '6309'
+source-wordcount: '6327'
 ht-degree: 1%
 ---
 <!--
@@ -490,17 +490,17 @@ Sie können ein Datumsfeld verwenden, um zusätzliche Informationen im Datums- u
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Datensatzseite angezeigt wird. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
    * **Datumsformat**: Der Typ des Datumsformats, das Sie in diesem Feld anzeigen möchten. <!--update this casing - submitted bug for it-->
-   * Select in den folgenden Formaten:
+   * Wählen Sie aus den folgenden Formaten aus:
      * **Kurz**: 6/9/26
      * **Medium**: 9. Juni 2026
      * **Lang** 9. Juni 2026
-     * **Uhrzeit einbeziehen**: Select verwendet diese Option, wenn Sie einen Zeitstempel einbeziehen möchten. Diese Option ist standardmäßig deaktiviert. Nach dem Speichern des Felds kann keine Zeit eingeschlossen werden.
+     * **Uhrzeit einschließen**: Wählen Sie diese Option aus, wenn Sie einen Zeitstempel einbeziehen möchten. Diese Option ist standardmäßig deaktiviert. Nach dem Speichern des Felds kann keine Zeit eingeschlossen werden.
 
    * Wählen Sie aus den folgenden Optionen aus:
 
      * **24hr**: Beispiel: 18:00
      * **12hr**: Beispiel: 18:00 Uhr
-     * **Allen Benutzern dieselbe Zeitzone anzeigen**, und dann eine **Zeitzone auswählen**: Select Dies ist möglich, wenn Sie allen Benutzern, die das Feld ansehen, denselben Zeitstempel anzeigen möchten, unabhängig von der Zeitzone ihrer Benutzer. Die ausgewählte Zeitzone wird der Spaltenüberschrift für dieses Feld hinzugefügt.
+     * **Allen Benutzern dieselbe Zeitzone anzeigen**, und dann eine **Zeitzone auswählen**: Wählen Sie diese Option aus, wenn Sie allen Benutzern, die sich das Feld ansehen, denselben Zeitstempel anzeigen möchten, unabhängig von der Zeitzone ihrer Benutzer. Die ausgewählte Zeitzone wird der Spaltenüberschrift für dieses Feld hinzugefügt.
    * **Feldzugriff**: Geben Sie die Berechtigungen an, die andere Benutzer für dieses Feld haben sollen.
 
 1. Klicken Sie auf **Erstellen**.
@@ -612,12 +612,12 @@ Währungs -Feldtypen erfassen Informationen in einem Zahlenformat mit vorangeste
      * **Abrechnung**: Wenn sie **Abrechnungssätze anzeigen**, können sie das Feld anzeigen. Wenn sie **Abrechnungssätze bearbeiten** haben, können sie die Feldwerte bearbeiten.
      * **Kosten**: Wenn sie **Kostensätze anzeigen**, können sie das Feld anzeigen. Wenn sie **Kostensätze bearbeiten** haben, können sie die Feldwerte bearbeiten.
 
-     >[!NOTE]
-     >
-     >Nur Felder vom Typ Währung erfordern Berechtigungen für Finanzdaten. Weitere Informationen finden Sie unter [Zugriff auf Finanzdaten gewähren](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md).
-
-
    </div>
+
+   >[!NOTE]
+   >
+   ><span class="preview">Nur Felder vom Typ „Währung“ erfordern Berechtigungen für Finanzdaten. Weitere Informationen finden Sie unter [Zugriff auf Finanzdaten gewähren](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md).</span>
+
 
    * **Negative Zahlen zulassen**: Verwenden Sie diese Option, wenn Sie negative Währungswerte in diesem Feld zulassen möchten. Diese Option ist standardmäßig deaktiviert.
    * **Feldzugriff**: Geben Sie die Berechtigungen an, die andere Benutzer für dieses Feld haben sollen.
@@ -716,6 +716,9 @@ Weitere Informationen finden Sie unter Übersicht über [Formelfelder](/help/qui
      >
      >Wenn das Ergebnis der Formel nicht mit dem ausgewählten Format übereinstimmt, wird im Feld an der Stelle, an der es angezeigt wird, eine Fehlermeldung angezeigt.
 
+1. &#x200B;
+   * Aktualisieren Sie das Feld **Feldzugriff**, um die Berechtigungen anzugeben, die andere Benutzer für dieses Feld haben sollen.
+
 1. Klicken Sie auf **Erstellen**.
 
    Das neue Formelfeld wird dem Datensatztyp als Spalte hinzugefügt und seine Werte können Datensätzen zugeordnet werden.
@@ -741,7 +744,7 @@ Mit dem Feldtyp Personen können Sie einen Benutzer zu einem Datensatz hinzufüg
 1. Fügen Sie in die Registerkarte **Neues Feld** folgende Informationen ein:
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Datensatzseite angezeigt wird.
    * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
-   * **Mehrere Werte zulassen**: Select verwendet diese Option, wenn Sie Benutzern das Hinzufügen mehrerer Benutzer zu diesem Feld ermöglichen möchten. Diese Option ist standardmäßig deaktiviert.
+   * **Mehrere Werte zulassen**: Wählen Sie diese Option aus, wenn Sie Benutzern das Hinzufügen mehrerer Benutzer zu diesem Feld ermöglichen möchten. Diese Option ist standardmäßig deaktiviert.
 
    >[!NOTE]
    >
@@ -844,7 +847,7 @@ Mit dem Feldtyp Datum der letzten Änderung können Sie einem Datensatz das Datu
 
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Datensatzseite angezeigt wird. <!--this might change and they might prepopulate it with "Created date"-->
    * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
-   * **Datumsformat**: Wählen Sie aus den folgenden Formaten:
+   * **Datumsformat**: Select in den folgenden Formaten:
 
      * **Gebietsschema**: Entspricht dem Gebietsschema Ihres Browsers.
      * **Standard**: 05/16/2023

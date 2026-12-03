@@ -32,24 +32,26 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 4dfc527b7be90a1d9cba77bad4fa0bf79ea6f50a
 workflow-type: tm+mt
-source-wordcount: '527'
+source-wordcount: '531'
 ht-degree: 12%
 ---
 # Anpassen von fixierten Seiten mithilfe einer Layout-Vorlage
 
-In einer Layout-Vorlage können Sie oben in Adobe Workfront die Seiten anheften, für die Benutzerinnen und Benutzer immer verfügbar sein sollen. Dabei kann es sich entweder um Seiten handeln, auf die über das Hauptmenü ![Hauptmenüsymbol) &#x200B;](assets/main-menu-icon-left-nav.png) Dashboards zugegriffen wird.
+{{preview-fast-release-general}}
+
+In einer Layout-Vorlage können Sie oben in Adobe Workfront die Seiten anheften, für die Benutzerinnen und Benutzer immer verfügbar sein sollen. Dabei kann es sich entweder um Seiten handeln, auf die über das Hauptmenüsymbol ![Hauptmenüsymbol](assets/main-menu-icon-left-nav.png) zugegriffen wird, oder um Dashboards.
 
 Alle Pins, die von Ihren Benutzerinnen und Benutzern eigenständig hinzugefügt wurden, werden rechts neben den Pins angezeigt, die Sie der Layout-Vorlage hinzufügen.
 
 Weitere Informationen zum Anheften von Seiten finden Sie unter [Seiten anheften, um Ihren Arbeitsbereich anzupassen](../../../workfront-basics/the-new-workfront-experience/pin-pages.md).
 
-Weitere Informationen zu Layout-Vorlagen finden Sie unter [Erstellen und Verwalten von Layout-](../../../administration-and-setup/customize-workfront/use-layout-templates/create-and-manage-layout-templates.md).
+Weitere Informationen zu Layout-Vorlagen finden Sie unter [Erstellen und Verwalten von Layout-Vorlagen](../../../administration-and-setup/customize-workfront/use-layout-templates/create-and-manage-layout-templates.md).
 
-Weitere Informationen zu Layout-Vorlagen für Gruppen finden [&#x200B; unter „Erstellen und Ändern der Layout-Vorlagen einer Gruppe](../../../administration-and-setup/manage-groups/work-with-group-objects/create-and-modify-a-groups-layout-templates.md).
+Informationen zu Layout-Vorlagen für Gruppen finden Sie unter [Erstellen und Ändern der Layout-Vorlagen einer Gruppe](../../../administration-and-setup/manage-groups/work-with-group-objects/create-and-modify-a-groups-layout-templates.md).
 
-Nachdem Sie eine Layout-Vorlage konfiguriert haben, müssen Sie sie Benutzern zuweisen, damit die von Ihnen vorgenommenen Änderungen für andere sichtbar sind. Informationen zum Zuweisen einer Layout-Vorlage an Benutzer finden Sie unter [Zuweisen von Benutzern zu einer Layout-Vorlage](../use-layout-templates/assign-users-to-layout-template.md).
+Nachdem Sie eine Layout-Vorlage konfiguriert haben, müssen Sie sie Benutzern zuweisen, damit die von Ihnen vorgenommenen Änderungen für andere sichtbar sind. Informationen zum Zuweisen einer Layout-Vorlage zu Benutzern finden Sie unter [Benutzer einer Layout-Vorlage zuweisen](../use-layout-templates/assign-users-to-layout-template.md).
 
 ## Zugriffsanforderungen
 
@@ -84,11 +86,11 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 ## Seiten mithilfe einer Layout-Vorlage anheften
 
 1. Beginnen Sie mit der Arbeit an einer Layout-Vorlage, wie unter [Erstellen und Verwalten von Layout-Vorlagen](../../../administration-and-setup/customize-workfront/use-layout-templates/create-and-manage-layout-templates.md) beschrieben.
-1. Klicken **unter &quot;** Navigationsbereich“ auf **Neuen Pin hinzufügen**.
+1. Klicken Sie unter **Oberer Navigationsbereich** auf **Neue Nadel hinzufügen**.
 
 1. Führen Sie im angezeigten Dropdown-Menü einen der folgenden Schritte aus:
 
-   * Wählen Sie aus den folgenden Bereichen:
+   * Select aus den folgenden Bereichen:
 
      * Kalender
      * Dashboards
@@ -109,31 +111,39 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
      * Benutzende
      * Blueprints
      * In Planung
+     * <span class="preview">Benutzerdefiniertes Programm</span>
+
+     >[!NOTE]
+     >
+     > <span class="preview">Benutzerdefinierte Anwendungen müssen separat erstellt werden, bevor sie als Hauptmenüoptionen verfügbar werden. Weitere Informationen finden Sie unter [Erstellen eines benutzerdefinierten Programms für Workfront mit Adobe App Builder](/help/quicksilver/app-builder/app-builder.md).</span>
 
      >[!IMPORTANT]
      >
      >Für die Ansicht der Ziele, Szenarien und Planungsbereiche sind zusätzliche Lizenzen erforderlich.
      >
-     >* Informationen zu Workfront-Zielen finden Sie unter [Adobe Workfront-Ziele - Übersicht](../../../workfront-goals/goal-management/wf-goals-overview.md).
+     >* Informationen zu Workfront-Zielen finden Sie unter [Übersicht über Adobe Workfront-Ziele](../../../workfront-goals/goal-management/wf-goals-overview.md).
      >
      >* Weitere Informationen zum Workfront-Szenarienplaner finden Sie unter [Überblick über den Szenarienplaner](../../../scenario-planner/scenario-planner-overview.md).
      >
-     >* Weitere Informationen zur Workfront-Planung finden Sie [Erste Schritte mit Adobe Workfront Planning](/help/quicksilver/planning/general/planning-overview.md).
+     >* Informationen zur Workfront-Planung finden Sie unter [Erste Schritte mit Adobe Workfront-Planung](/help/quicksilver/planning/general/planning-overview.md).
 
-   * Klicken Sie **Dashboard hinzufügen**
-     * Geben Sie einen beschreibenden Namen in das Feld <!--**Quick link name**-->**Benutzerdefinierter Name** ein
-     * Wählen Sie ein Dashboard im <!-- dropdown for existing or canvas dashboard, called "Choose a dashboard" now --> **Dashboard hinzufügen** aus
+   * Klicken Sie auf **Dashboard hinzufügen**.
+     * Geben Sie einen beschreibenden Namen in das Feld **Name der Schnellverknüpfung** ein.
+     * Wählen Sie den Dashboard-Typ Select und dann ein Dashboard aus.
      * Klicken Sie auf **Hinzufügen**.
 
 1. Wiederholen Sie diesen Schritt, um alle weiteren Seiten anzuheften.
 
-1. (Optional) Um eine Nadel zu verschieben, bewegen Sie den Mauszeiger über die Nadel und klicken Sie auf das Menüsymbol „Mehr“ ![](assets/more-icon.png) neben dem Namen der Nadel. Klicken Sie dann auf **Nach links** oder **Nach rechts verschieben**, um die Nadel in die ausgewählte Richtung zu verschieben, oder klicken Sie auf **Nach vorne verschieben**, um die Nadel in die ganz linke Position zu verschieben.
+1. (Optional) So benennen Sie fixierte Seiten um, ordnen sie neu an und entfernen sie:
 
-1. (Optional) Um eine Nadel umzubenennen, bewegen Sie den Mauszeiger über die Nadel und klicken Sie auf das Menüsymbol ![Mehr](assets/more-icon.png) neben dem Namen der Nadel. Klicken Sie dann auf **Nadel umbenennen**. Geben Sie einen neuen Namen ein und klicken Sie dann auf **Speichern**.
+   1. Klicken Sie auf das Menüsymbol ![Mehr](assets/more-icon.png) in der Reihe der Pins und wählen Sie **Pins verwalten**.
+   1. Führen Sie im Feld **Pins verwalten** einen oder mehrere der folgenden Schritte aus:
 
-1. (Optional) Um eine Nadel zu löschen, bewegen Sie den Mauszeiger über die Nadel und klicken Sie auf das Menüsymbol ![Mehr](assets/more-icon.png) neben dem Namen der Nadel. Klicken Sie dann auf **Nadel entfernen**.
+      * Klicken Sie auf das Symbol **Bearbeiten**, um eine angeheftete Seite umzubenennen. Geben Sie den neuen Namen ein und klicken Sie zur Bestätigung auf das Häkchen.
+      * Ziehen Sie die fixierten Seiten in die gewünschte Reihenfolge.
+      * Klicken Sie auf das Symbol **Löschen**, um eine angeheftete Seite aus der Liste zu entfernen.
 
-1. Passen Sie die Layout-Vorlage weiter an. Sie können jederzeit auf **Übernehmen** klicken, um Ihren Fortschritt zu speichern.
+1. Passen Sie die Layout-Vorlage weiter an. Sie können jederzeit auf **Anwenden** klicken, um Ihren Fortschritt zu speichern.
 
    ODER
 

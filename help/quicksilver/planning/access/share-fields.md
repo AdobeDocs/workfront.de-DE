@@ -19,9 +19,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '1654'
+source-wordcount: '1551'
 ht-degree: 2%
 ---
 
@@ -135,12 +135,7 @@ Weitere Informationen zu Zugriffsanforderungen für Workfront finden Sie unter [
 
 * Sie können festlegen, dass Benutzer auf ihrer Zugriffsebene Zugriff auf Finanzdaten haben müssen, bevor sie auf ein Feld vom Typ Währung zugreifen können.
 
-  Im Folgenden finden Sie eine Liste darüber, welchen Zugriff sie auf Finanzdaten benötigen und welche Berechtigungen sie für das Feld erhalten:
-
-  * **Keine Berechtigungen erforderlich**: Sie benötigen keinen Zugriff auf Finanzdaten, um auf das Feld zugreifen zu können.
-  * **Allgemein**: Wenn der Benutzer **Zugriff auf allgemeine Finanzen anzeigen** hat, kann er das Feld anzeigen. Wenn der Benutzer **allgemeine Finanzen bearbeiten** hat, kann er die Feldwerte bearbeiten.
-  * **Abrechnung**: Wenn er Zugriff auf **Abrechnungssätze anzeigen** hat, kann er das Feld anzeigen. Wenn er **Abrechnungssätze bearbeiten** hat, kann er die Feldwerte bearbeiten.
-  * **Kosten**: Wenn sie **Zugriff auf Kostensätze anzeigen**, können sie das Feld anzeigen. Wenn sie **Kostensätze bearbeiten**, können sie die Feldwerte bearbeiten.
+  Weitere Informationen finden Sie im Abschnitt „Währung“ im Artikel [Felder erstellen](/help/quicksilver/planning/fields/create-fields.md).
 
   >[!NOTE]
   >
