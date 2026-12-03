@@ -32,12 +32,17 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: b524776012c6437f9b753b437093ecfd8a8d387b
 workflow-type: tm+mt
-source-wordcount: '440'
-ht-degree: 7%
+source-wordcount: '504'
+ht-degree: 6%
 ---
 # Aufgabengebiet - Übersicht
+
+<!-- becky check me: Added the Preview notice below because this article now has highlighted date-effective job role content. The source says the date-effective-user-job-roles flag is currently on only for some customers (agency package, some sandboxes). Confirm whether the notice should instead say this is limited availability. Remove the notice and the preview highlighting when the feature is GA. -->
+
+<div class="preview">Die hervorgehobenen Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Sie ist nur in der Vorschau -Umgebung für alle Kunden verfügbar.</div>
+
 
 Ein Aufgabengebiet stellt eine funktionale Kapazität oder eine Qualifikation dar, die ein Benutzer erfüllen kann. In diesem Artikel werden die verschiedenen Verwendungen von Aufgabengebieten in [!DNL Adobe Workfront] beschrieben.
 
@@ -49,8 +54,11 @@ Weitere Informationen zum Verwalten von Aufgabengebieten finden Sie in den folge
 
 Sie können Aufgabengebiete für die folgenden Zwecke verwenden:
 
-* Sie können Benutzende mit Aufgabengebieten verknüpfen, um anzugeben, welche Fähigkeiten sie ausführen können. Sie können einen Benutzer mit mehreren Aufgabengebieten verknüpfen. Weitere Informationen finden Sie [Benutzer hinzufügen](../../../administration-and-setup/add-users/create-and-manage-users/add-users.md) und [Benutzerprofil bearbeiten](../../../administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md).
-* Sie müssen Benutzer mit Aufgabengebieten verknüpfen, wenn Sie die Tools für die [!DNL Workfront] Ressourcenverwaltung verwenden. In einigen Fällen ist dies eine Voraussetzung für die Verwaltung Ihrer Ressourcen in [!DNL Workfront]. Weitere Informationen finden Sie [Erste Schritte mit der Ressourcenverwaltung](../../../resource-mgmt/resource-mgmt-overview/get-started-resource-management.md).
+* Sie können Benutzende mit Aufgabengebieten verknüpfen, um anzugeben, welche Fähigkeiten sie ausführen können. Sie können einen Benutzer mit mehreren Aufgabengebieten verknüpfen. Weitere Informationen finden Sie unter [Benutzer hinzufügen](../../../administration-and-setup/add-users/create-and-manage-users/add-users.md) und [Benutzerprofil bearbeiten](../../../administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md).
+<!-- becky check me: Added the next bullet to point to date effective job roles. Confirm the wording and placement. -->
+
+* <span class="preview">Sie können einem Benutzer für unterschiedliche Zeiträume unterschiedliche Aufgabengebiete zuweisen. Workfront verwendet dann das Aufgabengebiet, das am Tag der Arbeit gültig ist, wenn es Kosten und Umsatz berechnet. Weitere Informationen finden Sie unter [Benutzerprofil bearbeiten](../../../administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md).</span>
+* Sie müssen Benutzer mit Aufgabengebieten verknüpfen, wenn Sie die Ressourcenverwaltungstools [!DNL Workfront] verwenden. In einigen Fällen ist dies eine Voraussetzung für die Verwaltung Ihrer Ressourcen in [!DNL Workfront]. Weitere Informationen finden Sie unter [Erste Schritte mit der Ressourcenverwaltung](../../../resource-mgmt/resource-mgmt-overview/get-started-resource-management.md).
 * Sie können Aufgabengebiete zu Ressourcenpools hinzufügen. Alle Benutzer, die mit den hinzugefügten Rollen verknüpft sind, werden Teil des Ressourcenpools. Weitere Informationen finden Sie unter [Ressourcenpools erstellen](../../../resource-mgmt/resource-planning/resource-pools/create-resource-pools.md)
 * Sie können Aufgabengebiete als Platzhalter verwenden, um sie Arbeitselementen zuzuweisen, wenn Sie noch nicht wissen, wer die Arbeit möglicherweise abschließen kann.
 
@@ -73,14 +81,14 @@ Sie können Aufgabengebiete für die folgenden Zwecke verwenden:
   * Berichte
   * Dashboards
 
-    Informationen zum Freigeben von Objekten finden Sie unter [Übersicht über Berechtigungen zum Freigeben von Objekten](../../../workfront-basics/grant-and-request-access-to-objects/sharing-permissions-on-objects-overview.md).
+    Informationen zum Freigeben von Objekten finden Sie unter [Übersicht über Freigabeberechtigungen für Objekte](../../../workfront-basics/grant-and-request-access-to-objects/sharing-permissions-on-objects-overview.md).
 
 * Beim Erstellen von Anfrage-Warteschlangen können Sie Aufgabengebiete mit Routing-Regeln verknüpfen. Weitere Informationen finden Sie unter [Routing-Regeln erstellen](../../../manage-work/requests/create-and-manage-request-queues/create-routing-rules.md).
-* Sie können Aufgabengebieten Layoutvorlagen zuweisen. Jeder, dem das zugewiesene Aufgabengebiet als Primäre Rolle zugewiesen wurde, kann [!DNL Workfront] entsprechend der zugewiesenen Layout-Vorlage anzeigen.
+* Sie können Aufgabengebieten Layoutvorlagen zuweisen. Jeder, dem das Aufgabengebiet als Primäre Rolle zugewiesen ist, kann [!DNL Workfront] gemäß der zugewiesenen Layout-Vorlage anzeigen.
 
   >[!NOTE]
   >
-  >Wenn Benutzenden eine Layout-Vorlage zugewiesen wird, hat diese Vorlage Vorrang vor derjenigen, die ihrer primären Aufgabenrolle zugewiesen wurde. Weitere Informationen finden Sie unter [Zuweisen von Benutzern zu einer Layout-Vorlage](../../../administration-and-setup/customize-workfront/use-layout-templates/assign-users-to-layout-template.md).
+  >Wenn Benutzenden eine Layout-Vorlage zugewiesen wird, hat diese Vorlage Vorrang vor derjenigen, die ihrer primären Aufgabenrolle zugewiesen wurde. Weitere Informationen finden Sie unter [Benutzer einer Layoutvorlage zuweisen](../../../administration-and-setup/customize-workfront/use-layout-templates/assign-users-to-layout-template.md).
 
-* Sie können Plänen und Initiativen Aufgabengebiete zuweisen, um die Verfügbarkeit Ihrer Ressourcen bei der Verwendung der [!DNL Adobe Workfront Scenario Planner] zu verwalten. Dies erfordert eine zusätzliche Lizenz für die [!DNL Scenario Planner]. Weitere Informationen finden Sie unter [Erste Schritte mit dem [!DNL Scenario Planner]](../../../scenario-planner/get-started-with-scenario-planning.md).
+* Sie können Plänen und Initiativen Aufgabengebiete zuweisen, um die Verfügbarkeit Ihrer Ressourcen bei Verwendung von [!DNL Adobe Workfront Scenario Planner] zu verwalten. Dies erfordert eine zusätzliche Lizenz für [!DNL Scenario Planner]. Weitere Informationen finden Sie unter [Erste Schritte mit  [!DNL Scenario Planner]](../../../scenario-planner/get-started-with-scenario-planning.md).
 

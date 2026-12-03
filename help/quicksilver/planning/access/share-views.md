@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
+source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
 workflow-type: tm+mt
-source-wordcount: '2016'
+source-wordcount: '2111'
 ht-degree: 1%
 ---
 # Freigeben von Ansichten
@@ -41,11 +41,11 @@ ht-degree: 1%
 there are several mentions on how to share public links for global record types in secondary workspaces in this articel; you have to update all of these mentions when something changes
 -->
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">Die hervorgehobenen Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Sie ist nur in der Vorschau -Umgebung für alle Kunden verfügbar. Nach der Veröffentlichung in der Vorschau sind dieselben Funktionen auch monatlich in der Produktionsumgebung für Kunden verfügbar, die schnelle Versionen aktiviert haben. </span>
+
+<span class="preview">Informationen zu Schnellversionen finden Sie unter [Aktivieren oder Deaktivieren von Schnellversionen für Ihre Organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
 
 {{planning-important-intro}}
 
@@ -199,6 +199,7 @@ Old:
 
 
 * Personen außerhalb Ihrer Organisation, die Zugriff auf eine Ansicht haben, können in der Ansicht keine anderen Ansichten erstellen, die freigegebene Ansicht bearbeiten oder Datensatzinformationen hinzufügen, löschen oder bearbeiten.
+* In keinem anderen Arbeitsbereich kann auf <span class="preview"> Ansichten zugegriffen werden, die lokale Felder aus dem sekundären Arbeitsbereich eines globalen Datensatztyps enthalten. Lokale globale Datensatzfelder sind nur in dem Arbeitsbereich sichtbar, in dem sie erstellt wurden.</span>
 
 ## Berechtigungen für eine Ansicht intern freigeben
 
@@ -248,7 +249,7 @@ Sie können von Ihnen erstellte Ansichten oder Ansichten, für die Sie über Ver
 
    ![Ansicht für Team freigeben](assets/share-view-with-team-expanding-arrow-highlighted.png)
 
-1. Wählen Sie eine der folgenden Berechtigungsebenen aus dem Dropdown-Menü aus:
+1. Select verfügt über eine der folgenden Berechtigungsebenen aus dem Dropdown-Menü:
    * Ansicht
    * Verwalten
 
@@ -379,7 +380,7 @@ Klicken Sie in der E-Mail-Benachrichtigung auf **Alle Benachrichtigungen anzeige
 1. (Optional) Wählen Sie für den Benutzer, dessen Berechtigungen Sie genehmigen möchten, eine der folgenden Optionen aus dem Dropdown-Menü rechts neben dem Namen des Benutzers aus:
    * **Anzeigen**
    * **Verwalten**
-1. Wählen Sie den Benutzer aus, für den Sie die Berechtigung genehmigen oder ablehnen möchten, und klicken Sie dann auf **Alle genehmigen** oder **Alle ablehnen**.
+1. Select : Der Benutzer, für den Sie die Berechtigung genehmigen oder verweigern möchten, und klicken Sie dann auf **Alle genehmigen** oder **Alle ablehnen**.
 1. Klicken Sie links neben **Ausstehende Zugriffsanfragen** auf den nach links zeigenden Pfeil und dann auf **Speichern**.
 
    Wenn Sie die Anfrage genehmigt haben, werden die Benutzer zum Freigabefeld der Ansicht hinzugefügt. Der Benutzer, der die Berechtigung anfordert, erhält eine E-Mail-Bestätigung, dass seine Anforderung genehmigt wurde. <!--will they also get an in-app notification??-->

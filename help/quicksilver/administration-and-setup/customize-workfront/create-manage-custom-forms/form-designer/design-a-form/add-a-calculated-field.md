@@ -30,9 +30,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4867969d04ee8f7317558ee0d31a1c707bdf57c0
+source-git-commit: a4641e0761e653ccc6925b4511336386dfadad64
 workflow-type: tm+mt
-source-wordcount: '2792'
+source-wordcount: '2841'
 ht-degree: 9%
 ---
 # Hinzufügen berechneter Felder zu einem Formular
@@ -49,13 +49,13 @@ Ein berechnetes benutzerdefiniertes Feld kann Folgendes enthalten:
 
   >[!INFO]
   >
-  >**Beispiel** Um den durch Projekte und Aufgaben generierten Umsatz zu berechnen, können Sie ein berechnetes benutzerdefiniertes Feld erstellen, das das integrierte Feld Tatsächlicher Umsatz enthält. Wenn jemand das benutzerdefinierte Formular an ein Projekt oder eine Aufgabe anhängt, wird der Umsatz für das Projekt oder die Aufgabe im Feld angezeigt.
+  >**Beispiel:** Um den durch Projekte und Aufgaben generierten Umsatz zu berechnen, können Sie ein berechnetes benutzerdefiniertes Feld erstellen, das das integrierte Feld Tatsächlicher Umsatz enthält. Wenn jemand das benutzerdefinierte Formular an ein Projekt oder eine Aufgabe anhängt, wird der Umsatz für das Projekt oder die Aufgabe im Feld angezeigt.
 
 * Ein Ausdruck, der auf ein oder mehrere Felder verweist. Dabei kann es sich um benutzerdefinierte Felder, andere berechnete benutzerdefinierte Felder und integrierte Felder handeln.
 
   >[!INFO]
   >
-  >**Beispiel** Um den durch Projekte und Aufgaben generierten Gewinn zu berechnen, können Sie ein berechnetes benutzerdefiniertes Feld namens Gewinn erstellen, das einen mathematischen Ausdruck enthält, der Kosten vom Umsatz abzieht.
+  >**Beispiel:** Um den durch Projekte und Aufgaben generierten Gewinn zu berechnen, können Sie ein berechnetes benutzerdefiniertes Feld namens Gewinn erstellen, das einen mathematischen Ausdruck enthält, der Kosten vom Umsatz abzieht.
   >
   >Dazu können Sie den mathematischen Ausdruck SUB (subtrahieren) mit den integrierten Workfront-Feldern Istkosten und Istumsatz verwenden.
   >
@@ -64,6 +64,8 @@ Ein berechnetes benutzerdefiniertes Feld kann Folgendes enthalten:
 >[!NOTE]
 >
 >Bei Änderungen an einem Direktfeld wird automatisch eine Aktualisierung des berechneten Feldwerts Trigger. (Direkte Felder sind Felder, die im Workfront-API-Explorer verfügbar sind, oder benutzerdefinierte Felder in einem benutzerdefinierten Formular, das an ein Objekt angehängt ist.) Änderungen an einer Referenz oder Formel erfordern eine manuelle Neuberechnung der Feldwerte.
+
+<span class="preview">Um einen Ausdruck in mehreren benutzerdefinierten Formularen wiederzuverwenden, können Sie in Ihrer Berechnung auf eine Formelkonstante verweisen. Weitere Informationen finden Sie unter [Erstellen und Verwenden von Formelkonstanten](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/formula-constants.md).</span>
 
 ## Zugriffsanforderungen
 
@@ -105,20 +107,20 @@ Sie können für dasselbe Feld auch auf dem neuen Formular eine andere Berechnun
 >
 >Änderungen an berechneten Ausdrücken können dazu führen, dass der Feldwert in Objekten veraltet ist. Führen Sie einen der folgenden Schritte aus, um sicherzustellen, dass Sie in diesen Feldern immer die aktuelle Berechnung anzeigen:
 >
->* Nachdem Sie ein Objekt gespeichert haben, bei dem Sie Daten in einem angehängten benutzerdefinierten Formular bearbeitet haben, klicken Sie auf der Hauptseite des Objekts auf das **Mehr**-Symbol ![Mehr](assets/more-icon.png) und **Benutzerdefinierte Ausdrücke neu berechnen**.
->* Wählen Sie die Option **Benutzerdefinierte Ausdrücke neu berechnen**, wenn Sie Objekte stapelweise bearbeiten.
->* Wählen Sie die Option Vorherige Berechnungen aktualisieren , wenn Sie ein berechnetes benutzerdefiniertes Feld in einem benutzerdefinierten Formular bearbeiten.
+>* Nachdem Sie ein Objekt gespeichert haben, bei dem Sie Daten in einem angehängten benutzerdefinierten Formular bearbeitet haben, klicken Sie auf das **Mehr**-Symbol ![Mehr-Symbol](assets/more-icon.png) auf der Hauptseite des Objekts und dann auf **Benutzerdefinierte Ausdrücke neu berechnen**.
+>* Select verwendet die Option **Benutzerdefinierte Ausdrücke neu berechnen**, wenn Objekte stapelweise bearbeitet werden.
+>* Select aktualisiert die Option „Vorherige Berechnungen“ beim Bearbeiten eines berechneten benutzerdefinierten Felds in einem benutzerdefinierten Formular.
 
 So verwenden Sie ein vorhandenes berechnetes benutzerdefiniertes Feld wieder:
 
 {{step-1-to-setup}}
 
-1. Klicken Sie im linken Bedienfeld auf **Benutzerdefinierte Forms** gefolgt von **Forms**.
+1. Klicken Sie im linken Bedienfeld auf **Benutzerdefinierte Forms** und dann auf **Forms**.
 
 1. Klicken Sie auf **Neues benutzerdefiniertes Formular**.
 
-1. Wählen **Dialogfeld „Neues benutzerdefiniertes**&quot; aus, an welche Objekttypen das benutzerdefinierte Formular angehängt werden soll, und klicken Sie dann auf **Weiter**.
-1. Klicken Sie oben links im Bildschirm auf &quot;**&quot;**.
+1. Wählen Sie im Dialogfeld **Neues benutzerdefiniertes Formular**, an welche Objekttypen Sie das benutzerdefinierte Formular anhängen möchten, und klicken Sie dann auf **Weiter**.
+1. Klicken Sie oben links im Bildschirm auf **Feldbibliothek**.
 
    ![Feldbibliothek](assets/field-library.png)
 
@@ -151,13 +153,13 @@ So verwenden Sie ein vorhandenes berechnetes benutzerdefiniertes Feld wieder:
 
 {{step-1-to-setup}}
 
-1. Klicken Sie im linken Bedienfeld auf **Benutzerdefinierte Forms** gefolgt von **Forms**.
+1. Klicken Sie im linken Bedienfeld auf **Benutzerdefinierte Forms** und dann auf **Forms**.
 
 1. Klicken Sie auf **Neues benutzerdefiniertes Formular**.
 
-1. Wählen **Dialogfeld „Neues benutzerdefiniertes**&quot; aus, an welche Objekttypen das benutzerdefinierte Formular angehängt werden soll, und klicken Sie dann auf **Weiter**.
+1. Wählen Sie im Dialogfeld **Neues benutzerdefiniertes Formular**, an welche Objekttypen Sie das benutzerdefinierte Formular anhängen möchten, und klicken Sie dann auf **Weiter**.
 
-1. Suchen Sie auf der linken Seite des Bildschirms nach **Berechnet** und ziehen Sie sie in einen Abschnitt auf der Arbeitsfläche.
+1. Suchen Sie auf der linken Seite des Bildschirms nach **Berechnet** und ziehen Sie es in einen Abschnitt auf der Arbeitsfläche.
 
    ![Feld in Abschnitt ziehen](assets/drag-field-to-section.png)
 
@@ -171,7 +173,7 @@ So verwenden Sie ein vorhandenes berechnetes benutzerdefiniertes Feld wieder:
     <tbody> 
      <tr> 
       <td role="rowheader">Label</td> 
-      <td>Geben Sie einen Titel für das Feld ein. Dies wird Benutzern angezeigt, wenn sie das benutzerdefinierte Formular verwenden. Das Feld <b>API-Name</b> das automatisch ausgefüllt wird, wird von Workfront in Berichten referenziert.</td> 
+      <td>Geben Sie einen Titel für das Feld ein. Dies wird Benutzern angezeigt, wenn sie das benutzerdefinierte Formular verwenden. Das Feld <b>API-Name</b>, das automatisch ausgefüllt wird, wird von Workfront in Berichten referenziert.</td> 
      </tr> 
      <tr> 
       <td role="rowheader" id="instructions">Anleitung</td> 
@@ -183,13 +185,13 @@ So verwenden Sie ein vorhandenes berechnetes benutzerdefiniertes Feld wieder:
      </tr> 
      <tr> 
       <td role="rowheader">Format</td> 
-      <td> <p>Das Format, in dem die Ergebnisse des Felds gespeichert und angezeigt werden sollen.</p> <p>Wenn das Feld in mathematischen Berechnungen verwendet wird, verwenden Sie immer das Format <strong>Zahl</strong> oder <strong>Währung</strong>. Wenn Sie <strong>Zahl</strong> oder <strong>Währung</strong> auswählen, kürzt das System automatisch Zahlen, die mit 0 beginnen.</p> 
+      <td> <p>Das Format, in dem die Ergebnisse des Felds gespeichert und angezeigt werden sollen.</p> <p>Wenn das Feld für mathematische Berechnungen verwendet wird, verwenden Sie immer das Format <strong>Zahl</strong> oder <strong>Währung</strong>. Wenn Sie <strong>Zahl</strong> oder <strong>Währung</strong> auswählen, kürzt das System automatisch Zahlen, die mit 0 beginnen.</p> 
       <p><b>WICHTIG</b>: Bevor Sie ein Format auswählen, überlegen Sie, welches Format für das neue Feld korrekt ist. Das Formatfeld kann nach dem Speichern des benutzerdefinierten Formulars nicht mehr bearbeitet werden. Die Auswahl des falschen Formats kann sich auf zukünftige Berechnungen und Aggregatwerte in Berichts- und Listengruppierungen auswirken.</p>
       <p><strong>HINWEIS</strong>: Berechnete Felder mit dem Format <strong>Währung</strong> sollten keine Anführungszeichen enthalten. (Verwenden Sie beispielsweise 800.00 und nicht „800.00.„) Die Verwendung von Anführungszeichen kann aufgrund von Nuancen bei der Sprachformatierung für Währungstypen unerwartete Folgen haben.</p></td>
      </tr>
      <tr>
       <td>Als Favoriten kennzeichnen</td>
-      <td><span class="preview">Wählen Sie diese Option aus, damit das Feld beim Erstellen von Filtern, Ansichten und Gruppierungen in Listen und Berichten und im Formular-Designer oben in der Feldbibliothek als empfohlenes Feld angezeigt wird.</span></td>
+      <td><span class="preview">Select : Mit dieser Option wird das Feld beim Erstellen von Filtern, Ansichten und Gruppierungen in Listen und Berichten sowie oben in der Feldbibliothek im Formular-Designer als empfohlenes Feld angezeigt.</span></td>
      </tr>
      <tr>
       <td>Aktiv</td>
@@ -204,9 +206,9 @@ So verwenden Sie ein vorhandenes berechnetes benutzerdefiniertes Feld wieder:
       <td><p>Wenn das Feld Automatische Berechtigung deaktiviert ist, können Sie den Finanzberechtigungstyp auswählen, den die Benutzer haben müssen, bevor sie dieses benutzerdefinierte Feld anzeigen oder bearbeiten können. Für berechnete Felder ist ein beliebiges Format zulässig. Die in der Formel verwendeten Felder bestimmen, ob dieses Feld aktiv ist. Wenn das Berechtigungsfeld leer ist, unterstützen die Felder in der Formel nicht die Finanzberechtigungen.</p>
       <ul>
       <li><p><strong>Keine Berechtigungen erforderlich:</strong> Alle Benutzer können dieses Feld sehen</p></li>
-      <li><p><strong>Allgemein:</strong> Benutzer müssen über Berechtigungen zum Bearbeiten oder Anzeigen von General Finance verfügen</p></li>
-      <li><p><strong>Rechnung: </strong> Benutzer müssen über die Berechtigung zum Bearbeiten oder Anzeigen von Abrechnungssätzen verfügen</p></li>
-      <li><p><strong>Kosten:</strong> Benutzer müssen berechtigt sein, Kostensätze zu bearbeiten oder anzuzeigen</p></li>
+      <li><p><strong>Allgemein:</strong> Benutzer müssen über Berechtigungen zum Bearbeiten oder Anzeigen der allgemeinen Finanzen verfügen</p></li>
+      <li><p><strong>Rechnung:</strong> Benutzer müssen über Berechtigungen zum Bearbeiten oder Anzeigen von Abrechnungssätzen verfügen</p></li>
+      <li><p><strong>Kosten:</strong> Benutzer müssen über Berechtigungen zum Bearbeiten oder Anzeigen von Kostensätzen verfügen</p></li>
       </ul>
       <p>Weitere Informationen finden Sie unter <a href="/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/restrict-access-to-financial-data.md">Einschränken des Zugriffs auf Finanzdaten in benutzerdefinierten Feldern</a>.</p>
       </td>
@@ -215,12 +217,12 @@ So verwenden Sie ein vorhandenes berechnetes benutzerdefiniertes Feld wieder:
    </table>
 
 1. Beginnen Sie im Feld **Berechnung** mit der Erstellung Ihrer Berechnung:
-   1. Klicken Sie **Maximieren**, um den Berechnungs-Editor zu öffnen und die Berechnung zu erstellen.
+   1. Klicken Sie auf **Maximieren**, um den Berechnungs-Editor zu öffnen und die Berechnung zu erstellen.
       Eine Berechnung beginnt normalerweise mit einem Ausdruck, gefolgt von Klammern mit den Feldern, auf die Sie verweisen möchten, wenn das benutzerdefinierte Formular an ein Objekt angehängt wird.
 
       Jedes Feld muss von geschweiften Klammern umgeben sein. Wenn Sie mit der Eingabe eines Feldnamens beginnen, macht das System Vorschläge, und Sie können einen auswählen, um ihn in Ihre Berechnung einzufügen.
 
-      +++ **Erweitern Sie , um die in berechneten benutzerdefinierten Feldern erforderliche Syntax anzuzeigen**
+      +++ **Erweitern, um die in berechneten benutzerdefinierten Feldern erforderliche Syntax anzuzeigen**
 
       Jedes Feld muss die unten beschriebene Syntax verwenden, wobei die einzelnen Feldnamen in geschweiften Klammern stehen müssen. Wenn Sie mit der Eingabe eines Feldnamens beginnen, macht das System Vorschläge, und Sie können einen auswählen, um ihn in Ihre Berechnung einzufügen. Wenn Sie Daten in eine Berechnung falsch eingeben, werden Sie durch eine Warnmeldung informiert. Das Formular kann erst gespeichert werden, wenn die Berechnung so bearbeitet wurde, dass sie gültige Felder und einen gültigen berechneten Ausdruck enthält.
 
@@ -228,7 +230,7 @@ So verwenden Sie ein vorhandenes berechnetes benutzerdefiniertes Feld wieder:
       >
       >Derzeit macht das System Vorschläge nur, wenn Sie mit der Eingabe des Namens eines Felds beginnen, auf das Sie verweisen möchten, und zwar für ein Objekt, an das das benutzerdefinierte Formular angehängt wird. Felder aus dem übergeordneten Objekt werden nicht empfohlen.
 
-      **Umschließen von Feldnamen mit geschweiften Klammern**
+      **Umschließende Feldnamen mit geschweiften Klammern**
 
       * Wenn die Berechnung auf ein integriertes Feld verweisen soll, muss der Name des Felds von geschweiften Klammern umgeben sein.
 
@@ -236,15 +238,15 @@ So verwenden Sie ein vorhandenes berechnetes benutzerdefiniertes Feld wieder:
 
         Bei Feldnamen wird zwischen Groß- und Kleinschreibung unterschieden und sie müssen in der Berechnung genau so angezeigt werden, wie sie im Workfront-System angezeigt werden.
 
-        Navigieren Sie zum [Workfront-API-](https://developer.adobe.com/workfront/api-explorer/), um die Feldnamen zu identifizieren, die Sie für Berechnungen verwenden können.
+        Navigieren Sie zum [Workfront-API-Explorer](https://developer.adobe.com/workfront/api-explorer/), um die Feldnamen zu identifizieren, die bei Berechnungen verwendet werden können.
 
-      * Wenn die Berechnung auf ein benutzerdefiniertes Feld verweisen soll, muss der Name des Felds von geschweiften Klammern umgeben sein und vor den `DE:` in den Klammern stehen.
+      * Wenn die Berechnung auf ein benutzerdefiniertes Feld verweisen soll, muss der Name des Felds von geschweiften Klammern umgeben sein und innerhalb der Klammern `DE:` vorangestellt werden.
 
         Beispiel: `{DE:Profit}`
 
         Das System listet alle benutzerdefinierten Felder auf, aus denen Sie bei der Eingabe von `DE:` auswählen können.
 
-        * Wenn die Berechnung auf ein Feld verweisen soll, das Daten aus dem *übergeordneten* Objekt abruft, wenn das benutzerdefinierte Formular an ein Objekt angehängt wird, müssen Sie dem Feldnamen den Objekttyp des übergeordneten Objekts voranstellen, auch in geschweiften Klammern.
+        * Wenn die Berechnung auf ein Feld verweisen soll, das Daten aus dem *übergeordneten* Objekt abruft, wenn das benutzerdefinierte Formular mit einem Objekt verbunden ist, müssen Sie dem Feldnamen den Objekttyp des übergeordneten Objekts voranstellen, auch in geschweiften Klammern.
 
         Wenn beispielsweise das benutzerdefinierte Formular für die Verwendung mit Aufgaben konfiguriert ist und Sie möchten, dass das Feld den tatsächlichen Umsatz des übergeordneten Objekts berechnet, wenn das Formular mit einer Aufgabe verknüpft ist, müssen Sie `Project` als Objekttyp des Felds angeben:
 
@@ -254,7 +256,7 @@ So verwenden Sie ein vorhandenes berechnetes benutzerdefiniertes Feld wieder:
 
         `{project}.{DE:profit}`
 
-        **Elemente durch Punkte trennen**
+        **Elemente mit Punkten trennen**
 
         Wenn Sie in einem berechneten benutzerdefinierten Feld auf ein verwandtes Objekt verweisen, müssen Sie Objektnamen und Attribute durch Punkte trennen.
 
@@ -306,7 +308,7 @@ So verwenden Sie ein vorhandenes berechnetes benutzerdefiniertes Feld wieder:
         >
         >**Beispiel:** Obwohl es in Projekten kein Feld Zugewiesen an: Name gibt, gibt es ein integriertes Besitzerfeld (das automatisch mit dem Namen der Person ausgefüllt wird, die das Projekt erstellt hat, es sei denn, diese Person ändert dies manuell).
         >
-        >In Ihrem benutzerdefinierten Feld „Verantwortlicher“ können Sie daher `$$OBJCODE` wie unten dargestellt verwenden, um auf das Feld „Verantwortlicher“ zu verweisen, wenn das benutzerdefinierte Formular an ein Projekt angehängt wird, und auf das Feld „Zugewiesen an: Name“, wenn das Formular an eine Aufgabe angehängt wird:
+        >In Ihrem benutzerdefinierten Feld „Verantwortlicher“ können Sie daher `$$OBJCODE` verwenden, wie unten dargestellt, um auf das Feld „Verantwortlicher“ zu verweisen, wenn das benutzerdefinierte Formular an ein Projekt angehängt wird, und auf das Feld „Zugewiesen an: Name“, wenn das Formular an eine Aufgabe angehängt wird:
         >
         >`IF($$OBJCODE="PROJ",{owner}.{name},{assignedTo}.{name})`
 
@@ -326,15 +328,17 @@ So verwenden Sie ein vorhandenes berechnetes benutzerdefiniertes Feld wieder:
 
         +++
 
-   1. Klicken Sie in das große Textfeld und dann auf **Ausdrücke** und **Felder**, die Sie Ihrer Berechnung hinzufügen können.
+   1. Klicken Sie in das große Textfeld und dann auf **Ausdrücke** und **Felder**, die verfügbar sind, um sie zu Ihrer Berechnung hinzuzufügen.
 
       Erweitern Sie einen Objektnamen unter **Felder**, um alle für dieses Objekt verfügbaren Felder anzuzeigen. Die Liste ist auf 200 Elemente beschränkt. Wenn Sie den Feldnamen kennen, können Sie danach suchen.
 
       Sie können auch beginnen, einen Ausdruck oder ein Feld in das große Textfeld einzugeben, und ihn dann bei der Anzeige auswählen. Jedes Element wird mit einem „F“ für Feld oder einem „E“ für Ausdruck angezeigt.
 
+      <span class="preview">Um einen wiederverwendbaren Ausdruck einzufügen, wählen Sie eine Formelkonstante im Abschnitt **Formelkonstanten** aus. Weitere Informationen finden Sie unter [Erstellen und Verwenden von Formelkonstanten](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/formula-constants.md).</span>
+
       Wenn Sie eine öffnende Klammer eingeben, wird die schließende Klammer automatisch hinzugefügt.
 
-      +++ **Erweitern Sie , um hilfreiche Tipps anzuzeigen**
+      +++ **Erweitern, um hilfreiche Tipps anzuzeigen**
 
       >[!TIP]
       >
@@ -345,14 +349,14 @@ So verwenden Sie ein vorhandenes berechnetes benutzerdefiniertes Feld wieder:
       >* Verwenden Sie die Farbcodierung, um die hinzugefügten Komponenten zu identifizieren. Ausdrücke werden in blauen und Felder in grün angezeigt.
       >  ![Farben für Feldausdrücke](assets/colors-fields-expressions.png)
       >* Suchen Sie nach Berechnungsfehlern, die beim Vorgang rot unterstrichen werden. Sie können den Mauszeiger über einen markierten Fehler bewegen, um eine kurze Beschreibung der Ursache anzuzeigen.
-      >  ![Hilfe zu Fehlern](assets/error-help.png)
+      >  ![Fehlerhilfe](assets/error-help.png)
       >* Zeigen Sie im Bereich unterhalb Ihrer Berechnung die Ergebnisse eines vorhandenen Workfront-Objekts an.
-      >  ![Vorschau der Berechnung](assets/preview-calc.png)
+      >  ![Berechnung in der Vorschau anzeigen](assets/preview-calc.png)
       >* Referenzausdrücke in einer langen Berechnung unter Verwendung der Zeilennummern, die links angezeigt werden.
 
       +++
 
-   1. Klicken Sie **Minimieren** wenn Sie die Erstellung der Berechnung für das berechnete benutzerdefinierte Feld abgeschlossen haben.
+   1. Klicken Sie auf **Minimieren**, wenn Sie die Erstellung der Berechnung für das berechnete benutzerdefinierte Feld abgeschlossen haben.
 
    1. (Optional) Verwenden Sie eine der folgenden Optionen, um Ihr berechnetes benutzerdefiniertes Feld weiter zu konfigurieren:
 
@@ -362,7 +366,7 @@ So verwenden Sie ein vorhandenes berechnetes benutzerdefiniertes Feld wieder:
     <tbody> 
      <tr> 
       <td role="rowheader">Logik hinzufügen</td> 
-      <td>Sie können eine Anzeigelogik hinzufügen, um zu bestimmen, ob das berechnete Feld angezeigt wird, basierend auf mindestens einer Auswahl, die ein Benutzer in einem vorangehenden Feld mit Mehrfachauswahl (Dropdown, Kontrollkästchen oder Optionsfelder) beim Ausfüllen des Formulars vornimmt. Weitere Informationen finden Sie unter <a href="/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/display-skip-logic-form-designer.md">Hinzufügen von Logikregeln zu benutzerdefinierten Formularen und Feldern</a>. <p>Dies ist nur verfügbar, wenn dem berechneten benutzerdefinierten Feld im Formular mindestens ein Kontrollkästchen, ein Optionsfeld oder ein Dropdown-Feld vorangeht. </p> <p>Logik überspringen und andere Logiktypen sind für berechnete benutzerdefinierte Felder nicht verfügbar.</p> <p><b>Hinweis:</b> Benutzerdefinierte Felder, die durch die Anzeigelogik ausgeblendet werden, behalten ihre Werte bei und sind weiterhin in Ausdrücken wie CONCAT enthalten.</p> </td> 
+      <td>Sie können eine Anzeigelogik hinzufügen, um zu bestimmen, ob das berechnete Feld angezeigt wird, basierend auf mindestens einer Auswahl, die ein Benutzer beim Ausfüllen des Formulars in einem vorangehenden Feld mit Mehrfachauswahl (Dropdown, Kontrollkästchen oder Optionsfelder) trifft. Weitere Informationen finden Sie unter <a href="/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/display-skip-logic-form-designer.md">Logikregeln zu benutzerdefinierten Formularen und Feldern hinzufügen</a>. <p>Dies ist nur verfügbar, wenn dem berechneten benutzerdefinierten Feld im Formular mindestens ein Kontrollkästchen, ein Optionsfeld oder ein Dropdown-Feld vorangeht. </p> <p>Logik überspringen und andere Logiktypen sind für berechnete benutzerdefinierte Felder nicht verfügbar.</p> <p><b>Hinweis:</b> Benutzerdefinierte Felder, die durch die Anzeigelogik ausgeblendet werden, behalten ihre Werte bei und sind weiterhin in Ausdrücken wie CONCAT enthalten.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">Vorherige Berechnungen aktualisieren</td> 

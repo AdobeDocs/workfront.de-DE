@@ -30,20 +30,20 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '781'
+source-wordcount: '891'
 ht-degree: 2%
 ---
 # Hinzufügen vorhandener Eintragstypen aus einem anderen Arbeitsbereich
 
 {{planning-important-intro}}
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">Die hervorgehobenen Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Sie ist nur in der Vorschau -Umgebung für alle Kunden verfügbar. Nach der Veröffentlichung in der Vorschau sind dieselben Funktionen auch monatlich in der Produktionsumgebung für Kunden verfügbar, die schnelle Versionen aktiviert haben. </span>
+
+<span class="preview">Informationen zu Schnellversionen finden Sie unter [Aktivieren oder Deaktivieren von Schnellversionen für Ihre Organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
 
 Als Workspace-Manager können Sie einen Datensatztyp, der in einem anderen Workspace vorhanden ist, zu einem Workspace hinzufügen, den Sie in Adobe Workfront Planning verwalten.
 
@@ -167,36 +167,31 @@ And
 1. Klicken Sie auf **Fortfahren**.
 1. (Bedingt) Klicken Sie im Feld **Datensatztyp auswählen** auf die Karte für den Datensatztyp, den Sie aus einem vorhandenen Arbeitsbereich hinzufügen möchten, und klicken Sie dann auf **Hinzufügen**.
 
-Wenn Sie die Vorschau-Umgebung verwenden, können Sie mehrere Datensatztypen auswählen und dann auf **Hinzufügen** klicken. Alle globalen Datensatztypen aus allen Arbeitsbereichen, in denen sie verfügbar sind, werden in der Liste angezeigt.
+   Klicken Sie, um mehrere Datensatztypen auszuwählen, und klicken Sie dann auf **Hinzufügen**. Alle globalen Datensatztypen aus allen Arbeitsbereichen, in denen sie verfügbar sind, werden in der Liste angezeigt.
 
-Der Datensatztyp wird dem ausgewählten sekundären Arbeitsbereich hinzugefügt und das Symbol **Globaler Datensatztyp** ![Symbol für Globalen Datensatz im sekundären Arbeitsbereich](assets/global-icon-secondary-workspace.png) wird auf der Karte des Datensatztyps angezeigt.
-Das Symbol für den globalen Datensatztyp enthält einen Pfeil, wenn er auf einem Datensatztyp im sekundären Arbeitsbereich angezeigt wird, um anzugeben, dass der Datensatztyp aus einem vorhandenen Datensatztyp hinzugefügt wurde.
+   Der Datensatztyp wird dem ausgewählten sekundären Arbeitsbereich hinzugefügt und das Symbol **Globaler Datensatztyp** ![Symbol für Globalen Datensatz im sekundären Arbeitsbereich](assets/global-icon-secondary-workspace.png) wird auf der Karte des Datensatztyps angezeigt.
 
-Folgendes geschieht:
+   >[!TIP]
+   >
+   >Das Symbol für den globalen Datensatztyp enthält einen Pfeil, wenn er auf einem Datensatztyp im sekundären Arbeitsbereich angezeigt wird, um anzugeben, dass der Datensatztyp aus einem vorhandenen Datensatztyp hinzugefügt wurde.
 
-* Die folgenden Informationen werden auch aus dem vorhandenen globalen Datensatztyp hinzugefügt:
 
-  * Alle Originalfelder
-  * Alle Datensatzverbindungen
-* Sie können keine Datensätze anzeigen, die aus dem ursprünglichen Arbeitsbereich des Datensatztyps aus dem sekundären Arbeitsbereich hinzugefügt wurden.
-* Sie können Datensätze, die aus dem ursprünglichen Arbeitsbereich des Datensatztyps in diesem Arbeitsbereich hinzugefügt wurden, nur im ursprünglichen Arbeitsbereich anzeigen, wenn Sie mindestens über die Berechtigung Anzeigen für diesen Arbeitsbereich verfügen.
-* Das schreibgeschützte Feld **Workspace** wird der neuen Tabellenansicht vom Typ Datensatz hinzugefügt. Das Feld zeigt den Arbeitsbereich an, in dem die einzelnen Datensätze erstellt wurden.
+   Folgendes geschieht:
 
-  >[!NOTE]
-  >
-  >Das Erscheinungsbild, zusätzliche Einstellungen oder ursprüngliche Felder des neuen Datensatztyps können nicht bearbeitet werden. Sie können den Datensatztyp und alle zugehörigen Originalfelder und -einstellungen nur über den ursprünglichen Arbeitsbereich bearbeiten.
-  >
+   * Die folgenden Informationen werden auch aus dem vorhandenen globalen Datensatztyp hinzugefügt:
 
-  <!--
-      At release, change the note above with this:
-      >[!NOTE]
-      >
-      >In the Production environment, you cannot edit the new record type's appearance, additional settings, or original fields. You can edit the record type and all its original fields and settings only from the original workspace.
-      >
-      ><span class="preview">In the Preview environment you cannot edit the new record type's appearance, additional settings, or original fields, but you can add more fields to it. </span>
-      >
-      >For information, see [Cross-workspace record type overview](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
-      -->
+     * Alle Originalfelder
+     * Alle Datensatzverbindungen
+   * Sie können keine Datensätze anzeigen, die aus dem ursprünglichen Arbeitsbereich des Datensatztyps aus dem sekundären Arbeitsbereich hinzugefügt wurden.
+   * Sie können Datensätze, die aus dem ursprünglichen Arbeitsbereich des Datensatztyps in diesem Arbeitsbereich hinzugefügt wurden, nur im ursprünglichen Arbeitsbereich anzeigen, wenn Sie mindestens über die Berechtigung Anzeigen für diesen Arbeitsbereich verfügen.
+   * Das schreibgeschützte Feld **Workspace** wird dem globalen Datensatztyp in beiden Arbeitsbereichen in der Tabellenansicht hinzugefügt. Das Feld zeigt den Arbeitsbereich an, in dem die einzelnen Datensätze erstellt wurden.
+
+     >[!NOTE]
+     >
+     >In der Produktionsumgebung können Sie das Erscheinungsbild, die zusätzlichen Einstellungen oder die ursprünglichen Felder des importierten Datensatztyps nicht bearbeiten. Sie können den Datensatztyp und alle zugehörigen Originalfelder und -einstellungen nur über den ursprünglichen Arbeitsbereich bearbeiten.
+     >
+     ><span class="preview">In der Vorschau-Umgebung können das Erscheinungsbild, zusätzliche Einstellungen oder Originalfelder des neuen Datensatztyps nicht bearbeitet werden, Sie können jedoch weitere Felder hinzufügen. Die neuen Felder beziehen sich lokal auf den sekundären Arbeitsbereich. </span>
+     >      
 
 1. (Optional) Bewegen Sie den Mauszeiger über das Symbol für den globalen Datensatztyp ![Symbol für den globalen Datensatz im sekundären Arbeitsbereich](assets/global-icon-secondary-workspace.png), um den Namen des ursprünglichen Arbeitsbereichs anzuzeigen, aus dem der Datensatztyp hinzugefügt wurde.
 1. (Optional) Klicken Sie auf und ziehen Sie den neu hinzugefügten Datensatztyp dann per Drag-and-Drop in einen beliebigen Abschnitt im Arbeitsbereich.
@@ -209,13 +204,16 @@ Folgendes geschieht:
 
    Weitere Informationen finden Sie im Abschnitt „Löschen globaler Datensatztypen“ im Artikel [Löschen von Datensatztypen](/help/quicksilver/planning/architecture/delete-record-types.md).
 
+1. <span class="preview">Klicken Sie in der Tabellenansicht oben rechts auf das Symbol **+**, um neue Felder hinzuzufügen. </span>
+
+   <span class="preview">Sie können einem sekundären Arbeitsbereich bis zu 100 Felder hinzufügen. Lokale Felder sind nur in ihrem eigenen Arbeitsbereich sichtbar. </span>
+
+   <span class="preview">Weitere Informationen finden Sie unter [Felder erstellen](/help/quicksilver/planning/fields/create-fields.md).</span>
+
 <!--
-This will be released later with another epic: 
-1. In the table view, click the **+** icon in the upper-right corner to add new fields. For information, see [Create fields](/help/quicksilver/planning/fields/create-fields.md).
-1. (Optional) Click the **More** menu ![More menu](assets/more-menu.png) in the new record type's card, or to the right of the record type's name on its page, then click **Share** to share it with other users in the same workspace, or adjust their permissions to the record type.
+1. <span class="preview">(Optional) Click the **More** menu ![More menu](assets/more-menu.png) in the imported record type's card, or to the right of the record type's name on its page, then click **Share** to share it with other users in the same workspace, or adjust their permissions to the record type.</span>
 -->
 
-&lt;!—Überprüfung mit Lilit, ob wir Automatisierungen hinzufügen oder Formulare an sekundäre globale RTs anfordern können??—Schritt mit Links zu diesen Artikeln hinzufügen, wenn/ wenn ja—>
 
 
 

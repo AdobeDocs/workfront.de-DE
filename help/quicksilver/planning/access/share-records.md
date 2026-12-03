@@ -30,19 +30,19 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0bcb6ef2abbf3789339af27119422ef413cd6eef
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '1735'
+source-wordcount: '2139'
 ht-degree: 2%
 ---
 <!--update metadata with real information at release-->
 
 # Freigeben von Einträgen
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+
+<span class="preview">Die hervorgehobenen Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Sie ist nur in der Vorschau -Umgebung für alle Kunden verfügbar. Nach der Veröffentlichung in der Vorschau sind dieselben Funktionen auch monatlich in der Produktionsumgebung für Kunden verfügbar, die schnelle Versionen aktiviert haben. </span>\
+<span class="preview">Informationen zu Schnellversionen finden Sie unter [Aktivieren oder Deaktivieren von Schnellversionen für Ihre Organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
 
 {{planning-important-intro}}
 
@@ -64,7 +64,7 @@ Sie können einen Adobe Workfront Planning-Datensatz wie folgt freigeben:
 
 * Freigeben eines einzelnen Datensatzes oder Massenfreigabe mehrerer Datensätze mithilfe der Option **Freigeben**.
 
-  In diesem Artikel wird beschrieben, wie Sie Datensätze mithilfe der Option &quot;**&quot; für andere freigeben**.
+  In diesem Artikel wird beschrieben, wie Sie Datensätze mithilfe der Option **Freigeben** für andere freigeben können.
 
 >[!IMPORTANT]
 >
@@ -151,18 +151,17 @@ Wenn Benutzende die Berechtigung Beitragen für einen Arbeitsbereich oder Datens
 * Sie können einen Datensatz nicht für einen Benutzer freigeben, der nicht über die Berechtigungen für den Arbeitsbereich oder den Datensatztyp verfügt.
 
   Wenn Sie einen Datensatz für eine Person freigeben, die sich nicht im Arbeitsbereich befindet, werden diese automatisch zum Arbeitsbereich hinzugefügt.
+* Wenn jemand den Link zu einem Datensatz für einen Benutzer freigibt und der Benutzer keine Berechtigungen zum Anzeigen des Datensatzes hat, kann er Berechtigungen zum Anzeigen des Datensatzes anfordern. Wenn der Benutzer Mitglied des Arbeitsbereichs ist, in dem sich der Datensatz befindet, wird die Anfrage an den Datensatzbesitzer gesendet. Wenn der/die Benutzende kein Mitglied des Arbeitsbereichs ist, in dem sich der Datensatz befindet, geht seine/ihre Berechtigungsanfrage an den Arbeitsbereich-Manager.
+* Benutzer erhalten E-Mail- und In-App-Benachrichtigungen, wenn ihre Berechtigung für einen Datensatz geändert wird, und nicht nur, wenn ein Datensatz zum ersten Mal für sie freigegeben wird.
 * Der Zugriff eines Benutzers auf den Datensatz wird durch die Kombination der folgenden drei Einstellungen bestimmt:
 
   * Berechtigungen, die vom Datensatztyp und Arbeitsbereich übernommen wurden
   * Berechtigungen werden einzeln im Feld für die Datensatzfreigabe hinzugefügt
-  * Die Einstellung **Jeder Benutzer im Arbeitsbereich kann anzeigen**.
+  * Die Einstellung **Jeder im Arbeitsbereich kann** anzeigen (die standardmäßig ausgewählt ist). Dadurch kann der Datensatz von allen im Arbeitsbereich angezeigt werden
 
-    Dadurch kann der Datensatz von allen Personen im Arbeitsbereich angezeigt werden
+    ODER
 
-    <!--
-      Cannot do this on a record: 
-      * **Only invited people can access**: This is selected by default and allows restricting access to the record to specific people. 
-      -->
+    <span class="preview">Die **Nur eingeladenen Personen können zugreifen**, wodurch der Zugriff auf den Datensatz auf bestimmte Personen beschränkt werden kann. Benutzer müssen sich im Arbeitsbereich befinden, damit sie zum Freigeben von Datensätzen eingeladen werden können.  </span>
 
 * Wenn Sie einen Datensatz für einen Benutzer freigeben, werden diese standardmäßig mit derselben Berechtigung hinzugefügt, die sie für den Datensatztyp haben.
 
@@ -173,13 +172,21 @@ Wenn Benutzende die Berechtigung Beitragen für einen Arbeitsbereich oder Datens
 
 * Wenn ein(e) Benutzende(r) über die Berechtigungen Verwalten oder Beitragen für den Arbeitsbereich und den Datensatztyp verfügt und Sie sie zu den Datensatzberechtigungen hinzufügen, sind die Anzeigeberechtigungen abgeblendet. Sie behalten dieselben Berechtigungen für den Datensatz wie für den Datensatztyp, und Sie können ihnen keine niedrigeren Berechtigungen für den Datensatz erteilen.
 
-* Sie können geerbte Berechtigungen für einen einzelnen Datensatz deaktivieren. In diesem Fall können Sie ausgewählten Benutzern Berechtigungen für einzelne Datensätze erteilen. Wenn sie zum Arbeitsbereich gehören, können sie aufgrund der Option **Jeder im Arbeitsbereich kann anzeigen** Berechtigungen erlangen.
+* Sie können geerbte Berechtigungen für einen einzelnen Datensatz deaktivieren. In diesem Fall können Sie ausgewählten Benutzern Berechtigungen für einzelne Datensätze erteilen. Wenn sie zum Arbeitsbereich gehören, können sie aufgrund der Option **Jeder im Arbeitsbereich kann** anzeigen.
 
 * Wenn für denselben Benutzer mehrere Freigabeberechtigungen gelten, erhalten sie die höchste Ebene dieser Berechtigungen.
 
   Wenn beispielsweise ein Datensatz für einen Benutzer mit Ansichtsberechtigungen und dessen Gruppe mit Verwaltungszugriff freigegeben wird, erhält dieser Benutzer Verwaltungsberechtigungen für den Datensatz.
 
 * Wenn ein Formelfeld oder ein Nachschlagefeld aus einem verbundenen Datensatz auf einem Feld für einen Datensatz basiert, für den Sie keine Berechtigungen haben, wird die richtige Berechnung angezeigt, auf welche Faktoren im Datensatz Sie sonst nicht zugreifen können.
+
+* Wenn Benutzende keine Berechtigung für einen Datensatz haben, passiert auch Folgendes:
+
+  * <span class="preview">Wenn die Vererbung von Berechtigungen für den Datensatz deaktiviert ist und die Einstellung **Nur eingeladene Personen können zugreifen** ausgewählt ist und der/die Benutzende nicht einzeln hinzugefügt wird, hat er/sie keinen Zugriff.</span>
+  * In Verbindungsfeldern werden eingeschränkte Datensätze nicht in der Auswahl angezeigt und es werden nur die Datensätze aufgelistet, die der Benutzer anzeigen kann.
+  * Wenn bereits eine andere Person einen eingeschränkten Datensatz verbunden hat, wird er nicht angezeigt. Wenn Sie auf das Feld klicken, wird ein Symbol mit der Meldung angezeigt, dass eingeschränkte Elemente verbunden sind.
+  * Ein Filter, der einen eingeschränkten Datensatz verwendet, zeigt „Eingeschränkter Datensatz“ anstelle seines Namens an.
+  * Beim Gruppieren nach einem Verbindungsfeld wird in der Gruppenkopfzeile „Eingeschränkter Datensatz“ angezeigt.
 
   <!--
    Not possible: 
@@ -222,9 +229,9 @@ Als Workspace-Manager können Sie Berechtigungen an einzelne Datensätze anpasse
 
 1. Führen Sie einen der folgenden Schritte aus:
 
-   * Bewegen Sie in der Tabellenansicht den Mauszeiger über den Namen eines Datensatzes und klicken Sie auf das Menü **Mehr** ![Mehr &#x200B;](assets/more-menu.png) dann auf **Freigeben**.
-   * Wählen Sie in der Tabellenansicht einen oder mehrere Datensätze aus und klicken Sie dann unten in **blauen Symbolleiste auf** Freigeben“.
-   * Klicken Sie in einer beliebigen Ansicht auf den Namen eines Datensatzes und dann **Freigeben** in der oberen rechten Ecke der Detailseite des Datensatzes.
+   * Bewegen Sie in der Tabellenansicht den Mauszeiger über den Namen eines Datensatzes und klicken Sie auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png) und dann auf **Freigeben**.
+   * Wählen Sie in der Tabellenansicht einen oder mehrere Datensätze aus und klicken Sie dann unten in der Liste auf der blauen Symbolleiste auf **Freigeben**.
+   * Klicken Sie in einer beliebigen Ansicht auf den Namen eines Datensatzes und dann oben rechts auf der Detailseite des Datensatzes auf **Freigeben**.
 
    Das Feld **Freigeben** wird geöffnet.
 
@@ -234,17 +241,12 @@ Als Workspace-Manager können Sie Berechtigungen an einzelne Datensätze anpasse
    >
    >Sie können keine Berechtigungen für Datensätze freigeben, die in verschiedenen Arbeitsbereichen hinzugefügt werden. Wenn Sie Datensätze stapelweise freigeben, müssen die Datensätze alle im selben Arbeitsbereich erstellt werden.
 
-1. (Optional) Die Option **Jeder Benutzer im Arbeitsbereich kann anzeigen** ist standardmäßig ausgewählt.  Alle Benutzer mit **Anzeigen** oder höheren Berechtigungen für den Arbeitsbereich und den Datensatztyp haben dieselben Berechtigungen für den Datensatz. Sie können die Berechtigungen nicht für alle Benutzer einschränken, die Zugriff auf den Arbeitsbereich haben.
+1. (Optional und bedingt) In der Produktionsumgebung ist die Option **Jeder im Arbeitsbereich kann anzeigen** standardmäßig ausgewählt.  Alle Benutzer mit **Anzeigen** oder höheren Berechtigungen für den Arbeitsbereich und den Datensatztyp haben dieselben Berechtigungen für den Datensatz. Sie können die Berechtigungen nicht für alle Benutzer einschränken, die Zugriff auf den Arbeitsbereich haben.
+1. <span class="preview">(Optional und bedingt) Erweitern Sie in der Vorschauumgebung das Dropdownmenü **Jeder Benutzer im Arbeitsbereich kann** anzeigen (das standardmäßig ausgewählt ist), wählen Sie **Nur eingeladene Personen können zugreifen** und fügen Sie dann die Namen von Personen, Teams, Rollen, Gruppen oder Unternehmen in das Feld **Zugriff auf diesen Datensatz gewähren** ein und geben Sie die Zugriffsebene an. </span>
+   <span class="preview">Standardmäßig hat niemand im Arbeitsbereich Zugriff auf den Datensatz, und nur die Personen, die Sie hier angeben, haben Zugriff auf den Datensatz. </span>
+   <span class="preview">Benutzende, für die Sie einen Datensatz freigeben, müssen über Berechtigungen für den Arbeitsbereich und den Datensatztyp verfügen. </span>
 
-   <!--
-   Replace the point above with this at record-level permissions re-release: 
-   1. (Optional and conditional) In the Production environment, the **Everyone in the workspace can view** option is selected by default.  All users that have **View** or higher permissions to the workspace and record type have the same permissions to the record. You cannot restrict permissions for all users with access to the workspace.
-   1. <span class="preview">(Optional and conditional) In the Preview environment, expand the **Everyone in the workspace can view** drop-down menu (which is selected by default), and select **Only invited people can access**, then add the names of people, teams, roles, groups, or companies in the **Grant access to this record** box  and specify the level of access. </span>
-      <span class="preview">No one in the workspace will have access the record by default, and only the people you specify here will have access to the record. </span>
-      <span class="preview">Users you share a record with must have permissions to the workspace and the record type. </span>
-   -->
-
-1. (Optional) Klicken Sie unter der Option **Vererbte Berechtigungen von** auf die Avatare von Benutzern, um Benutzer, Teams, Gruppen, Unternehmen oder Aufgabengebiete anzuzeigen, die Berechtigungen vom Arbeitsbereich erben. <!--logged bug to move "Permissions" to lowercase-->
+1. (Optional) Klicken Sie unter der Option **Geerbte Berechtigungen von** auf die Avatare von Benutzern, um Benutzer, Teams, Gruppen, Unternehmen oder Aufgabengebiete anzuzeigen, die Berechtigungen vom Arbeitsbereich erben. <!--logged bug to move "Permissions" to lowercase-->
 
    Die Berechtigungen des Benutzers für den Datensatztyp werden angezeigt, wenn Sie die geerbten Berechtigungen erweitern.
 
@@ -254,7 +256,7 @@ Als Workspace-Manager können Sie Berechtigungen an einzelne Datensätze anpasse
 
 1. (Optional und bedingt) Wenn Sie den Datensatz für bestimmte Entitäten freigeben und ihnen einen anderen Zugriff auf den Datensatztyp gewähren möchten, als sie bereits für den Arbeitsbereich haben, gehen Sie wie folgt vor:
 
-   1. Deaktivieren Sie die **Aktiviert** unter **Vererbte Berechtigungen**. Er ist standardmäßig ausgewählt.
+   1. Heben Sie die Auswahl der Option **Aktiviert** aus **Geerbte Berechtigungen** auf. Er ist standardmäßig ausgewählt.
 
       Die Option ändert sich in **Deaktiviert**.
 
@@ -294,7 +296,7 @@ Als Workspace-Manager können Sie Berechtigungen an einzelne Datensätze anpasse
       System administrators always receive Manage permissions to records shared with them, and there is an indication that a user is a System administrator.
    -->
 
-1. (Optional) Klicken Sie auf **Link kopieren**, um einen Link zum Datensatz in die Zwischenablage zu kopieren und für andere freizugeben. Durch Klicken auf diesen Link wird die Detailseite des Datensatzes geöffnet.
+1. (Optional) Klicken Sie auf **Link kopieren**, um einen Link in den Datensatz in die Zwischenablage zu kopieren und für andere freizugeben. Durch Klicken auf diesen Link wird die Detailseite des Datensatzes geöffnet.
 1. Klicken Sie auf **Speichern**.
 
    Der Datensatz wird jetzt für andere Benutzer freigegeben.
@@ -333,14 +335,14 @@ Sie können einen Benutzer nicht aus geerbten Berechtigungen entfernen.
 1. Öffnen Sie den Arbeitsbereich, dessen Datensätze Sie nicht mehr freigeben möchten, und klicken Sie dann auf eine Karte vom Typ Datensatz. Dadurch wird die Seite „Datensatztyp“ geöffnet.
 1. Führen Sie einen der folgenden Schritte aus:
 
-   * Bewegen Sie in der Tabellenansicht den Mauszeiger über den Namen eines Datensatzes und klicken Sie auf das Menü **Mehr** ![Mehr &#x200B;](assets/more-menu.png) dann auf **Freigeben**.
-   * Wählen Sie in der Tabellenansicht einen oder mehrere Datensätze aus und klicken Sie dann unten in **blauen Symbolleiste auf** Freigeben“.
+   * Bewegen Sie in der Tabellenansicht den Mauszeiger über den Namen eines Datensatzes und klicken Sie auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png) und dann auf **Freigeben**.
+   * Wählen Sie in der Tabellenansicht einen oder mehrere Datensätze aus und klicken Sie dann unten in der Liste auf der blauen Symbolleiste auf **Freigeben**.
 
      Sie müssen Datensätze auswählen, die im selben Arbeitsbereich erstellt wurden.
-   * Klicken Sie in einer beliebigen Ansicht auf den Namen eines Datensatzes und dann **Freigeben** in der oberen rechten Ecke der Detailseite des Datensatzes.
+   * Klicken Sie in einer beliebigen Ansicht auf den Namen eines Datensatzes und dann oben rechts auf der Detailseite des Datensatzes auf **Freigeben**.
 
    Das Feld **Freigeben** wird geöffnet.
-1. Suchen Sie die Person, Gruppe, Team, Firma oder Aufgabengebiet, deren Berechtigungen Sie entfernen möchten, erweitern Sie das Dropdown-Menü Berechtigungen rechts neben ihrem Namen und klicken Sie auf **Entfernen**.
+1. Suchen Sie den Benutzer, die Gruppe, das Team, das Unternehmen oder das Aufgabengebiet, dessen Berechtigungen Sie entfernen möchten, erweitern Sie das Dropdown-Menü Berechtigungen rechts neben seinem Namen und klicken Sie dann auf **Entfernen**.
 
    ![Berechtigungen für Eintrag entfernen](assets/remove-option-on-record-sharing-drop-down.png)
 
@@ -348,4 +350,4 @@ Sie können einen Benutzer nicht aus geerbten Berechtigungen entfernen.
 
    Die Personen verfügen nicht mehr über die angegebenen Berechtigungen für den Datensatz. Sie haben jedoch weiterhin Berechtigungen für den Datensatztyp und den Arbeitsbereich, es sei denn, Sie entfernen sie auch aus diesen Berechtigungen.
 
-   Die Benutzer, die vom Zugriff auf den Datensatz entfernt wurden, erhalten keine Benachrichtigung, dass sie nicht mehr über diese Berechtigungen verfügen.
+   Die Benutzer, die vom Zugriff auf den Datensatz entfernt wurden, werden nicht darüber informiert, dass sie nicht mehr über diese Berechtigungen verfügen.

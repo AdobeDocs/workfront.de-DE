@@ -32,9 +32,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '1061'
+source-wordcount: '1083'
 ht-degree: 2%
 ---
 # Bearbeiten von Einstellungen für Felder
@@ -51,7 +51,11 @@ ht-degree: 2%
 
 Sie können die Einstellungen bestehender Felder in Adobe Workfront Planning bearbeiten.
 
-Informationen zum Erstellen von Adobe Workfront Planning-Feldern finden Sie unter [Felder erstellen](/help/quicksilver/planning/fields/create-fields.md).
+Das Bearbeiten von Feldern ähnelt dem Erstellen. Informationen zum Erstellen von Adobe Workfront Planning-Feldern finden Sie unter [Erstellen von Feldern](/help/quicksilver/planning/fields/create-fields.md).
+
+>[!NOTE]
+>
+>Einige Informationen zu den Feldern können nach dem Erstellen und Speichern des Felds nicht bearbeitet werden.
 
 Dieser Artikel beschreibt, wie Sie die Einstellungen für Workfront Planning-Felder bearbeiten können. Informationen zum Bearbeiten von Feldwerten für Datensätze finden Sie unter [Datensätze bearbeiten](/help/quicksilver/planning/records/edit-records.md).
 
@@ -187,7 +191,7 @@ Bevor Sie die Konfiguration eines Felds ändern, müssen Sie Folgendes beachten:
   >Andere Benutzer werden nicht darüber informiert, dass sich die Feldkonfiguration geändert hat.
 
 * Sie können vorhandene Suchfelder aus verbundenen Datensätzen bearbeiten.
-* Zusätzlich zur Bearbeitung des Felds, wie im Abschnitt [Feldeinstellungen bearbeiten](#edit-field-settings-1) in diesem Artikel beschrieben, können Sie die Auswahl eines Felds mit einer oder mehreren Auswahlen bearbeiten, wenn Sie einen Datensatz in der Tabellenansicht bearbeiten, während Sie die Feldwerte aktualisieren. Weitere Informationen finden Sie [&#x200B; Abschnitt „Hinzufügen neuer Auswahlmöglichkeiten zu einem vorhandenen Auswahlfeld beim Bearbeiten von Datensätzen in der &#x200B;](#add-new-choices-to-an-existing-select-field-when-editing-records-in-the-table-view)&quot; in diesem Artikel.
+* Zusätzlich zur Bearbeitung des Felds, wie im Abschnitt [Feldeinstellungen bearbeiten](#edit-field-settings-1) in diesem Artikel beschrieben, können Sie die Auswahl eines Ein- oder Mehrfachauswahlfelds bearbeiten, wenn Sie einen Datensatz in der Tabellenansicht bearbeiten, während Sie die Feldwerte aktualisieren. Weitere Informationen finden Sie im Abschnitt [Hinzufügen neuer Auswahlmöglichkeiten zu einem vorhandenen Auswahlfeld beim Bearbeiten von Datensätzen in der Tabellenansicht](#add-new-choices-to-an-existing-select-field-when-editing-records-in-the-table-view) in diesem Artikel.
 
 <!--at production - April 10, 2025 - remove the last bullet altogether-->
 
@@ -238,7 +242,7 @@ this is not yet true, but it might come later:
 
    Die Feldinformationen werden für alle Benutzer aktualisiert, die Zugriff auf den Arbeitsbereich haben.
 
-1. (Bedingt) Klicken Sie bei verbundenen Datensatzfeldern auf **Suchfelder bearbeiten** und fügen Sie Suchfelder zum verbundenen Datensatztyp hinzu oder entfernen Sie diese.
+1. (Bedingt) Klicken Sie für verbundene Datensatzfelder auf **Suchfelder bearbeiten** und fügen Sie Suchfelder zum verbundenen Datensatztyp hinzu oder entfernen Sie sie.
 
    Weitere Informationen finden Sie unter [Verbinden von Datensatztypen](/help/quicksilver/planning/architecture/connect-record-types.md).
 
@@ -257,7 +261,7 @@ Sie können einem vorhandenen Einzel- oder Mehrfachauswahlfeld beim Bearbeiten v
 
 Möglicherweise verfügen Sie über ein Feld mit einer einzigen Auswahl namens Status , in dem die Optionen Neu und Geschlossen verfügbar sind, und Sie möchten eine Auswahl für einen Status In Bearbeitung hinzufügen. Sie können die Auswahl hinzufügen, indem Sie einen der folgenden Schritte ausführen:
 
-* Bearbeiten des Felds. Weitere Informationen finden Sie im Abschnitt [Bearbeiten von &#x200B;](#edit-field-settings-1)) in diesem Artikel.
+* Bearbeiten des Felds. Weitere Informationen finden Sie im Abschnitt [Bearbeiten der Feldeinstellungen](#edit-field-settings-1) in diesem Artikel.
 * Hinzufügen einer neuen Option beim Bearbeiten des Datensatzes in der Tabellenansicht, wie unten beschrieben.
 
 So fügen Sie beim Bearbeiten eines Datensatzes einem vorhandenen Auswahlfeld eine neue Auswahl hinzu:

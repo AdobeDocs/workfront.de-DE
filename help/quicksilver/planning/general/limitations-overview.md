@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: fb5bc6f0563c8009b4b4496ffceef621c89c660c
+source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
 workflow-type: tm+mt
-source-wordcount: '598'
-ht-degree: 5%
+source-wordcount: '653'
+ht-degree: 4%
 ---
 <!--keep the 30 connection limit in yellow till Jan 2026-->
 
@@ -51,9 +51,10 @@ In der folgenden Tabelle sind die Beschränkungen für die Anzahl der Objekte au
 | Anzahl der Arbeitsbereiche für eine Workfront-Instanz | Unbegrenzt* |
 | Anzahl der Abschnitte für einen Arbeitsbereich | 50 |
 | Anzahl der Datensatztypen für einen Arbeitsbereich | 100 (dies umfasst Datensatztypen aus allen Bereichen sowie aus denjenigen, die bei Verwendung einer Workspace-Vorlage erstellt werden) |
-| Anzahl von Datensätzen für einen Datensatztyp | 25.000 |
-| Anzahl von Datensätzen für einen Arbeitsbereich | Planung auswählen: 25.000 <br> Prime: 500.000 <br> Ultimate: 1.000.000 |
-| Gesamtzahl der Datensätze für eine Instanz von Workfront Planning | Planung auswählen: 500.000 <br> Planen Prime: 2.000.000 <br> Planen Ultimate: Unbegrenzt |
+| Anzahl von Datensätzen für einen Datensatztyp in der Produktion | 25,000 |
+| <span class="preview">Anzahl von Datensätzen für einen Datensatztyp in der Vorschau</span> | <span class="preview">Planungs-Select: 25.000 <br> Planungs-Prime: 50.000 <br> Planungs-Ultimate: 100.000</span> |
+| Anzahl von Datensätzen für einen Arbeitsbereich | Select planen: 25.000 <br> Prime planen: 500.000 <br> Ultimate planen: 1.000.000 |
+| Gesamtzahl der Datensätze für eine Instanz von Workfront Planning | Planen von Select: 500.000 <br> Planen von Prime: 2.000.000 <br> Planen von Ultimate: Unbegrenzt |
 | Anzahl der Felder für einen Datensatztyp oder eine Taxonomie | 500 |
 | Anzahl der Zeichen für ein einzeiliges Textfeld | 1.000 Zeichen |
 | Anzahl der Zeichen für ein Absatzfeld | 10.000 Zeichen |
@@ -70,14 +71,18 @@ In der folgenden Tabelle sind die Beschränkungen für die Anzahl der Objekte au
 | Anzahl der Verbindungsfelder für einen Datensatztyp | 30 |
 | Anzahl der Zeichen in einem Formelfeldausdruck | 50.000 |
 | Anzahl der Entitäten (Benutzer, Rollen, Teams, Unternehmen, Gruppen), für die Sie ein Planning-Objekt freigeben können | 100 |
-| Anzahl von Datensätzen, die gleichzeitig stapelweise freigegeben werden können | 100 |
+| Anzahl der Datensätze, die gleichzeitig stapelweise freigegeben werden können | 100 |
 | Anzahl der Datensatztypen in einer Hierarchie | 4 |
 | Anzahl der Hierarchien in einem Arbeitsbereich | 5 |
 | Anzahl der Datensätze eines übergeordneten Datensatztyps, die mit einem Datensatz eines untergeordneten Datensatztyps verbunden sind, innerhalb einer Hierarchie | 10 |
 | Anzahl der mit einem Datensatz verbundenen Datensätze bei einem Mehrfachauswahl-Verbindungstyp, ohne dass eine Hierarchie zwischen den Datensätzen konfiguriert ist | 500 |
-| <span class="preview">Anzahl der Suchfelder pro Datensatztyp</span> | 40 |
+| <span class="preview">Anzahl der Lookup-Felder pro Datensatztyp</span> | 40 |
 | <span class="preview">Anzahl der Langtext-Lookup-Felder pro Datensatztyp</span> | 5 |
 | <span class="preview">Anzahl der Zeichen im Wert einer einzelnen Langtext-Lookup-Feldzelle (in der Tabellenansicht)</span> | 50.000 Zeichen |
+| <span class="preview">Anzahl der Arbeitsbereiche, in die ein globaler Datensatztyp importiert werden kann</span> | 100 |
+| <span class="preview">Anzahl der Felder, die ein globaler Datensatztyp haben kann</span> | <span class="preview">500 im primären ursprünglichen Arbeitsbereich <br> 100 lokale Felder in allen anderen sekundären Arbeitsbereichen</span> |
+
+
 
 *Es wird empfohlen, nicht zu viele Arbeitsbereiche zu verwenden, da diese möglicherweise schwer zu verwalten sind und Ihre Workflows zu fragmentiert sind.
 

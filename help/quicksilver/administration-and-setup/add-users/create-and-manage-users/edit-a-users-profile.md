@@ -30,16 +30,21 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 43dda4542793db997d906b2afecaaee1ac829176
 workflow-type: tm+mt
-source-wordcount: '3451'
+source-wordcount: '3800'
 ht-degree: 3%
 ---
 # Bearbeiten eines Benutzerprofils
 
+<!-- becky check me: Added the Preview notice below because this article now has highlighted date-effective job role content. The source says the date-effective-user-job-roles flag is currently on only for some customers (agency package, some sandboxes). Confirm whether the notice should instead say this is limited availability. Remove the notice and the preview highlighting when the feature is GA. -->
+
+<div class="preview">Die hervorgehobenen Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Sie ist nur in der Vorschau -Umgebung für alle Kunden verfügbar.</div>
+
+
 Als Adobe Workfront-Administrator können Sie Benutzende erstellen und die Profile bestehender Profile verwalten. Informationen zum Erstellen von Benutzern finden Sie unter [Benutzer hinzufügen](../../../administration-and-setup/add-users/create-and-manage-users/add-users.md).
 
-Informationen dazu, wie Benutzer ihre eigenen Profile aktualisieren, finden Sie unter [Konfigurieren meiner Einstellungen](/help/quicksilver/workfront-basics/manage-your-account-and-profile/configuring-your-user-profile/configure-my-settings.md).
+Informationen zu Benutzern, die ihre eigenen Profile aktualisieren, finden Sie unter [Konfigurieren meiner Einstellungen](/help/quicksilver/workfront-basics/manage-your-account-and-profile/configuring-your-user-profile/configure-my-settings.md).
 
 ## Zugriffsanforderungen
 
@@ -63,7 +68,7 @@ Informationen dazu, wie Benutzer ihre eigenen Profile aktualisieren, finden Sie 
    <td> <p>Sie müssen eine der folgenden Möglichkeiten haben:</p> 
     <ul> 
      <li> <p>Die Zugriffsebene des Systemadministrators. </li> 
-     <li> <p><b>Benutzer</b> Einstellung in Ihrer Zugriffsebene konfiguriert auf <b>Bearbeiten</b> Zugriff, mit <b>Erstellen</b> und mindestens einer der beiden <b>Benutzeradmin</b> Optionen unter <b>Optimieren Sie Ihre Einstellungen</b> <img src="assets/gear-icon-in-access-levels.png">. </p> <p>Wenn diese beiden Optionen <b>Benutzeradministrator (Gruppenbenutzer)) aktiviert </b>, müssen Sie Gruppenadministrator einer Gruppe sein, in der der Benutzer Mitglied ist.</p> </li> 
+     <li> <p><b>Benutzer</b>-Einstellung in Ihrer Zugriffsebene konfiguriert zum <b>Bearbeiten</b>-Zugriff, mit <b>Erstellen</b> und mindestens einer der beiden <b>Benutzeradministratoroptionen</b>, die unter <b>Optimieren Sie Ihre Einstellungen</b><img src="assets/gear-icon-in-access-levels.png"> aktiviert sind. </p> <p>Wenn <b>Benutzeradministrator (Gruppenbenutzer)</b> aktiviert ist, müssen Sie Gruppenadministrator einer Gruppe sein, bei der der Benutzer Mitglied ist.</p> </li> 
     </ul>
     <p>Um Abrechnungs- und Kostensätze für einen Benutzer zu bearbeiten, müssen auch die Optionen Abrechnungssätze bearbeiten und Kostensätze bearbeiten aktiviert sein.</p> </td> 
   </tr> 
@@ -78,11 +83,11 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen in der Dokumentati
 
 {{step-1-to-users}}
 
-1. Wählen Sie den Benutzer aus und klicken Sie dann auf **Bearbeiten**-Symbol ![Bearbeiten](assets/edit-icon.png).
+1. Select den Benutzer an und klicken dann auf das Symbol **Bearbeiten** ![Symbol bearbeiten](assets/edit-icon.png).
 
    Das Feld Benutzer bearbeiten wird angezeigt.
 
-1. Ändern Sie im Feld **Benutzer bearbeiten** die Informationen in einem der Abschnitte und klicken Sie **auf** Speichern“.
+1. Ändern Sie im Feld **Benutzer bearbeiten** die Informationen in einem der Abschnitte und klicken Sie jederzeit auf **Speichern**.
 
 ### Persönliche Info
 
@@ -93,11 +98,11 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen in der Dokumentati
   >
   >Beim Bearbeiten des Benutzernamens in Workfront wird der Benutzername in der Adobe Admin Console nicht bearbeitet.
 
-* **E-Mail** Adresse: Die E-Mail-Adresse für einen Benutzer ist auch dessen Benutzername in Workfront. Bei diesem Feld wird zwischen Groß- und Kleinschreibung unterschieden und es muss eindeutig sein. Wenn ein(e) Benutzende(r) versucht, innerhalb eines 10-minütigen Fensters dreimal eine nicht eindeutige E-Mail-Adresse hinzuzufügen, wird eine reCAPTCHA-Antwort angezeigt.
+* **E-Mail-Adresse**: Die E-Mail-Adresse für einen Benutzer ist auch dessen Benutzername in Workfront. Bei diesem Feld wird zwischen Groß- und Kleinschreibung unterschieden und es muss eindeutig sein. Wenn ein(e) Benutzende(r) versucht, innerhalb eines 10-minütigen Fensters dreimal eine nicht eindeutige E-Mail-Adresse hinzuzufügen, wird eine reCAPTCHA-Antwort angezeigt.
 
-  Wählen Sie die Einstellung **Ich bin kein Roboter** aus, bevor Sie fortfahren können.
+  Select die Einstellung **Ich bin kein Roboter**, bevor Sie fortfahren können.
 
-  Wenn Sie die E-Mail-Zulassungsliste verwenden und eine E-Mail-Domain eingeben, die nicht auf der Liste steht, erhält der/die Benutzende keine E-Mail-Benachrichtigungen. Weitere Informationen über die Zulassungsliste finden Sie unter [Konfigurieren Ihrer E-Mail](/help/quicksilver/administration-and-setup/get-started-wf-administration/configure-your-email-allowlist.md).
+  Wenn Sie die E-Mail-Zulassungsliste verwenden und eine E-Mail-Domain eingeben, die nicht auf der Liste steht, erhält der/die Benutzende keine E-Mail-Benachrichtigungen. Weitere Informationen zur finden Sie unter [Konfigurieren Ihrer E-Mail-Zulassungsliste](/help/quicksilver/administration-and-setup/get-started-wf-administration/configure-your-email-allowlist.md).
 
   Da Ihre Organisation in die Adobe Admin Console migriert wurde, können Sie die E-Mail-Adresse von Benutzenden in Workfront nicht bearbeiten. Die E-Mail-Adresse des Benutzers ist in der Adobe Admin Console festgelegt.
 
@@ -107,18 +112,18 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen in der Dokumentati
 
   Wenn Sie Gruppenadministrator sind, können Sie Kennwörter nur für Benutzer in den Gruppen zurücksetzen, in denen Sie als Administrator festgelegt sind. Außerdem muss in Ihrer Zugriffsebene die Berechtigung Benutzeradmin (Gruppenbenutzer) aktiviert sein:
 
-  ![Zugriffsebenen-Einstellung für Administrator des Benutzers](assets/group-admin-user.png)
+  ![Zugriffsebenen-Einstellung für Benutzer-Admin](assets/group-admin-user.png)
 
   Diese Einstellung ist standardmäßig deaktiviert. Weitere Informationen finden Sie unter [Erstellen oder Ändern benutzerdefinierter Zugriffsebenen](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/create-modify-access-levels.md).
 
   Das Kennwort eines Workfront-Administrators kann nicht zurückgesetzt werden.
 
 * **&lt;SSO-Konfiguration> Benutzername**: Wenn Ihr Workfront-Administrator eine SSO-Integration mit Workfront aktiviert hat, wird der SSO-Benutzername in diesem Feld angezeigt. Der Typ der für Ihre Workfront-Instanz aktivierten SSO-Konfiguration wird in diesem Feld angezeigt.
-* **Nur &lt;SSO-Konfiguration> Authentifizierung zulassen**: Wenn der Workfront-Administrator eine SSO-Integration mit Workfront aktiviert hat und alle Benutzer für SSO aktualisiert hat, ist dieses Feld standardmäßig ausgewählt. Der Typ der für Ihre Workfront-Instanz aktivierten SSO-Konfiguration wird in diesem Feld angezeigt.
+* **Nur &lt;SSO-Konfiguration>-Authentifizierung zulassen**: Wenn der Workfront-Administrator eine SSO-Integration mit Workfront aktiviert hat und alle Benutzer für SSO aktualisiert hat, ist dieses Feld standardmäßig ausgewählt. Der Typ der für Ihre Workfront-Instanz aktivierten SSO-Konfiguration wird in diesem Feld angezeigt.
 
   Wenn dieses Feld ausgewählt ist, muss sich der Benutzer mit seinen SSO-Anmeldeinformationen bei Workfront anmelden. Wenn Sie diese Option deaktivieren, können sich Benutzer mit ihren Workfront-Anmeldeinformationen bei Workfront anmelden.
 
-  Weitere Informationen zum Konfigurieren von Workfront mit einer SSO-Lösung finden Sie [Übersicht über Single Sign-on in Adobe Workfront](/help/quicksilver/administration-and-setup/add-users/single-sign-on/sso-in-workfront.md).
+  Weitere Informationen zum Konfigurieren von Workfront mit einer SSO-Lösung finden Sie unter [Übersicht über Single Sign-on in Adobe Workfront](/help/quicksilver/administration-and-setup/add-users/single-sign-on/sso-in-workfront.md).
 
   Weitere Informationen zum Aktualisieren von Benutzern für SSO finden Sie unter [Aktualisieren von Benutzern für einmaliges Anmelden](/help/quicksilver/administration-and-setup/add-users/single-sign-on/update-users-sso.md).
 
@@ -132,18 +137,18 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen in der Dokumentati
 
   Das Profilbild wird zum Avatar der Benutzerin oder des Benutzers und ist im gesamten Workfront-System sichtbar, unabhängig davon, wo der Name der Person angezeigt wird.
 
-* **Jobinfo**: Informationen über den Auftrag, wie z. B. die Stellenbezeichnung (im **Titel**-Feld) und den Fachbereich, für den der Benutzer verantwortlich ist (im **Sprechen Sie mit mir über**).
-* **Kontaktinfo**: Die Telefonnummer des Benutzers (in den Feldern **Telefonnummer**, **Ext.** und **Mobilnummer**) und Adresse (in den Feldern **Adresse**, **Stadt**, **Staat**, **Postleitzahl** und **Land**).
+* **Auftragsinfo**: Informationen zum Auftrag, z. B. die Stellenbezeichnung (im Feld **Titel**) und der Bereich, für den der Benutzer verantwortlich ist (im Feld **Über mich sprechen**).
+* **Kontaktinformationen**: Die Telefonnummer des Benutzers (in den Feldern **Telefonnummer**, **Durchwahl** und **Mobilfunknummer**) und Adresse (in den Feldern **Adresse**, **Stadt**, **Bundesland**, **Postleitzahl** und **Land**).
 
-  Das Feld **Land** im Abschnitt Kontaktinformationen akzeptiert nur Werte des Länder-Codes (z. B. USA, GB, IN).
+  Das Feld **Land** im Abschnitt „Kontaktinformationen“ akzeptiert nur Ländercodewerte (z. B. US, GB, IN).
 
 ### Einstellungen
 
 * **Zeitzone**: Die Zeitzone des Benutzers.
 
-  Informationen zur Unterstützung von Benutzern bei der Zusammenarbeit in Workfront über Zeitzonen hinweg finden Sie [Arbeiten über Zeitzonen hinweg](/help/quicksilver/workfront-basics/tips-tricks-and-troubleshooting/working-across-timezones.md).
+  Informationen zur Unterstützung von Benutzern bei der Zusammenarbeit in Workfront über Zeitzonen hinweg finden Sie unter [Arbeiten über Zeitzonen hinweg](/help/quicksilver/workfront-basics/tips-tricks-and-troubleshooting/working-across-timezones.md).
 
-* **E-Mail** Gebietsschema: Das bevorzugte E-Mail-Gebietsschema des Benutzers. Dies wirkt sich auf das Format der Zahlen und Daten in den E-Mails aus, die von Workfront an diesen Benutzer gesendet werden.
+* **E-Mail-Gebietsschema**: Das bevorzugte E-Mail-Gebietsschema des Benutzers. Dies wirkt sich auf das Format der Zahlen und Daten in den E-Mails aus, die von Workfront an diesen Benutzer gesendet werden.
 
   >[!NOTE]
   >
@@ -155,7 +160,7 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen in der Dokumentati
   >
   >Diese Option ist nur in der Vorschau- und Sandbox-Umgebung verfügbar. E-Mail-Benachrichtigungen sind standardmäßig in der Produktionsumgebung aktiviert.
 
-* **Aufgabenstatus automatisch auf „In Bearbeitung“ setzen, wenn Aufgaben selbst zugewiesen werden**: Wenn diese Option aktiviert ist, wird Arbeit, die sich der/die Benutzende selbst zuweist, automatisch auf den Status „In Bearbeitung“ anstelle von „Neu“ gesetzt.
+* **Aufgabenstatus automatisch auf „In Bearbeitung“ setzen, wenn Aufgaben selbst zugewiesen werden**: Wenn diese Option aktiviert ist, wird für Arbeiten, die sich der/die Benutzende selbst zuweist, automatisch der Status „In Bearbeitung“ anstelle von „Neu“ festgelegt.
 
 >[!NOTE]
 >
@@ -163,7 +168,7 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen in der Dokumentati
 
 ### Benachrichtigungen
 
-Wählen Sie die E-Mail-Benachrichtigungen aus, die für den neuen Benutzer aktiviert werden sollen.
+Select : Die E-Mail-Benachrichtigungen, die für den neuen Benutzer aktiviert werden sollen.
 
 Sie können sowohl sofortige als auch tägliche Digest-Benachrichtigungen auswählen.
 
@@ -173,7 +178,7 @@ Weitere Informationen finden Sie unter [Konfigurieren von Ereignisbenachrichtigu
 
 * **Benutzer ist aktiv**: Aktivieren Sie diese Option, um anzugeben, dass der Benutzer aktiv ist. Aktive Benutzende verwenden eine Workfront-Lizenz. Durch Deaktivieren des Felds wird der Benutzer deaktiviert und daran gehindert, sich bei Workfront anzumelden.
 
-* **Zugriffsebene**: Wählen Sie die Zugriffsebene aus, die Sie diesem Benutzer zuweisen möchten.
+* **Zugriffsebene**: Select die Zugriffsebene, die diesem Benutzer zugewiesen werden soll.
 
   Wenn Sie einem Benutzer eine Zugriffsebene zuweisen, können Sie eine Zugriffsebene zuweisen, die Ihrer eigenen Zugriffsebene entspricht oder niedriger ist. (Wenn Ihre Zugriffsebene beispielsweise „Standard“ ist, können Sie keine Administratorzugriffsebene zuweisen.)
 
@@ -189,9 +194,9 @@ Weitere Informationen finden Sie unter [Konfigurieren von Ereignisbenachrichtigu
   >
   >Weitere Informationen zum neuen Zugriffsmodell finden Sie unter [Übersicht über neue Zugriffsebenen](/help/quicksilver/administration-and-setup/add-users/how-access-levels-work/access-level-overview.md).
   >
-  >Informationen zu Entscheidungsbeschränkungen finden Sie unter [Eingeschränktes Dokument und Korrekturabzugsentscheidung für nicht bezahlte Benutzer - Übersicht](/help/quicksilver/review-and-approve-work/proof-doc-decision-limits.md).
+  >Informationen zu Entscheidungsbeschränkungen finden Sie unter [Eingeschränkte Dokument- und Korrekturabzugsentscheidung für nicht bezahlte Benutzer - Übersicht](/help/quicksilver/review-and-approve-work/proof-doc-decision-limits.md).
 
-* **Layout-**: Wählen Sie eine Layout-Vorlage für den Benutzer aus. Diese Layout-Vorlage hat Vorrang vor jeder Layout-Vorlage, die der Hauptgruppe, dem Hauptteam oder der Primären Rolle des Benutzers zugewiesen ist. Weitere Informationen zur Zuweisungspriorität von Layout-Vorlagen finden Sie unter [Erstellen und Verwalten von Layout-](/help/quicksilver/administration-and-setup/customize-workfront/use-layout-templates/create-and-manage-layout-templates.md).
+* **Layout-Vorlage**: Wählen Sie eine Layout-Vorlage für den Benutzer aus. Diese Layout-Vorlage hat Vorrang vor jeder Layout-Vorlage, die der Hauptgruppe, dem Hauptteam oder der Primären Rolle des Benutzers zugewiesen ist. Weitere Informationen zur Zuweisungspriorität von Layout-Vorlagen finden Sie unter [Erstellen und Verwalten von Layout-Vorlagen](/help/quicksilver/administration-and-setup/customize-workfront/use-layout-templates/create-and-manage-layout-templates.md).
 
   In der folgenden Liste wird beschrieben, wie die Liste der Vorlagen, die Sie in diesem Feld haben, von Ihrem Zugriff abhängt:
 
@@ -203,12 +208,12 @@ Weitere Informationen finden Sie unter [Konfigurieren von Ereignisbenachrichtigu
 
 ### Organisation
 
-* **Unternehmen**: Das Unternehmen des Benutzers. Benutzende können nur mit einer Firma verknüpft werden. Sie müssen eine Firma erstellen, bevor Sie sie mit einem Benutzer verknüpfen können. In der Liste werden nur aktive Unternehmen angezeigt. Informationen zum Erstellen von Unternehmen finden Sie unter [Erstellen und Bearbeiten von Unternehmen](/help/quicksilver/administration-and-setup/set-up-workfront/organizational-setup/create-and-edit-companies.md).
-* **Berichte an**: Wenn Sie ein Unternehmen für den Benutzer angegeben haben, können Sie in diesem Feld auch den direkten Manager des Benutzers angeben. Ein Benutzer kann nur über einen Manager verfügen. Dieses Feld wird nicht angezeigt, wenn der/die Benutzende nicht zuerst einer Firma zugeordnet ist.
-* **Direktberichte**: Wenn Sie ein Unternehmen für den Benutzer angegeben haben, können Sie auch die Direktberichte des Benutzers angeben. Ein Benutzer kann über mehrere Direktberichte verfügen. Dieses Feld wird nicht angezeigt, wenn der/die Benutzende nicht zuerst einer Firma zugeordnet ist.
-* **Home-**: Geben Sie das Home-Team für den Benutzer an. Benutzer können nur über ein Home-Team verfügen. Das Haupt-Team ist beim Zuweisen einer Layout-Vorlage oder beim Definieren der Schaltfläche Bearbeiten für die dem Benutzer zugewiesenen Aufgaben und Probleme wichtig.
+* **Unternehmen**: Die Firma des Benutzers. Benutzende können nur mit einer Firma verknüpft werden. Sie müssen eine Firma erstellen, bevor Sie sie mit einem Benutzer verknüpfen können. In der Liste werden nur aktive Unternehmen angezeigt. Informationen zum Erstellen von Unternehmen finden Sie unter [Erstellen und Bearbeiten von Unternehmen](/help/quicksilver/administration-and-setup/set-up-workfront/organizational-setup/create-and-edit-companies.md).
+* **Berichte an**: Wenn Sie eine Firma für den Benutzer angegeben haben, können Sie in diesem Feld auch den direkten Manager des Benutzers angeben. Ein Benutzer kann nur über einen Manager verfügen. Dieses Feld wird nicht angezeigt, wenn der/die Benutzende nicht zuerst einer Firma zugeordnet ist.
+* **Direktberichte**: Wenn Sie eine Firma für den Benutzer angegeben haben, können Sie auch die Direktberichte des Benutzers angeben. Ein Benutzer kann über mehrere Direktberichte verfügen. Dieses Feld wird nicht angezeigt, wenn der/die Benutzende nicht zuerst einer Firma zugeordnet ist.
+* **Home-Team**: Geben Sie das Home-Team für den Benutzer an. Benutzer können nur über ein Home-Team verfügen. Das Haupt-Team ist beim Zuweisen einer Layout-Vorlage oder beim Definieren der Schaltfläche Bearbeiten für die dem Benutzer zugewiesenen Aufgaben und Probleme wichtig.
 * **Andere Teams**: Benutzer können mehreren Teams angehören. Ein(e) Benutzende(r) kann Arbeitselemente anzeigen, die einem seiner Teams in seinem/ihrem Home-Bereich zugewiesen sind.
-* **Aktuelle Hauptgruppe**: Wählen Sie eine geeignete Gruppe aus, um den Benutzer zuzuweisen. Dadurch kann der Benutzer auf Objekte zugreifen, die für die Gruppe freigegeben sind. Sie können Layout-Vorlagen auch für die Hauptgruppe der Benutzenden freigeben.
+* **Aktuelle Hauptgruppe**: Select stellt eine geeignete Gruppe bereit, um den Benutzer zuzuweisen. Dadurch kann der Benutzer auf Objekte zugreifen, die für die Gruppe freigegeben sind. Sie können Layout-Vorlagen auch für die Hauptgruppe der Benutzenden freigeben.
 
   Dies ist ein Pflichtfeld. Jeder Benutzer muss einer Hauptgruppe zugeordnet sein. Wenn Sie keine Hauptgruppe auswählen, wird diese der Hauptgruppe des neuen Benutzers zugewiesen.
 
@@ -246,22 +251,22 @@ Weitere Informationen finden Sie unter [Konfigurieren von Ereignisbenachrichtigu
   >
   >Legen Sie den Wert für Arbeitszeit auf 1 fest, um anzugeben, dass der Benutzer für projektbezogene Arbeit bis zum gesamten Vollzeitäquivalent verfügbar ist.
 
-* **Deaktivierungsdatum festlegen** Klicken Sie auf diese Schaltfläche, um die Deaktivierung dieses Benutzers zu einem bestimmten Datum und zu einer bestimmten Uhrzeit zu planen.
-* **Deaktivierungsdatum**: Datum und Uhrzeit der Deaktivierung des Benutzers. Informationen zum Planen von Benutzern für die Deaktivierung finden Sie unter [Planen von Benutzern für die &#x200B;](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/deactivate-a-user.md#schedule-users-for-deactivation)) in [Deaktivieren oder Reaktivieren von Benutzern](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/deactivate-a-user.md).
-* **Primäre Rolle**: Dies ist das primäre Aufgabengebiet, das Benutzende in Workfront erfüllen können. Jede Aufgabe und jedes Problem, der bzw. dem der Benutzer zugewiesen ist, wird ebenfalls diesem Aufgabengebiet zugewiesen. Aufgabengebiete sind im Ressourcen-Management von entscheidender Bedeutung. Sie können dieses Feld nur aktualisieren, wenn Sie über eine Standard- oder Planlizenz mit administrativem Benutzerzugriff verfügen oder wenn Sie ein Workfront-Administrator sind. Weitere Informationen zum Einrichten von Benutzern mit administrativem Benutzerzugriff finden Sie unter [Gewähren des Zugriffs für Benutzer](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-other-users.md).
+* **Deaktivierungsdatum festlegen**: Klicken Sie auf diese Schaltfläche, um die Deaktivierung dieses Benutzers zu einem bestimmten Datum und zu einer bestimmten Uhrzeit zu planen.
+* **Deaktivierungsdatum**: Datum und Uhrzeit der Deaktivierung des Benutzers. Informationen zum Planen von Benutzern für die Deaktivierung finden Sie unter [Planen von Benutzern für die Deaktivierung](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/deactivate-a-user.md#schedule-users-for-deactivation) in [Deaktivieren oder Reaktivieren von Benutzern](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/deactivate-a-user.md).
+* **Primäre Rolle**: Dies ist das primäre Aufgabengebiet, das Benutzende in Workfront erfüllen können. Jede Aufgabe und jedes Problem, der bzw. dem der Benutzer zugewiesen ist, wird ebenfalls diesem Aufgabengebiet zugewiesen. Aufgabengebiete sind im Ressourcen-Management von entscheidender Bedeutung. Sie können dieses Feld nur aktualisieren, wenn Sie über eine Standard- oder Planlizenz mit administrativem Benutzerzugriff verfügen oder wenn Sie ein Workfront-Administrator sind. Weitere Informationen zum Einrichten von Benutzern mit administrativem Benutzerzugriff finden Sie unter [Benutzern Zugriff gewähren](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-other-users.md).
 
   In der Liste werden nur aktive Aufgabengebiete angezeigt.
 
-* (Bedingt) Wenn Sie eine **Primäre Rolle ausgewählt haben** wird das Feld **Prozentsatz der FTE-Verfügbarkeit** angezeigt. Geben Sie an, wie viel Prozent der Zeit im Zeitplan des Benutzers diesem Aufgabengebiet zugewiesen ist. Der Standardwert für den Prozentsatz der FTE-Verfügbarkeit für die Primäre Funktion ist 100 %.
-* **Andere Rollen**: Ein Benutzer kann über mehrere Aufgabengebiete in Workfront verfügen. Aufgabengebiete sind im Ressourcen-Management von entscheidender Bedeutung. Es gibt keine Begrenzung dafür, wie viele Aufgabengebiete ein Benutzer erfüllen kann. Wir empfehlen jedoch, einer zu großen Anzahl von Aufgabengebieten nicht einen Benutzer zuzuweisen, da die Ressourcenverwaltung für diese Benutzer möglicherweise zu komplex wird.
+* (Bedingt) Wenn Sie eine **Primäre Funktion** ausgewählt haben, wird das Feld **Prozentsatz der FTE-Verfügbarkeit** angezeigt. Geben Sie an, wie viel Prozent der Zeit im Zeitplan des Benutzers diesem Aufgabengebiet zugewiesen ist. Der Standardwert für den Prozentsatz der FTE-Verfügbarkeit für die Primäre Funktion ist 100 %.
+* **Andere Rollen**: Ein Benutzer kann in Workfront über mehrere Aufgabengebiete verfügen. Aufgabengebiete sind im Ressourcen-Management von entscheidender Bedeutung. Es gibt keine Begrenzung dafür, wie viele Aufgabengebiete ein Benutzer erfüllen kann. Wir empfehlen jedoch, einer zu großen Anzahl von Aufgabengebieten nicht einen Benutzer zuzuweisen, da die Ressourcenverwaltung für diese Benutzer möglicherweise zu komplex wird.
 
-  In der Liste werden nur aktive Aufgabengebiete angezeigt. Weitere Informationen zu Aufgabengebieten finden Sie unter [Erstellen und Verwalten von Aufgabengebieten](/help/quicksilver/administration-and-setup/set-up-workfront/organizational-setup/create-manage-job-roles.md).
+  In der Liste werden nur aktive Aufgabengebiete angezeigt. Weitere Informationen zu Aufgabengebieten finden Sie unter [Aufgabengebiete erstellen und verwalten](/help/quicksilver/administration-and-setup/set-up-workfront/organizational-setup/create-manage-job-roles.md).
 
   Sie können dieses Feld nur aktualisieren, wenn Sie über eine Standard- oder Planlizenz mit administrativem Benutzerzugriff verfügen oder wenn Sie ein Workfront-Administrator sind.
 
-  Weitere Informationen zum Einrichten von Benutzern mit administrativem Benutzerzugriff finden Sie unter [Gewähren des Zugriffs für Benutzer](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-other-users.md).
+  Weitere Informationen zum Einrichten von Benutzern mit administrativem Benutzerzugriff finden Sie unter [Benutzern Zugriff gewähren](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-other-users.md).
 
-* (Bedingt) Wenn Sie eine oder mehrere Rollen **Sonstige Rollen** ausgewählt haben, wird für **jeweilige Rolle das Feld** Prozentsatz der FTE-Verfügbarkeit“ angezeigt. Geben Sie an, welcher Prozentsatz des Zeitplans des Benutzers den einzelnen Aufgabengebieten zugewiesen wird. Der Standardwert für den Prozentsatz der FTE-Verfügbarkeit für die anderen Funktionen ist 0 %.
+* (Bedingt) Wenn Sie eine oder mehrere **andere Rollen** ausgewählt haben, wird für jede Rolle das Feld **Prozentsatz der FTE-Verfügbarkeit** angezeigt. Geben Sie an, welcher Prozentsatz des Zeitplans des Benutzers den einzelnen Aufgabengebieten zugewiesen wird. Der Standardwert für den Prozentsatz der FTE-Verfügbarkeit für die anderen Funktionen ist 0 %.
 
   Wenn für andere Funktionen eine FTE-Verfügbarkeit von 0 % verfügbar ist, werden sie nicht im Ressourcenplaner angezeigt, es sei denn, die Benutzer sind Aufgaben in diesen Rollen zugewiesen.
 
@@ -273,17 +278,43 @@ Weitere Informationen finden Sie unter [Konfigurieren von Ereignisbenachrichtigu
 
   Informationen zur Berechnung der Verfügbarkeit für den Benutzer finden Sie unter [Übersicht über die Berechnung von Stunden und VZÄ für Benutzer und Funktionen im Ressourcenplaner](/help/quicksilver/resource-mgmt/resource-planning/calculate-hours-fte-for-users-roles-resource-planner.md).
 
-  Informationen zum Konfigurieren der Voreinstellungen für die Ressourcenverwaltung finden Sie [Konfigurieren der Voreinstellungen für die &#x200B;](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-resource-mgmt-preferences.md)).
+  Informationen zum Konfigurieren der Voreinstellungen für die Ressourcenverwaltung finden Sie unter [Voreinstellungen für die Ressourcenverwaltung konfigurieren](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-resource-mgmt-preferences.md).
 
 <!--
-<span class="preview">(Optional) Date effective job role assignments are used in financial calculations if the user's job role changes during a project.</span>
-
-  <span class="preview">Click **Define roles by date**, select the **Primary Role** and **Other Roles**, and enter the allocation percentage for each role. The roles could be the same as the existing roles (using different percentages), or new roles. Select the Start date when these roles become active. This can be a future date. When the newest roles become active, you can click **Show previous roles** to see the previous, inactive roles.</span>
+becky check me: Replaced the commented-out date effective job roles text with the content below, based on the feature flag overview for date-effective-user-job-roles. Please check:
+1. The UI labels: Define roles by date, Remove date definition, Show previous roles, and the Start date field. Confirm where the section appears relative to Primary Role and Other Roles.
+2. The source says roles are saved with dates only when the feature is on. When it is off, Job Roles shows without dates. Confirm that nothing else needs to be said about the off state.
+3. Confirm that the allocation percentages for each dated set of roles must also total 100%, as they do for the undated roles.
+4. Confirm the rule that a rate set directly on the user always overrides a role rate, and the list of areas that use the dated roles (actual cost and revenue, planned cost and revenue, staffing plans, Resource Planner).
+5. The example below (Junior Designer, Senior Designer, Art Director) comes from the source. Confirm the dates and wording.
 -->
+
+<div class="preview">
+
+(Optional) **Rollen nach Datum definieren**: Wenn sich die Aufgabengebiete eines Benutzers im Laufe der Zeit ändern, können Sie dem Benutzer für verschiedene Zeiträume unterschiedliche Aufgabengebiete zuweisen. Workfront verwendet bei der Berechnung von Finanzinformationen die Aufgabengebiete, die am Datum der Arbeit aktiv sind, und nicht nur die aktuellen Aufgabengebiete der Benutzenden.
+
+Klicken Sie auf **Rollen nach Datum definieren**, wählen Sie die **Primären Rollen** und **Andere Rollen** aus und geben Sie den Zuordnungsprozentsatz für jede Rolle ein. Die Rollen können mit den vorhandenen Rollen identisch sein (mit unterschiedlichen Prozentsätzen) oder neue Rollen. Select: Das **Startdatum**, an dem diese Rollen aktiv werden. Dies kann ein Datum in der Zukunft sein.
+
+Rollen, die noch nicht begonnen haben, werden in einem kommenden Block angezeigt, und Rollen, die beendet wurden, werden als abgelaufen angezeigt. Wenn die neuesten Rollen aktiv werden, können Sie auf **Vorherige Rollen anzeigen** klicken, um die vorherigen, inaktiven Rollen anzuzeigen. Um die Datumsangaben zu entfernen, klicken Sie auf **Datumsdefinition entfernen**.
+
+Zum Beispiel ist ein Anwender ein Junior Designer von Januar bis März, ein Senior Designer von April bis Dezember und ein Art Director im folgenden Jahr. Im Februar erfasste Stunden werden mit dem Tarif für Junior Designer verrechnet und abgerechnet. Für im Mai erfasste Stunden gilt der Tarif für Senior Designer, auch wenn der/die Benutzende zum Art Director wird. Die für das nächste Jahr geplanten Arbeiten verwenden den Art Director-Satz.
+
+Workfront verwendet die Aufgabengebiete mit Datumsgültigkeit in den folgenden Bereichen:
+
+* Tatsächliche Kosten und Umsatz, basierend auf der Rolle des Benutzers am Datum, an dem die Stunden protokolliert wurden
+* Geplante Kosten und Einnahmen für Aufgaben und Zuweisungen. Wenn sich die Rollen des Benutzers während der geplanten Termine ändern, werden die Raten gemittelt.
+* Personalpläne
+* Die Kosten pro Stunde im Ressourcenplaner, d. h. der durchschnittliche Satz der datierten Rollen des Benutzers
+
+>[!NOTE]
+>
+>Ein Kostensatz oder Abrechnungssatz, der direkt auf dem Profil des Benutzers festgelegt wird, hat immer Vorrang vor einem Abrechnungssatz für ein Aufgabengebiet. Die Datumsangaben für Aufgabengebiete wirken sich nur dann auf den Tarif aus, wenn für die Benutzenden im Profil kein Tarif festgelegt ist.
+
+</div>
 
 * **Zeitplan**: Verknüpfen Sie einen Zeitplan mit dem Benutzer. Der Zeitplan des Benutzers berechnet die Zeitleiste der Aufgaben, denen der Benutzer zugewiesen ist.
 
-  Sie müssen einen Zeitplan erstellen, bevor Sie ihn einem Benutzer zuordnen können. Weitere Informationen zum Erstellen von Zeitplänen finden Sie unter [Erstellen eines Zeitplans](/help/quicksilver/administration-and-setup/set-up-workfront/configure-timesheets-schedules/create-schedules.md).
+  Sie müssen einen Zeitplan erstellen, bevor Sie ihn einem Benutzer zuordnen können. Weitere Informationen zum Erstellen von Zeitplänen finden Sie unter [Zeitplan erstellen](/help/quicksilver/administration-and-setup/set-up-workfront/configure-timesheets-schedules/create-schedules.md).
 
   >[!NOTE]
   >
@@ -291,19 +322,19 @@ Weitere Informationen finden Sie unter [Konfigurieren von Ereignisbenachrichtigu
 
   >[!IMPORTANT]
   >
-  >Workfront verwendet den Zeitplan eines Benutzers nur, wenn die Einstellung **Ressourcenverfügbarkeit berechnen mit** auf &quot;**des Benutzers“** ist. Weitere Informationen darüber, wie sich diese Einstellung auf den für die Ressourcenverwaltung verwendeten Zeitplan auswirkt, finden Sie [Konfigurieren der Voreinstellungen für die &#x200B;](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-resource-mgmt-preferences.md)&quot;.
+  >Workfront verwendet den Zeitplan eines Benutzers nur, wenn die Einstellung für die **Ressourcenverfügbarkeit mithilfe von** berechnen auf **den Zeitplan des Benutzers** festgelegt ist. Weitere Informationen dazu, wie sich diese Einstellung auf den für die Ressourcenverwaltung verwendeten Zeitplan auswirkt, finden Sie unter [Voreinstellungen für die Ressourcenverwaltung konfigurieren](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-resource-mgmt-preferences.md).
 
-* **Arbeitszeittabellen-**: Verknüpfen Sie ein Arbeitszeittabellen-Profil mit dem Benutzer, um sicherzustellen, dass Arbeitszeittabellen automatisch für den Benutzer generiert werden.
+* **Arbeitszeittabellen-Profil**: Verknüpfen Sie ein Arbeitszeittabellen-Profil mit dem Benutzer, um sicherzustellen, dass Arbeitszeittabellen automatisch für den Benutzer generiert werden.
 
   Die Liste der Profile, die in diesem Feld verfügbar sind, hängt von Ihrem Zugriff ab:
 
   * Als Workfront-Administrator können Sie alle Arbeitszeittabellen-Profile auf Systemebene und Gruppenebene anzeigen.
   * Als Gruppenadministrator können Sie Arbeitszeittabellen-Profile auf Systemebene sowie die mit den von Ihnen verwalteten Gruppen verknüpften Profile anzeigen.
-  * Benutzende mit einer Standard- oder Plan-Lizenz, die Zugriff haben, um Benutzende zu bearbeiten, können nur Arbeitszeittabellen-Profile auf Systemebene sehen. Weitere Informationen zu Arbeitszeittabellen-Profilen auf Gruppenebene finden Sie unter [Erstellen, Bearbeiten und Zuweisen von Arbeitszeittabellen-Profilen](/help/quicksilver/timesheets/create-and-manage-timesheets/create-timesheet-profiles.md).
+  * Benutzende mit einer Standard- oder Plan-Lizenz, die Zugriff haben, um Benutzende zu bearbeiten, können nur Arbeitszeittabellen-Profile auf Systemebene sehen. Weitere Informationen zu Arbeitszeittabellenprofilen auf Gruppenebene finden Sie unter [Erstellen, Bearbeiten und Zuweisen von Arbeitszeittabellenprofilen](/help/quicksilver/timesheets/create-and-manage-timesheets/create-timesheet-profiles.md).
 
-* **Standardstundentyp**: Wählen Sie den Standardstundentyp für den Benutzer aus. Dies ist der Stundentyp, der standardmäßig verwendet wird, wenn Benutzende die Zeit protokollieren.
-* **Verfügbare Stundentypen**: Wählen Sie die Stundentypen aus, die für den Benutzer verfügbar sein sollen. Diese Stundentypen sind überall in Workfront sichtbar, wo Benutzende die Zeit protokollieren können. Ein Benutzer kann nur die Stundentypen sehen, die sowohl auf Projekt- als auch auf Benutzerebene aktiviert sind. Weitere Informationen dazu, welche Stundentypen Benutzern zur Verfügung stehen, finden Sie unter [Festlegen von Stundentypen und Verfügbarkeit](/help/quicksilver/timesheets/create-and-manage-timesheets/define-hour-types-and-availability.md).
-* **Zeit eintragen**: Wählen Sie aus, ob die Zeit in Arbeitselementen in Stunden oder Tagen protokolliert werden soll. Weitere Informationen finden Sie unter [Konfigurieren, ob die Zeit in Stunden oder Tagen protokolliert wird](/help/quicksilver/timesheets/config-timesheet-prefs/config-time-logged-hrs-days.md).
+* **Standardstundentyp**: Select ist der Standardstundentyp für den Benutzer. Dies ist der Stundentyp, der standardmäßig verwendet wird, wenn Benutzende die Zeit protokollieren.
+* **Verfügbare Stundentypen**: Select enthält die Stundentypen, die für den Benutzer verfügbar sein sollten. Diese Stundentypen sind überall in Workfront sichtbar, wo Benutzende die Zeit protokollieren können. Ein Benutzer kann nur die Stundentypen sehen, die sowohl auf Projekt- als auch auf Benutzerebene aktiviert sind. Weitere Informationen dazu, welche Stundentypen den Benutzern zur Verfügung stehen, finden Sie unter [Festlegen von Stundentypen und Verfügbarkeit](/help/quicksilver/timesheets/create-and-manage-timesheets/define-hour-types-and-availability.md).
+* **Zeit erfassen**: Select, ob die Benutzerin oder der Benutzer die Zeit in Arbeitselementen in Stunden oder Tagen erfassen soll. Weitere Informationen finden Sie unter [Konfigurieren, ob die Zeit in Stunden oder Tagen protokolliert wird](/help/quicksilver/timesheets/config-timesheet-prefs/config-time-logged-hrs-days.md).
 * **FTE**: Dies ist das Vollzeitäquivalent des Benutzers. Workfront verwendet diese Zahl, um die Verfügbarkeit der Benutzerin bzw. des Benutzers auf der Grundlage des Standardzeitplans nur dann zu berechnen, wenn die Ressourcenverwaltungseinstellungen auf Systemebene auf den Standardzeitplan eingestellt sind.
 
   Das FTE gibt an, wie viel Zeit der Benutzer bei der Arbeit verbringen kann. Dazu gehören Gemeinkosten sowie die Zeit, die mit der Projektarbeit verbracht wird. Beispielsweise wird die Zeit, die in Meetings oder Schulungen verbracht wird, ebenfalls in das VZÄ einbezogen.
@@ -325,17 +356,17 @@ Weitere Informationen finden Sie unter [Konfigurieren von Ereignisbenachrichtigu
 * **Ressourcenpools**: Verknüpfen Sie den Benutzer mit Ressourcenpools. Weitere Informationen finden Sie unter [Zuordnen von Ressourcenpools zu Benutzern](/help/quicksilver/resource-mgmt/resource-planning/resource-pools/associate-resource-pools-with-users.md).
 * **Kostensatz**: Der Betrag der Kosten pro Stunde für den Benutzer.
 
-  Klicken Sie für gültige Datumssätze auf &quot;**hinzufügen**. Geben Sie den Wert des Kostensatzes für den Zeitraum ein und weisen Sie gegebenenfalls ein Start- und Enddatum zu. Kostensatz 1 hat kein Startdatum und der letzte Kostensatz hat kein Enddatum.
+  Klicken Sie auf **Tarif hinzufügen**, um die gültigen Kostensätze anzuzeigen. Geben Sie den Wert des Kostensatzes für den Zeitraum ein und weisen Sie gegebenenfalls ein Start- und Enddatum zu. Kostensatz 1 hat kein Startdatum und der letzte Kostensatz hat kein Enddatum.
 
   <!--Some dates are added automatically. For example, if Cost Rate 1 does not have an end date, and you add Cost Rate 2 with a start date of May 1, 2023, an end date of April 30, 2023 is added to Cost Rate 1 so that no gaps exist.-->
 
   Workfront ermöglicht es Ihnen, Lücken zwischen Datumsbereichen zu lassen, Sie erhalten jedoch eine Warnung, die bestätigt, dass dies beabsichtigt ist.
 
-* **Überschreiben des Kostensatzes zulässig**: Aktivieren Sie diese Option, um für diesen Benutzer Überschreibungen des Kostensatzes für Projekte zuzulassen. Weitere Informationen finden Sie unter [Überschreiben von Benutzerkostensätzen auf Projektebene](/help/quicksilver/manage-work/projects/project-finances/override-user-cost-rates.md).
+* **Außerkraftsetzung des Kostensatzes zulässig**: Aktivieren Sie diese Option, um für diesen Benutzer Überschreibungen des Kostensatzes für Projekte zuzulassen. Weitere Informationen finden Sie unter [Überschreiben von Benutzerkostensätzen auf Projektebene](/help/quicksilver/manage-work/projects/project-finances/override-user-cost-rates.md).
 
 * **Abrechnungssatz**: Der Abrechnungsbetrag pro Stunde für den Benutzer.
 
-  Klicken Sie für Abrechnungssätze mit Gültigkeitsdatum auf **Abrechnungssatz hinzufügen**. Geben Sie den Wert des Abrechnungssatzes für den Zeitraum ein und weisen Sie gegebenenfalls ein Start- und Enddatum zu. Abrechnungssatz 1 hat kein Startdatum und der letzte Abrechnungssatz hat kein Enddatum.
+  Klicken Sie für „Datumsbasierte Abrechnungssätze“ auf **Abrechnungssatz hinzufügen**. Geben Sie den Wert des Abrechnungssatzes für den Zeitraum ein und weisen Sie gegebenenfalls ein Start- und Enddatum zu. Abrechnungssatz 1 hat kein Startdatum und der letzte Abrechnungssatz hat kein Enddatum.
 
   <!--Some dates are added automatically. For example, if Billing Rate 1 does not have an end date, and you add a second with a start date of May 1, 2023, an end date of April 30, 2023 is added to Billing Rate 1 so that no gaps exist.-->
 
@@ -357,15 +388,15 @@ Informationen zum Erstellen benutzerdefinierter Formulare finden Sie unter [Erst
 
 Tarifattribute werden in Bereichen von Workfront unterstützt, in denen es Tarife gibt, z. B. Aufgabengebiete und Anwender. Wenn Attribute auf das Profil eines Benutzers angewendet werden, wird seine Zuweisung automatisch auf die richtigen Raten aufgelöst.
 
-1. Klicken Sie **Neues Set hinzufügen**.
-1. Auswählen der Attributwerte.
+1. Klicken Sie auf **Neues Set hinzufügen**.
+1. Select die Attributwerte.
 
    Ihr Workfront-Administrator legt die verfügbaren Attribute fest. Dazu können Agentur, Standort, Kostenstelle, Kunde oder andere für Ihr Unternehmen erforderliche Attribute gehören.
 
 1. (Optional) So fügen Sie einen weiteren Satz von Attributen mit einem Datum für die Gültigkeit hinzu:
 
-   1. Klicken Sie **Neues Set hinzufügen**.
-   1. Wählen Sie ein **Enddatum** für den aktuellen Attributsatz aus.
+   1. Klicken Sie auf **Neues Set hinzufügen**.
+   1. Select hat ein **Enddatum** für den aktuellen Attributsatz festgelegt.
 
       Das **Startdatum** für den nächsten Satz wird automatisch hinzugefügt.
 
@@ -373,7 +404,7 @@ Tarifattribute werden in Bereichen von Workfront unterstützt, in denen es Tarif
 
 ### Kommentar
 
-Geben Sie den Kommentar ein, den Sie an die Benutzerin bzw. den Benutzer senden möchten, und gehen Sie zum Bereich Aktualisierungen ihres Benutzerprofils.
+Geben Sie den Kommentar ein, den Sie an die Benutzerin bzw. den Benutzer senden möchten, und wechseln Sie zum Bereich Aktualisierungen ihres Benutzerprofils.
 
 <!--
    <table style="table-layout:auto"> 

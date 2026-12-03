@@ -32,9 +32,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
+source-git-commit: a9ad793f64b8a9399ba158a49adfff62de076bfa
 workflow-type: tm+mt
-source-wordcount: '6105'
+source-wordcount: '6309'
 ht-degree: 1%
 ---
 <!--
@@ -249,9 +249,9 @@ Weitere Informationen finden Sie unter [Felder aus Workfront importieren](/help/
 
    >[!TIP]
    >
-   >Felder für globale Datensatztypen können nicht in ihren sekundären Arbeitsbereichen <!--in the Production environment--> erstellt werden.
+   >Felder für globale Datensatztypen in ihren sekundären Arbeitsbereichen in der Produktionsumgebung können nicht erstellt werden.
    >
-   ><!--<span class="preview">You can create fields for a global record type in the secondary workspace in the Preview environment.</span>-->
+   ><span class="preview">Sie können im sekundären Arbeitsbereich der Vorschau-Umgebung Felder für einen globalen Datensatztyp erstellen. Felder, die sich lokal in einem sekundären Arbeitsbereich befinden, sind nur in diesem Arbeitsbereich sichtbar. </span>
 
 
 1. Klicken Sie auf die Karte eines Datensatztyps.
@@ -309,12 +309,9 @@ Weitere Informationen finden Sie unter [Felder aus Workfront importieren](/help/
 
    >[!IMPORTANT]
    >
-   >Sie können den Feldtyp nach dem Speichern des Felds nicht mehr ändern.
-
-   <!--
-    Add this to the IMPORTANT above and make it a NOTE - should do directly to Prod:
-    * You can use any keyword that might be related to any of the field type names. For example, a search for "Budget" will display the Number or Currency field type.
-    -->
+   >* Sie können den Feldtyp nach dem Speichern des Felds nicht mehr ändern.
+   >
+   >* Sie können jedes Keyword verwenden, das mit einem der Feldtypnamen verbunden sein könnte. Wenn Sie beispielsweise nach „Budget“ suchen, wird der Feldtyp Zahl oder Währung angezeigt.
 
 1. Fahren Sie mit dem Hinzufügen jedes Felds fort, wie in den folgenden Abschnitten beschrieben.
 1. (Optional und bedingt) Nachdem Sie ein Feld hinzugefügt haben, bewegen Sie den Mauszeiger über den Feldnamen in der Spaltenüberschrift der Tabellenansicht und klicken Sie auf das Dropdown-Menü **Mehr** und dann auf **Feld bearbeiten**, um das Feld zu bearbeiten.
@@ -493,17 +490,17 @@ Sie können ein Datumsfeld verwenden, um zusätzliche Informationen im Datums- u
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Datensatzseite angezeigt wird. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
    * **Datumsformat**: Der Typ des Datumsformats, das Sie in diesem Feld anzeigen möchten. <!--update this casing - submitted bug for it-->
-   * Wählen Sie aus den folgenden Formaten aus:
+   * Select in den folgenden Formaten:
      * **Kurz**: 6/9/26
      * **Medium**: 9. Juni 2026
      * **Lang** 9. Juni 2026
-     * **Uhrzeit einschließen**: Wählen Sie diese Option aus, wenn Sie einen Zeitstempel einbeziehen möchten. Diese Option ist standardmäßig deaktiviert. Nach dem Speichern des Felds kann keine Zeit eingeschlossen werden.
+     * **Uhrzeit einbeziehen**: Select verwendet diese Option, wenn Sie einen Zeitstempel einbeziehen möchten. Diese Option ist standardmäßig deaktiviert. Nach dem Speichern des Felds kann keine Zeit eingeschlossen werden.
 
    * Wählen Sie aus den folgenden Optionen aus:
 
      * **24hr**: Beispiel: 18:00
      * **12hr**: Beispiel: 18:00 Uhr
-     * **Allen Benutzern dieselbe Zeitzone anzeigen**, und dann eine **Zeitzone auswählen**: Wählen Sie diese Option aus, wenn Sie allen Benutzern, die sich das Feld ansehen, denselben Zeitstempel anzeigen möchten, unabhängig von der Zeitzone ihrer Benutzer. Die ausgewählte Zeitzone wird der Spaltenüberschrift für dieses Feld hinzugefügt.
+     * **Allen Benutzern dieselbe Zeitzone anzeigen**, und dann eine **Zeitzone auswählen**: Select Dies ist möglich, wenn Sie allen Benutzern, die das Feld ansehen, denselben Zeitstempel anzeigen möchten, unabhängig von der Zeitzone ihrer Benutzer. Die ausgewählte Zeitzone wird der Spaltenüberschrift für dieses Feld hinzugefügt.
    * **Feldzugriff**: Geben Sie die Berechtigungen an, die andere Benutzer für dieses Feld haben sollen.
 
 1. Klicken Sie auf **Erstellen**.
@@ -564,7 +561,7 @@ Prozentuale Feldtypen erfassen Informationen in einem Zahlenformat, gefolgt von 
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Datensatzseite angezeigt wird.
    * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
    * **Genauigkeit**: Die Anzahl der Dezimalstellen, die Sie für das Feld aufzeichnen möchten. Sie können bis zu 6 Dezimalstellen anzeigen.
-   * **Negative Zahlen zulassen**: Wählen Sie diese Option aus, wenn Sie negative Prozentwerte in diesem Feld zulassen möchten. Diese Option ist standardmäßig deaktiviert.
+   * **Negative Zahlen zulassen**: Verwenden Sie diese Option, wenn Sie negative Prozentwerte in diesem Feld zulassen möchten. Diese Option ist standardmäßig deaktiviert.
 
      >[!NOTE]
      >
@@ -605,6 +602,23 @@ Währungs -Feldtypen erfassen Informationen in einem Zahlenformat mit vorangeste
    * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
    * **Währung**: Der Währungstyp, den Sie in diesem Feld anzeigen möchten. Dies ist eine Liste der Währungen nach der Internationalen Organisation für Normung (ISO).
    * **Genauigkeit**: Die Anzahl der Dezimalstellen, die Sie für das Feld aufzeichnen möchten. Es können bis zu 6 Dezimalstellen angezeigt werden.
+
+   <div class="preview">
+
+   * **Zugriffsart für Finanzdaten**: Select bietet die Option für den Zugriffsdatentyp auf Finanzdaten, den Benutzer auf ihrer Zugriffsebene haben müssen, bevor sie dieses Feld anzeigen oder bearbeiten können. Select aus den folgenden Optionen:
+
+     * **Keine Berechtigungen erforderlich**: Sie benötigen keinen Zugriff auf Finanzdaten, um auf dieses Feld zugreifen zu können.
+     * **Allgemein**: Wenn sie über **Finanzen anzeigen** verfügen, können sie das Feld anzeigen. Wenn sie über **Finanzen bearbeiten** verfügen, können sie die Feldwerte bearbeiten.
+     * **Abrechnung**: Wenn sie **Abrechnungssätze anzeigen**, können sie das Feld anzeigen. Wenn sie **Abrechnungssätze bearbeiten** haben, können sie die Feldwerte bearbeiten.
+     * **Kosten**: Wenn sie **Kostensätze anzeigen**, können sie das Feld anzeigen. Wenn sie **Kostensätze bearbeiten** haben, können sie die Feldwerte bearbeiten.
+
+     >[!NOTE]
+     >
+     >Nur Felder vom Typ Währung erfordern Berechtigungen für Finanzdaten. Weitere Informationen finden Sie unter [Zugriff auf Finanzdaten gewähren](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md).
+
+
+   </div>
+
    * **Negative Zahlen zulassen**: Verwenden Sie diese Option, wenn Sie negative Währungswerte in diesem Feld zulassen möchten. Diese Option ist standardmäßig deaktiviert.
    * **Feldzugriff**: Geben Sie die Berechtigungen an, die andere Benutzer für dieses Feld haben sollen.
 
@@ -727,7 +741,7 @@ Mit dem Feldtyp Personen können Sie einen Benutzer zu einem Datensatz hinzufüg
 1. Fügen Sie in die Registerkarte **Neues Feld** folgende Informationen ein:
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Datensatzseite angezeigt wird.
    * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
-   * **Mehrere Werte zulassen**: Wählen Sie diese Option aus, wenn Sie Benutzern das Hinzufügen mehrerer Benutzer zu diesem Feld ermöglichen möchten. Diese Option ist standardmäßig deaktiviert.
+   * **Mehrere Werte zulassen**: Select verwendet diese Option, wenn Sie Benutzern das Hinzufügen mehrerer Benutzer zu diesem Feld ermöglichen möchten. Diese Option ist standardmäßig deaktiviert.
 
    >[!NOTE]
    >
@@ -830,7 +844,7 @@ Mit dem Feldtyp Datum der letzten Änderung können Sie einem Datensatz das Datu
 
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Datensatzseite angezeigt wird. <!--this might change and they might prepopulate it with "Created date"-->
    * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
-   * **Datumsformat**: Select in den folgenden Formaten:
+   * **Datumsformat**: Wählen Sie aus den folgenden Formaten:
 
      * **Gebietsschema**: Entspricht dem Gebietsschema Ihres Browsers.
      * **Standard**: 05/16/2023

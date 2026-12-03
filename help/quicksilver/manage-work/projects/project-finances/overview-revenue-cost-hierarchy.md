@@ -13,12 +13,17 @@ product_v2:
 feature_v2:
   - id: a0dacc9f-0e23-495b-8e9f-a77c2e60b40c
     internal-label: Work management
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: b524776012c6437f9b753b437093ecfd8a8d387b
 workflow-type: tm+mt
-source-wordcount: '3627'
+source-wordcount: '3766'
 ht-degree: 0%
 ---
 # Übersicht über Umsatz- und Kostenhierarchie
+
+<!-- becky check me: Added the Preview notice below because this article now has highlighted date-effective job role content. The source says the date-effective-user-job-roles flag is currently on only for some customers (agency package, some sandboxes). Confirm whether the notice should instead say this is limited availability. Remove the notice and the preview highlighting when the feature is GA. -->
+
+<div class="preview">Die hervorgehobenen Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Sie ist nur in der Vorschau -Umgebung für alle Kunden verfügbar.</div>
+
 
 {{ultimate-package}}
 
@@ -30,7 +35,7 @@ In den Abschnitten dieses Artikels wird der schrittweise Prozess zur Bestimmung 
 >
 >Die in diesem Artikel angezeigte Tarifhierarchie wird nur verwendet, wenn der Benutzer und die Funktion „Stündlicher Umsatz“ oder „Kostentyp“ auf die Aufgabe angewendet werden.
 
-Weitere Informationen zu Abrechnungssätzen, Umsatztypen und zur Berechnung des Umsatzes finden Sie unter [Übersicht über Abrechnung und Umsatz](/help/quicksilver/manage-work/projects/project-finances/billing-and-revenue-overview.md).
+Weitere Informationen zu Abrechnungssätzen, Umsatztypen und der Berechnung des Umsatzes finden Sie unter [Übersicht über Abrechnung und Umsatz](/help/quicksilver/manage-work/projects/project-finances/billing-and-revenue-overview.md).
 
 ## Ausnahmen für die Hierarchie und den Umsatztyp „Benutzer und Funktion pro Stunde“
 
@@ -50,9 +55,24 @@ Bei Berechnungen des tatsächlichen Umsatzes basieren die Abrechnungssätze auf 
 >
 >Aufgabenzuweisungen werden nicht mit einem Gültigkeitsdatum definiert. Stattdessen werden die anwendbaren Tarife durch Arbeitsaufträge aus dem System abgerufen, unabhängig davon, ob es sich um eine Tarifkarte, ein Benutzerprofil oder eine Überschreibung auf Arbeitsauftragsebene handelt. Wirksamkeitsdaten stellen sicher, dass der richtige Satz basierend auf dem Zeitpunkt der Arbeit angewendet wird, aber sie definieren die Zuweisungen nicht direkt.
 
+<!-- becky check me: Added the next section to explain date effective job roles on users. Confirm: (1) the hierarchy steps below that use the user's primary job role now use the role that is valid on the date of the hours (actual) or across the planned dates (planned, averaged when the roles change); (2) a rate set on the user's profile still comes first; (3) the Exceptions section above says only the Primary role is used. Confirm that this is still true for dated roles. -->
+
+<div class="preview">
+
+### Datumsbasierte Aufgabengebiete für Benutzer
+
+Wenn ein(e) Benutzende(r) Datumsbasierte Aufgabengebiete hat, ist der Anteil des Aufgabengebiets in den Hierarchien in diesem Artikel der Anteil des Aufgabengebiets des/r Benutzenden, der am Datum der Arbeit gültig ist:
+
+* Für Istkosten und Umsatz verwendet Workfront das Aufgabengebiet des Benutzers am Datum der Stundenerfassung.
+* Für geplante Kosten und Einnahmen verwendet Workfront die Aufgabengebiete der Benutzenden über die geplanten Termine hinweg. Wenn sich die Rollen des Benutzers während dieses Zeitraums ändern, werden die Raten gemittelt.
+
+Eine Rate, die direkt auf das Profil des Benutzers festgelegt wird, hat immer Vorrang vor einer Rate für Aufgabengebiete. Informationen zum Definieren von Aufgabengebieten nach Datum finden Sie unter [Benutzerprofil bearbeiten](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md).
+
+</div>
+
 ## Übersicht über das Aufgabengebiet für die Abrechnung
 
-Ein **Aufgabengebiet für die Abrechnung** wird für einen Benutzer auf Zuordnungs- oder Projektebene festgelegt. Sie gilt nur für Benutzende und kann nicht für andere Aufgabengebiete verwendet werden. Das Aufgabengebiet eines/r Benutzenden ist beispielsweise in erster Linie Designer, fungiert jedoch bei einer Aufgabe oder einem Projekt als Senior Designer und die Quote sollte dies widerspiegeln.
+Ein Aufgabengebiet **für die Fakturierung** wird für einen Benutzer auf Zuweisungs- oder Projektebene festgelegt. Sie gilt nur für Benutzende und kann nicht für andere Aufgabengebiete verwendet werden. Das Aufgabengebiet eines/r Benutzenden ist beispielsweise in erster Linie Designer, fungiert jedoch bei einer Aufgabe oder einem Projekt als Senior Designer und die Quote sollte dies widerspiegeln.
 
 Ein Aufgabengebiet auf Arbeitsauftragsebene für die Fakturierung ist nur für diese spezifische Zuweisung bestimmt und wird nicht automatisch auf die anderen Zuweisungen des Benutzers angewendet. Ein Aufgabengebiet auf Projektebene für die Fakturierung gilt für alle Zuweisungen des Benutzers zu diesem Projekt. Sie können sie bei Bedarf auf individueller Zuweisungsebene überschreiben.
 
@@ -62,11 +82,11 @@ Wenn ein Aufgabengebiet für die Fakturierung auf Benutzerzuweisung- oder Projek
 >
 >Während ein(e) Benutzende(r) für Abrechnungszwecke möglicherweise mit einer anderen Rolle agiert, verwenden Kostenberechnungen weiterhin sein/ihr primäres Aufgabengebiet. Das Aufgabengebiet für die Abrechnung wirkt sich nur auf Abrechnungsberechnungen aus.
 
-Weitere Informationen finden Sie unter [Einrichten eines Aufgabengebiets für die Abrechnung](/help/quicksilver/manage-work/projects/project-finances/set-up-job-role-for-billing.md).
+Weitere Informationen finden Sie unter [Aufgabengebiet für Abrechnung einrichten](/help/quicksilver/manage-work/projects/project-finances/set-up-job-role-for-billing.md).
 
 ## Überblick über die konservierten Zinssätze
 
-Die Markierung **Projekt-Abrechnungssatzinformationen beibehalten** für ein Projekt steuert, ob das System die Abrechnungsinformationen für Zuweisungen zum Zeitpunkt der Fertigstellung der Tarifkarte verwendet oder ob Änderungen aufgrund von Änderungen während des Projektverlaufs zulässig sind. Änderungen am Aufgabengebiet, Gehalt, Tarifkarte oder anderen abrechnungsbezogenen Informationen des Benutzers wirken sich nicht auf die Abrechnungssätze für Zuweisungen aus. Die Tarife werden gemäß der endgültigen Tarifkarte zum Zeitpunkt der Aktivierung der Projekt-Markierung beibehalten. Diese Zuweisungseigenschaften (z. B. Aufgabengebiet und Gehalt) werden weiterhin aktualisiert, um sicherzustellen, dass die tatsächlichen Kosten der Zuweisung korrekt sind.
+Die Markierung **Projekt-Abrechnungssatzinformationen beibehalten** für ein Projekt steuert, ob das System die Abrechnungsinformationen für Zuweisungen zum Zeitpunkt der Fertigstellung der Tarifkarte verwendet oder ob Änderungen aufgrund von Änderungen während des Projekts zulässig sind. Änderungen am Aufgabengebiet, Gehalt, Tarifkarte oder anderen abrechnungsbezogenen Informationen des Benutzers wirken sich nicht auf die Abrechnungssätze für Zuweisungen aus. Die Tarife werden gemäß der endgültigen Tarifkarte zum Zeitpunkt der Aktivierung der Projekt-Markierung beibehalten. Diese Zuweisungseigenschaften (z. B. Aufgabengebiet und Gehalt) werden weiterhin aktualisiert, um sicherzustellen, dass die tatsächlichen Kosten der Zuweisung korrekt sind.
 
 Wenn die Markierung aktiviert ist, sperrt das System die datumswirksamen Abrechnungssätze (die auf der endgültigen Tarifkarte festgelegt sind, die dem Projekt beigefügt ist) für die Dauer des Projekts.
 
@@ -81,7 +101,7 @@ Die Markierung kann für ein Projekt aktiviert werden, wenn die Arbeit begonnen 
 >Sobald die Markierung aktiviert ist, um die Verrechnungssätze beizubehalten, kann sie nicht mehr deaktiviert werden, es sei denn, das Projekt verfügt über keine Zuweisungen und keine Stunden. Dadurch wird sichergestellt, dass alle Finanzberichte die tatsächlichen vertraglichen Kurse widerspiegeln.
 >Wenn die Markierung deaktiviert ist, können die Abrechnungssätze vom System neu berechnet oder dynamisch angepasst werden. Jegliche Aktualisierungen der Rolle, des Gehalts oder des Abrechnungssatzes des Benutzers werden sofort im Abrechnungssatz für die Zuweisung angezeigt.
 
-Weitere Informationen finden Sie unter [Projekte &#x200B;](/help/quicksilver/manage-work/projects/manage-projects/edit-projects.md) und [Tarifkarten verwalten](/help/quicksilver/administration-and-setup/manage-enterprise-operations/manage-rate-cards.md).
+Weitere Informationen finden Sie unter [Projekte bearbeiten](/help/quicksilver/manage-work/projects/manage-projects/edit-projects.md) und [Tarifkarten verwalten](/help/quicksilver/administration-and-setup/manage-enterprise-operations/manage-rate-cards.md).
 
 ## Geplanter Umsatz - Benutzer und Funktion pro Stunde
 
@@ -108,8 +128,8 @@ Wenn ein(e) Benutzende(r) der Aufgabe zugewiesen wird, sucht Workfront gemäß d
 
    Workfront sucht nach dem Aufgabengebiet für Abrechnungssatz:
 
-   * Das System sucht zunächst nach dem Abrechnungssatz des Aufgabengebiets für die Abrechnung aus der Zuweisung (im Beispiel Senior Designer) und berücksichtigt dabei die tatsächlichen Daten. Sie sehen dies im Bereich „Sätze“ > „Abrechnung“ des Projekts in einer **Source: Überschreibungen > Ressourcentyp: Aufgabengebiet** Gruppierung. Dies ist ein Überschreibungssatz für das Projekt.
-   * Als Nächstes sucht das System über eine Tarifkarte nach dem Aufgabengebiet für den Abrechnungssatz und berücksichtigt dabei die Wirksamkeitsdaten. Sie sehen dies im Bereich „Sätze“ > „Abrechnung“ des Projekts in einer **Tarifkarte: Angehängte Tarifkarte > Ressourcentyp: Aufgabengebiet** Gruppierung.
+   * Das System sucht zunächst nach dem Abrechnungssatz des Aufgabengebiets für die Abrechnung aus der Zuweisung (im Beispiel Senior Designer) und berücksichtigt dabei die tatsächlichen Daten. Dies wird im Bereich „Sätze“ > „Abrechnung“ des Projekts in einer **Sources für Sätze: Überschreibungen > Ressourcentyp: Aufgabengebiet**-Gruppierung angezeigt. Dies ist ein Überschreibungssatz für das Projekt.
+   * Als Nächstes sucht das System über eine Tarifkarte nach dem Aufgabengebiet für den Abrechnungssatz und berücksichtigt dabei die Wirksamkeitsdaten. Dies wird im Bereich „Sätze“ > „Abrechnung“ des Projekts in einer **Tarif-Source: Angehängte Tarifkarte > Ressourcentyp: Aufgabengebiet**-Gruppierung angezeigt.
    * Wenn der Satz für das Aufgabengebiet für die Fakturierung nicht im Projekt oder auf der Tarifkarte angegeben ist, sucht das System nach dem Satz für das Aufgabengebiet auf Systemebene (im Beispiel „Senior Designer„), wobei die Gültigkeitsdaten berücksichtigt werden.
    * Wenn ein Aufgabengebiet für die Abrechnung zugewiesen ist und keiner der Sätze aus den vorherigen Schritten gefunden wird, ist der Abrechnungssatz 0.
 
@@ -119,12 +139,12 @@ Wenn ein(e) Benutzende(r) der Aufgabe zugewiesen wird, sucht Workfront gemäß d
      >
      >Da Aufgaben Aufgabenrollensätze vom Projekt erben, wenn diese Sätze auf Projektebene verfügbar sind, wurden alle Sätze bei der Suche nach dem Aufgabengebiet für die Fakturierung auf Projektebene bereits gefunden, als Workfront nach dem Aufgabengebiet für die Fakturierung auf Aufgabenzuordnungsebene gesucht hat. Die Suche auf Projektebene nach einem Aufgabengebiet für die Fakturierung verbleibt weiterhin in der Suchhierarchie.
 
-1. Wenn ein Aufgabengebiet für die Fakturierung auf der Aufgabenzuordnungsebene nicht verfügbar war, sucht das System dann nach dem Abrechnungssatz für das Projekt für den spezifischen Benutzer, der der Aufgabe zugewiesen wurde, wobei Datumsangaben für das Wirksamwerden berücksichtigt werden. Dies wird im Bereich „Sätze“ > „Abrechnung“ des Projekts in einer Gruppierung &quot;**Source: Überschreibungen > Ressourcentyp: Benutzer** angezeigt. Dies ist ein Überschreibungssatz für das Projekt.
+1. Wenn ein Aufgabengebiet für die Fakturierung auf der Aufgabenzuordnungsebene nicht verfügbar war, sucht das System dann nach dem Abrechnungssatz für das Projekt für den spezifischen Benutzer, der der Aufgabe zugewiesen wurde, wobei Datumsangaben für das Wirksamwerden berücksichtigt werden. Dies wird im Bereich „Sätze“ > „Abrechnung“ des Projekts in einer **Sources für Sätze: Überschreibungen > Ressourcentyp: Benutzer**-Gruppierung angezeigt. Dies ist ein Überschreibungssatz für das Projekt.
 1. Als Nächstes sucht das System nach dem Abrechnungssatz auf Systemebene im Benutzerprofil, wobei die tatsächlichen Daten berücksichtigt werden.
 1. Als Nächstes sucht das System nach dem Abrechnungssatz für das primäre Aufgabengebiet des Benutzers (im Beispiel Designer).
 
-   * Das System sucht zunächst nach dem Abrechnungssatz für das Projekt für das primäre Aufgabengebiet des Benutzers und berücksichtigt dabei die tatsächlichen Daten. Sie sehen dies im Bereich „Sätze“ > „Abrechnung“ des Projekts in einer **Source: Überschreibungen > Ressourcentyp: Aufgabengebiet** Gruppierung. Dies ist ein Überschreibungssatz für das Projekt.
-   * Als Nächstes sucht das System auf einer Tarifkarte nach dem Tarif für das Aufgabengebiet und berücksichtigt dabei das Datum des In-Kraft-Tretens. Sie sehen dies im Bereich „Sätze“ > „Abrechnung“ des Projekts in einer **Tarifkarte: Angehängte Tarifkarte > Ressourcentyp: Aufgabengebiet** Gruppierung.
+   * Das System sucht zunächst nach dem Abrechnungssatz für das Projekt für das primäre Aufgabengebiet des Benutzers und berücksichtigt dabei die tatsächlichen Daten. Dies wird im Bereich „Sätze“ > „Abrechnung“ des Projekts in einer **Sources für Sätze: Überschreibungen > Ressourcentyp: Aufgabengebiet**-Gruppierung angezeigt. Dies ist ein Überschreibungssatz für das Projekt.
+   * Als Nächstes sucht das System auf einer Tarifkarte nach dem Tarif für das Aufgabengebiet und berücksichtigt dabei das Datum des In-Kraft-Tretens. Dies wird im Bereich „Sätze“ > „Abrechnung“ des Projekts in einer **Tarif-Source: Angehängte Tarifkarte > Ressourcentyp: Aufgabengebiet**-Gruppierung angezeigt.
    * Als Nächstes sucht das System nach der Aufgabengebiet-Quote auf Systemebene, wobei Datumsangaben für die Gültigkeit berücksichtigt werden.
 
 1. Wenn keiner dieser Sätze gefunden wird, ist der Abrechnungssatz 0.
@@ -139,8 +159,8 @@ Wenn ein(e) Benutzende(r) der Aufgabe nicht zugewiesen ist, durchsucht Workfront
 1. Als Nächstes sucht das System nach der Überschreibungsrate für Zuweisungsaufgaben für das Aufgabengebiet. Dies ist ein manuell hinzugefügter Satz für das Aufgabengebiet für die spezifische Zuweisung und überschreibt alle anderen Sätze für das Aufgabengebiet für diese Aufgabe. Wenn ein Satz gefunden wird, wird dieser Satz in der Umsatzberechnung verwendet.
 1. Als Nächstes sucht das System nach dem Abrechnungssatz für das Aufgabengebiet, das der Aufgabe zugewiesen wurde.
 
-   * Das System sucht zunächst nach dem Abrechnungssatz für das Projekt für das Aufgabengebiet und berücksichtigt dabei die tatsächlichen Daten. Sie sehen dies im Bereich „Sätze“ > „Abrechnung“ des Projekts in einer **Source: Überschreibungen > Ressourcentyp: Aufgabengebiet** Gruppierung. Dies ist ein Überschreibungssatz für das Projekt.
-   * Als Nächstes sucht das System auf einer Tarifkarte nach dem Tarif für das Aufgabengebiet und berücksichtigt dabei das Datum des In-Kraft-Tretens. Sie sehen dies im Bereich „Sätze“ > „Abrechnung“ des Projekts in einer **Tarifkarte: Angehängte Tarifkarte > Ressourcentyp: Aufgabengebiet** Gruppierung.
+   * Das System sucht zunächst nach dem Abrechnungssatz für das Projekt für das Aufgabengebiet und berücksichtigt dabei die tatsächlichen Daten. Dies wird im Bereich „Sätze“ > „Abrechnung“ des Projekts in einer **Sources für Sätze: Überschreibungen > Ressourcentyp: Aufgabengebiet**-Gruppierung angezeigt. Dies ist ein Überschreibungssatz für das Projekt.
+   * Als Nächstes sucht das System auf einer Tarifkarte nach dem Tarif für das Aufgabengebiet und berücksichtigt dabei das Datum des In-Kraft-Tretens. Dies wird im Bereich „Sätze“ > „Abrechnung“ des Projekts in einer **Tarif-Source: Angehängte Tarifkarte > Ressourcentyp: Aufgabengebiet**-Gruppierung angezeigt.
    * Als Nächstes sucht das System nach der Aufgabengebiet-Quote auf Systemebene, wobei Datumsangaben für die Gültigkeit berücksichtigt werden.
 
 1. Wenn keiner dieser Sätze gefunden wird, ist der Abrechnungssatz 0.
@@ -153,7 +173,7 @@ Der „Benutzer“ in den Hierarchien ist die Person, die der Aufgabe zugewiesen
 
 Dieses Bild zeigt den Fluss der tatsächlichen Umsatzhierarchie:
 
-![Tatsächlicher Umsatz für Kostentyp „Benutzer und Funktion pro Stunde“](assets/actual-revenue-chart.png)
+![Tatsächlicher Umsatz für Benutzer und Funktion, Kostentyp pro Stunde](assets/actual-revenue-chart.png)
 
 ### Wenn der Eigentümer der protokollierten Stunden und der der Aufgabe zugewiesene Benutzer identisch sind
 
@@ -177,7 +197,7 @@ Workfront sucht in den Benutzereigenschaften des Eigentümers entsprechend diese
 
    Workfront sucht nach dem Aufgabengebiet für Abrechnungssatz:
 
-   * Das System sucht zunächst auf einer Tarifkarte nach dem Aufgabengebiet für den Abrechnungssatz, wobei die tatsächlichen Daten berücksichtigt werden. Sie sehen dies im Bereich „Sätze“ > „Abrechnung“ des Projekts in einer **Tarifkarte: Angehängte Tarifkarte > Ressourcentyp: Aufgabengebiet** Gruppierung.
+   * Das System sucht zunächst auf einer Tarifkarte nach dem Aufgabengebiet für den Abrechnungssatz, wobei die Gültigkeitsdaten berücksichtigt werden. Dies wird im Bereich „Sätze“ > „Abrechnung“ des Projekts in einer **Tarif-Source: Angehängte Tarifkarte > Ressourcentyp: Aufgabengebiet**-Gruppierung angezeigt.
    * Wenn der Tarif für das Aufgabengebiet „Abrechnung“ nicht auf der Tarifkarte angegeben ist, sucht das System nach dem Tarif für das Aufgabengebiet auf Systemebene (im Beispiel „Senior Designer„), wobei die Gültigkeitsdaten berücksichtigt werden.
    * Wenn ein Aufgabengebiet für die Abrechnung zugewiesen ist und keiner der Sätze aus den vorherigen Schritten gefunden wird, ist der Abrechnungssatz 0.
 
@@ -188,8 +208,8 @@ Workfront sucht in den Benutzereigenschaften des Eigentümers entsprechend diese
 1. Als Nächstes sucht das System nach dem Abrechnungssatz auf Systemebene im Benutzerprofil des Eigentümers, wobei die tatsächlichen Daten berücksichtigt werden.
 1. Als Nächstes sucht das System nach dem Abrechnungssatz für das primäre Aufgabengebiet des Eigentümers (im Beispiel Designer).
 
-   * Das System sucht zunächst nach dem Abrechnungssatz für das Projekt für das primäre Aufgabengebiet des Verantwortlichen, wobei Datumsangaben für das Wirksamwerden berücksichtigt werden. Sie sehen dies im Bereich „Sätze“ > „Abrechnung“ des Projekts in einer **Source: Überschreibungen > Ressourcentyp: Aufgabengebiet** Gruppierung. Dies ist ein Überschreibungssatz für das Projekt.
-   * Als Nächstes sucht das System auf einer Tarifkarte nach dem Tarif für das Aufgabengebiet und berücksichtigt dabei das Datum des In-Kraft-Tretens. Sie sehen dies im Bereich „Sätze“ > „Abrechnung“ des Projekts in einer **Tarifkarte: Angehängte Tarifkarte > Ressourcentyp: Aufgabengebiet** Gruppierung.
+   * Das System sucht zunächst nach dem Abrechnungssatz für das Projekt für das primäre Aufgabengebiet des Verantwortlichen, wobei Datumsangaben für das Wirksamwerden berücksichtigt werden. Dies wird im Bereich „Sätze“ > „Abrechnung“ des Projekts in einer **Sources für Sätze: Überschreibungen > Ressourcentyp: Aufgabengebiet**-Gruppierung angezeigt. Dies ist ein Überschreibungssatz für das Projekt.
+   * Als Nächstes sucht das System auf einer Tarifkarte nach dem Tarif für das Aufgabengebiet und berücksichtigt dabei das Datum des In-Kraft-Tretens. Dies wird im Bereich „Sätze“ > „Abrechnung“ des Projekts in einer **Tarif-Source: Angehängte Tarifkarte > Ressourcentyp: Aufgabengebiet**-Gruppierung angezeigt.
    * Als Nächstes sucht das System nach der Aufgabengebiet-Quote auf Systemebene, wobei Datumsangaben für die Gültigkeit berücksichtigt werden.
 
 1. Wenn keiner dieser Sätze gefunden wird, ist der Abrechnungssatz 0.
@@ -200,12 +220,12 @@ Wenn für die Aufgabe der Kostentyp „Benutzer und Funktion pro Stunde“ festg
 
 Dieses Bild zeigt den Ablauf der geplanten Kostenhierarchie:
 
-![Geplante Kosten für Benutzer- und Funktionskostentyp pro Stunde](assets/planned-cost-chart.png)
+![Geplante Kosten für Benutzer und Funktion, stündlicher Kostentyp](assets/planned-cost-chart.png)
 
 Wenn ein(e) Benutzende(r) der Aufgabe zugewiesen wird, sucht Workfront gemäß dieser Hierarchie:
 
 1. Das System sucht nach der Überschreibungsrate für die Zuweisungsaufgabe für den Benutzer. Dies ist ein manuell hinzugefügter Satz für den Benutzer für die spezifische Zuweisung und überschreibt alle anderen Sätze für den Benutzer für diese Aufgabe. Wenn ein Satz gefunden wird, wird dieser Satz in der Kostenberechnung verwendet.
-1. Als Nächstes sucht das System nach dem Kostensatz für das Projekt für den spezifischen Benutzer, der der Aufgabe zugewiesen wurde, unter Berücksichtigung des effektiven Datums. Dies wird im Bereich „Sätze“ > „Kosten“ des Projekts in einer Gruppierung &quot;**: Überschreibungen“ > „Ressourcentyp: Benutzer** angezeigt. Dies ist ein Überschreibungssatz für das Projekt.
+1. Als Nächstes sucht das System nach dem Kostensatz für das Projekt für den spezifischen Benutzer, der der Aufgabe zugewiesen wurde, unter Berücksichtigung des effektiven Datums. Dies wird im Bereich „Sätze“ > „Kosten“ des Projekts in einer **Sources für Sätze: Überschreibungen > Ressourcentyp: Benutzer**-Gruppierung angezeigt. Dies ist ein Überschreibungssatz für das Projekt.
 1. Als Nächstes sucht das System nach dem Kostensatz auf Systemebene für das Benutzerprofil und berücksichtigt dabei die tatsächlichen Daten.
 1. Als Nächstes sucht das System basierend auf der Attributbewertung nach der Kostensatz für das primäre Aufgabengebiet des Benutzers mit der Kombination der zugewiesenen Attribute.
 1. Wenn keiner dieser Sätze gefunden wird, ist der Kostensatz 0.
@@ -224,7 +244,7 @@ Der „Benutzer“ in den Hierarchien ist die Person, die der Aufgabe zugewiesen
 
 Dieses Bild zeigt den Fluss der Ist-Kosten-Hierarchie:
 
-![Istkosten für Benutzer- und Funktionskostentyp pro Stunde](assets/actual-cost-chart.png)
+![Istkosten für Benutzer und Funktion, stündlicher Kostentyp](assets/actual-cost-chart.png)
 
 ### Wenn der Eigentümer der protokollierten Stunden und der der Aufgabe zugewiesene Benutzer identisch sind
 
@@ -236,12 +256,12 @@ Die Hierarchie für dieses Szenario entspricht der geplanten Kostenhierarchie. S
 
 Workfront sucht in den Benutzereigenschaften des Eigentümers entsprechend dieser Hierarchie:
 
-1. Das System sucht nach dem Kostensatz für das Projekt für den Eigentümer und berücksichtigt die tatsächlichen Termine. Dies wird im Bereich „Sätze“ > „Kosten“ des Projekts in einer Gruppierung &quot;**: Überschreibungen“ > „Ressourcentyp: Benutzer** angezeigt. Dies ist ein Überschreibungssatz für das Projekt.
+1. Das System sucht nach dem Kostensatz für das Projekt für den Eigentümer und berücksichtigt die tatsächlichen Termine. Dies wird im Bereich „Sätze“ > „Kosten“ des Projekts in einer **Sources für Sätze: Überschreibungen > Ressourcentyp: Benutzer**-Gruppierung angezeigt. Dies ist ein Überschreibungssatz für das Projekt.
 1. Als Nächstes sucht das System nach dem Kostensatz auf Systemebene im Benutzerprofil des Eigentümers und berücksichtigt dabei das Datum des Wirksamwerdens.
 1. Als Nächstes sucht das System nach dem Kostensatz für das primäre Aufgabengebiet des Eigentümers (im Beispiel Designer).
 
-   * Das System sucht zunächst nach dem Kostensatz für das Projekt für das primäre Aufgabengebiet des Eigentümers und berücksichtigt dabei effektive Termine. Dies wird im Bereich „Sätze“ > „Kosten“ des Projekts in einer Gruppierung &quot;**: Überschreibungen“ > „Ressourcentyp: Aufgabengebiet** angezeigt. Dies ist ein Überschreibungssatz für das Projekt.
-   * Als Nächstes sucht das System auf einer Tarifkarte nach dem Tarif für das Aufgabengebiet und berücksichtigt dabei das Datum des In-Kraft-Tretens. Sie sehen dies im Bereich „Sätze“ > „Kosten“ des Projekts in einer **Tarifkarte: Angehängte Tarifkarte > Ressourcentyp: Aufgabengebiet** Gruppierung.
+   * Das System sucht zunächst nach dem Kostensatz für das Projekt für das primäre Aufgabengebiet des Eigentümers und berücksichtigt dabei effektive Termine. Dies wird im Bereich „Sätze“ > „Kosten“ des Projekts in einer **Sources für Sätze: Überschreibungen > Ressourcentyp: Aufgabengebiet**-Gruppierung angezeigt. Dies ist ein Überschreibungssatz für das Projekt.
+   * Als Nächstes sucht das System auf einer Tarifkarte nach dem Tarif für das Aufgabengebiet und berücksichtigt dabei das Datum des In-Kraft-Tretens. Dies wird im Bereich „Sätze“ > „Kosten“ des Projekts in einer **Tarifkarte: Angehängte Tarifkarte > Ressourcentyp: Aufgabengebiet**-Gruppierung angezeigt.
    * Als Nächstes sucht das System nach der Aufgabengebiet-Quote auf Systemebene, wobei Datumsangaben für die Gültigkeit berücksichtigt werden.
 
 1. Wenn keiner dieser Sätze gefunden wird, ist der Abrechnungssatz 0.
