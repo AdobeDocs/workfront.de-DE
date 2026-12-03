@@ -4,10 +4,10 @@ description: Verbesserungen bei Dokumenten für das erste Quartal 2027
 author: Becky
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: a80733494dbf95ddb5a43b70dd02f2ea6a10038d
+source-git-commit: ff4e9e992a9f0cb216bc788a5811e7a34fb51f1b
 workflow-type: tm+mt
-source-wordcount: '548'
-ht-degree: 2%
+source-wordcount: '624'
+ht-degree: 1%
 ---
 
 # Verbesserungen bei Dokumenten für das erste Quartal 2027
@@ -15,6 +15,20 @@ ht-degree: 2%
 Auf dieser Seite werden die Verbesserungen beschrieben, die mit der Version vom ersten Quartal 2027 in der Vorschau-Umgebung vorgenommen wurden. Diese Verbesserungen werden wie angegeben in der Produktionsumgebung verfügbar gemacht.
 
 Eine Liste aller Änderungen, die zu diesem Zeitpunkt im ersten Quartal 2027 verfügbar sind, finden Sie unter [Versionsübersicht 1. Quartal 2027](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-release-overview.md).
+
+## Delegieren von einheitlichen Dokumentgenehmigungen
+
+>[!NOTE]
+>
+>Vorschau: 3. Dezember 2026
+>Produktionsschnellveröffentlichung: 17. Dezember 2026
+>Produktion für alle: 21. Januar 2027
+
+Sie können jetzt Ihre einheitlichen Dokumentengenehmigungen an einen anderen Benutzer delegieren, der in Ihrem Namen während des Delegierungszeitraums Überprüfungen genehmigen, ablehnen oder als abgeschlossen markieren kann. Delegierte Entscheidungen zeigen beide Namen im Genehmigungs-Workflow an, sodass klar ist, wer jede Entscheidung getroffen hat.
+
+Legacy-Genehmigungen von Dokumenten und Korrekturabzügen werden weiterhin nicht unterstützt.
+
+Weitere Informationen finden Sie unter [Genehmigungsanforderung delegieren](/help/quicksilver/review-and-approve-work/manage-approvals/delegate-approval-requests.md).
 
 ## Bewertung von Workfront Fusion-Szenarien für die Adobe Cloud-Datenspeicherung und einheitliche Überprüfung und Genehmigung
 
@@ -51,24 +65,6 @@ Adobe Cloud Drive 1.2.0 bietet neue Möglichkeiten zum Hochladen von Dateien, Ve
 * **In Workfront öffnen:** Öffnen Sie den Workfront-Speicherort eines Elements direkt über die Finder-, Datei-Explorer- oder Synchronisierungsaktivität.
 
 Weitere Informationen finden Sie unter [Verwenden von Adobe Cloud Drive](/help/quicksilver/documents/adobe-cloud-drive/use-adobe-cloud-drive.md) und [Fehlerbehebung in Adobe Cloud Drive](/help/quicksilver/documents/adobe-cloud-drive/troubleshoot-adobe-cloud-drive.md).
-
-<!--
-
-## Delegate unified document approvals
-
->[!NOTE]
->
->Preview: October 29, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
-You can now delegate your unified document approvals to another user, who can approve, reject, or mark reviews complete on your behalf during the delegation period. Delegated decisions show both names in the approval workflow, so it's clear who made each decision.
-
-Legacy document and proof approvals remain unsupported.
-
-For more information, see [Delegate approval request](/help/quicksilver/review-and-approve-work/manage-approvals/delegate-approval-requests.md).
-
--->
 
 <!--
 

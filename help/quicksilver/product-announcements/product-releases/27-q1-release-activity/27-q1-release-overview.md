@@ -5,10 +5,10 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: a80733494dbf95ddb5a43b70dd02f2ea6a10038d
+source-git-commit: 9a7d78f5d4d248a7335e9ae53e72c42b5eb2a9f0
 workflow-type: tm+mt
-source-wordcount: '1837'
-ht-degree: 12%
+source-wordcount: '2682'
+ht-degree: 9%
 ---
 
 # Übersicht über die Version im ersten Quartal 2027
@@ -41,7 +41,10 @@ Die Verbesserungen auf dieser Seite sind in der Vorschauumgebung verfügbar. Die
 * [Agile-Verbesserungen](#agile-enhancements)
 * [KI-Verbesserungen](#ai-enhancements)
 * [Verbesserungen bei Dokumenten](#documents-enhancements)
+* [Verbesserungen beim Finanzmanagement](#financial-management-enhancements)
 * [Verbesserungen bei Projekten](#project-enhancements)
+* [Verbesserungen beim Reporting](#reporting-enhancements)
+* [Anfordern von Verbesserungen](#requesting-enhancements)
 * [Weitere Verbesserungen](#other-enhancements)
 
 ### Administrator-Verbesserungen
@@ -54,6 +57,73 @@ Die Verbesserungen auf dieser Seite sind in der Vorschauumgebung verfügbar. Die
             <td><strong>Vorschau</strong></td>
             <td><strong>Schnellveröffentlichung</strong></td>
             <td><strong>Vierteljährlich</strong></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">Neue Systemvoreinstellung zum Anwenden der erweiterten Anzeigelogik bei Massenbearbeitungen</a></p>
+                <p>[!BADGE Workflow Prime oder höher]{type=Informative}</p>
+                <p>Mit einer neuen Einstellung in den Systemeinstellungen können Sie jetzt konfigurieren, ob die erweiterte Anzeigelogik bei der Massenbearbeitung von Objekten funktioniert.</p>
+            </td>
+            <td><p>3. Dezember 2026</p></td>
+            <td><p>17. Dezember 2026</p></td>
+            <td><p>21. Januar 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">Konvertieren der grundlegenden Anzeigelogik in die erweiterte Anzeigelogik</a></p>
+                <p>[!BADGE Workflow Prime oder höher]{type=Informative}</p>
+                <p>Vorhandene grundlegende Anzeigelogik wird automatisch in eine erweiterte Anzeigelogik-Formel konvertiert, wenn Sie die Option „Erweiterte Logik“ aktivieren.</p>
+            </td>
+            <td><p>3. Dezember 2026</p></td>
+            <td><p>17. Dezember 2026</p></td>
+            <td><p>21. Januar 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">Hinzufügen benutzerdefinierter Anwendungen als angeheftete Seiten in Layout-Vorlagen</a></p>
+                <p>Admins können jetzt ein benutzerdefiniertes Programm als angeheftete Seite in einer Layout-Vorlage hinzufügen.</p>
+            </td>
+            <td><p>3. Dezember 2026</p></td>
+            <td><p>17. Dezember 2026</p></td>
+            <td><p>21. Januar 2027</p></td>
+        </tr>
+<!--
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">Control MCP tools access by access level</a></p>
+                <p>You can now control what each user can do through the Workfront MCP server by setting an MCP tools access level on each access level.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">Share companies</a></p>
+                <p>You can now share companies the same way you share other objects such as projects and tasks.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+-->
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">Benutzerdefinierte Quartale - Änderungen</a></p>
+                <p>Der Bereich Benutzerdefinierte Quartale wurde in „Setup“ in „Datumsangaben und Ereignisse“ umbenannt, wobei neue Abschnitte für Kunden hinzugefügt wurden, die auch über ein Planungspaket verfügen.</p>
+            </td>
+            <td><p>3. Dezember 2026</p></td>
+            <td><p>17. Dezember 2026</p></td>
+            <td><p>21. Januar 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">Formelkonstanten</a></p>
+                <p>Admins können jetzt global definierte, wiederverwendbare Ausdrücke erstellen, die in berechneten Feldern referenziert werden können.</p>
+            </td>
+            <td><p>2. Dezember 2026</p></td>
+            <td><p>TBD</p></td>
+            <td><p>TBD</p></td>
         </tr>
         <tr>
             <td>
@@ -76,8 +146,8 @@ Die Verbesserungen auf dieser Seite sind in der Vorschauumgebung verfügbar. Die
         </tr>
         <tr>
             <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">Benutzerdefiniertes Feld als Favorit markieren</a></p>
-                <p>Sie können jetzt ein benutzerdefiniertes Feld als Favorit markieren, sodass es oben in den verfügbaren Feldern angezeigt wird, wenn Sie Filter, Ansichten und Gruppierungen erstellen, sowie in der Feldbibliothek von Form Designer.</p>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">Benutzerdefiniertes Feld als vorgestelltes Feld markieren</a></p>
+                <p>Sie können jetzt ein benutzerdefiniertes Feld als vorgestelltes Feld markieren, sodass es beim Erstellen von Filtern, Ansichten und Gruppierungen sowie in der Feldbibliothek des Formular-Designers oben in den verfügbaren Feldern angezeigt wird.</p>
             </td>
             <td><p>29. Oktober 2026</p></td>
             <td><p>17. Dezember 2026</p></td>
@@ -141,6 +211,24 @@ Die Verbesserungen auf dieser Seite sind in der Vorschauumgebung verfügbar. Die
         </tr>
         <tr>
             <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Planungskalender und Timeline-Ereignisse sind jetzt über den Workfront MCP-Server verfügbar</a></p>
+                <p>Sie können jetzt Workfront-Planungskalender, Feiertage und benutzerdefinierte Ereignisse mithilfe der Planungskalendertools im Workfront MCP-Server erstellen und verwalten.</p>
+            </td>
+            <td><p>3. Dezember 2026</p></td>
+            <td><p>17. Dezember 2026</p></td>
+            <td><p>21. Januar 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Konfigurieren des vordefinierten KI-Mitarbeiters des Produktionsspezialisten</a></p>
+                <p>Administratoren können jetzt den Produktionsspezialisten, einen vordefinierten KI-Mitwirkenden, als Arbeitsagenten konfigurieren, der Bilder in jeder benötigten Größe erstellt.</p>
+            </td>
+            <td><p>3. Dezember 2026</p></td>
+            <td><p>17. Dezember 2026</p></td>
+            <td><p>21. Januar 2027</p></td>
+        </tr>
+        <tr>
+            <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Konfigurieren des vorgefertigten KI-Mitwirkenden-Koordinators</a></p>
                 <p>[!BADGE Concurrent Release]{type=Neutral}</p>
                 <p>Admins können jetzt den Aufnahmekoordinator, einen vordefinierten KI-Mitwirkenden, als Arbeitsagenten konfigurieren, der Probleme auf fehlende, unklare oder inkonsistente Informationen prüft.</p>
@@ -192,7 +280,16 @@ Die Verbesserungen auf dieser Seite sind in der Vorschauumgebung verfügbar. Die
             <td><strong>Schnellveröffentlichung</strong></td>
             <td><strong>Vierteljährlich</strong></td>
         </tr>
-            <tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">Delegieren von einheitlichen Dokumentgenehmigungen</a></p>
+                <p>Sie können jetzt Ihre einheitlichen Dokumentengenehmigungen an einen anderen Benutzer delegieren, der in Ihrem Namen Prüfungen genehmigen, ablehnen oder als abgeschlossen markieren kann.</p>
+            </td>
+            <td><p>3. Dezember 2026</p></td>
+            <td><p>17. Dezember 2026</p></td>
+            <td><p>21. Januar 2027</p></td>
+        </tr>
+        <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">Bewertung von Workfront Fusion-Szenarien für die Adobe Cloud-Datenspeicherung und einheitliche Überprüfung und Genehmigung</a></p>
                 <p>Sie können jetzt die Fähigkeit zur Bewertung der Fusion-Migration verwenden, um herauszufinden, welche Ihrer Workfront Fusion-Szenarien aktualisiert werden müssen, bevor Sie zu einer Version von Workfront wechseln, die die Cloud-Datenspeicherung von Adobe sowie eine einheitliche Überprüfung und Genehmigung unterstützt. </p>
@@ -235,17 +332,6 @@ Die Verbesserungen auf dieser Seite sind in der Vorschauumgebung verfügbar. Die
             <td><p>January 21, 2027</p></td>
         </tr>
 -->
-<!--
-        <tr>
-            <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">Delegate unified document approvals</a></p>
-                <p>You can now delegate your unified document approvals to another user, who can approve, reject, or mark reviews complete on your behalf.</p>
-            </td>
-            <td><p>October 29, 2026</p></td>
-            <td><p>November 12, 2026</p></td>
-            <td><p>January 21, 2027</p></td>
-        </tr>
--->
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">Konfigurieren einheitlicher E-Mail-Benachrichtigungen zur Überprüfung und Genehmigung</a></p>
@@ -258,32 +344,48 @@ Die Verbesserungen auf dieser Seite sind in der Vorschauumgebung verfügbar. Die
     </tbody>
 </table>
 
-<!--
-
-### Financial Management enhancements
+### Verbesserungen beim Finanzmanagement
 
 <table>
     <tbody>
         <tr>
-            <td><strong>Feature</strong>
+            <td><strong>Funktion</strong>
             </td>
-            <td><strong>Preview</strong></td>
-            <td><strong>Fast release</strong></td>
-            <td><strong>Quarterly</strong></td>
+            <td><strong>Vorschau</strong></td>
+            <td><strong>Schnellveröffentlichung</strong></td>
+            <td><strong>Vierteljährlich</strong></td>
         </tr>
         <tr>
             <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-financial-management-enhancements.md">Deactivate exchange rates</a></p>
-                <p>System administrators can now deactivate currencies from the list of exchange rates and activate them again later.</p>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-financial-management-enhancements.md">Datumsbasierte Aufgabengebiete für Benutzer</a></p>
+                <p>Sie können einem Benutzer jetzt für verschiedene Zeiträume unterschiedliche Aufgabengebiete zuweisen. Workfront berechnet die Finanzinformationen mithilfe der am Arbeitsdatum aktiven Aufgabengebiete.</p>
             </td>
-            <td><p>October 29, 2026</p></td>
-            <td><p>November 12, 2026</p></td>
+            <td><p>3. Dezember 2026</p></td>
+            <td><p>17. Dezember 2026</p></td>
+            <td><p>21. Januar 2027</p></td>
+        </tr>
+<!--
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-financial-management-enhancements.md">Apply markup to billable expenses</a></p>
+                <p>You can now apply markup to billable expenses, which is added to the planned and actual revenue of the project.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
             <td><p>January 21, 2027</p></td>
+        </tr>
+-->
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-financial-management-enhancements.md">Deaktivierung der Wechselkurse</a></p>
+                <p>Systemadministratoren können jetzt Währungen aus der Liste der Wechselkurse deaktivieren und sie später erneut aktivieren.</p>
+            </td>
+            <td><p>3. Dezember 2026</p></td>
+            <td><p>17. Dezember 2026</p></td>
+            <td><p>21. Januar 2027</p></td>
         </tr>
     </tbody>
 </table>
-
--->
 
 ### Verbesserungen bei Projekten
 
@@ -296,6 +398,26 @@ Die Verbesserungen auf dieser Seite sind in der Vorschauumgebung verfügbar. Die
             <td><strong>Schnellveröffentlichung</strong></td>
             <td><strong>Vierteljährlich</strong></td>
         </tr>
+<!--
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-projects.md">Project hierarchy now available</a></p>
+                <p>The new Hierarchy area of a project, program, or portfolio shows a collapsible list of all associated projects, tasks, and issues.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-projects.md">Associate projects with a parent project</a></p>
+                <p>You can now group related projects under a parent project to create object hierarchies that represent the relationships between projects.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+-->
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-projects.md">Auflösen von Kommentar-Threads</a></p>
@@ -327,6 +449,106 @@ Die Verbesserungen auf dieser Seite sind in der Vorschauumgebung verfügbar. Die
     </tbody>
 </table>
 
+### Verbesserungen beim Reporting
+
+<table>
+    <tbody>
+        <tr>
+            <td><strong>Funktion</strong>
+            </td>
+            <td><strong>Vorschau</strong></td>
+            <td><strong>Schnellveröffentlichung</strong></td>
+            <td><strong>Vierteljährlich</strong></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">Einschließen von verbundenen Planungsdatensätzen in Workfront-Objektberichte in Arbeitsflächen-Dashboards</a></p>
+                <p>Sie können jetzt Daten aus Planning-Datensätzen, die mit einem Workfront-Objekt verbunden sind, in Ihre Canvas-Dashboards-Berichte einbeziehen.</p>
+            </td>
+            <td><p>3. Dezember 2026</p></td>
+            <td><p>17. Dezember 2026</p></td>
+            <td><p>21. Januar 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">Gruppieren von Datumsfeldern nach Zeitintervall in Tabellen und Drilldown-Menüs</a></p>
+                <p>Wenn Sie nach einem Datumsfeld in einer Tabelle oder einem Drilldown gruppieren, können Sie jetzt das Zeitsegment auswählen, nach dem gruppiert werden soll, z. B. Tag, Woche, Monat oder Jahr.</p>
+            </td>
+            <td><p>3. Dezember 2026</p></td>
+            <td><p>17. Dezember 2026</p></td>
+            <td><p>21. Januar 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">Anfordern von Zugriff auf ein Dashboard, das nicht angezeigt werden kann</a></p>
+                <p>Sie können jetzt den Zugriff direkt über ein Dashboard anfordern, für das Sie keine Berechtigung zum Anzeigen haben.</p>
+            </td>
+            <td><p>3. Dezember 2026</p></td>
+            <td><p>17. Dezember 2026</p></td>
+            <td><p>21. Januar 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">Sortiereinstellungen für Tabellenberichte in Arbeitsflächen-Dashboards</a></p>
+                <p>Berichtersteller können jetzt bis zu drei standardmäßige Sortierebenen in Tabellenberichten des Canvas-Dashboards speichern.</p>
+            </td>
+            <td><p>3. Dezember 2026</p></td>
+            <td><p>17. Dezember 2026</p></td>
+            <td><p>21. Januar 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">Filtern und Schnellsuchen von Planning-Absatzfeldern in Arbeitsflächen-Dashboards</a></p>
+                <p>Sie können jetzt Planungsdatensätze anhand des Inhalts ihrer Rich-Text-Felder (Absatz) in Arbeitsflächen-Dashboards finden.</p>
+            </td>
+            <td><p>3. Dezember 2026</p></td>
+            <td><p>17. Dezember 2026</p></td>
+            <td><p>21. Januar 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">Einfacheres Suchen und Auswählen vorhandener klassischer Berichte in Canvas-Dashboards</a></p>
+                <p>Die Berichtsliste bietet jetzt mehr Möglichkeiten, den richtigen klassischen Bericht zu finden, wenn Sie ihn zu einem Arbeitsflächen-Dashboard hinzufügen.</p>
+            </td>
+            <td><p>3. Dezember 2026</p></td>
+            <td><p>17. Dezember 2026</p></td>
+            <td><p>21. Januar 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md">Rich-Text-Formatierung, die in PDF-Exporten älterer Berichte und Listen beibehalten wird</a></p>
+                <p>Formatierungen, die Sie in benutzerdefinierten Rich-Text-Feldern angewendet haben, werden jetzt beim Exportieren eines Legacy-Berichts oder einer Legacy-Liste nach PDF angezeigt.</p>
+            </td>
+            <td><p>3. Dezember 2026</p></td>
+            <td><p>17. Dezember 2026</p></td>
+            <td><p>21. Januar 2027</p></td>
+        </tr>
+    </tbody>
+</table>
+
+### Anfordern von Verbesserungen
+
+<table>
+    <tbody>
+        <tr>
+            <td><strong>Funktion</strong>
+            </td>
+            <td><strong>Vorschau</strong></td>
+            <td><strong>Schnellveröffentlichung</strong></td>
+            <td><strong>Vierteljährlich</strong></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-requests.md">Neu gestaltete Anforderungs-Landingpage für das neue Anforderungserlebnis</a></p>
+                <p>Die Landingpage Anfragen verfügt über eine neu gestaltete Kopfzeile und das Suchfeld zum Auffinden Ihrer Anfrage-Warteschlange verfügt jetzt über die Schaltfläche + Anfrage .</p>
+            </td>
+            <td><p>2. Dezember 2026</p></td>
+            <td><p>17. Dezember 2026</p></td>
+            <td><p>21. Januar 2027</p></td>
+        </tr>
+    </tbody>
+</table>
+
 ### Weitere Verbesserungen
 
 <table>
@@ -340,6 +562,44 @@ Die Verbesserungen auf dieser Seite sind in der Vorschauumgebung verfügbar. Die
         </tr>
         <tr>
             <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">Neu gestaltete und exportierte Schaltflächen in erweiterten Listen</a></p>
+                <p>Die Schaltflächen Neu, Hinzufügen und Exportieren in erweiterten Listen stimmen jetzt überein, mit einer neuen blauen Schaltfläche für Neu und Hinzufügen und einer beschrifteten Exportschaltfläche.</p>
+            </td>
+            <td><p>3. Dezember 2026</p></td>
+            <td><p>17. Dezember 2026</p></td>
+            <td><p>21. Januar 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">Hinzufügen benutzerdefinierter Abschnitte, um erweiterte Ansichten zu organisieren</a></p>
+                <p>Sie können jetzt benutzerdefinierte Abschnitte in erweiterten Listen erstellen, um Ihre Ansichten neben Meine Ansichten, Freigegebene Ansichten und Systemansichten zu organisieren.</p>
+            </td>
+            <td><p>3. Dezember 2026</p></td>
+            <td><p>17. Dezember 2026</p></td>
+            <td><p>21. Januar 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">Änderungen beim Kopieren einer Ansicht in einer erweiterten Liste</a></p>
+                <p>Eine neue Kopieroption kopiert Ansichten, die Sie nicht bearbeiten können, mit Voreinstellungen kopieren ist jetzt Mit meinen Änderungen kopieren , und Sie können Ansichten kopieren, die Sie verwalten.</p>
+            </td>
+            <td><p>3. Dezember 2026</p></td>
+            <td><p>17. Dezember 2026</p></td>
+            <td><p>21. Januar 2027</p></td>
+        </tr>
+<!--
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">Filter date fields by relative dates in enhanced lists</a></p>
+                <p>You can now filter date fields by relative dates, such as "Is today" or "Is this month," in enhanced lists.</p>
+            </td>
+            <td><p>December 3, 2026</p></td>
+            <td><p>December 17, 2026</p></td>
+            <td><p>January 21, 2027</p></td>
+        </tr>
+-->
+        <tr>
+            <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">Das Erscheinungsbild für das Bedienfeld „Zusammenfassung“ für Aufgaben, Probleme und Dokumente wurde aktualisiert</a></p>
                 <p>Das Bedienfeld Zusammenfassung zeigt ein aktualisiertes Erscheinungsbild mit Informationen und Feldern, die in separate Registerkarten unterteilt sind.</p>
             </td>
@@ -347,17 +607,6 @@ Die Verbesserungen auf dieser Seite sind in der Vorschauumgebung verfügbar. Die
             <td><p>17. Dezember 2026</p></td>
             <td><p>21. Januar 2027</p></td>
         </tr>
-<!--
-        <tr>
-            <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">Enhanced list button and icon improvements</a></p>
-                <p>Button text and icons in all enhanced lists now match for a more consistent interface across Workfront.</p>
-            </td>
-            <td><p>November 5, 2026</p></td>
-            <td><p>December 17, 2026</p></td>
-            <td><p>January 21, 2027</p></td>
-        </tr>
--->
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">Anzeigen der Gesamtzahl der Einträge in erweiterten Listen</a></p>
@@ -376,17 +625,6 @@ Die Verbesserungen auf dieser Seite sind in der Vorschauumgebung verfügbar. Die
             <td><p>12. November 2026</p></td>
             <td><p>21. Januar 2027</p></td>
         </tr>
-<!--
-        <tr>
-            <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">Add sections to organize enhanced views</a></p>
-                <p>You can now create sections in the View dropdown menu of an enhanced list to organize related views.</p>
-            </td>
-            <td><p>October 29, 2026</p></td>
-            <td><p>November 12, 2026</p></td>
-            <td><p>January 21, 2027</p></td>
-        </tr>
--->
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md">Aktualisierungen der erweiterten Listen</a></p>
@@ -455,7 +693,7 @@ Der Desktop Proofing Viewer wurde auf Version 2.3.0 aktualisiert. Dieses Update 
 
 * Das zugrunde liegende Framework (Electron) wurde auf die neueste Version aktualisiert, die auf Chrome Version 156 ausgeführt wird, um Leistungs- und Sicherheitsverbesserungen zu erzielen.
 
-Informationen zum Herunterladen und Aktualisieren der Desktop Proofing Viewer finden Sie unter [Aktualisieren der Desktop Proofing Viewer](https://experienceleague.adobe.com/de/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer).
+Informationen zum Herunterladen und Aktualisieren der Desktop Proofing Viewer finden Sie unter [Aktualisieren der Desktop Proofing Viewer](https://experienceleague.adobe.com/en/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer).
 
 ## Ankündigungen
 
@@ -512,7 +750,7 @@ Informationen zu den Vorgangsrollensätzen finden Sie unter [Erstellen und Verwa
 
 ### Workfront Maintenance Updates
 
-For information about the maintenance updates made during the First Quarter 2027 release, see [Workfront Maintenance Updates](https://experienceleague.adobe.com/docs/workfront-known-issues/releases/current-updates.html?lang=de).
+For information about the maintenance updates made during the First Quarter 2027 release, see [Workfront Maintenance Updates](https://experienceleague.adobe.com/docs/workfront-known-issues/releases/current-updates.html).
 
 -->
 

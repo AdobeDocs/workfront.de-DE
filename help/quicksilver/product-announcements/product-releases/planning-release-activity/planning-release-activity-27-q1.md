@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: bcd87200467aa7f62af4c4c54f692b174ab3e517
+source-git-commit: 12313b324508721db1516fb49a18c6ffd5b6b311
 workflow-type: tm+mt
-source-wordcount: '1852'
+source-wordcount: '4014'
 ht-degree: 1%
 ---
 # Versionsaktivität für Adobe Workfront Planning im ersten Quartal 2027
@@ -28,6 +28,330 @@ ht-degree: 1%
 In diesem Artikel werden die Funktionen beschrieben, die in der Version vom ersten Quartal 2027 für Workfront Planning veröffentlicht werden.
 
 Eine Liste aller für Adobe Workfront Planning veröffentlichten Funktionen finden Sie unter [Adobe Workfront Planning Release-Aktivität: Artikelindex](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md).
+
+## Bearbeiten des Anfrageformulartitels und der richtigen Beschreibung im Formular-Builder
+
+>[!NOTE]
+>
+>Vorschau: 2. Dezember 2026
+>Produktionsschnellveröffentlichung: 17. Dezember 2026
+>Produktion für alle: 21. Januar 2027
+
+Sie können jetzt den Titel und die Beschreibung eines Anfrageformulars direkt im Formular-Builder bearbeiten, sodass es kein separates Bearbeitungsfeld gibt, das über das Menü Mehr des Formulartitels geöffnet werden kann.
+
+Weitere Informationen finden Sie unter [Anforderungsformular erstellen und verwalten in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
+
+## Klareres Feedback, wenn eine genehmigte Anfrage keinen Planungsdatensatz erstellen kann
+
+>[!NOTE]
+>
+>Vorschau: 2. Dezember 2026
+>Produktionsschnellveröffentlichung: 17. Dezember 2026
+>Produktion für alle: 21. Januar 2027
+
+Wenn eine genehmigte Anfrage ihren Planungsdatensatz nicht erstellen kann, weil ein einzeln verbundenes Element bereits von einem anderen Datensatz verwendet wird, benachrichtigt Workfront jetzt den Anforderer und erläutert, warum. Die Planungs-Referenzfelder, die den Konflikt verursacht haben, sind in der Anfrage hervorgehoben, sodass der Anfordernde die Anfrage bearbeiten und verschiedene Optionen auswählen kann.
+
+## Neu gestaltete Anforderungs-Landingpage für das neue Anforderungserlebnis
+
+>[!NOTE]
+>
+>Vorschau: 2. Dezember 2026
+>Produktionsschnellveröffentlichung: 17. Dezember 2026
+>Produktion für alle: 21. Januar 2027
+
+Wir haben die folgenden Verbesserungen an der Landingpage Anfragen vorgenommen, wenn Sie das neue Anfrageerlebnis verwenden:
+
+* Neu gestaltetes Erscheinungsbild der Seitenkopfzeile
+* Das Suchfeld zum Suchen Ihres Anfrageformulars verfügt jetzt über eine **+-Schaltfläche**
+
+Weitere Informationen finden Sie unter [Adobe Workfront-Planungsanfragen zum Erstellen von Datensätzen einreichen](/help/quicksilver/planning/requests/submit-requests.md).
+
+## Feld für native Markenverbindung in GenStudio-Aktivierungen
+
+>[!NOTE]
+>
+>Vorschau: 3. Dezember 2026
+>Produktionsschnellveröffentlichung: 3. Dezember 2026
+>Produktion für alle: 3. Dezember 2026
+>[!BADGE Außerplanmäßig]{type=Neutral}
+
+>[!NOTE]
+>
+>Diese Funktion steht Kunden mit Zugriff auf Adobe GenStudio for Performance Marketing zur Verfügung.
+
+Der Aktivierungsdatensatztyp enthält jetzt ein natives Feld für die Markenverbindung, das das alte Feld „Marke“ ersetzt. Ihre vorhandenen Markenwerte werden automatisch in das neue Feld migriert, und das alte Feld wird dann aus Ihrer Umgebung entfernt. Auf Ihrer Seite ist keine Aktion erforderlich.
+
+## Planungskalender und Timeline-Ereignisse sind jetzt über den Workfront MCP-Server verfügbar
+
+>[!NOTE]
+>
+>Vorschau: 3. Dezember 2026
+>Produktionsschnellveröffentlichung: 17. Dezember 2026
+>Produktion für alle: 21. Januar 2027
+
+Sie können jetzt Workfront-Planungskalender, Feiertage und benutzerdefinierte Ereignisse mithilfe der Planungskalendertools im Workfront MCP-Server erstellen und verwalten. Diese Tools funktionieren mit jedem MCP-kompatiblen KI-Client, einschließlich Claude, Copilot und anderen KI-Kabelbäumen.
+
+Weitere Informationen finden Sie unter [Adobe Workfront MCP-Server-Tools](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md).
+
+## Konfigurieren benutzerdefinierter Ereignisse und Feiertage
+
+>[!NOTE]
+>
+>Vorschau: 3. Dezember 2026
+>Produktionsschnellveröffentlichung: 17. Dezember 2026
+>Produktion für alle: 21. Januar 2027
+
+Als Systemadministrator können Sie jetzt im Bereich „Setup“ Kalender für freigegebene Ereignisse einrichten, wenn Ihr Unternehmen ein Workfront Planning-Paket erworben hat. Sie enthält regionale Feiertage, Geschäftsquartiere und Kalender für benutzerspezifische Ereignisse. Benutzerdefinierte Ereignisse können stapelweise aus CSV- oder Excel-Dateien importiert werden. Feiertage und benutzerdefinierte Ereignisse sind in Workfront nicht sichtbar. Sie sind nur in der Planungszeitleiste und in den Kalenderansichten im gesamten Unternehmen sichtbar.
+
+Weitere Informationen finden Sie unter [Konfigurieren von benutzerdefinierten Quartalen, Daten und Ereignissen](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md).
+
+## Hinzufügen der Granularität zu Datensatzberechtigungen und Neugestaltung des Bereichs Datensatzeinstellungen eines Datensatztyps
+
+>[!NOTE]
+>
+>Vorschau: 3. Dezember 2026
+>Produktionsschnellveröffentlichung: 17. Dezember 2026
+>Produktion für alle: 21. Januar 2027
+
+Sie können jetzt die Berechtigungen von Personen auf Datensätze beschränken, indem Sie die Option **Nur eingeladene Personen können auf** zugreifen, wenn sie einen Datensatz freigeben. Einem Datensatz können nur Benutzer mit Workspace-Berechtigungen hinzugefügt werden.
+
+Vor dieser Verbesserung hatte jeder Benutzer im Arbeitsbereich standardmäßig Anzeigeberechtigungen für alle Datensätze.
+
+Im Rahmen dieses Updates haben wir auch die folgenden Aktualisierungen vorgenommen:
+
+* Der Bereich Datensatzeinstellungen eines Datensatztyps zum Gewähren von Standardberechtigungen für Datensätze wurde neu gestaltet.
+* Der Bereich Datensatztypen in einem Arbeitsbereich zum Gewähren von Standardberechtigungen für Datensätze wurde entfernt.
+
+Weitere Informationen finden Sie unter [Freigeben von Datensätzen](/help/quicksilver/planning/access/share-records.md) und [Festlegen von Standardberechtigungen für Datensätze](/help/quicksilver/planning/access/set-default-record-permissions.md).
+
+## Finanzdaten zum Bearbeiten von Finanzfeldern in Planning erforderlich
+
+>[!NOTE]
+>
+>Vorschau: 3. Dezember 2026
+>Produktionsschnellveröffentlichung: 17. Dezember 2026
+>Produktion für alle: 21. Januar 2027
+
+Sie können jetzt von den Benutzenden verlangen, dass sie in ihrer Zugriffsebene Zugriff auf Finanzdaten haben, um Finanzfelder in Workfront Planning verwalten zu können.
+
+Es gibt eine neue Einstellung beim Erstellen oder Bearbeiten eines Währungsfelds in Workfront Planning, in der Sie die Zugriffsebene für Finanzdaten angeben können, die zum Verwalten des Felds erforderlich ist. Es gibt eine Option, bei der kein zusätzlicher Zugriff erforderlich ist.
+
+>[!NOTE]
+>
+>Diese Einstellung ist nur für Währungsfelder verfügbar.
+
+Weitere Informationen finden Sie unter [Felder erstellen](/help/quicksilver/planning/fields/create-fields.md).
+
+## Zusätzliche Berechtigungen für andere Benutzer als Anfragende zu gesendeten Anfragen
+
+>[!NOTE]
+>
+>Vorschau: 3. Dezember 2026
+>Produktionsschnellveröffentlichung: 17. Dezember 2026
+>Produktion für alle: 21. Januar 2027
+
+Workspace-Manager können jetzt definieren, welchen Zugriff andere Benutzer als Anfragende auf gesendete Anfragen haben.
+
+Durch Bearbeiten des Bereichs Berechtigungen eines Anfrageformulars können Sie zusätzlichen Zugriff für andere Benutzer auf Anfragen definieren, die mithilfe des Formulars gesendet werden.
+
+Sie können Arbeitsbereichsbenutzenden oder anderen Benutzenden, Gruppen, Teams, Aufgabengebieten oder Unternehmen im System Berechtigungen erteilen. Sobald sie in der Anfrage-Warteschlange definiert sind, werden die Berechtigungen automatisch gewährt, wenn die Anfrage gesendet wird, und alle Berechtigungsänderungen werden nur auf neue Anfragen angewendet.
+
+Vor dieser Verbesserung konnten Sie Berechtigungen nur Anfragenden erteilen.
+
+Weitere Informationen finden Sie unter [Anforderungsformular erstellen und verwalten in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
+
+## Die Planning-Sichtbarkeit im Hauptmenü folgt jetzt der Planning-Lizenz, wenn keine benutzerdefinierte Layout-Vorlage zugewiesen ist
+
+>[!NOTE]
+>
+>Vorschau: 3. Dezember 2026
+>Produktionsschnellveröffentlichung: 17. Dezember 2026
+>Produktion für alle: 21. Januar 2027
+
+Für Unternehmen, die sowohl Workfront Planning als auch Workflow verwenden, wird Benutzern ohne zugewiesene Layout-Vorlage jetzt Planning im Hauptmenü basierend auf ihrer Planning-Lizenz und nicht auf ihrer Workflow-Lizenz angezeigt.
+
+Benutzer mit einer Planning Standard-Lizenz sehen Planning unabhängig von ihrem Workflow-Lizenztyp, einschließlich Workflow Light. Benutzende mit einer Lizenz für Planungsverantwortliche oder ohne Planungslizenz sehen Planning nicht im Hauptmenü. Sie benötigen eine Layout-Vorlage mit dem Bereich Planung , bevor sie darauf zugreifen können.
+
+Benutzende mit einer zugewiesenen Layout-Vorlage sind davon nicht betroffen und ihre bestehende Menükonfiguration bleibt bestehen.
+
+Weitere Informationen finden Sie unter [Übersicht über den Zugriff auf Adobe Workfront Planning](/help/quicksilver/planning/access/access-overview.md).
+
+## Eindeutige Werte für Zahlen- und einzeilige Textfelder
+
+>[!NOTE]
+>
+>Vorschau: 3. Dezember 2026
+>Produktionsschnellveröffentlichung: 17. Dezember 2026
+>Produktion für alle: 21. Januar 2027
+
+Sie können jetzt Zahlen- und einzeilige Textfeldwerte eindeutig machen, entweder beim Erstellen eines Felds oder beim Bearbeiten eines vorhandenen Felds. Felder mit doppelten Werten werden markiert und zurückgewiesen, auch beim Import, bei Anfrageformularen und bei Verwendung des Workfront MCP-Servers. Leere Werte werden ignoriert. Duplikate werden auf den Detailseiten des Datensatzes nicht identifiziert.
+
+Weitere Informationen finden Sie unter [Felder erstellen](/help/quicksilver/planning/fields/create-fields.md).
+
+## Erstellen von Feldern in globalen Datensatztypen in sekundären Arbeitsbereichen
+
+>[!NOTE]
+>
+>Vorschau: 3. Dezember 2026
+>Produktionsschnellveröffentlichung: 17. Dezember 2026
+>Produktion für alle: 21. Januar 2027
+
+Sie können jetzt neue Felder für einen Datensatztyp hinzufügen, der mithilfe eines vorhandenen globalen Datensatztyps erstellt wurde. Sie können die Felder im sekundären Arbeitsbereich erstellen, in dem Sie den Datensatztyp hinzugefügt haben.
+
+Diese Felder sind eindeutig für den sekundären Arbeitsbereich und werden nicht im ursprünglichen Arbeitsbereich, in dem der zentralisierte Datensatztyp vorhanden ist, oder in anderen sekundären Arbeitsbereichen, die ihn ebenfalls verwenden, angezeigt.
+
+>[!NOTE]
+>
+>Auf eine freigegebene Ansicht aus dem sekundären Arbeitsbereich kann in keinem anderen Arbeitsbereich zugegriffen werden, wenn sie Felder enthält, die in diesen Arbeitsbereichen erstellt wurden. In anderen Arbeitsbereichen sind nur Felder sichtbar, die im primären Arbeitsbereich erstellt wurden.
+
+Weitere Informationen finden Sie unter [Übersicht über Workspace-übergreifende Datensatztypen](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
+
+## Feldbeschränkungen für globale Datensatztypen werden jetzt pro Arbeitsbereich gezählt
+
+>[!NOTE]
+>
+>Vorschau: 3. Dezember 2026
+>Produktionsschnellveröffentlichung: 17. Dezember 2026
+>Produktion für alle: 21. Januar 2027
+
+Die Feldbegrenzung für einen globalen Datensatztyp ist jetzt für den Arbeitsbereich festgelegt, zu dem der Datensatztyp gehört.
+
+Mit diesem Update werden die folgenden Einschränkungen implementiert:
+
+* Ein globaler Datensatztyp kann im ursprünglichen Arbeitsbereich bis zu 500 Felder enthalten.
+* Ein globaler Datensatztyp kann in einem sekundären Arbeitsbereich bis zu 100 lokale Felder enthalten. Bei einem globalen Datensatztyp werden auch Felder aus dem ursprünglichen Arbeitsbereich angezeigt.
+* Ein globaler Datensatztyp kann in 100 Arbeitsbereiche importiert werden.
+
+Zusätzlich zur Gesamtbegrenzung gibt es Beschränkungen für die Anzahl der Lookup-, Langtext- und Verbindungsfelder, die für jeden Datensatztyp zulässig sind. Diese Grenzen ändern sich nicht.
+
+Weitere Informationen finden Sie unter [Übersicht über Workspace-übergreifende Datensatztypen](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md) und [Übersicht über Adobe Workfront Planning-Objektbeschränkungen](/help/quicksilver/planning/general/limitations-overview.md).
+
+## Anzahl der Einträge für einen Datensatztyp erhöht
+
+>[!NOTE]
+>
+>Vorschau: 3. Dezember 2026
+>Produktionsschnellveröffentlichung: 17. Dezember 2026
+>Produktion für alle: 21. Januar 2027
+
+Die Planung unterstützt jetzt Datensatztypen mit bis zu 100.000 Datensätzen mit verbesserter Leistung. Planungsansichten laden Informationen jetzt schrittweise, sodass Ansichten auch bei Datensatztypen mit einer großen Anzahl von Datensätzen schnell und reaktionsschnell bleiben.
+
+Im Folgenden finden Sie die neuen Datensatzbeschränkungen für einen Datensatztyp, abhängig von Ihrem Planungspaket:
+
+* Für Planning Select: 25.000 Datensätze
+* Planen von Prime: 50.000 Datensätze
+* Planen von Ultimate: 100.000 Datensätze
+
+Vor dieser Verbesserung lag das Limit für alle Pakete bei 25.000 Datensätzen.
+
+Weitere Informationen finden Sie unter [Übersicht über Adobe Workfront Planning-Objektbeschränkungen](/help/quicksilver/planning/general/limitations-overview.md).
+
+## Für Gruppierungen in der Tabellenansicht verfügbare Feld-Aggregatoren
+
+>[!NOTE]
+>
+>Vorschau: 3. Dezember 2026
+>Produktionsschnellveröffentlichung: 17. Dezember 2026
+>Produktion für alle: 21. Januar 2027
+
+Gruppierte Datensätze in den Tabellenansichten zeigen jetzt für jede Gruppierung eine Zusammenfassungszeile sowie eine Zusammenfassung für jede Spalte an, für die Aggregatoren verfügbar sind. Gruppierungen und die Zusammenfassung verwenden dieselben Aggregatoren, und verschachtelte Gruppierungen erhalten ihre eigenen Zusammenfassungen, die alle untergeordneten Datensätze enthalten. Aggregatoren werden beim Filtern, Suchen, Umgruppieren oder Bearbeiten von Datensätzen automatisch aktualisiert.
+
+Weitere Informationen finden Sie unter [Tabellenansicht verwalten](/help/quicksilver/planning/views/manage-the-table-view.md).
+
+## Neuer erweiterter Rich-Text-Editor für die Tabellenansicht
+
+>[!NOTE]
+>
+>Vorschau: 3. Dezember 2026
+>Produktionsschnellveröffentlichung: 17. Dezember 2026
+>Produktion für alle: 21. Januar 2027
+
+Sie können jetzt eine Rich-Text-Zelle in einen größeren Editor erweitern, um lange Absatzfelder zu lesen und zu bearbeiten. Select das Symbol **Editor erweitern** im Zelleneditor, um eine Ansicht mit der Formatierungssymbolleiste und der Zeichenbeschränkung zu öffnen. Sie müssen Ihre Änderungen speichern, um sie auf das Feld anzuwenden. Das Editor-Feld für Felder, für die Sie keine Bearbeitungsberechtigung haben, wird in einer schreibgeschützten Ansicht geöffnet.
+
+Weitere Informationen finden Sie unter [Datensätze bearbeiten](/help/quicksilver/planning/records/edit-records.md).
+
+## Hinzufügen benutzerdefinierter Abschnitte, um Ansichten in Workfront Planning zu organisieren
+
+>[!NOTE]
+>
+>Vorschau: 3. Dezember 2026
+>Produktionsschnellveröffentlichung: 17. Dezember 2026
+>Produktion für alle: 21. Januar 2027
+
+Um Ihnen zu helfen, Ihre Ansichten effizienter zu organisieren, haben wir die folgenden Abschnitte zu einer Liste von Ansichten in Planning hinzugefügt:
+
+* **Meine Ansichten**, um von Ihnen selbst erstellte Ansichten anzuzeigen. Meine Ansichten waren zuvor für Listenansichten verfügbar. Sie ist jetzt für alle Datensatzansichten verfügbar.
+* **Freigegebene Ansichten** für Ansichten, die mit Ihnen geteilt wurden. Freigegebene Ansichten waren zuvor für Listenansichten verfügbar. Sie ist jetzt für alle Datensatzansichten verfügbar.
+
+Darüber hinaus können Sie jetzt benutzerdefinierte Abschnitte erstellen, in denen Sie Ihre Ansichten oder Ansichten, die für Sie freigegeben sind, verschieben können. Systemansichten (nur für Listenansichten verfügbar) können nicht verschoben werden.
+
+Weitere Informationen finden Sie unter [Verwalten von Eintragsansichten](/help/quicksilver/planning/views/manage-record-views.md).
+
+## Änderungen beim Kopieren einer Listenansicht
+
+>[!NOTE]
+>
+>Vorschau: 3. Dezember 2026
+>Produktionsschnellveröffentlichung: 17. Dezember 2026
+>Produktion für alle: 21. Januar 2027
+
+An der Funktion zum Kopieren einer Ansicht in eine Listenansicht wurden folgende Aktualisierungen vorgenommen:
+
+* Mit der neuen Option **Kopieren** können Sie Ansichten kopieren, für die Sie keine Bearbeitungsberechtigung haben. Dazu können Systemansichten oder mit Ihnen geteilte Ansichten gehören. Die Option Kopieren kopiert immer die ursprünglichen Anzeigeeinstellungen und enthält keine Änderungen, die Sie an der Ansicht vorgenommen haben. Die kopierte Ansicht wird in Meine Ansichten gespeichert.
+* Die Option zum **Kopieren mit Voreinstellungen** wurde in **Kopieren mit meinen Änderungen** umbenannt. Diese Option ist nur für von Ihnen geänderte Systemansichten oder für von Ihnen freigegebene Ansichten verfügbar. Die kopierte Ansicht wird in Meine Ansichten gespeichert.
+* Sie können jetzt von Ihnen verwaltete Ansichten kopieren. Dies war bisher nicht möglich.
+
+Diese Funktion ist auf der Seite „Mit Projekten verbundene“ eines Datensatzes in Planning verfügbar.
+
+Weitere Informationen finden Sie unter [Listenansicht verwalten in Adobe Workfront Planning](/help/quicksilver/planning/views/manage-the-list-view.md).
+
+<!--
+
+## Filter date fields by relative dates in Planning list views
+
+>[!NOTE]
+>
+>Preview: December 3, 2026
+>Production fast release: December 17, 2026
+>Production for everyone: January 21, 2027
+
+You can now filter date fields by relative dates, such as "Is today," "Is yesterday," "Is tomorrow," "Is this month," "Is last month," and "Is next month" in Planning list views.
+
+These options display in a new "Relative dates" section of the filter condition dropdown, and the filter updates each time the view loads.
+
+Relative dates are available for filters in the list view in Planning.
+
+For information, see [Manage the list view in Adobe Workfront Planning](/help/quicksilver/planning/views/manage-the-list-view.md).
+
+-->
+
+## Filter für Workfront-Objekte, die mit Datensatzfeldern verbunden sind
+
+>[!NOTE]
+>
+>Vorschau: 2. Dezember 2026
+>Produktionsschnellveröffentlichung: 17. Dezember 2026
+>Produktion für alle: 21. Januar 2027
+
+Sie können jetzt Workfront-Objekttypen filtern, die bestimmte Kriterien erfüllen, wenn Sie sie in Planning als verknüpftes Feld hinzufügen.
+
+Nur die Workfront-Objekte, die Ihren Filterkriterien entsprechen, werden beim Bearbeiten eines Datensatzes als Optionen in verbundenen Feldern angezeigt.
+
+Für diese Funktion haben wir auf der Registerkarte „Neue Verbindung“ eine neue Option **Datensatzfilterregeln** hinzugefügt, wenn die folgenden Workfront-Objekttypen verbunden werden: Projekte, Portfolios, Programme, Gruppen, Unternehmen. Vor dieser Verbesserung waren Filter nur beim Verbinden von zwei Datensatztypen verfügbar.
+
+Weitere Informationen finden Sie unter [Verbinden von Datensatztypen](/help/quicksilver/planning/architecture/connect-record-types.md).
+
+## Arbeitsbereiche an den Anfang von „Arbeitsbereiche, an denen ich mitwirke“ anheften
+
+>[!NOTE]
+>
+>Vorschau: 2. Dezember 2026
+>Produktionsschnellveröffentlichung: 17. Dezember 2026
+>Produktion für alle: 21. Januar 2027
+
+Sie können jetzt die von Ihnen am häufigsten verwendeten Arbeitsbereiche anheften, damit sie auf der Seite „Arbeitsbereiche, auf denen ich mich befinde“ zuerst angezeigt werden. Angeheftete Arbeitsbereiche werden oben in der Reihenfolge angezeigt, in der Sie sie angeheftet haben. Alle anderen Arbeitsbereiche folgen ihnen in alphabetischer Reihenfolge. Um die Reihenfolge zu ändern oder zurückzusetzen, lösen Sie die Fixierung und fixieren Sie die Arbeitsbereiche erneut.
+
+Weitere Informationen finden Sie unter [Bearbeiten von Arbeitsbereichen](/help/quicksilver/planning/architecture/edit-workspaces.md).
 
 ## Neue Workfront-Vorlagen: Projekt mit AEM-Workflow erstellen und mehrere Datensätze erstellen
 
@@ -40,8 +364,8 @@ Eine Liste aller für Adobe Workfront Planning veröffentlichten Funktionen find
 
 In Workfront Fusion sind jetzt zwei neue Automatisierungsvorlagen verfügbar.
 
-* **Projekt mit AEM-Workflow erstellen** Erstellt ein Projekt aus einer Projektvorlage und erstellt optional die verknüpften AEM-Ordner, die für die Projektvorlage konfiguriert sind, und verknüpft sie mit dem neuen Projekt.
-* **Mehrere Datensätze erstellen:** Erstellt einen oder mehrere Datensätze für einen Datensatztyp mit einem neuen Datensatz für jede Auswahl in einem Mehrfachauswahl- oder verbundenen Feld im aktuellen Datensatz. Jeder neue Datensatz wird mit dem aktuellen Datensatz verknüpft, und Sie ordnen die Felder zu, die in die neuen Datensätze kopiert werden.
+* **Projekt mit AEM-Workflow erstellen:** Erstellt ein Projekt aus einer Projektvorlage und erstellt optional die verknüpften AEM-Ordner, die für die Projektvorlage konfiguriert sind, und verknüpft sie mit dem neuen Projekt.
+* **Mehrere Datensätze erstellen:** Erstellt einen oder mehrere Datensätze für einen Datensatztyp mit einem neuen Datensatz für jede Auswahl in einem Feld mit Mehrfachauswahl oder Verbunden für den aktuellen Datensatz. Jeder neue Datensatz wird mit dem aktuellen Datensatz verknüpft, und Sie ordnen die Felder zu, die in die neuen Datensätze kopiert werden.
 
 Weitere Informationen finden Sie unter [Konfigurieren von Workfront Planning Automations](/help/quicksilver/planning/records/configure-automations-to-create-records.md).
 
@@ -52,7 +376,7 @@ Weitere Informationen finden Sie unter [Konfigurieren von Workfront Planning Aut
 >Diese Funktion wurde vorübergehend aus allen Umgebungen entfernt und wird zu einem späteren Zeitpunkt aktiviert.
 >[!BADGE Außerplanmäßig]{type=Neutral}
 
-Neue Workfront-Planungsautomatisierungen sind jetzt standardmäßig nur noch den Besitzenden verfügbar, anstatt automatisch für alle Benutzenden im Arbeitsbereich freigegeben zu werden. Besitzer können auswählen, wer Zugriff erhält, indem sie die Automatisierung mit anderen teilen. Sie können anderen Benutzern die Zugriffsebene **Verwalten**, **Bearbeiten** oder **Ausführen** zuweisen. Vorhandene Automatisierungen bleiben für die Workspace-Benutzer freigegeben, sodass der aktuelle Zugriff nicht beeinträchtigt wird.
+Neue Workfront-Planungsautomatisierungen sind jetzt standardmäßig nur noch den Besitzenden verfügbar, anstatt automatisch für alle Benutzenden im Arbeitsbereich freigegeben zu werden. Besitzer können auswählen, wer Zugriff erhält, indem sie die Automatisierung mit anderen teilen. Sie können anderen Benutzern die Zugriffsebene **Verwalten**, **Bearbeiten** oder **Ausführen** gewähren. Vorhandene Automatisierungen bleiben für die Workspace-Benutzer freigegeben, sodass der aktuelle Zugriff nicht beeinträchtigt wird.
 
 Weitere Informationen finden Sie unter [Konfigurieren von Workfront Planning Automations](/help/quicksilver/planning/records/configure-automations-to-create-records.md).
 
@@ -74,7 +398,7 @@ Datensätze, Automatisierungen und Felder, die nicht zu den exportierten Arbeits
 
 Diese Funktion erfordert Workflow- und Planungspakete für Prime oder Ultimate, eine Standardlizenz und Workfront-Administratorzugriff.
 
-Weitere Informationen finden Sie [Verwenden der Umgebungsförderung für Workfront Planning](/help/quicksilver/planning/general/planning-environment-promotion.md).
+Weitere Informationen finden Sie unter [Verwenden der Umgebungsförderung für Workfront Planning](/help/quicksilver/planning/general/planning-environment-promotion.md).
 
 ## Ideenraum für Workfront Planning jetzt in Open Beta verfügbar
 
@@ -111,7 +435,7 @@ Weitere Informationen finden Sie unter [Erste Schritte mit dem Ideenraum für Wo
 
 Wenn Sie eine Anfrage senden, bei der ein abhängiges verbundenes Feld einen Abhängigkeitskonflikt aufweist, zeigt das System einen Fehler an und verhindert, dass Sie die Anfrage senden, bis der Konflikt behoben ist. Anfragen, die noch nicht genehmigt wurden, zeigen auch Konflikte an, die durch spätere Änderungen an abhängigen Feldern in der Regeleinrichtung verursacht wurden, sowohl beim Anzeigen als auch beim Bearbeiten einer Anfrage.
 
-Weitere Informationen finden Sie unter [Senden von Adobe Workfront-Planungsanfragen zum Erstellen von Datensätzen](/help/quicksilver/planning/requests/submit-requests.md).
+Weitere Informationen finden Sie unter [Adobe Workfront-Planungsanfragen zum Erstellen von Datensätzen einreichen](/help/quicksilver/planning/requests/submit-requests.md).
 
 ## Bessere Sichtbarkeit der Schnellsuchergebnisse in der Tabellenansicht
 
@@ -125,21 +449,7 @@ Wenn Sie die Schnellsuche in der Tabellenansicht verwenden, um ein Element zu fi
 
 Vor dieser Verbesserung wurden alle Datensätze angezeigt, wobei die Einträge, die den Suchergebnissen entsprechen, hervorgehoben wurden.
 
-Weitere Informationen finden Sie unter [Verwalten der Tabellenansicht](/help/quicksilver/planning/views/manage-the-table-view.md).
-
-<!--
-
-## Record-level permissions - restricted access to records
-
-PLACEHOLDER: The release note field on the Workfront task points to an anchor story that no longer exists, so there is no description yet. Add the description and help link before unhiding.
-
->[!NOTE]
->
->Preview: October 29, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
--->
+Weitere Informationen finden Sie unter [Tabellenansicht verwalten](/help/quicksilver/planning/views/manage-the-table-view.md).
 
 ## Verbinden von Datensätzen miteinander verbundener globaler Datensatztypen in sekundären Arbeitsbereichen zulassen, wenn die Workspace-übergreifende Konnektivität deaktiviert ist
 
@@ -155,7 +465,7 @@ Jeder sekundäre Datensatztyp zeigt nur seine eigenen Datensätze für beide Dat
 
 Vor dieser Verbesserung konnten sekundäre Arbeitsbereiche keine eigenen Datensätze miteinander verknüpfen, wenn die Workspace-übergreifende Konnektivität für verbundene globale Datensatztypen deaktiviert war. Wenn sie aktiviert war, konnten Benutzer Datensätze aus dem globalen Arbeitsbereich und allen anderen sekundären Arbeitsbereichen sehen und verknüpfen.
 
-Weitere Informationen finden Sie unter [Übersicht über Workspace-Datensatztypen](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
+Weitere Informationen finden Sie unter [Übersicht über Workspace-übergreifende Datensatztypen](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
 
 ## Anzeigen der Gesamtzahl der Einträge in der Tabelle, Zeitleiste und Listenansicht
 
@@ -169,55 +479,7 @@ Die Tabellen-, Timeline- und Listenansichten zeigen jetzt die Gesamtzahl der Dat
 
 Die Anzahl der Datensätze wird links neben dem Schnellsuchfeld in der oberen rechten Ecke der Tabelle, der Zeitleiste oder der Listenansicht angezeigt.
 
-Weitere Informationen finden Sie unter [Verwalten der Tabellenansicht](/help/quicksilver/planning/views/manage-the-table-view.md).
-
-<!--
-
-## Field aggregators available for groupings in the table view
-
->[!NOTE]
->
->Preview: October 29, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
-Grouped records in the table views now show a summary row for each grouping, plus a grand total for the full table. Groupings and the grand total use the same summary functions, and nested groupings get their own summaries that include all child records. Aggregators update automatically as you filter, search, regroup, or edit records.
-
-For information, see [Manage the table view](/help/quicksilver/planning/views/manage-the-table-view.md).
-
-## Add sections to organize Planning views
-
->[!NOTE]
->
->Preview: October 29, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
-You can now create sections in the Workfront Planning View dropdown menu to organize related views as your list grows. You can name each section when you create it, then move views from My Views and Shared with Me into your custom sections. System views stay fixed in the System section.
-
-For information, see [Manage record views](/help/quicksilver/planning/views/manage-record-views.md).
-
--->
-
-<!--
-
-## Filters for Workfront objects connected record fields
-
->[!NOTE]
->
->Preview: October 29, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
-You can now filter for certain Workfront object types that meet a filter criteria when you add them as a connected field in Planning.
-
-Only those Workfront objects that meet your filtering criteria will display as options in connected fields when editing a record.
-
-For this feature, we added a new Record filtering rules option in the New connection tab when connecting the following Workfront object types: projects, portfolios, programs, groups, companies. Prior to this enhancement, filters were available only when connecting two record types.
-
-For information, see [Connect record types](/help/quicksilver/planning/architecture/connect-record-types.md).
-
--->
+Weitere Informationen finden Sie unter [Tabellenansicht verwalten](/help/quicksilver/planning/views/manage-the-table-view.md).
 
 ## Begrenzung der Anzahl der Lookup-Felder
 
@@ -263,7 +525,7 @@ Sie können jetzt die Details eines Datensatzes aus jeder Detailansicht exportie
 
 Zuvor war die Exportoption nur verfügbar, wenn die Ansicht Alle Felder ausgewählt war.
 
-Weitere Informationen finden Sie [Exportieren der Details eines Datensatzes](/help/quicksilver/planning/records/export-the-record-page.md).
+Weitere Informationen finden Sie unter [Details eines Datensatzes exportieren](/help/quicksilver/planning/records/export-the-record-page.md).
 
 <!--
 
@@ -298,29 +560,7 @@ Um die Leistung bei einer großen Anzahl von Datensätzen zu verbessern, haben w
 * Die Schnellsuche gilt für alle Datensätze, nicht nur für die, die in der aktuellen Ansicht angezeigt werden. Beim Scrollen in der Zeitleiste und in den Tabellenansichten werden mehr Datensätze geladen.
 * Wenn Sie eine Schnellsuche in der Zeitleisten -Ansicht anwenden und mehr als 1.000 Elemente gefunden werden, können Sie unten in der Zeitleiste auf Mehr laden klicken, um mehr Datensätze anzuzeigen, die der Suche entsprechen.
 
-Weitere Informationen finden Sie unter [Verwalten der Tabellenansicht](/help/quicksilver/planning/views/manage-the-table-view.md) und [Verwalten der Zeitleisten-Ansicht](/help/quicksilver/planning/views/manage-the-timeline-view.md).
-
-<!--
-
-## Additional permissions for users other than requestors to submitted requests
-
->[!NOTE]
->
->Preview: October 28, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
-Workspace managers can now define what access to submitted requests users other than requestors have.
-
-By editing the Permissions area of a request form, you can define additional access for other users to requests submitted using the form.
-
-You can grant permissions to workspace users or any other users, groups, teams, job roles or companies in the system. Once defined in the request queue, the permissions are granted automatically when the request is submitted, and any permission changes apply only to new requests.
-
-Prior to this enhancement, you could only grant permissions to requestors.
-
-For information, see [Create and manage a request form in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
-
--->
+Weitere Informationen finden Sie unter [Tabellenansicht verwalten](/help/quicksilver/planning/views/manage-the-table-view.md) und [Zeitleisten-Ansicht verwalten](/help/quicksilver/planning/views/manage-the-timeline-view.md).
 
 ## Manuelle Neuanordnung von Gruppierungen in der Zeitleisten-Ansicht
 
@@ -348,7 +588,7 @@ Workspace-Manager können jetzt Geschäftsregeln für globale Datensatztypen sow
 
 In globalen Arbeitsbereichen hinzugefügte Geschäftsregeln werden in sekundären Arbeitsbereichen, in denen die Datensatztypen importiert wurden, als schreibgeschützt angezeigt. In sekundären Arbeitsbereichen hinzugefügte Geschäftsregeln werden in primären Arbeitsbereichen, in denen die Datensatztypen ursprünglich erstellt wurden, als schreibgeschützt angezeigt. Regeln können nur in den Arbeitsbereichen bearbeitet werden, in denen sie erstellt werden.
 
-Weitere Informationen finden Sie [Konfigurieren von Geschäftsregeln für Datensatztypen](/help/quicksilver/planning/architecture/configure-business-rules.md).
+Weitere Informationen finden Sie unter [Konfigurieren von Geschäftsregeln für Datensatztypen](/help/quicksilver/planning/architecture/configure-business-rules.md).
 
 ## Standardmäßige Eingabeaufforderungseinstellungen für die Funktion „Formular ausfüllen“ in Planungsanfragen einrichten
 
@@ -362,4 +602,4 @@ Sie können jetzt die Eingabeaufforderung anpassen, die Benutzern angezeigt wird
 
 Sie können beim Erstellen eines Anforderungsformulars für Planning-Anforderungen eine Standardaufforderung erstellen.
 
-Weitere Informationen finden Sie unter [Erstellen und Verwalten eines Anfrageformulars in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
+Weitere Informationen finden Sie unter [Anforderungsformular erstellen und verwalten in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
