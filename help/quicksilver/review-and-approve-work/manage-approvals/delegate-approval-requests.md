@@ -36,12 +36,14 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
+source-git-commit: b2851ec8394a87b9ea4c73950c170bcb73aeb2e1
 workflow-type: tm+mt
-source-wordcount: '1203'
-ht-degree: 3%
+source-wordcount: '1499'
+ht-degree: 2%
 ---
 # Delegieren von Genehmigungsanfragen
+
+{{highlighted-preview}}
 
 Sie können die Ihnen zugewiesene Arbeit vorübergehend delegieren, während Sie abwesend sind. Sie können Aufgaben- und Problemzuweisungen oder Genehmigungsanfragen delegieren. In diesem Artikel wird beschrieben, wie Sie Genehmigungsanforderungen delegieren. Informationen zum Delegieren von Aufgaben- und Problemzuweisungen finden Sie unter [Aufgaben und Probleme delegieren](../../manage-work/delegate-work/how-to-delegate-work.md).
 
@@ -50,8 +52,9 @@ Sie können die folgenden Arten von Genehmigungen delegieren, unabhängig davon,
 * Projektgenehmigungen
 * Aufgabengenehmigungen
 * Genehmigungen erteilen
+* <span class="preview">Dokumentgenehmigungen</span>
 
-Sie können keine Genehmigungen für Arbeitszeittabellen, Dokumente oder Korrekturabzüge delegieren.
+Sie können keine Genehmigungen für Arbeitszeittabellen, Dokumente oder Korrekturabzüge delegieren. <span class="preview">In der Vorschau-Umgebung können jetzt Dokumentengenehmigungen delegiert werden. </span>
 
 >[!NOTE]
 >
@@ -99,7 +102,7 @@ Während des festgelegten Genehmigungszeitraums hat der Benutzer, an den Sie ein
 
   >[!NOTE]
   >
-  > Der Adobe Workfront-Administrator kann den Zugriff von Benutzenden auf bestimmte Objekttypen einschränken. Wenn ein(e) Benutzende(r) keinen Zugriff auf einen Objekttyp hat und dem/r Benutzenden eine Genehmigung dieses Typs delegiert wird, hat der/die Benutzende keinen Lesezugriff auf das Objekt. Der Benutzer kann jedoch weiterhin Genehmigungsanfragen von der **Startseite** genehmigen oder ablehnen, wie unter [Genehmigen von Arbeit](../../review-and-approve-work/manage-approvals/approving-work.md) beschrieben.\
+  >Der Adobe Workfront-Administrator kann den Zugriff von Benutzenden auf bestimmte Objekttypen einschränken. Wenn ein(e) Benutzende(r) keinen Zugriff auf einen Objekttyp hat und dem/r Benutzenden eine Genehmigung dieses Typs delegiert wird, hat der/die Benutzende keinen Lesezugriff auf das Objekt. Der Benutzer kann jedoch weiterhin Genehmigungsanfragen von der **Startseite** genehmigen oder ablehnen, wie unter [Genehmigen von Arbeit](../../review-and-approve-work/manage-approvals/approving-work.md) beschrieben.\
   >Beispiel: Benutzer A gehört zu Gruppe A. Der Workfront-Administrator hat die Zugriffsrechte von Gruppe A eingeschränkt, sodass Benutzende in dieser Gruppe keine Aufgaben in Workfront sehen können. Wenn eine Aufgabengenehmigungsanfrage an einen Benutzer delegiert wird, kann Benutzer A die Aufgabe, mit der die Genehmigung verknüpft ist, nicht anzeigen. Benutzer A kann jedoch die Genehmigungsanfrage von der Startseite aus genehmigen oder ablehnen.
 
   Informationen dazu, wie der Workfront-Administrator den Zugriff auf Objekttypen innerhalb von Setup einschränken kann, finden Sie unter [Erstellen oder Ändern benutzerdefinierter Zugriffsebenen](../../administration-and-setup/add-users/configure-and-grant-access/create-modify-access-levels.md). 
@@ -110,6 +113,35 @@ Nachdem die Delegierung der Genehmigung gestoppt oder abgebrochen wurde, hat der
 * Hat weiterhin Ansichtszugriff auf Arbeitselemente\
   Benutzende, denen über eine Genehmigungsdelegierung Ansichtszugriff auf Objekte gewährt wurde, behalten diesen Ansichtszugriff selbst dann, wenn die Genehmigungsdelegierung beendet oder zurückgerufen wird. Um den Ansichtszugriff auf alle Objekte zu entfernen, auf die der Benutzer während der Zeit, in der Genehmigungen delegiert wurden, Zugriff hatte, müssen Sie zum -Objekt gehen und Zugriffsrechte direkt aus dem -Objekt entfernen.
 
+<div class="preview">
+
+## Benutzerzugriff für delegierte Dokumentengenehmigungen in der Vorschau verstehen
+
+Während des Delegierungszeitraums kann der Benutzer, an den Sie delegieren, Folgendes für Ihre Dokumentgenehmigungen tun:
+
+* Treffen von Entscheidungen zu vorhandenen Dokumentgenehmigungs- und Überprüfungsanfragen, die Ihnen zugewiesen wurden, einschließlich der Anfragen, für die Sie bereits eine Entscheidung getroffen haben.
+* Treffen Sie Entscheidungen zu neuen Dokumentgenehmigungs- und Überprüfungsanfragen, die Sie während des Delegierungszeitraums erhalten.
+* Zeigen Sie die Dokumente an, die auf Ihre Genehmigung warten.
+* Nehmen Sie über das Widget Meine Genehmigungen, die Seite mit den Dokumentdetails oder das Bedienfeld Zusammenfassung Aktionen vor.
+
+Sie können nur die Aktionen ausführen, die für Ihre Rolle verfügbar sind:
+
+* Wenn Sie eine genehmigende Person sind, kann sie „Genehmigen“, „Mit Änderungen genehmigen“ oder „Arbeit erforderlich“ auswählen.
+* Wenn Sie ein Prüfer sind, kann er auf „Überprüfung abschließen“ klicken. Sie können keine Genehmigungsentscheidungen zu dem Dokument treffen.
+
+Entscheidungen, die von Benutzenden getroffen werden, zählen als Ihre Entscheidungen, sodass Ihre Dokumentgenehmigungen immer weiter verschoben werden, während Sie weg sind. Wenn Sie zurückkehren, können Sie deren Entscheidungen überprüfen und diese bei Bedarf ändern oder widerrufen.
+
+Im Genehmigungs-Workflow zeigen delegierte Entscheidungen beide Namen an, sodass Sie sehen können, wer jede Entscheidung in Ihrem Namen getroffen hat.
+
+Nach dem Ende der Delegierung kann der Benutzer, an den Sie delegiert haben, keine Entscheidungen mehr über Ihre Dokumentgenehmigungen treffen oder ändern, einschließlich der Überprüfungen, die er bereits geöffnet hat. Sie behalten Ansichtszugriff auf die Dokumente, auf die sie über die Delegierung Zugriff erhalten haben. Um diesen Zugriff zu entfernen, entfernen Sie ihn aus jedem Dokument.
+
+>[!IMPORTANT]
+>
+>Dies gilt nicht für Genehmigungen von Korrekturabzügen. Korrekturabzugsgenehmigungen können nicht delegiert werden und Benutzende, denen Dokumentgenehmigungen delegiert wurden, haben keinen Zugriff auf Korrekturabzugsgenehmigungen.
+
+
+</div>
+
 ## Delegieren Ihrer Genehmigungen an einen anderen Benutzer {#delegate-your-approvals-to-another-user}
 
 Sie können die folgenden Arten von Genehmigungen delegieren, unabhängig davon, wie die Genehmigung Ihnen zugewiesen wurde (unabhängig davon, ob sie direkt Ihnen, einem Team, dem Sie angehören, oder Ihrem Aufgabengebiet zugewiesen wurden):
@@ -117,16 +149,18 @@ Sie können die folgenden Arten von Genehmigungen delegieren, unabhängig davon,
 * Projektgenehmigungen
 * Aufgabengenehmigungen
 * Genehmigungen erteilen
+* <span class="preview">Dokumentgenehmigungen</span>
 
-Sie können keine Genehmigungen für Arbeitszeittabellen, Dokumente oder Korrekturabzüge delegieren.
+Sie können keine Genehmigungen für Arbeitszeittabellen, Dokumente oder Korrekturabzüge delegieren. <span class="preview">In der Vorschau-Umgebung können jetzt Dokumentengenehmigungen delegiert werden.</span>
 
 Beachten Sie beim Delegieren von Genehmigungen Folgendes:
 
 * Wenn Sie Genehmigungen delegieren, werden alle Ihre Genehmigungen delegiert. Einzelne Genehmigungsanforderungen können nicht delegiert werden.
 * Sie können Genehmigungen nur an einen Benutzer delegieren. Genehmigungen können nicht gleichzeitig an mehrere Benutzer delegiert werden.\
-  Alle Genehmigungen für alle Projekte, Aufgaben und Probleme werden an den von Ihnen bestimmten Benutzer delegiert.
+  Alle Genehmigungen für alle Projekte, Aufgaben, Probleme und <span class="preview">Dokumente</span> werden an den von Ihnen benannten Benutzer delegiert.
 * Maximal 5 Benutzer können gleichzeitig Genehmigungen an denselben Benutzer delegieren. Mit anderen Worten: Ein einzelner Benutzer kann nicht als temporäre genehmigende Person für mehr als 5 Benutzer gleichzeitig benannt werden.
-* Auf der Registerkarte Aktualisierungen wird eine Aktivität bezüglich Validierungen angezeigt. Sie müssen „Systemaktualisierungen anzeigen“ aktiviert haben. Sowohl der Benutzer, der die Genehmigung delegiert, als auch der Benutzer, an den die Genehmigungen delegiert werden, erhalten eine E-Mail-Benachrichtigung bezüglich der Genehmigungsaktivität.
+* Die Aktivität bezüglich Validierungen wird auf der Registerkarte Aktualisierungen > Systemaktivität angezeigt. Sowohl der Benutzer, der die Genehmigung delegiert, als auch der Benutzer, an den die Genehmigungen delegiert werden, erhalten eine E-Mail-Benachrichtigung bezüglich der Genehmigungsaktivität.
+
 
 ### Delegieren von Genehmigungen aus dem Bereich Startseite
 
@@ -146,11 +180,11 @@ So delegieren Sie Genehmigungen an einen anderen Benutzer:
 1. Geben Sie im Abschnitt „Meine Genehmigungen delegieren“ folgende Informationen an:
 
    * **Name**: Geben Sie den Namen des Benutzers ein, an den Sie Genehmigungen delegieren möchten, und klicken Sie auf den Namen, wenn er im Dropdown-Menü angezeigt wird.
-   * **Startdatum**: Wählen Sie das Datum aus, an dem die Genehmigungen weitergeleitet werden sollen. Die Weiterleitung beginnt um 12:00 Uhr an dem von Ihnen ausgewählten Datum.\
+   * **Startdatum**: Select gibt das Datum an, ab dem Genehmigungen weitergeleitet werden. Die Weiterleitung beginnt um 12:00 Uhr an dem von Ihnen ausgewählten Datum.\
      Das Startdatum muss das aktuelle Datum oder ein Datum in der Zukunft sein.
    * **Enddatum**: Führen Sie einen der folgenden Schritte aus:
-     * Wählen Sie das Datum aus, an dem Genehmigungen nicht mehr weitergeleitet werden sollen. Die Weiterleitung endet um 23:59 Uhr an dem von Ihnen ausgewählten Datum.
-     * Wählen Sie **Kein Enddatum** aus, um Workfront so zu konfigurieren, dass Genehmigungen auf unbestimmte Zeit delegiert werden.
+     * Select : Das Datum, an dem Genehmigungen nicht mehr weitergeleitet werden. Die Weiterleitung endet um 23:59 Uhr an dem von Ihnen ausgewählten Datum.
+     * Select **Kein Enddatum**, um Workfront so zu konfigurieren, dass Genehmigungen auf unbestimmte Zeit delegiert werden.
 
 1. Klicken Sie auf **Speichern**.
 
@@ -166,11 +200,11 @@ So delegieren Sie Genehmigungen an einen anderen Benutzer:
 1. Geben Sie im Abschnitt „Meine Genehmigungen delegieren“ folgende Informationen an:
 
    * **Name**: Geben Sie den Namen des Benutzers ein, an den Sie Genehmigungen delegieren möchten, und klicken Sie auf den Namen, wenn er im Dropdown-Menü angezeigt wird.
-   * **Startdatum**: Wählen Sie das Datum aus, an dem die Genehmigungen weitergeleitet werden sollen. Die Weiterleitung beginnt um 12:00 Uhr an dem von Ihnen ausgewählten Datum.\
+   * **Startdatum**: Select gibt das Datum an, ab dem Genehmigungen weitergeleitet werden. Die Weiterleitung beginnt um 12:00 Uhr an dem von Ihnen ausgewählten Datum.\
      Das Startdatum muss das aktuelle Datum oder ein Datum in der Zukunft sein.
    * **Enddatum**: Führen Sie einen der folgenden Schritte aus:
-     * Wählen Sie das Datum aus, an dem Genehmigungen nicht mehr weitergeleitet werden sollen. Die Weiterleitung endet um 23:59 Uhr an dem von Ihnen ausgewählten Datum.
-     * Wählen Sie **Kein Enddatum** aus, um Workfront so zu konfigurieren, dass Genehmigungen auf unbestimmte Zeit delegiert werden.
+     * Select : Das Datum, an dem Genehmigungen nicht mehr weitergeleitet werden. Die Weiterleitung endet um 23:59 Uhr an dem von Ihnen ausgewählten Datum.
+     * Select **Kein Enddatum**, um Workfront so zu konfigurieren, dass Genehmigungen auf unbestimmte Zeit delegiert werden.
 
 ## Aktualisieren oder Beenden einer Genehmigungsdelegierung {#update-or-stop-an-approval-delegation}
 
@@ -198,10 +232,11 @@ Im Widget Meine Genehmigungen können Sie nur die folgenden Arten von Genehmigun
 * Projektgenehmigungen
 * Aufgabengenehmigungen
 * Genehmigungen erteilen
+* <span class="preview">Dokumentgenehmigungen</span>
 
 So zeigen Sie delegierte Genehmigungen an:
 
 1. Klicken Sie oben rechts auf das **[!UICONTROL Hauptmenü]** ![Hauptmenüsymbol](assets/main-menu-icon.png) und dann auf **[!UICONTROL Startseite]**.
 1. (Bedingt) Klicken Sie auf **Anpassen**, um das Widget **Meine Genehmigungen** hinzuzufügen.
 1. Klicken Sie im Widget **Meine Genehmigungen** auf das Dropdown-Menü **Filter** und dann auf **Delegierte Genehmigungen**.\
-   Alle an Sie delegierten Genehmigungen werden in der Liste angezeigt.
+   Alle an Sie delegierten Genehmigungen werden in der Liste angezeigt. <span class="preview">Delegierte Dokumentgenehmigungen zeigen den Namen des Benutzers an, der sie an Sie delegiert hat.</span>
