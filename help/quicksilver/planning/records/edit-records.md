@@ -30,18 +30,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '3191'
+source-wordcount: '3314'
 ht-degree: 1%
 ---
 # Bearbeiten von Einträgen
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">Die hervorgehobenen Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Sie ist nur in der Vorschau -Umgebung für alle Kunden verfügbar. Nach der Veröffentlichung in der Vorschau sind dieselben Funktionen auch monatlich in der Produktionsumgebung für Kunden verfügbar, die schnelle Versionen aktiviert haben. </span>
+
+<span class="preview">Informationen zu Schnellversionen finden Sie unter [Aktivieren oder Deaktivieren von Schnellversionen für Ihre Organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
 
 {{planning-important-intro}}
 
@@ -191,13 +191,17 @@ Old:
   * [Bearbeiten eines Datensatzes in der Kalenderansicht eines Datensatztyps](#edit-a-record-in-the-calendar-view-of-a-record-type)
   * [Bearbeiten eines Datensatzes in der Zeitleisten-Ansicht eines Datensatztyps](#edit-a-record-in-the-timeline-view-of-a-record-type)
 
-<!--
 <div class="preview">
 
-* Single-line text and number fields can be set to have unique values. Any duplicate values are highlighted with a warning. For information, see [Create fields](/help/quicksilver/planning/fields/create-fields.md). 
+* Einzeilige Text- und Zahlenfelder können so eingestellt werden, dass sie eindeutige Werte aufweisen. Doppelte Werte werden mit einer Warnung hervorgehoben und nicht gespeichert.
+
+  Leere Werte werden ignoriert.
+
+  Duplikate werden auf der Detailseite des Datensatzes nicht hervorgehoben.
+
+  Weitere Informationen finden Sie unter [Felder erstellen](/help/quicksilver/planning/fields/create-fields.md).
 
 </div>
--->
 
 ## Bearbeiten von Einträgen
 
@@ -249,8 +253,6 @@ Weitere Informationen finden Sie unter [Einträge erstellen](/help/quicksilver/p
 
 1. Klicken Sie in die Zeile eines Datensatzes, um Informationen über den Datensatz inline zu bearbeiten.
 
-   ![Absatzfeld für Datensatz mit Formatierungstabellenansicht bearbeiten](assets/edit-record-paragraph-field-with-formatting-table-view.png)
-
    >[!TIP]
    >
    >  Informationen für die folgenden Felder können nicht bearbeitet werden, da sie schreibgeschützt sind und von Workfront automatisch aktualisiert werden:
@@ -267,13 +269,11 @@ Weitere Informationen finden Sie unter [Einträge erstellen](/help/quicksilver/p
    * Aufzählungsliste hinzufügen
    * Nummerierte Liste hinzufügen
 
-   <!--update screen shot at release of new rich test box and move it below the next step-->
-
    ![Rich-Text-Symbolleiste im Absatzfeld](assets/rich-text-toolbar-on-paragraph-field.png)
 
-   <!--
-    1. <span class="preview">(Optional) Click the **Expand** icon ![Expand icon](assets/expand-icon.png) in the upper-right corner of the rich-text editing box to enlarge it, add your changes, then click **Save**.</span>
-    -->
+
+1. <span class="preview">(Optional) Klicken Sie auf das Symbol **Editor erweitern** ![Symbol erweitern](assets/expand-icon.png) in der oberen rechten Ecke des Bearbeitungsfelds für Rich-Text, um es zu vergrößern, fügen Sie Ihre Änderungen hinzu und klicken Sie dann auf **Speichern**.</span>
+
 
 1. (Optional) Doppelklicken Sie auf ein Feld Verbundener Datensatz , um einem anderen Datensatz verbundene Datensätze oder Objekte hinzuzufügen. Weitere Informationen finden Sie unter [Datensätze verbinden](/help/quicksilver/planning/records/connect-records.md).
 1. Drücken Sie die **Eingabetaste** auf der Tastatur oder klicken Sie auf eine Stelle außerhalb einer Zeile, um Ihre Änderungen zu speichern. Die Änderungen werden automatisch gespeichert. Ein Indikator **Gespeichert** wird kurz in der oberen rechten Ecke der Tabellenansicht angezeigt, um anzuzeigen, dass die Änderungen gespeichert wurden.

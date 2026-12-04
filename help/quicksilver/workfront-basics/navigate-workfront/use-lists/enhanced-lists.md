@@ -25,9 +25,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d8cb4b6666f9b113ebe1b085e0045fd1090f6b8d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '3716'
+source-wordcount: '4290'
 ht-degree: 1%
 ---
 # Verwenden von erweiterten Listen
@@ -188,7 +188,7 @@ In der Liste:
 
 Sie können die Aktionsleiste in einer erweiterten Liste verwenden, um Elemente in der Liste zu bearbeiten. Nicht alle Aktionsleisten enthalten dieselben Optionen. Außerdem können Sie in einigen Listen möglicherweise keine Elemente auswählen, und die Aktionsleiste ist nicht verfügbar.
 
-1. Aktivieren Sie das Kontrollkästchen neben einem Element in einer erweiterten Liste.
+1. Select aktiviert das Kontrollkästchen neben einem Element in einer erweiterten Liste.
 
    Die Aktionsleiste wird am unteren Bildschirmrand angezeigt.
 
@@ -249,7 +249,7 @@ Einige Spalten ermöglichen es Ihnen, einen benutzerdefinierten Namen für den S
 
 1. Bewegen Sie den Mauszeiger über die Spalte, klicken Sie dann auf den Abwärtspfeil und wählen Sie **Umbenennen**.
 
-   ![Wählen Sie „Umbenennen“ für Spalte](assets/glist-rename-or-sort-column.png)
+   ![Select-Umbenennung in Spalte](assets/glist-rename-or-sort-column.png)
 
 1. Geben Sie im Dialogfeld **Umbenennen** den Namen für die Spalte in das Feld **Benutzerdefinierte Beschriftung** ein und klicken Sie auf **Speichern**.
 
@@ -366,7 +366,7 @@ Im Dropdown-Menü **Ansichten** werden möglicherweise Ansichten in drei Abschni
 
 Wenn Sie eine Ansicht freigeben, sind alle Ansichtselemente (Spalten, Filter und Gruppierungen) enthalten.
 
-Sie können auch benutzerdefinierte Abschnitte erstellen. Weitere Informationen finden Sie im Abschnitt [Erstellen benutzerdefinierter Abschnitte für Ansichten](#create-custom-sections-for-views) in diesem Artikel.
+<span class="preview">Sie können auch benutzerdefinierte Abschnitte erstellen. Weitere Informationen finden Sie im Abschnitt [Erstellen benutzerdefinierter Abschnitte für Ansichten](#create-custom-sections-for-views) in diesem Artikel.</span>
 
 So geben Sie eine Ansicht frei:
 
@@ -389,15 +389,19 @@ So geben Sie eine Ansicht frei:
 
 ### Kopieren einer Ansicht
 
+Führen Sie je nach der Umgebung, die Sie zum Kopieren einer Ansicht verwenden, eine der folgenden Aktionen aus, die in den nächsten beiden Abschnitten beschrieben werden.
+
+#### Kopieren einer Ansicht in die Produktionsumgebung
+
 >[!NOTE]
 >
 >Nicht alle erweiterten Listen enthalten alle in diesem Abschnitt beschriebenen Elemente.
 
 Wenn eine Ansicht für Sie freigegeben wurde, für die Sie keine Bearbeitungsberechtigung haben, können Sie die Ansicht kopieren und unter einem neuen Namen speichern. Sie müssen zunächst Änderungen an der Ansicht vornehmen, bevor Sie sie kopieren können.
 
-1. Bewegen Sie im Dropdown-Menü „Ansichten“ den Mauszeiger über die Ansicht in **Freigegebenen Ansichten**, deren Einstellungen Sie geändert haben und die Sie kopieren möchten, klicken Sie auf das Menü **Mehr** ![Mehr Menü](assets/more-icon.png) und klicken Sie auf **Mit Voreinstellungen kopieren** .
+1. Bewegen Sie im Dropdown-Menü „Ansichten“ den Mauszeiger über die Ansicht in **Freigegebenen Ansichten**, deren Einstellungen Sie geändert haben und die Sie kopieren möchten, klicken Sie auf das Menü **Mehr** ![Mehr Menü](assets/more-icon.png) und klicken Sie auf **Mit Voreinstellungen kopieren**.
 
-   Eine neue Ansicht wird automatisch erstellt. Der Name der kopierten Ansicht folgt dem folgenden Muster: `Original view name (copy)`. Er wird im Abschnitt **Meine Ansichten** der Ansichten angezeigt.
+   Eine neue Ansicht wird automatisch erstellt. Der Name der kopierten Ansicht folgt dem Muster `Original view name (copy)`. Er wird im Abschnitt **Meine Ansichten** der Ansichten angezeigt.
 
    Sie sind der Eigentümer dieser Ansicht und können sie umbenennen, bearbeiten, freigeben oder löschen. Wenn der Eigentümer der Originalansicht Ihren freigegebenen Zugriff auf diese Ansicht entfernt, haben Sie immer noch Zugriff auf die Ansicht, die Sie durch Kopieren des freigegebenen Originals erstellt haben.
 
@@ -405,14 +409,53 @@ Wenn eine Ansicht für Sie freigegeben wurde, für die Sie keine Bearbeitungsber
    >
    >Die Option **Mit Voreinstellungen kopieren** ist nur verfügbar, wenn Sie Änderungen an einer Ansicht vorgenommen haben, die für Sie freigegeben wurde.
 
+<div class="preview">
+
+#### Kopieren einer Ansicht in die Vorschauumgebung
+
+>[!NOTE]
+>
+>Nicht alle erweiterten Listen enthalten alle in diesem Abschnitt beschriebenen Elemente.
+
+Es gibt zwei Möglichkeiten, eine Ansicht zu kopieren:
+
+* Kopieren einer Ansicht mit ihren ursprünglichen Einstellungen. Diese Kopieroption ist für von Ihnen verwaltete Ansichten im Abschnitt **Meine Ansichten** sowie für Ansichten verfügbar, für die Sie keine Bearbeitungsberechtigung haben, z. B. Systemansichten und Ansichten, die für Sie freigegeben wurden.
+
+  Diese Option entfernt alle Einstellungen, die Sie in der Ansicht geändert haben, und kopiert die ursprünglichen Einstellungen.
+
+* Kopieren Sie eine von Ihnen geänderte Ansicht. Diese Kopieroption ist für Ansichten verfügbar, für die Sie keine Bearbeitungsberechtigung haben, z. B. Systemansichten und Ansichten, die für Sie freigegeben wurden.
+
+  Diese Option kopiert alle Änderungen, die Sie an den Anzeigeeinstellungen vorgenommen haben.
+
+So kopieren Sie eine Ansicht mit den ursprünglichen Einstellungen:
+
+1. Bewegen Sie in der Dropdown-Liste „Ansichten“ den Mauszeiger über die Ansicht in **Systemansichten**, **Freigegebene Ansichten** oder **Meine Ansichten**, die Sie kopieren möchten, klicken Sie auf das Menü **Mehr** ![Mehr](assets/more-icon.png) und klicken Sie auf **Kopieren**.
+
+   Eine neue Ansicht wird automatisch erstellt. Der Name der kopierten Ansicht folgt dem Muster `Original view name (copy)`. Er wird im Abschnitt **Meine Ansichten** der Ansichten angezeigt.
+
+   Sie sind der Eigentümer dieser Ansicht und können sie umbenennen, bearbeiten, freigeben oder löschen. Wenn die ursprüngliche Ansicht für Sie freigegeben wurde und der Eigentümer bzw. die Eigentümerin Ihren gemeinsamen Zugriff auf diese Ansicht entfernt, haben Sie weiterhin Zugriff auf die Ansicht, die Sie durch Kopieren des Originals erstellt haben.
+
+   >[!NOTE]
+   >
+   >Die Option **Kopieren** ist in allen Ansichten verfügbar.
+
+So kopieren Sie eine Ansicht mit Ihren Änderungen:
+
+1. Bewegen Sie im Dropdown-Menü „Ansichten“ den Mauszeiger über die Ansicht in **Systemansichten** oder **Freigegebenen Ansichten**, für die Sie die Einstellungen geändert haben und die Sie kopieren möchten, klicken Sie auf das Menü **Mehr** ![Mehr Menü](assets/more-icon.png) und klicken Sie auf **Mit meinen Änderungen kopieren**.
+
+   Eine neue Ansicht wird automatisch erstellt. Der Name der kopierten Ansicht folgt dem Muster `Original view name (copy)`. Er wird im Abschnitt **Meine Ansichten** der Ansichten angezeigt.
+
+   Sie sind der Eigentümer dieser Ansicht und können sie umbenennen, bearbeiten, freigeben oder löschen. Wenn der Eigentümer der Originalansicht Ihren freigegebenen Zugriff auf diese Ansicht entfernt, haben Sie immer noch Zugriff auf die Ansicht, die Sie durch Kopieren des Originals erstellt haben.
+
+   >[!NOTE]
+   >
+   >Die Option **Mit meinen Änderungen kopieren** ist nur verfügbar, wenn Sie Änderungen an einer Systemansicht oder einer Ansicht vorgenommen haben, die für Sie freigegeben wurde.
+
+</div>
+
 <!--
-At release, replace "Copy a view" section above with this:
-
+Old info - replaced - Dec 3, 2026: 
 ### Copy a view
-
-Depending on which environment you use to copy a view, do one of the following actions, described in the next two sections. 
-
-#### Copy a view in the Production environment
 
 >[!NOTE]
 >
@@ -420,61 +463,17 @@ Depending on which environment you use to copy a view, do one of the following a
 
 When a view is shared with you to which you do not have permission to edit, you can copy the view and save it with a new name. You must first make changes to the view before you can copy it.
 
-1. In the Views dropdown, hover over the view in **Shared Views** that you modified the settings of and want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy with preferences**.
+1. In the Views dropdown, hover over the view in **Shared Views** that you modified the settings of and which want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy with preferences** .
 
-   A new view is created automatically. The name of the copied view follows the pattern `Original view name (copy)`, and it displays in the **My Views** section of views.
+   A new view is created automatically. The name of the copied view follows the following pattern: `Original view name (copy)`and it displays in the **My Views** section of views.
    
    You are the owner of this view, and you can rename, edit, share, or delete it. If the owner of the original view removes your shared access to that view, you still have access to the view that you created by copying the shared original.
 
    >[!NOTE]
    >
-   >The **Copy with preferences** option is only available when you have made changes to a view that was shared with you.
-
-<div class="preview">
-
-#### Copy a view in the Preview environment
-
->[!NOTE]
->
->Not all enhanced lists have all the elements described in this section.
-
-There are two ways to copy a view:
-
-* Copy a view with its original settings. This copy option is available for views that you manage, in the **My Views** section, as well as views that you do not have permission to edit, such as system views and views that were shared with you.
-
-   This option removes any settings that you changed in the view and copies the original settings.
-
-* Copy a view that you have modified. This copy option is available for views that you do not have permission to edit, such as system views and views that were shared with you.
-
-   This option copies all modifications that you have made to the view settings.
-
-To copy a view with its original settings:
-
-1. In the Views dropdown, hover over the view in **System Views**, **Shared Views**, or **My Views** that you want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy**.
-
-   A new view is created automatically. The name of the copied view follows the pattern `Original view name (copy)`, and it displays in the **My Views** section of views.
-   
-   You are the owner of this view, and you can rename, edit, share, or delete it. If the original view was shared with you and its owner removes your shared access to that view, you still have access to the view that you created by copying the original.
-
-   >[!NOTE]
-   >
-   >The **Copy** option is available on all views.
-
-To copy a view with your modifications:
-
-1. In the Views dropdown, hover over the view in **System Views** or **Shared Views** that you modified the settings of and want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy with my changes**.
-
-   A new view is created automatically. The name of the copied view follows the pattern `Original view name (copy)`, and it displays in the **My Views** section of views.
-   
-   You are the owner of this view, and you can rename, edit, share, or delete it. If the owner of the original view removes your shared access to that view, you still have access to the view that you created by copying the original.
-
-   >[!NOTE]
-   >
-   >The **Copy with my changes** option is only available when you have made changes to a system view or a view that was shared with you.
-
-</div>
-
+   >The **Copy with preferences**  option is only available when you have made changes to a view that was shared with you.
 -->
+
 
 ### Ansicht zurücksetzen
 
@@ -550,8 +549,8 @@ Filter helfen Ihnen, die Menge an Informationen zu reduzieren, die Sie in der Li
 
 1. Klicken Sie über der Liste auf **Filter**.
 1. Klicken Sie im Feld Filter auf **Bedingung hinzufügen**.
-1. Wählen Sie ein Feld aus, nach dem gefiltert werden soll.
-1. Wählen Sie einen Filtermodifikator aus, z. B. „Ist beliebig von“, „Ist keiner von“, „Ist vor“ oder „Ist nach“. Die Modifikatoroptionen unterscheiden sich je nach dem Typ des Felds, nach dem Sie filtern.
+1. Select : Ein Feld zum Filtern nach.
+1. Select ist ein Filtermodifikator, z. B. „Ist ein Element von“, „Ist kein Element von“, „Ist vor“ oder „Ist nach“. Die Modifikatoroptionen unterscheiden sich je nach dem Typ des Felds, nach dem Sie filtern.
 
    <!--
 
@@ -689,34 +688,32 @@ Sie können einige der Informationen in einer erweiterten Liste in eine CSV- ode
    * XLSX
 1. Suchen Sie nach einem Speicherort für die Datei und speichern Sie sie dann.
 
-<!--
-
 <div class="preview">
 
-## Create custom sections for views
+## Erstellen benutzerdefinierter Abschnitte für Ansichten
 
 >[!NOTE]
 >
->Not all enhanced lists have all the elements described in this section.
+>Nicht alle erweiterten Listen enthalten alle in diesem Abschnitt beschriebenen Elemente.
 
-In addition to the default sections that list views are organized by, you can add custom sections.
+Zusätzlich zu den Standardabschnitten, nach denen Listenansichten gruppiert sind, können Sie benutzerdefinierte Abschnitte hinzufügen.
 
-1. (Optional) From a view you created or that is shared with you, hover over the name of the view, then click the **More** menu ![More menu](assets/more-icon.png) > **Move to section** > choose a section to move the view to another section
+1. (Optional) Bewegen Sie in einer Ansicht, die Sie erstellt haben oder die für Sie freigegeben ist, den Mauszeiger über den Namen der Ansicht und klicken Sie dann auf das Menü **Mehr** ![Weitere Menüs](assets/more-icon.png) > **Zum Abschnitt wechseln** > Wählen Sie einen Abschnitt aus, um die Ansicht in einen anderen Abschnitt zu verschieben
 
-   Or
+   ODER
 
-   Click **New section** to create a section.
+   Klicken Sie auf **Neuer Abschnitt**, um einen Abschnitt zu erstellen.
 
-   The **New section** box opens.
-1. (Conditional) In the **New section** box, add a name for the section, then click **Create**.
+   Das Feld **Neuer Abschnitt** wird geöffnet.
+1. (Bedingt) Fügen Sie im Feld **Neuer Abschnitt** einen Namen für den Abschnitt hinzu und klicken Sie dann auf **Erstellen**.
 
 
-   The view you selected is placed under the new section. You can move views between sections any time.
-   Sections you create are visible only to you. Other users can create their own sections.
+   Die ausgewählte Ansicht wird unter dem neuen Abschnitt platziert. Sie können jederzeit zwischen Abschnitten wechseln.
+   Von Ihnen erstellte Abschnitte sind nur für Sie sichtbar. Andere Benutzer können ihre eigenen Abschnitte erstellen.
 
-1. (Optional) Hover over the name of a section, click the **More** menu ![More menu](assets/more-icon.png), then click **Rename** to rename a section.
+1. (Optional) Bewegen Sie den Mauszeiger über den Namen eines Abschnitts, klicken Sie auf das Menü **Mehr** ![Mehr Menü](assets/more-icon.png) und dann auf **Umbenennen**, um einen Abschnitt umzubenennen.
 
 </div>
--->
+
 
 

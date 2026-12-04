@@ -30,20 +30,17 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '1394'
+source-wordcount: '1653'
 ht-degree: 5%
 ---
 # Verwalten von Eintragsansichten
 
-<!--
+<span class="preview">Die hervorgehobenen Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Sie ist nur in der Vorschau -Umgebung für alle Kunden verfügbar. Nach der Veröffentlichung in der Vorschau sind dieselben Funktionen auch monatlich in der Produktionsumgebung für Kunden verfügbar, die schnelle Versionen aktiviert haben. </span>
 
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
+<span class="preview">Informationen zu Schnellversionen finden Sie unter [Aktivieren oder Deaktivieren von Schnellversionen für Ihre Organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
-
--->
 
 {{planning-important-intro}}
 
@@ -234,23 +231,20 @@ Old:
   >
   >Einige Ansichtselemente sind nicht für alle Ansichten verfügbar.
 
-<!--    
 <div class="preview">
 
-* Record views are organized in the following sections, by default: 
+* Datensatzansichten sind standardmäßig in die folgenden Abschnitte unterteilt:
 
-    * **My views**: Views you created. 
-    * **Shared views**: Views shared with you by others. 
-    * **System views**: Views created by the system. System views are available only for list views. 
+  * **Meine Ansichten**: Von Ihnen erstellte Ansichten.
+  * **Freigegebene Ansichten**: Ansichten, die von anderen für Sie freigegeben wurden.
+  * **Systemansichten**: Vom System erstellte Ansichten. Systemansichten sind nur für Listenansichten verfügbar.
 
-    You cannot rename of modify default view sections. 
+  Standardansichtsabschnitte können nicht umbenannt oder geändert werden.
 
-* You can create custom sections for your views and move your views or the views shared with you to the custom sections. You cannot move system views to a custom view. 
+* Sie können benutzerdefinierte Abschnitte für Ihre Ansichten erstellen und Ihre Ansichten oder die mit Ihnen geteilten Ansichten in die benutzerdefinierten Abschnitte verschieben. Sie können keine Systemansichten in eine benutzerdefinierte Ansicht verschieben.
 
 </div>
--->
 
-<!--above - check for casing, right now it shows capital "V" for these sections-->
 
 ## Ähnlichkeiten und Unterschiede zwischen Datensatzansichten
 
@@ -284,6 +278,8 @@ Die folgende Tabelle zeigt die Ähnlichkeiten und Unterschiede zwischen der Tabe
 | Im Vollbildmodus anzeigen | ✓ | ✓ | ✓ |  |
 | Erstellen von Datensätzen in der Ansicht | ✓ | ✓ | ✓ | ✓ |
 | Datensätze nach ihren Verbindungen aufschlüsseln |          | ✓ |    |  |
+| Ansicht kopieren oder duplizieren | ✓ | ✓ | ✓ | ✓ |
+| <span class="preview">Benutzerdefinierte Abschnitte anzeigen</span> | ✓ | ✓ | ✓ | ✓ |
 
 ## Ansichten erstellen oder bearbeiten {#create-or-edit-views}
 
@@ -316,9 +312,9 @@ Weitere Informationen zu Listenansichten finden Sie unter [Verwalten der Listena
    * Timeline
    * Kalender
 
-1. Wählen Sie einen Ansichtstyp aus und klicken Sie dann auf **Erstellen**. Dem Dropdown-Menü <!--<span class="preview">in the **My views** section</span>--> wird eine neue Ansicht hinzugefügt.
+1. Wählen Sie einen Ansichtstyp aus und klicken Sie dann auf **Erstellen**. Dem Dropdown-Menü <span class="preview"> im Abschnitt **Meine Ansichten**</span> wurde eine neue Ansicht hinzugefügt.
 
-   <!--<span class="preview">Shared views are listed under the **Shared views** section. </span>-->
+   <span class="preview">Freigegebene Ansichten werden im Abschnitt **Freigegebene Ansichten** aufgeführt. </span>
 
    >[!TIP]
    >
@@ -331,17 +327,25 @@ Weitere Informationen zu Listenansichten finden Sie unter [Verwalten der Listena
 
    ![Ansichtsfeld erstellen](assets/create-view-box.png)
 
-   <!--
-    1. <span class="preview">(Optional) From a view you created or that is shared with you, hover over the name of the view, then click the **More** menu ![More menu](assets/more-menu.png) > **Move to section** > choose a section to move the view to another section</span>
-        <span class="preview">Or</span>
-        <span class="preview">Click **New section** to create a section.</span>
-        <span class="preview">The **New section** box opens.</span>
-    1. <span class="preview">(Conditional) In the **New section** box, add a name for the section, then click **Create**.</span>
-        <span class="preview">![New section box for views](assets/new-section-box-with-create-button.png)</span>
-        <span class="preview">The view you selected is placed under the new section. You can move views between sections any time.</span>
-        <span class="preview">Sections you create are visible only to you. Other users can create their own sections.</span>
-    1. <span class="preview">(Optional) Hover over the name of a section, click the **More** menu ![More menu](assets/more-menu.png), then click **Rename** to rename a section.</span>
-    -->
+
+1. <span class="preview">(Optional) Bewegen Sie in einer Ansicht, die Sie erstellt haben oder die für Sie freigegeben ist, den Mauszeiger über den Namen der Ansicht und klicken Sie dann auf das Menü **Mehr** ![Menü](assets/more-menu.png) > **Zum Abschnitt wechseln** > Wählen Sie einen Abschnitt aus, um die Ansicht in einen anderen Abschnitt zu verschieben</span>
+
+   <span class="preview">oder</span>
+
+   <span class="preview">Klicken Sie auf **Neuer Abschnitt**, um einen Abschnitt zu erstellen.</span>
+
+   <span class="preview">Das Feld **Neuer Abschnitt** wird geöffnet.</span>
+
+1. <span class="preview">(Bedingt) Fügen Sie im Feld **Neuer Abschnitt** einen Namen für den Abschnitt hinzu und klicken Sie dann auf **Erstellen**.</span>
+
+   <span class="preview">![Neues Abschnittsfeld für Ansichten](assets/new-section-box-with-create-button.png)</span>
+
+   <span class="preview">Die ausgewählte Ansicht wird unter dem neuen Abschnitt platziert. Ansichten können jederzeit zwischen Abschnitten verschoben werden.</span>
+
+   <span class="preview">Abschnitte, die Sie erstellen, sind nur für Sie sichtbar. Andere Benutzer können ihre eigenen Abschnitte erstellen.</span>
+
+1. <span class="preview">(Optional) Bewegen Sie den Mauszeiger über den Namen eines Abschnitts und klicken Sie auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png). Klicken Sie dann auf **Umbenennen**, um einen Abschnitt umzubenennen.</span>
+
 1. (Optional) Um eine vorhandene Ansicht zu bearbeiten, klicken Sie auf das Dropdown-Menü rechts neben dem Namen der aktuellen Ansicht, geben Sie dann den Namen einer Ansicht in das Feld **Suche** ein und drücken Sie die Eingabetaste auf der Tastatur.
 
    >[!TIP]
@@ -382,8 +386,7 @@ Weitere Informationen zu Listenansichten finden Sie unter [Verwalten der Listena
    Die Ansicht wird als neue Registerkarte angezeigt. Ansichten werden in der chronologischen Reihenfolge ab dem Zeitpunkt angezeigt, zu dem sie erstellt oder für Sie freigegeben wurden.
 1. (Optional) Klicken Sie auf das Menü **Mehr** ![Mehr Caret-Down-Symbol Ansichten](assets/more-caret-down-icon-views.png) neben der letzten Ansicht, um alle Ansichten für den ausgewählten Datensatztyp anzuzeigen.
 
-   Zusätzliche Ansichten werden unter dem Menü **Mehr** nach der letzten Registerkarte „Ansicht“ angezeigt. Die Zahl neben dem Menü **Mehr** zeigt die Anzahl der zusätzlichen Ansichten an.
-1. (Optional) Um eine Ansicht nach ihrer Erstellung umzubenennen, klicken Sie auf das Dropdown-Menü „Ansicht“ und dann auf das Menü **Mehr** ![Menü &#x200B;](assets/more-menu.png) > **Umbenennen**, um den Ansichtsnamen zu aktualisieren
+1. (Optional) Um eine Ansicht nach ihrer Erstellung umzubenennen, klicken Sie auf das Dropdown-Menü „Ansicht“ und dann auf das Menü **Mehr** ![Menü ](assets/more-menu.png) > **Umbenennen**, um den Ansichtsnamen zu aktualisieren
 
    ODER
 
