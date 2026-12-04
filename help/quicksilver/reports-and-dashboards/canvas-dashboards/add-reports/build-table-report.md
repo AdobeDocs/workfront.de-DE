@@ -26,22 +26,24 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f619f55cb5df1c0aabbf9bc9137b506e39882e1d
+source-git-commit: 94d3b68729b0fec6c53a30a478a9177f5f813a3e
 workflow-type: tm+mt
-source-wordcount: '1179'
-ht-degree: 12%
+source-wordcount: '1290'
+ht-degree: 11%
 ---
 # Erstellen eines Tabellenberichts in einem Arbeitsflächen-Dashboard
 
+{{highlighted-preview}}
+
 >[!IMPORTANT]
 >
->Die Funktion Canvas-Dashboards ist derzeit nur für Benutzer verfügbar, die an der Beta-Phase teilnehmen. Teile der Funktion sind in dieser Phase möglicherweise nicht vollständig oder funktionieren nicht wie vorgesehen. Bitte senden Sie Feedback zu Ihrem Erlebnis, indem Sie die Anweisungen im Abschnitt [Feedback geben](/help/quicksilver/product-announcements/betas/canvas-dashboards-beta/canvas-dashboards-beta-information.md#provide-feedback) im Artikel Beta-Übersicht für Arbeitsflächen-Dashboards befolgen.<br>
+>Die Funktion Canvas-Dashboards ist derzeit nur für Benutzer verfügbar, die an der Beta-Phase teilnehmen. Teile der Funktion sind in dieser Phase möglicherweise nicht vollständig oder funktionieren nicht wie vorgesehen. Bitte senden Sie Feedback zu Ihrem Erlebnis, indem Sie die Anweisungen im Abschnitt [Feedback geben](/help/quicksilver/product-announcements/betas/canvas-dashboards-beta/canvas-dashboards-beta-information.md#provide-feedback) im Artikel Beta-Übersicht über die Canvas-Dashboards befolgen.<br>
 >Wenn Sie Feedback zu einem möglichen Fehler oder einem technischen Problem haben, senden Sie bitte ein Ticket an den Workfront-Support. Weitere Informationen finden Sie unter [Kundensupport kontaktieren](/help/quicksilver/workfront-basics/tips-tricks-and-troubleshooting/contact-customer-support.md).<br>
 
 
 Sie können einen Tabellenbericht zu einem Arbeitsflächen-Dashboard hinzufügen, um Ihre Daten in einem Tabellenformat zu visualisieren.
 
-![Beispiel für einen Tabellenbericht](assets/table-example-main.png)
+Beispiel für einen ![Tabellenbericht](assets/table-example-main.png)
 
 ## Zugriffsanforderungen
 
@@ -91,21 +93,21 @@ Es stehen viele Konfigurationsoptionen zum Erstellen eines Tabellenberichts zur 
 
 1. Klicken Sie im linken Bedienfeld auf **Arbeitsflächen-Dashboards** und klicken Sie dann auf den Namen des Dashboards, dem Sie den Bericht hinzufügen möchten.
 
-1. Klicken **oben rechts** der Seite auf „Bericht hinzufügen“.
+1. Klicken Sie oben rechts auf der Seite auf **Bericht hinzufügen**.
 
-1. Wählen Sie im **Bericht hinzufügen** die Option **Bericht erstellen** aus.
+1. Wählen Sie im Feld **Bericht hinzufügen** die Option **Bericht erstellen**.
 
-1. Klicken Sie auf der linken Seite auf **Tabelle**.
+1. Wählen Sie auf der linken Seite **Tabelle**.
 
 1. Klicken Sie oben rechts auf **Bericht erstellen**.
 
 1. (Optional) Gehen Sie wie folgt vor, um den Abschnitt **Details** zu konfigurieren:
 
-   1. Einen Bericht eingeben **Name**.
+   1. Bericht eingeben **Name**.
 
-   1. Einen Bericht eingeben **Beschreibung**.
+   1. Bericht eingeben **Beschreibung**.
 
-   1. (Optional) Geben Sie **Feld „Diesen Bericht mit Zugriffsrechten ausführen von** den Namen des Benutzers ein, dessen Berechtigungen Sie für den Bericht verwenden möchten, und wählen Sie dann den Benutzer aus, wenn er in der Liste angezeigt wird. Wenn Sie einen Bericht so konfigurieren, dass er als ein anderer Benutzer ausgeführt wird, sehen alle Betrachter des Dashboards dieselben Daten, unabhängig von ihrer eigenen Zugriffsebene. Wenn Sie keinen Benutzer auswählen, sieht jeder Viewer Daten, die auf seinen eigenen Berechtigungen basieren.
+   1. (Optional) Geben Sie im Feld **Diesen Bericht ausführen mit Zugriffsrechten von** den Namen des Benutzers ein, dessen Berechtigungen Sie für den Bericht verwenden möchten, und wählen Sie dann den Benutzer aus, wenn er in der Liste erscheint. Wenn Sie einen Bericht so konfigurieren, dass er als ein anderer Benutzer ausgeführt wird, sehen alle Betrachter des Dashboards dieselben Daten, unabhängig von ihrer eigenen Zugriffsebene. Wenn Sie keinen Benutzer auswählen, sieht jeder Viewer Daten, die auf seinen eigenen Berechtigungen basieren.
 
       >[!IMPORTANT]
       >
@@ -113,23 +115,28 @@ Es stehen viele Konfigurationsoptionen zum Erstellen eines Tabellenberichts zur 
 
 1. Gehen Sie wie folgt vor, um den Abschnitt **Tabelle erstellen** zu konfigurieren:
 
-   1. Klicken Sie im linken Bedienfeld auf das Symbol **Tabellenspalten** ![Tabelle erstellen](assets/drilldown-column.png) .
+1. Klicken Sie im linken Bedienfeld auf das Symbol **Tabellenspalten** ![Tabelle erstellen](assets/drilldown-column.png).
 
-   1. Klicken Sie **Spalte hinzufügen** und wählen Sie dann das Feld aus, das als Spalte in der Tabelle angezeigt werden soll. Die Spalte wird im Vorschaubereich auf der rechten Seite angezeigt.
+   1. Spalten hinzufügen oder entfernen:
 
+      1. Klicken Sie auf **Spalte hinzufügen** und wählen Sie dann das Feld aus, das Sie als Spalte in der Tabelle anzeigen möchten. Die Spalte wird im Vorschaubereich auf der rechten Seite angezeigt.
+      1. Wiederholen Sie die obigen Schritte für jede Spalte, die Sie hinzufügen möchten.
 
+   1. <span class="preview">Standard-Sortieroptionen konfigurieren:</span>
 
-   1. Wiederholen Sie die obigen Schritte für jede Spalte, die Sie hinzufügen möchten.
+      1. <span class="preview">Um die Sortierung für eine Spalte zu aktivieren, klicken Sie auf der Registerkarte **Spalten** auf das Symbol **Sortieren** ![Sortieren](assets/add-sort-icon.png).</span>
+      1. <span class="preview">Um auf- oder absteigend als Standard festzulegen, klicken Sie oben auf der Seite auf die Registerkarte **Sortieren** und dann auf das Symbol **Aufsteigend** ![Aufsteigend](assets/ascending-icon.png) oder **Absteigend** ![Absteigend](assets/descending-icon.png) Sortieren Sie das Symbol neben der gewünschten Spalte. Die Tabellenvorschau wird entsprechend der neuen Sortierreihenfolge aktualisiert.</span>
+      1. <span class="preview">Um die Möglichkeit zur Sortierung nach einer Spalte zu entfernen, klicken Sie oben auf der Seite auf die Registerkarte **Sortieren** und anschließend auf das Symbol **Löschen** ![Aufsteigend](assets/delete.png) neben der gewünschten Spalte. Die Tabellenvorschau wird entsprechend der neuen Sortierreihenfolge aktualisiert.</span>
 
-1. Klicken Sie im linken Bedienfeld auf das Symbol **Filter** ![Filter](assets/filter-icon.png) und konfigurieren Sie dann die Bedingungen, die bestimmen, welche Daten angezeigt werden.
+1. Klicken Sie im linken Bedienfeld auf das Symbol **Filter** ![Filtersymbol](assets/filter-icon.png) und konfigurieren Sie dann die Bedingungen, die bestimmen, welche Daten angezeigt werden.
 
    Weitere Informationen finden Sie unter [Filtern eines Berichts in einem Arbeitsflächen-Dashboard](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/filter-a-report.md).
 
 1. Klicken Sie im linken Bedienfeld auf das Symbol **Gruppeneinstellungen** ![Gruppeneinstellungen](assets/drilldown-group-icon.png) und fügen Sie dann Gruppierungen hinzu, um die Berichtszeilen zu organisieren.
 
-   Weitere Informationen finden Sie unter [Berichtsdaten in einem Arbeitsflächen-Dashboard &#x200B;](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md).
+   Weitere Informationen finden Sie unter [Berichtsdaten in einem Arbeitsflächen-Dashboard gruppieren](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md).
 
-1. Klicken Sie **Speichern**, um den Bericht zu erstellen und zum Dashboard hinzuzufügen.
+1. Klicken Sie auf **Speichern**, um den Bericht zu erstellen und zum Dashboard hinzuzufügen.
 
 ## Beispiel für einen Tabellenbericht erstellen
 
@@ -141,23 +148,23 @@ Weitere Informationen zu Beispielen für Tabellenberichte finden Sie unter [Erst
 
 1. Klicken Sie im linken Bedienfeld auf **Arbeitsflächen-Dashboards** und klicken Sie dann auf den Namen des Dashboards, dem Sie den Bericht hinzufügen möchten.
 
-1. Klicken **oben rechts** der Seite auf „Bericht hinzufügen“.
+1. Klicken Sie oben rechts auf der Seite auf **Bericht hinzufügen**.
 
-1. Wählen Sie im **Bericht hinzufügen** die Option **Bericht erstellen** aus.
+1. Wählen Sie im Feld **Bericht hinzufügen** die Option **Bericht erstellen**.
 
-1. Klicken Sie auf der linken Seite auf **Tabelle**.
+1. Wählen Sie auf der linken Seite **Tabelle**.
 
 1. Klicken Sie oben rechts auf **Bericht erstellen**.
 
 1. Gehen Sie wie folgt vor, um den Abschnitt **Details** zu konfigurieren:
 
-   1. Geben Sie _Ausstehende_) in das Feld **Name** ein.
+   1. Geben Sie _Ausstehende Genehmigungen_ in das Feld **Name** ein.
    1. Geben Sie eine Beschreibung in das Feld **Beschreibung** ein. Dieser Text wird als QuickInfo neben dem Diagrammnamen angezeigt.
 
 1. Gehen Sie wie folgt vor, um den Abschnitt **Tabelle erstellen** zu konfigurieren:
 
-   1. Klicken Sie im linken Bereich auf das Symbol **Tabellenspalten** ![Tabellenspalten](assets/drilldown-column.png) .
-   1. Klicken Sie **Spalte hinzufügen**.
+   1. Klicken Sie im linken Bedienfeld auf das Symbol **Tabellenspalten** ![Tabellenspalten](assets/drilldown-column.png).
+   1. Klicken Sie auf **Spalte hinzufügen**.
    1. Scrollen Sie nach unten und wählen Sie **Dokumentgenehmigungen** > **Status** aus.
    1. Die folgenden Spalten hinzufügen:
 
@@ -168,7 +175,7 @@ Weitere Informationen zu Beispielen für Tabellenberichte finden Sie unter [Erst
     </tr>
     <tr>
     <td><strong>Dokumentname</strong></td>
-    <td>Dokumentversion &gt; Dokument &gt; Typ <em>Name</em> in das Suchfeld.</td>
+    <td>Dokumentversion &gt; Dokument &gt; Typ <em>Name</em> im Suchfeld.</td>
     </tr>
     <tr>
     <td><strong>Dokumentversion</strong></td>
@@ -188,7 +195,7 @@ Weitere Informationen zu Beispielen für Tabellenberichte finden Sie unter [Erst
     </tr>
     <tr>
     <td><strong>Genehmigende Person</strong></td>
-    <td>Dokumentgenehmigung &gt; Genehmigungsphase &gt; Teilnehmer an Genehmigungsphase* &gt; Teilnehmer &gt; Typ <em>Name</em> im Suchfeld.</td>
+    <td>Dokumentengenehmigung &gt; Genehmigungsphase &gt; Teilnehmer der Genehmigungsphase* &gt; Teilnehmer &gt; Typ <em>Name</em> im Suchfeld.</td>
     </tr>
     </table>
 
@@ -197,14 +204,14 @@ Weitere Informationen zu Beispielen für Tabellenberichte finden Sie unter [Erst
 
 
 1. Gehen Sie wie folgt vor, um den Abschnitt **Filter** zu konfigurieren:
-   1. Klicken Sie im linken Bedienfeld auf das Symbol **Filter** ![Registerkarte &quot;](assets/filter-tab.png)&quot;.
-   1. Klicken Sie **Filter bearbeiten** und dann **Bedingung hinzufügen**.
-   1. Klicken Sie auf den leeren Bedingungsfilter und dann auf **Feld auswählen**.
-   1. Wählen Sie **Status** aus.
-   1. Ändern Sie den Operator in **Gleich** und geben Sie dann _Ausstehende_) in das Textfeld ein.
-      ![Filterbeispiel für Tabelle mit ausstehender Genehmigung](assets/pending-approval-table-filter.png)
+   1. Klicken Sie im linken Bedienfeld auf das Symbol **Filter** ![Registerkarte „Filter“](assets/filter-tab.png).
+   1. Klicken Sie auf **Filter bearbeiten**, dann auf **Bedingung hinzufügen**.
+   1. Klicken Sie in den leeren Bedingungsfilter und dann auf **Feld auswählen**.
+   1. Select **Status**.
+   1. Ändern Sie den Operator in **Gleich** und geben Sie dann _Ausstehende Genehmigung_ in das Textfeld ein.
+      ![Filterbeispiel für ausstehende Validierungstabelle](assets/pending-approval-table-filter.png)
    1. (Optional) Fügen Sie zusätzliche Filter hinzu, wie im Abschnitt **Optionale Filter** unten beschrieben.
-1. Klicken **oben** auf dem Bildschirm auf „Speichern“.
+1. Klicken Sie oben rechts im Bildschirm auf **Speichern**.
 
 ## Überlegungen beim Erstellen eines Tabellenberichts
 
@@ -220,23 +227,23 @@ Dies ist eine bekannte Grenze, und wir planen, sie in Zukunft anzugehen.
 
 ### Verwenden der Feldauswahl
 
-Die **Abschnitte** Dropdown-Liste im Abschnitt **Tabelle erstellen** dient zur Eingrenzung der Optionen in einer Feldauswahl, damit ein Objekt beim Erstellen eines Tabellenberichts leichter zu finden ist. Wählen Sie zunächst ein Basiseinheitsobjekt aus.
+Die Dropdown-Liste **Abschnitte** im Abschnitt **Tabelle erstellen** wurde konzipiert, um die Auswahl in einer Feldauswahl einzugrenzen, damit ein Objekt beim Erstellen eines Tabellenberichts leichter zu finden ist. Wählen Sie zunächst ein Basiseinheitsobjekt aus.
 
 * **Alle Abschnitte**: Alle Objekttypen in Workfront und Workfront Planning.
 * **Workfront-Objekte**: Native Workfront-Objekte.
-* **Planning-Datensatztypen**: Benutzerdefinierte Datensatztypen, die in Workfront Planning definiert sind.
+* **Planungs-Datensatztypen**: Benutzerdefinierte Datensatztypen wurden in Workfront Planning definiert.
 
-![Dropdown-Liste „Abschnitte](assets/sections-dropdown.png)
+![Dropdown-Liste „Abschnitte“](assets/sections-dropdown.png)
 
-Nachdem das Basisobjekt für die Entität ausgewählt wurde, wird **Dropdown-** „Abschnitte“ mit den entsprechenden Feldtypoptionen aktualisiert, aus denen Sie auswählen können.
+Nachdem das Basisobjekt für die Entität ausgewählt wurde, wird die Dropdown-Liste **Abschnitte** mit den entsprechenden Optionen für den Feldtyp aktualisiert, aus denen Sie auswählen können.
 
 * **Alle Abschnitte**: Native Felder, benutzerdefinierte Felder und verwandte Objekte.
 * **Alle Felder**: Sowohl native als auch benutzerdefinierte Felder (ohne Beziehungen).
 * **Benutzerdefinierte Felder**: Kundendefinierte Felder in einem benutzerdefinierten Formular oder einem Planungsdatensatz.
-* **Workfront-**: Nur native Felder.
+* **Workfront-Felder**: Nur native Felder.
 * **Beziehungen**: Verbundene Datensätze.
 
-![Auswahl berichtbarer Objekte](assets/reportable-objects-selection.png)
+![Auswahl der berichtbaren Objekte](assets/reportable-objects-selection.png)
 
 ### Verweisen auf untergeordnete Objekte
 
