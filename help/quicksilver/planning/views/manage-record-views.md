@@ -386,7 +386,7 @@ Weitere Informationen zu Listenansichten finden Sie unter [Verwalten der Listena
    Die Ansicht wird als neue Registerkarte angezeigt. Ansichten werden in der chronologischen Reihenfolge ab dem Zeitpunkt angezeigt, zu dem sie erstellt oder für Sie freigegeben wurden.
 1. (Optional) Klicken Sie auf das Menü **Mehr** ![Mehr Caret-Down-Symbol Ansichten](assets/more-caret-down-icon-views.png) neben der letzten Ansicht, um alle Ansichten für den ausgewählten Datensatztyp anzuzeigen.
 
-1. (Optional) Um eine Ansicht nach ihrer Erstellung umzubenennen, klicken Sie auf das Dropdown-Menü „Ansicht“ und dann auf das Menü **Mehr** ![Menü ](assets/more-menu.png) > **Umbenennen**, um den Ansichtsnamen zu aktualisieren
+1. (Optional) Um eine Ansicht nach ihrer Erstellung umzubenennen, klicken Sie auf das Dropdown-Menü „Ansicht“ und dann auf das Menü **Mehr** ![Menü &#x200B;](assets/more-menu.png) > **Umbenennen**, um den Ansichtsnamen zu aktualisieren
 
    ODER
 
