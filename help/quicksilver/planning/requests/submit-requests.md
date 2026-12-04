@@ -32,9 +32,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf5e862df3570b568d7eb03cbf9b44674cff19ed
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '3288'
+source-wordcount: '3300'
 ht-degree: 1%
 ---
 # Senden von Anfragen zum Erstellen von Einträgen in Adobe Workfront-Planung
@@ -55,13 +55,13 @@ Sie können eine Workfront-Planungsanfrage aus den folgenden Bereichen senden:
 
 * Vom Bereich Anfragen in Workfront oder vom Widget Meine Anfragen auf der Startseite.
 * Von einem direkten Link zum freigegebenen Anfrageformular.
-* Auf der Seite „Datensatztyp“, wenn Sie einen neuen Datensatz hinzufügen, indem Sie eine Anfrage senden. Weitere Informationen finden Sie unter [Erstellen von Datensätzen](/help/quicksilver/planning/records/create-records.md).
+* Auf der Seite „Datensatztyp“, wenn Sie einen neuen Datensatz hinzufügen, indem Sie eine Anfrage senden. Weitere Informationen finden Sie unter [Einträge erstellen](/help/quicksilver/planning/records/create-records.md).
 
 In diesem Artikel wird beschrieben, wie Sie eine Anfrage zum Hinzufügen neuer Datensätze zu einem Datensatztyp über den Bereich Anfragen in Workfront oder über einen freigegebenen Link senden können.
 
 Workspace-Manager können Anfrageformulare erstellen, mit denen Sie als Benutzer oder externe Person Anfragen an Datensatztypen in Planning senden können. Die Anfragen erstellen Datensätze für den Datensatztyp, der mit dem Anfrageformular verknüpft ist.
 
-Informationen dazu, wie ein Workspace-Manager ein Anfrageformular erstellen und mit einem Datensatztyp verknüpfen kann, finden Sie unter [Erstellen und Verwalten eines Anfrageformulars in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
+Informationen dazu, wie ein Workspace-Manager ein Anfrageformular erstellen und es mit einem Datensatztyp verknüpfen kann, finden Sie unter [Erstellen und Verwalten eines Anfrageformulars in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
 
 ## Zugriffsanforderungen
 
@@ -116,7 +116,7 @@ Folgendes muss vorhanden sein, bevor Sie eine Anfrage an ein Workfront Planning-
   * Ein Datensatztyp
   * Ein mit einem Datensatztyp verknüpftes Anforderungsformular.
 
-    Weitere Informationen finden Sie unter [Erstellen eines Anfrageformulars in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
+    Weitere Informationen finden Sie unter [Anforderungsformular in Adobe Workfront Planning erstellen](/help/quicksilver/planning/requests/create-request-form.md).
 
 * Das Anfrageformular muss so freigegeben werden, dass Sie darauf zugreifen können. Die folgenden Szenarien sind vorhanden:
 
@@ -136,7 +136,7 @@ Folgendes muss vorhanden sein, bevor Sie eine Anfrage an ein Workfront Planning-
 * Jede gesendete Anfrage erstellt einen Datensatz für den Datensatztyp, der mit dem von Ihnen verwendeten Formular verknüpft ist, wenn das Formular nicht mit einer Genehmigung verknüpft ist oder wenn die Genehmigung von allen genehmigenden Personen erteilt wurde.
 * Durch das Übermitteln von Anfrageformularen erstellte Datensätze sind mit den Datensätzen identisch, die über eine andere Methode in Workfront Planning hinzugefügt wurden.
 
-  Weitere Informationen finden Sie unter [Erstellen von Datensätzen](/help/quicksilver/planning/records/create-records.md).
+  Weitere Informationen finden Sie unter [Einträge erstellen](/help/quicksilver/planning/records/create-records.md).
 * Durch das Übermitteln von Anfrageformularen erstellte Datensätze sind mit der ursprünglichen Anfrage verbunden. Diese Verbindung kann nicht entfernt werden.
 * Sie können sowohl die erstellten Einträge als auch die zu ihrer Erstellung verwendeten Anfragen in den folgenden Bereichen anzeigen:
   * Bereich „Anfragen“ in Workfront.
@@ -152,7 +152,7 @@ Folgendes muss vorhanden sein, bevor Sie eine Anfrage an ein Workfront Planning-
   Weitere Informationen finden Sie unter [Erstellen und Senden von Anfragen](/help/quicksilver/manage-work/requests/create-requests/create-submit-requests.md).
 * Die Anzeige bestimmter Feldtypen in einem Anfrageformular oder auf der Seite mit den Anfragedetails nach dem Senden eines Formulars ist eingeschränkt.
 
-  Weitere Informationen finden Sie unter [Erstellen und Verwalten eines Anfrageformulars in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
+  Weitere Informationen finden Sie unter [Anforderungsformular erstellen und verwalten in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
 
 * Wenn Sie ein Anfrageformular übermitteln, um Datensätze aus einem globalen Datensatztyp zu erstellen, werden die neuen Datensätze je nachdem, von wo aus Sie sie übermitteln, entweder im primären oder im sekundären Datensatztyp gespeichert.
 
@@ -170,7 +170,7 @@ Folgendes muss vorhanden sein, bevor Sie eine Anfrage an ein Workfront Planning-
         * If you submit a request form associated with a global record type using any method described in this article, the records display in the primary record type's page. 
    -->
 
-  Weitere Informationen finden Sie unter [Übersicht über Workspace-Datensatztypen](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
+  Weitere Informationen finden Sie unter [Übersicht über Workspace-übergreifende Datensatztypen](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
 
 * Sie können eine Anfrage für andere freigeben, nachdem sie übermittelt wurde.
 
@@ -185,8 +185,8 @@ Not sure how to change the request status, but dev also said: Changing the names
 
 {{step1-to-requests}}
 
-1. Aktivieren Sie **Einstellung**&#x200B;Neues Erlebnis verwenden“ in der rechten oberen Ecke des Bildschirms.
-Durch Aktivieren dieser Einstellung werden die Workfront Planning-Anfrageformulare im Bereich **Anfragen** von Workfront verfügbar.
+1. Aktivieren Sie oben rechts im Bildschirm die Einstellung **Neues Erlebnis verwenden**.
+Wenn Sie diese Einstellung aktivieren, sind die Workfront Planning-Anfrageformulare im Bereich **Anfragen** von Workfront verfügbar.
 
    >[!TIP]
    >
@@ -197,8 +197,12 @@ Durch Aktivieren dieser Einstellung werden die Workfront Planning-Anfrageformula
    >
    >* Sie haben Zugriff, um mindestens einen Arbeitsbereich anzuzeigen.
 
-1. Klicken Sie in die **Welche Anfrage möchten Sie senden?** Leiste zum Öffnen einer Liste von Anfrageformularen.
-1. Wählen Sie ein Anfrageformular aus der Liste aus oder geben Sie den Namen des Anfrageformulars ein und wählen Sie es aus, wenn es in der Liste angezeigt wird.
+1. Klicken Sie in **Welche Anfrage möchten Sie senden?** Dialogfeld „Konversation“ zum Öffnen einer Liste von Anfrageformularen
+
+   ODER
+
+   <span class="preview">Klicken Sie in der Vorschau-Umgebung im Feld „Konversation“ auf **Anfrage**. </span>
+1. Select ein Anfrageformular aus der Liste oder beginnen Sie mit der Eingabe des Anfrageformularnamens und wählen Sie es aus, wenn es in der Liste angezeigt wird.
 
    Ein Fenster mit dem Namen des Anforderungsformulars wird oben geöffnet.
 
@@ -206,12 +210,12 @@ Durch Aktivieren dieser Einstellung werden die Workfront Planning-Anfrageformula
    >
    >Workfront-Anfrage-Warteschlangen enthalten den Namen der Warteschlange und den Namen des Formulars in der Liste der Anfragen. In den Formularen für Planungsanfragen wird nur der Formularname in der Anfrageliste angezeigt.
 
-1. Aktualisieren Sie das Feld **Betreff**. Dies ist der Name der Anfrage. Dies ist ein Pflichtfeld.
-1. Aktualisieren Sie das Feld **Name**. Dies ist der Name des zukünftigen Datensatzes.
+1. Feld **Betreff** aktualisieren. Dies ist der Name der Anfrage. Dies ist ein Pflichtfeld.
+1. Feld **Name** aktualisieren. Dies ist der Name des zukünftigen Datensatzes.
 
    >[!TIP]
    >
-   >Das **Name** ist für Ihr Unternehmen eindeutig und zeigt in Ihrer Workfront-Instanz möglicherweise eine andere Bezeichnung an. Das Feld ist das primäre Feld des Datensatzes.
+   >Das Feld **Name** ist für Ihr Unternehmen eindeutig und zeigt möglicherweise in Ihrer Workfront-Instanz eine andere Bezeichnung an. Das Feld ist das primäre Feld des Datensatzes.
 
 1. Aktualisieren Sie die verbleibenden Felder im Anfrageformular. Felder mit einem roten Sternchen sind Pflichtfelder.
 
@@ -221,24 +225,24 @@ Durch Aktivieren dieser Einstellung werden die Workfront Planning-Anfrageformula
    >
    ><span class="preview">Wenn es einen Konflikt in den ausgewählten Werten eines abhängigen Felds im Anfrageformular gibt, müssen Sie den Konflikt lösen, bevor Sie das Formular speichern können.</span>
 
-1. (Optional und bedingt) Klicken Sie **Formular ausfüllen** um eine Datei anzuhängen und KI das Formular mit Informationen innerhalb der Datei für Sie ausfüllen zu lassen. <!--Workfront fills in the fields on the form based on information from previous requests.-->
+1. (Optional und bedingt) Klicken Sie auf **Formular ausfüllen**, um eine Datei anzuhängen und das Formular von KI mit Informationen innerhalb der Datei für Sie ausfüllen zu lassen. <!--Workfront fills in the fields on the form based on information from previous requests.-->
 
    >[!TIP]
    >
-   >* Ihr Unternehmen muss **KI-Formularausfüllen** im Bereich Systemeinstellungen zulassen, um die Funktion „Formular ausfüllen“ verwenden zu können.
+   >* Ihr Unternehmen muss das Ausfüllen des **KI-Formulars** im Bereich „Systemeinstellungen“ zulassen, um die Funktion zum Ausfüllen des Formulars verwenden zu können.
    >
-   >     Anweisungen finden Sie unter [Verwenden von Formularausfüllen mit KI zum Ausfüllen einer Anfrage mithilfe von Eingabeaufforderungen oder Dokumenten](/help/quicksilver/manage-work/requests/create-requests/autofill-from-prompt-document.md).
+   >     Anweisungen finden Sie unter [Verwenden von Form Fill powered by AI zum Ausfüllen einer Anfrage mithilfe von Eingabeaufforderungen oder Dokumenten](/help/quicksilver/manage-work/requests/create-requests/autofill-from-prompt-document.md).
    >
-   >* <span class="preview">Wenn der Workspace-Manager eine Standardaufforderung zum Anfrageformular hinzugefügt hat, füllt AI das Formular mit Informationen, die auf den in der Standardaufforderung festgelegten Regeln basieren.
+   >* <span class="preview">Wenn der Workspace-Manager dem Anfrageformular eine Standardaufforderung hinzugefügt hat, füllt AI das Formular mit Informationen, die auf den in der Standardaufforderung festgelegten Regeln basieren.
    >
-   >     Weitere Informationen finden Sie unter [Erstellen und Verwalten eines Anfrageformulars in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
+   >     Weitere Informationen finden Sie unter [Anforderungsformular erstellen und verwalten in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
 
 
 
-1. (Bedingt) Wenn Ihr Unternehmen das Ausfüllen **KI-Formulars** zulässt, können Sie Dokumente bei Aufforderung hochladen. KI verwendet diese Dokumente, um das Formular auszufüllen, und Sie können die KI-Vorschläge akzeptieren oder ablehnen, bevor Sie die Anfrage senden.
+1. (Bedingt) Wenn Ihr Unternehmen das Ausfüllen des **KI-Formulars** zulässt, können Sie Dokumente bei Aufforderung hochladen. KI verwendet diese Dokumente, um das Formular auszufüllen, und Sie können die KI-Vorschläge akzeptieren oder ablehnen, bevor Sie die Anfrage senden.
 
 
-   Anweisungen finden Sie unter [Verwenden von Formularausfüllen mit KI zum Ausfüllen einer Anfrage mithilfe von Eingabeaufforderungen oder Dokumenten](/help/quicksilver/manage-work/requests/create-requests/autofill-from-prompt-document.md).
+   Anweisungen finden Sie unter [Verwenden von Form Fill powered by AI zum Ausfüllen einer Anfrage mithilfe von Eingabeaufforderungen oder Dokumenten](/help/quicksilver/manage-work/requests/create-requests/autofill-from-prompt-document.md).
 1. Klicken Sie auf **Senden**.
 
    Das Anfrageformular wird geschlossen und Sie kehren zum Bereich **Anfragen** zurück.
@@ -249,14 +253,14 @@ Durch Aktivieren dieser Einstellung werden die Workfront Planning-Anfrageformula
 
      In den folgenden Feldern werden Anfrage- und Datensatzinformationen im Bereich Anfragen und im Widget Meine Anfragen auf der Startseite angezeigt:
 
-     * **Betreff**: Der Name der ursprünglichen Anfrage, wie im Bereich „Anfragen“ hinzugefügt. Sie können das Feld **Betreff** nicht aus der Anfrageliste ausblenden oder entfernen. Der Name enthält einen Link, der die Anfrageseite in Planning öffnet.
-     * **Erstelltes Objekt**: Der Name des Datensatzes, der aus der Anforderung erstellt wurde und in Planning angezeigt wird. Der erstellte Objektname enthält einen Link, der den aus der Anfrage erstellten Datensatz öffnet.
-     * **Objekttyp**: Der Name des Arbeitsbereichs und der Datensatztyp, in dem aufgrund der Anforderung in Planning Datensätze erstellt wurden.
-     * **Status**: Der Status des Anfrageobjekts. Weitere Informationen zum Anfragestatus finden Sie unter [Anzeigen gesendeter Anfragen](/help/quicksilver/manage-work/requests/create-requests/locate-submitted-requests.md).
+     * **Betreff**: Der Name der ursprünglichen Anfrage, wie im Bereich „Anfragen“ hinzugefügt. Das Feld **Betreff** kann nicht aus der Anfrageliste ausgeblendet oder entfernt werden. Der Name enthält einen Link, der die Anfrageseite in Planning öffnet.
+     * **Erstelltes Objekt**: Der Name des Datensatzes, der aus der Anforderung erstellt wurde, wie er in Planning angezeigt wird. Der erstellte Objektname enthält einen Link, der den aus der Anfrage erstellten Datensatz öffnet.
+     * **Objekttyp**: Der Name des Arbeitsbereichs und der Datensatzart, in denen Datensätze aus der Anforderung in Planning erstellt wurden.
+     * **Status**: Der Status des Anfrageobjekts. Weitere Informationen zum Anfragestatus finden Sie unter [Gesendete Anfragen anzeigen](/help/quicksilver/manage-work/requests/create-requests/locate-submitted-requests.md).
      * **Anfrageformular**: Der Name des Anfrageformulars, das mit dem Datensatztyp in Planning verknüpft ist.
-     * **Erstellter Objektstatus**: Der Status des erstellten Datensatzes.
+     * **Status des erstellten Objekts**: Der Status des erstellten Datensatzes.
 
-   * Wenn das Anfrageformular mit einer Genehmigung verknüpft war, wird die Anfrage zur Anfragenliste im Bereich &quot;Workfront-Anfragen“ und zum Widget „Meine Anfragen“ mit dem Status &quot;**Überprüfung** hinzugefügt. Ein neuer Datensatz wird der Seite „Datensatztyp“ erst hinzugefügt, nachdem ihn die genehmigenden Personen genehmigt haben.
+   * Wenn das Anfrageformular mit einer Genehmigung verknüpft war, wird die Anfrage der Anfragenliste im Bereich &quot;Workfront-Anfragen“ und dem Widget „Meine Anfragen“ mit dem Status **Überprüfung ausstehend** hinzugefügt. Ein neuer Datensatz wird der Seite „Datensatztyp“ erst hinzugefügt, nachdem ihn die genehmigenden Personen genehmigt haben.
 
      Weitere Informationen finden Sie unter [Hinzufügen einer Genehmigung zu einem Anfrageformular](/help/quicksilver/planning/requests/add-approval-to-request-form.md).
 
@@ -267,7 +271,7 @@ Durch Aktivieren dieser Einstellung werden die Workfront Planning-Anfrageformula
 
      In der Bestätigungs- oder Validierungsbenachrichtigung per E-Mail ist ein Link zur Anfrage vorhanden.
 
-1. (Optional) Klicken Sie auf **Ihre Anfrage anzeigen** in der Bestätigungsnachricht oder auf den Namen der Anfrage in der Liste, um die Anfrage zu öffnen, oder klicken Sie auf das Symbol **X**, um die Bestätigung zu schließen.
+1. (Optional) Klicken Sie auf **Ihre Anfrage anzeigen** in der Bestätigungsnachricht oder den Namen der Anfrage in der Liste, um die Anfrage zu öffnen, oder klicken Sie auf das Symbol **X**, um die Bestätigung zu schließen.
 1. (Optional) Um zu verwalten, wie die Informationen in der Anfragenliste angezeigt werden, aktualisieren Sie die folgenden Ansichtselemente für die Liste:
 
    * Ansicht
@@ -277,7 +281,7 @@ Durch Aktivieren dieser Einstellung werden die Workfront Planning-Anfrageformula
    * Zellen formatieren
    * Zeilenhöhe
 
-   Weitere Informationen finden Sie unter [Verwenden erweiterter Listen](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
+   Weitere Informationen finden Sie unter [Erweiterte Listen verwenden](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
 
 1. Klicken Sie auf den Namen einer Anfrage in der Liste.
 
@@ -286,7 +290,7 @@ Durch Aktivieren dieser Einstellung werden die Workfront Planning-Anfrageformula
    ![Seite mit Kommentar anfordern](assets/new-request-page-with-comment.png)
 
 1. (Optional) Geben Sie einen Kommentar im Bereich **Kommentare** ein.
-1. (Optional und bedingt) Wenn die Anfrage darauf wartet, genehmigt zu werden, und Sie die Anfrage geöffnet haben, klicken Sie entweder auf das **Mehr**-Symbol ![Mehr &#x200B;](assets/more-menu.png) rechts neben dem Anfragenamen und dann auf **Bearbeiten** oder doppelklicken Sie auf Felder in der Anfrage, um sie zu bearbeiten.
+1. (Optional und bedingt) Wenn die Anfrage darauf wartet, genehmigt zu werden, und Sie die Anfrage geöffnet haben, klicken Sie entweder auf das Symbol **Mehr** ![Menü](assets/more-menu.png) rechts neben dem Anfragenamen und dann auf **Bearbeiten** oder doppelklicken Sie auf die Felder in der Anfrage, um sie zu bearbeiten.
 
    >[!NOTE]
    >
@@ -294,21 +298,21 @@ Durch Aktivieren dieser Einstellung werden die Workfront Planning-Anfrageformula
    >* Das Bearbeiten einer Anfrage ist nur möglich, wenn ein Datensatz noch nicht erstellt wurde und die Anfrage auf Genehmigung wartet.
    >* Einige Felder sind schreibgeschützt und können nicht bearbeitet werden.
    >* Sie können eine Anfrage nicht mehr bearbeiten, nachdem ein Datensatz daraus erstellt wurde.
-   >* <span class="preview">Wenn es einen Konflikt in den ausgewählten Werten eines von der Anfrage abhängigen Felds gibt, müssen Sie den Konflikt lösen, bevor Sie die Anfrage speichern können.</span>
+   >* <span class="preview">Wenn es einen Konflikt in den ausgewählten Werten eines abhängigen Felds von der Anfrage gibt, müssen Sie den Konflikt lösen, bevor Sie die Anfrage speichern können.</span>
 
-1. (Optional) Klicken Sie nach Bearbeiten der Anfrage auf **Änderungen übermitteln**.
-1. (Bedingt) Wenn das Anfrageformular nicht mit einer Genehmigung verknüpft ist oder die Anfrage genehmigt wurde, klicken Sie auf den Namen der Anfrage und dann auf den Namen des Datensatzes im Feld **Erstelltes** Objekt“.
+1. (Optional) Klicken Sie nach der Bearbeitung der Anfrage auf **Änderungen übermitteln**.
+1. (Bedingt) Wenn das Anfrageformular nicht mit einer Genehmigung verknüpft ist oder die Anfrage genehmigt wurde, klicken Sie auf den Namen der Anfrage und dann auf den Namen des Datensatzes im Feld **Erstelltes Objekt**.
 
    Die Seite des Datensatzes wird in Workfront Planning geöffnet.
 
    >[!TIP]
    >
-   >* Wenn das Primärfeld des Datensatzes im Anfrageformular nicht aktualisiert wurde, wird der Name des Datensatzes im Datensatzfeld der Anfrage als „Nicht **&quot;**.
+   >* Wenn das Primärfeld des Datensatzes im Anfrageformular nicht aktualisiert wurde, wird der Name des Datensatzes im Datensatzfeld der Anfrage als **Ohne Titel** angezeigt.
    >
    >* Wenn das Anfrageformular mit einer Genehmigung verknüpft ist, muss die Genehmigung erteilt werden, bevor Sie auf den Datensatz auf der Anfrageseite zugreifen können. Der Datensatz wird erst erstellt, wenn die Genehmigung erteilt wurde.
    >  Informationen zum Genehmigen von Anfragen finden Sie unter [Genehmigen einer Anfrage in Adobe Workfront Planning](/help/quicksilver/planning/requests/approve-request.md).
 
-1. (Optional) Klicken Sie auf den Namen des **Datensatztyps**.
+1. (Optional) Klicken Sie auf den Namen des Datensatztyps **1.**
 
    Die Seite „Datensatztyp“ wird in Workfront Planning geöffnet.
 
@@ -342,37 +346,37 @@ Sie können eine Anfrage senden, wenn Sie neue Datensätze von einer Datensatzty
 {{step1-to-planning}}
 
 1. Klicken Sie auf die Karte für einen Arbeitsbereich und dann auf die Karte für einen Datensatztyp, über den Sie Zugriff zum Erstellen von Datensätzen haben.
-1. Klicken Sie in einer beliebigen Ansicht auf der Seite „Datensatztyp“ auf Neuer Datensatz und dann auf **Anfrage senden**.
+1. Klicken Sie in einer beliebigen Ansicht auf der Seite „Datensatztyp“ auf „Neuer Datensatz“ und dann auf **Anforderung senden**.
 
    >[!TIP]
    >
-   >Anfrageformulare müssen erstellt und veröffentlicht werden, bevor die Option **Senden einer Anfrage** zur Funktion **Neuer Datensatz** hinzugefügt wird.
+   >Anfrageformulare müssen erstellt und veröffentlicht werden, bevor die Option **Anfrage senden** zur Funktion **Neuer Datensatz** hinzugefügt wird.
 
 1. Klicken Sie auf **Fortfahren**.
 
-1. (Bedingt) Wenn der Datensatztyp über mehr als ein Anfrageformular verfügt, klicken Sie auf das Anfrageformular, das Sie im Feld **Neue Anfrage** verwenden möchten.
+1. (Bedingt) Wenn der Datensatztyp über mehr als ein Anfrageformular verfügt, klicken Sie im Feld **Neue Anfrage** auf das Anfrageformular, das Sie verwenden möchten.
 
    Das Anfrageformular wird geöffnet.
 1. Eingabe aller Informationen in alle verfügbaren Felder starten
 
-   Oder klicken Sie **Formular ausfüllen**, damit KI das Formular für Sie ausfüllt. Workfront füllt die Formularfelder basierend auf Informationen aus früheren Anfragen aus.
+   Oder klicken Sie auf **Formular ausfüllen**, damit KI das Formular für Sie ausfüllt. Workfront füllt die Formularfelder basierend auf Informationen aus früheren Anfragen aus.
 
    >[!TIP]
    >
-   >Wenn Ihr Unternehmen das Ausfüllen **KI-Formulars** Bereich „Systemvoreinstellungen“ zulässt, können Sie Dokumente als Eingabeaufforderungen hochladen. KI verwendet diese Dokumente, um das Formular auszufüllen, und Sie können die KI-Vorschläge akzeptieren oder ablehnen, bevor Sie die Anfrage senden.
+   >Wenn Ihr Unternehmen das Ausfüllen des **KI-Formulars** im Bereich „Systemvoreinstellungen“ zulässt, können Sie Dokumente als Eingabeaufforderungen hochladen. KI verwendet diese Dokumente, um das Formular auszufüllen, und Sie können die KI-Vorschläge akzeptieren oder ablehnen, bevor Sie die Anfrage senden.
    >
-   >Anweisungen finden Sie unter [Verwenden von Formularausfüllen mit KI zum Ausfüllen einer Anfrage mithilfe von Eingabeaufforderungen oder Dokumenten](/help/quicksilver/manage-work/requests/create-requests/autofill-from-prompt-document.md).
+   >Anweisungen finden Sie unter [Verwenden von Form Fill powered by AI zum Ausfüllen einer Anfrage mithilfe von Eingabeaufforderungen oder Dokumenten](/help/quicksilver/manage-work/requests/create-requests/autofill-from-prompt-document.md).
 
 
-1. Klicken Sie **Senden-Anfrage**.
+1. Klicken Sie auf **Anfrage senden**.
 
    Die Anfrage wird gesendet.
 
 1. (Optional) Klicken Sie auf eine der folgenden Optionen:
 
    * **Senden Sie eine weitere Anfrage**, um ein neues Formular zu öffnen.
-   * **Ihre Anfrage anzeigen** um Ihre neue Anfrage zu öffnen.
-   * Das **X**-Symbol oben rechts im Feld, um zur Seite „Datensatztyp“ zurückzukehren.
+   * **Ihre Anfrage anzeigen**, um Ihre neue Anfrage zu öffnen.
+   * Das Symbol **X** in der rechten oberen Ecke des Felds, um zur Seite „Datensatztyp“ zurückzukehren.
 
    Wenn mit Ihrer Anfrage keine Genehmigung verbunden ist, wurde dem in Schritt 2 ausgewählten Datensatztyp ein Datensatz hinzugefügt. <!--accurate??-->
 
@@ -381,7 +385,7 @@ Sie können eine Anfrage senden, wenn Sie neue Datensätze von einer Datensatzty
 
 Die Informationen in diesem Abschnitt gelten nur für Personen, die eine Anfrage über einen freigegebenen Link senden und möglicherweise kein Workfront-Konto haben.
 
-Externe Personen können nicht auf interne Bereiche von Workfront zugreifen, z **B. &quot;**&quot; oder **Startseite**.
+Externe Personen können nicht auf interne Bereiche in Workfront zugreifen, z. B. **Anfragen** oder **Home**.
 
 1. Navigieren Sie zu dem Link, der von einem Workfront Planning-Datensatztyp für Sie freigegeben wurde.
 
@@ -389,7 +393,7 @@ Externe Personen können nicht auf interne Bereiche von Workfront zugreifen, z *
 
    >[!TIP]
    >
-   >   Wenn das Feld **Betreff** verfügbar ist, wird es nach dem Senden der Anfrage in Workfront Planning nicht angezeigt.
+   >   Wenn das Feld **Betreff** verfügbar ist, wird es nach dem Senden der Anfrage in Workfront Planning nicht mehr angezeigt.
    >
    >Es wird empfohlen, so viele Felder wie möglich in Ihrer Anfrage zu aktualisieren, damit der neue Datensatz identifizierbar wird, wenn er zum Datensatztyp in Workfront Planning hinzugefügt wird.
 
@@ -399,7 +403,7 @@ Externe Personen können nicht auf interne Bereiche von Workfront zugreifen, z *
 
    Wenn das Formular mit einer Genehmigung verknüpft ist, muss es genehmigt werden, bevor ein Datensatz erstellt werden kann.
 
-1. (Optional) Klicken Sie auf **Weitere Anfrage senden**, um über denselben freigegebenen Link eine weitere Anfrage hinzuzufügen.
+1. (Optional) Klicken Sie auf **Eine weitere Anfrage einreichen**, um über denselben freigegebenen Link eine weitere Anfrage hinzuzufügen.
 
    * Wenn das Anfrageformular nicht mit einer Genehmigung verknüpft war, wird die Anfrage der Liste Anfragen im Bereich Workfront-Anfragen und im Widget Meine Anfragen auf der Startseite hinzugefügt und ein neuer Datensatz wird zu dem mit dem Formular verknüpften Datensatztyp hinzugefügt. Dies ist nur verfügbar, wenn Sie sich bei Workfront anmelden.
 
@@ -420,24 +424,24 @@ Externe Personen können nicht auf interne Bereiche von Workfront zugreifen, z *
 
    ODER
 
-   Klicken Sie [Weitere Anfrage senden](https://pulsar.devtest.workfront-dev.com/intake/6740a1ff44bf3a5600cf4481/request), um das Anfrageformular zu öffnen und eine neue Anfrage hinzuzufügen.
+   Klicken Sie auf [Weitere Anfrage einreichen](https://pulsar.devtest.workfront-dev.com/intake/6740a1ff44bf3a5600cf4481/request), um das Anfrageformular zu öffnen und eine neue Anfrage hinzuzufügen.
 
    Die Seite mit den Anfragedetails wird geöffnet.
 
    ![Seite mit Kommentar anfordern](assets/new-request-page-with-comment.png)
 
 1. (Optional) Geben Sie einen Kommentar im Bereich **Kommentare** ein.
-1. (Bedingt) Wenn das Anfrageformular nicht mit einer Genehmigung verknüpft ist oder die Anfrage genehmigt wurde, klicken Sie auf den Namen der Anfrage und dann auf den Namen des Datensatzes im Feld **Erstelltes** Objekt“.
+1. (Bedingt) Wenn das Anfrageformular nicht mit einer Genehmigung verknüpft ist oder die Anfrage genehmigt wurde, klicken Sie auf den Namen der Anfrage und dann auf den Namen des Datensatzes im Feld **Erstelltes Objekt**.
 
    Die Seite des Datensatzes wird in Workfront Planning geöffnet.
 
    >[!TIP]
    >
-   >* Wenn der Datensatzname nicht zum Anfrageformular hinzugefügt wurde, wird der Name des Datensatzes im Datensatzfeld der Anfrage als „Nicht **&quot;**.
+   >* Wenn der Datensatzname nicht zum Anfrageformular hinzugefügt wurde, wird der Name des Datensatzes im Datensatzfeld der Anfrage als **Nicht benannt** angezeigt.
    >
    >* Wenn das Anfrageformular mit einer Genehmigung verknüpft ist, muss die Genehmigung erteilt werden, bevor Sie auf den Datensatz auf der Anfrageseite zugreifen können.
 
-1. (Optional) Klicken Sie auf den Namen **Objekttyp**.
+1. (Optional) Klicken Sie auf den Namen des **Objekttyps**.
 
    Die Seite „Datensatztyp“ wird in Workfront Planning geöffnet.
 
@@ -471,13 +475,13 @@ Wenn Sie eine Planungsanfrage löschen, treten folgende Dinge auf:
 
 Das Löschen von Planungsanfragen aus einer Liste ähnelt dem Löschen von Workfront-Anfragen.
 
-Weitere Informationen finden Sie [Löschen einer gesendeten Anfrage oder eines Anfrageentwurfs](/help/quicksilver/manage-work/requests/create-requests/delete-request-draft.md).
+Weitere Informationen finden Sie unter [Gesendete Anfrage oder Anfrageentwurf löschen](/help/quicksilver/manage-work/requests/create-requests/delete-request-draft.md).
 
 So löschen Sie eine Planungsanfrage nach dem Öffnen der Anfrage:
 
 1. Öffnen Sie eine Planungsanfrage, indem Sie in der Anfragenliste auf den entsprechenden Namen klicken.
-1. Klicken Sie auf das **Mehr**-Symbol ![Mehr &#x200B;](assets/more-menu.png) rechts neben dem Anfragenamen und klicken Sie dann auf **Löschen**.
-1. Klicken Sie **Löschen** im Feld **Dauerhaft löschen** zur Bestätigung.
+1. Klicken Sie auf das Symbol **Mehr** ![Menü erweitern](assets/more-menu.png) rechts neben dem Namen der Anfrage und dann auf **Löschen**.
+1. Klicken Sie zur Bestätigung im Feld **Dauerhaftes Löschen** auf **Löschen**.
 
    Die Anfrage wurde gelöscht und kann nicht wiederhergestellt werden.
 

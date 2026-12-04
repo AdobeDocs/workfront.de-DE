@@ -30,21 +30,21 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '1009'
-ht-degree: 3%
+source-wordcount: '1272'
+ht-degree: 2%
 ---
 # Überblick über den Zugriff auf Adobe Workfront-Planung
 
 <!--do not use the snippet for IMPORTANT , as it links to this article-->
 
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">Die hervorgehobenen Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Sie ist nur in der Vorschau -Umgebung für alle Kunden verfügbar. Nach der Veröffentlichung in der Vorschau sind dieselben Funktionen auch monatlich in der Produktionsumgebung für Kunden verfügbar, die schnelle Versionen aktiviert haben. </span>
+
+<span class="preview">Informationen zu Schnellversionen finden Sie unter [Aktivieren oder Deaktivieren von Schnellversionen für Ihre Organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
 
 >[!IMPORTANT]
 >
@@ -53,7 +53,7 @@ ht-degree: 3%
 >
 >Dieser Artikel enthält allgemeine Informationen zu Workfront Planning, wenn Kunden auch ein Workfront- oder Workflow-Paket erwerben.
 >
->Eine vollständige Liste der Artikel mit Dokumentationen zu Workfront Planning finden Sie unter [Allgemeine Informationen und Artikelindex für Adobe Workfront Planning](/help/quicksilver/planning/planning-information.md).
+>Eine vollständige Liste der Artikel mit Dokumentationen zur Workfront-Planung finden Sie unter [Allgemeine Informationen und Artikelindex für Adobe Workfront Planning](/help/quicksilver/planning/planning-information.md).
 >
 >Informationen zu Workfront Planning als eigenständiges Produkt finden Sie unter [Erste Schritte mit Adobe Workfront Planning als eigenständiges Produkt](/help/quicksilver/planning/planning-sta/planning-sta-overview.md).
 
@@ -120,7 +120,7 @@ Sie müssen über die folgenden Zugriffsrechte verfügen, um Workfront Planning 
    <li><p>Beitragen oder höhere Berechtigungen für Ansichten, die Sie nicht erstellt haben, zum Bearbeiten, Löschen und Freigeben</p>
    </li>
     <li><p>Planungsadministratoren können Workspaces verwalten, die sie nicht erstellt haben. </p></li>
-    <li><p>Planning-Administratoren können nicht auf Ansichten zugreifen, die sie nicht erstellt haben. </p></li></ul>
+    <li><p>Planungsadministratoren können nicht auf Ansichten zugreifen, die sie nicht erstellt haben. </p></li></ul>
    <p>Informationen zu Freigabeberechtigungen für Workfront Planning-Objekte finden Sie unter  
    <a href="/help/quicksilver/planning/access/sharing-permissions-overview.md">Übersicht über Freigabeberechtigungen in Adobe Workfront Planning</a> 
    </td>
@@ -128,11 +128,17 @@ Sie müssen über die folgenden Zugriffsrechte verfügen, um Workfront Planning 
    <tr>
    <td role="rowheader"><p>Layout-Vorlage</p></td>
    <td> 
-   <p>Für Planning Standard-Benutzer und -Administratoren sind die Planungsbereiche standardmäßig aktiviert.</p>
-   <p> Benutzenden mit einer Lizenz für Workflow-Light oder Planning Contributor muss eine Layout-Vorlage zugewiesen werden, die die Planungsoption in den folgenden Bereichen enthält:</p>
-   <ul><li>Hauptmenü</li>
-   <li>Linkes Bedienfeld mit Projekten, Portfolios und Programmen</li>
-   </ul>   
+   <p>In der Produktionsumgebung:</p>
+   <ul><li>Für Benutzer und Administratoren von Workflow Standard sind die Planungsbereiche standardmäßig aktiviert</li>
+   <li><p> Benutzenden mit einer Workflow-Light- oder Mitwirkendenlizenz muss eine Layout-Vorlage zugewiesen werden, die die Option Planung im Hauptmenü und im linken Bereich mit Projekten, Portfolios und Programmen enthält</li></ul>
+
+<div class="preview">
+
+<p>In der Vorschau-Umgebung:</p>
+   <ul><li>Für Planning Standard-Benutzer und -Administratoren sind die Planungsbereiche standardmäßig aktiviert</li>
+   <li><p> Benutzern mit einer Lizenz für Planning Light oder Contributor muss eine Layout-Vorlage zugewiesen werden, die die Option Planning im Hauptmenü und im linken Bereich von Projekten, Portfolios und Programmen enthält</li></ul>
+
+</div>
    </td>
   </tr>
  </tbody>
@@ -158,15 +164,15 @@ Benutzenden müssen beide Lizenztypen ihrer Zugriffsebene zugewiesen sein, um au
 
 Sie können einer Zugriffsebene die folgenden Planning-Lizenzen zuweisen:
 
-* **Planungsstandard**: Gewähren Sie Benutzern diesen Zugriff, wenn sie alle Planning-Objekte erstellen und verwalten müssen, ohne Administrator zu sein.
-* **Planning-Mitwirkender**: Erteilen Sie Benutzern diesen Zugriff, wenn sie zu Datensätzen beitragen müssen, aber keine Planning-Objekte erstellen müssen.
+* **Planungsstandard**: Erteilen Sie Benutzern diesen Zugriff, wenn sie alle Planning-Objekte erstellen und verwalten müssen, ohne Administrator zu sein.
+* **Planender**: Erteilen Sie Benutzern diesen Zugriff, wenn sie zu Datensätzen beitragen müssen, aber keine Planungsobjekte erstellen müssen.
 
   >[!TIP]
   >
   >Der Lizenztyp „Planning Contributor“ ist nicht verfügbar, wenn Ihr Unternehmen ungleiche Lizenzen für Workflow und Planung erworben hat.
 
 
-* **Keine**: Wenn Sie diesen Planning-Lizenztyp zuweisen, entfernen Sie speziell den gesamten Planning-Zugriff für die Benutzer, die dieser Zugriffsebene zugewiesen sind.
+* **Keine**: Wenn Sie diesen Planning-Lizenztyp zuweisen, entfernen Sie ausdrücklich alle Planning-Zugriffsrechte für die Benutzer, die dieser Zugriffsebene zugewiesen sind.
 
   >[!IMPORTANT]
   >
@@ -178,7 +184,7 @@ Sie können einer Zugriffsebene die folgenden Planning-Lizenzen zuweisen:
   >
   >Der Workflow-Lizenztyp darf nicht leer sein, wenn Benutzende auf „Workflow“ oder „Planung“ zugreifen müssen.
 
-Weitere Informationen finden Sie unter [Lizenztyp - Übersicht bei Verwendung von Adobe Workfront Planning](/help/quicksilver/planning/access/license-type-overview.md).
+Weitere Informationen finden Sie unter [Übersicht über den Lizenztyp bei Verwendung von Adobe Workfront Planning](/help/quicksilver/planning/access/license-type-overview.md).
 
 ## Zugriffsebene konfigurieren
 
@@ -188,7 +194,7 @@ Informationen zum Konfigurieren des Zugriffs in Workfront finden Sie unter [Erst
 
 Lizenzen können Benutzern zugewiesen werden, wenn diese beim Bearbeiten oder Erstellen eine Zugriffsebene erhalten.
 
-Weitere Informationen finden Sie [Bearbeiten des Benutzerprofils](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md).
+Weitere Informationen finden Sie unter [Benutzerprofil bearbeiten](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md).
 
 ## Berechtigungen erteilen
 
@@ -203,37 +209,61 @@ Weitere Informationen finden Sie unter [Übersicht über Freigabeberechtigungen 
 
 Ihr Adobe Workfront-Lizenztyp verwendet Ihren Workfront Planning-Lizenztyp und Ihre Planning-Berechtigungen, um Ihnen Zugriff zum Anzeigen, Bereitstellen oder Verwalten von Workfront Planning-Objekten zu gewähren.
 
-Informationen dazu, wie sich Lizenztypen auf Berechtigungsebenen für Workfront Planning-Objekte auswirken, finden Sie [Lizenztyp - Übersicht bei Verwendung von Adobe Workfront Planning](/help/quicksilver/planning/access/license-type-overview.md).
+Informationen dazu, wie sich Lizenztypen auf Berechtigungsebenen für Workfront Planning-Objekte auswirken, finden Sie unter [Übersicht über Lizenztypen bei Verwendung von Adobe Workfront Planning](/help/quicksilver/planning/access/license-type-overview.md).
 
 ## Freigeben des Planungsbereichs mithilfe einer Layout-Vorlage
 
 <!--First, contact your account manager to obtain access to the current Workfront Planning program.-->
 
-Für Standardbenutzer und Systemadministratoren sind die Planungsbereiche in den folgenden Bereichen standardmäßig aktiviert:
+Die folgenden Szenarien sind vorhanden:
 
-* Hauptmenü
-* Linker Bereich mit Projekten, Portfolios oder Programmen
+* In der Produktionsumgebung:
 
-Ihr Systemadministrator muss Ihnen die Planungsbereiche hinzufügen, falls Sie über eine andere Workfront-Lizenz verfügen und zu den Workfront-Planungsarbeiten beitragen müssen.
+  * Für Benutzer mit einer Lizenz für Workflow Standard oder Systemadministrator sind die Planungsbereiche in den folgenden Bereichen standardmäßig aktiviert:
 
-Der Administrator kann die Option Planung den folgenden Bereichen hinzufügen, indem er Sie ändert und einer Layoutvorlage zuweist:
+    * Hauptmenü
+    * Linker Bereich mit Projekten, Portfolios oder Programmen
 
-* Hauptmenü
-* Landingpage
-* Linkes Bedienfeld für Projekte, Portfolios und Programme
-* Nadeln
+  * Für alle anderen lizenzierten Workflow-Benutzenden kann der Workfront-Administrator die Planungsoption zu den folgenden Bereichen hinzufügen, indem er sie ändert und einer Layout-Vorlage zuweist:
+
+    * Hauptmenü
+    * Landingpage
+    * Linkes Bedienfeld für Projekte, Portfolios und Programme
+    * Nadeln
+
+<div class="preview">
+
+* In der Vorschau-Umgebung bestimmt Ihre Workflow-Lizenz nicht Ihren Zugriff auf Planning. Stattdessen haben folgende Benutzer je nach ihrer Planning-Lizenz und den ihnen zugewiesenen Layout-Vorlagen möglicherweise folgenden Zugriff auf Planning:
+
+  * Der Zugriff aller Benutzer auf Planning wird durch die ihnen zugewiesene Layout-Vorlage bestimmt. Wenn Planungsbereiche in der zugewiesenen Layoutvorlage enthalten sind, können sie unabhängig von ihrer Planungslizenz auf Planning zugreifen.
+  * Wenn Benutzenden keine Layoutvorlage zugewiesen ist, bestimmt Workfront anhand ihrer Planning-Lizenz, wer Zugriff auf die Planning Areas hat:
+
+    * Für Benutzer mit einer Lizenz für Planning Standard oder Systemadministrator sind die Planungsbereiche in den folgenden Bereichen standardmäßig aktiviert:
+
+      * Hauptmenü
+      * Linker Bereich mit Projekten, Portfolios oder Programmen
+
+    * Alle anderen Planning-lizenzierten Benutzer haben standardmäßig keinen Planning-Zugriff. Sie müssen einer Layout-Vorlage zugewiesen werden, die Zugriff auf die folgenden Bereiche bietet:
+
+      * Hauptmenü
+      * Landingpage
+      * Linkes Bedienfeld für Projekte, Portfolios und Programme
+      * Nadeln
+
+
+</div>
 
 So fügen Sie Workfront Planning-Bereiche zu Benutzern Ihrer Workfront-Instanz hinzu oder entfernen sie daraus:
 
 1. Melden Sie sich bei **Workfront** als Workfront-Administrator an.
 
-1. Wechseln Sie **Hauptmenü** > **Setup** > **Schnittstelle** > **Layoutvorlagen** und öffnen oder erstellen Sie eine Layoutvorlage.
+1. Wechseln Sie zum **Hauptmenü** > **Setup** > **Benutzeroberfläche** > **Layout-Vorlagen** und öffnen oder erstellen Sie eine Layout-Vorlage.
 
    Informationen zum Anpassen einer Layout-Vorlage finden Sie unter [Erstellen und Verwalten von Layout-Vorlagen](/help/quicksilver/administration-and-setup/customize-workfront/use-layout-templates/create-and-manage-layout-templates.md).
 
 1. Weisen Sie die Layout-Vorlage den Benutzern zu, die Zugriff auf Workfront Planning haben möchten.
 
-   Weitere Informationen finden Sie unter [Zuweisen von Benutzern zu einer Layout-Vorlage](/help/quicksilver/administration-and-setup/customize-workfront/use-layout-templates/assign-users-to-layout-template.md).
+   Weitere Informationen finden Sie unter [Benutzer einer Layout-Vorlage zuweisen](/help/quicksilver/administration-and-setup/customize-workfront/use-layout-templates/assign-users-to-layout-template.md).
 
    Alle Benutzenden, die der Vorlage zugewiesen sind, können jetzt im Hauptmenü auf Workfront Planning zugreifen.
 

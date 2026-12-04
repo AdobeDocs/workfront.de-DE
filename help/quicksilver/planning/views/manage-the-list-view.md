@@ -20,9 +20,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '2096'
+source-wordcount: '2189'
 ht-degree: 1%
 ---
 
@@ -127,6 +127,10 @@ Weitere Informationen zu Zugriffsanforderungen für Workfront finden Sie unter [
 
 ## Verwalten einer Listenansicht {#manage-a-list-view}
 
+>[!NOTE]
+>
+>Nicht alle Bereiche, die in einer Listenansicht angezeigt werden, weisen alle in diesem Abschnitt beschriebenen Elemente auf.
+
 Workfront Planning-Listenansichten ähneln den erweiterten Listen von Workfront. Die meisten Elemente aus erweiterten Ansichten sind auch in Listenansichten in Workfront Planning vorhanden.
 
 Weitere Informationen finden Sie unter [Erweiterte Listen verwenden](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
@@ -181,14 +185,17 @@ Removed - more direct steps below:
       >[!TIP]
       >
       >Ansichten werden im gesamten System gemeinsam genutzt. Wenn Sie eine Projektansicht für einen Datensatztyp erstellen, können Sie sie für andere Datensatztypen anzeigen, die verbundene Projekte anzeigen.
-      ><!--<span class="preview">You can create custom sections for your views. For more information, see [Manage record views](/help/quicksilver/planning/views/manage-record-views.md). </span>-->
+      ><span class="preview">Sie können benutzerdefinierte Abschnitte für Ihre Ansichten erstellen. Weitere Informationen finden Sie unter [Datensatzansichten verwalten](/help/quicksilver/planning/views/manage-record-views.md). </span>
 
-   1. Bewegen Sie den Mauszeiger über den Namen einer vorhandenen Ansicht und klicken Sie auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png). Klicken Sie dann auf eine der folgenden Optionen:
-      * **Umbenennen**, um der Ansicht einen neuen Namen zu geben
-      * **Freigeben**, um die Ansicht für andere freizugeben. Wenn jemand eine Ansicht für Sie freigibt, wird sie im Bereich **Freigegebene Ansichten** des Dropdown-Menüs „Ansichten“ angezeigt.
-      * **Löschen**, um die Ansicht zu löschen.
-      * **Mit Voreinstellungen kopieren** <span class="preview"><!--or **Copy with my changes**</span>-->, um die Ansicht mit den von Ihnen vorgenommenen Änderungen zu kopieren, anstatt die ursprüngliche Ansicht zu kopieren, die für Sie freigegeben wurde. Dies ist nur für Systemansichten und freigegebene Ansichten verfügbar.
-        <!--* <span class="preview">**Copy**, to copy the view</span>-->
+   1. Bewegen Sie den Mauszeiger über den Namen einer vorhandenen Ansicht und klicken Sie auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png). Klicken Sie dann je nach der Art der Ansichten, auf die Sie zugreifen, auf eine der folgenden Optionen:
+      * **Umbenennen**, um der Ansicht einen neuen Namen zu geben. Dies ist nur für **Meine Ansichten** verfügbar.
+      * **Freigeben**, um die Ansicht für andere freizugeben. Wenn jemand eine Ansicht für Sie freigibt, wird sie im Bereich **Freigegebene Ansichten** des Dropdown-Menüs „Ansichten“ angezeigt. Verfügbar für **Meine Ansichten** und **Freigegebene Ansichten**.
+      * **Löschen**, um die Ansicht zu löschen. Nicht verfügbar für **Systemansichten**.
+      * <span class="preview">**Kopieren**, um die Ansicht zu kopieren.</span>
+      * **Mit Voreinstellungen kopieren** <span class="preview">oder **Mit meinen Änderungen kopieren**</span>, um die Ansicht mit den von Ihnen vorgenommenen Änderungen zu kopieren, anstatt die ursprüngliche Ansicht zu kopieren, die für Sie freigegeben wurde. Dies ist nur in **Systemansichten** und **Freigegebenen Ansichten** verfügbar.
+      * <span class="preview">In Abschnitt verschieben, um die Ansicht in einen vorhandenen oder einen von Ihnen erstellten Abschnitt zu verschieben. Weitere Informationen finden Sie unter [Datensatzansichten verwalten](/help/quicksilver/planning/views/manage-record-views.md). </span>
+
+
 
       >[!NOTE]
       >
@@ -318,7 +325,7 @@ Removed - more direct steps below:
 
    ODER
 
-   Wählen Sie ein oder mehrere Elemente aus, beachten Sie die Aktionsleiste unten in der Liste und klicken Sie dann auf eine der folgenden Aktionen, sofern verfügbar.
+   Select ein oder mehrere Elemente an. Beachten Sie die Aktionsleiste unten in der Liste und klicken Sie dann auf eine der folgenden Aktionen, sofern verfügbar.
 
    Klicken Sie je nachdem, aus welchem Bereich Sie auf die Listenansicht zugreifen, auf eine der folgenden Optionen:
 

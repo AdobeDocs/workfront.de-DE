@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 16e4d70d45e4f312d31f3cd491754820ef0c9b9d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '3223'
+source-wordcount: '3468'
 ht-degree: 2%
 ---
 # Erstellen und Verwalten eines Anfrageformulars in Adobe Workfront-Planung
@@ -59,7 +59,7 @@ Sie können ein Anfrageformular erstellen und es mit einem Datensatztyp in Adobe
 
 In diesem Artikel wird beschrieben, wie ein Workspace-Manager ein Anfrageformular erstellen kann, das mit einem Datensatztyp verknüpft ist.
 
-Weitere Informationen zum Senden einer Anfrage an einen Datensatztyp zum Erstellen eines Datensatzes finden Sie unter [Senden von Adobe Workfront Planning-Anfragen zum Erstellen von Datensätzen](/help/quicksilver/planning/requests/submit-requests.md).
+Informationen zum Senden einer Anfrage an einen Datensatztyp zum Erstellen eines Datensatzes finden Sie unter [Senden von Adobe Workfront Planning-Anfragen zum Erstellen von Datensätzen](/help/quicksilver/planning/requests/submit-requests.md).
 
 ## Zugriffsanforderungen
 
@@ -112,7 +112,7 @@ Es gibt Einschränkungen darin, wie bestimmte Felder im Anfrageformular angezeig
 
 Informationen zum Senden von Workfront-Planungsanfragen finden Sie unter [Senden von Adobe Workfront-Planungsanfragen zum Erstellen von Datensätzen](/help/quicksilver/planning/requests/submit-requests.md).
 
-* Im Folgenden wird beschrieben, wie bestimmte Felder in Anfrageformularen, in von einem Anfrageformular erstellten Datensätzen oder auf der Seite mit den Anfragedetails angezeigt werden:
+* Im Folgenden finden Sie Einschränkungen für die Anzeige bestimmter Felder in Anfrageformularen, in Datensätzen, die von einem Anfrageformular erstellt wurden, oder auf der Seite mit den Anfragedetails:
 
   * Sie können keine Felder der folgenden Typen zu einem Anfrageformular hinzufügen:
 
@@ -132,13 +132,13 @@ Informationen zum Senden von Workfront-Planungsanfragen finden Sie unter [Senden
 
   * Die spezielle Formatierung für die Felder Währung, Zahl und Prozentsatz wird nicht beibehalten. Beispielsweise bleibt die Dezimalgenauigkeit für die Werte dieser Felder in diesen Bereichen nicht erhalten.
   * Personenfeldwerte werden als IDs angezeigt.
-  * Formelfelder, die nicht auf andere Felder oder Berechnungen verweisen, zeigen keine Werte an. Beispiel: Ein Feld mit einer `STRING` Formel zeigt den Wert „K. A.“ an.
+  * Formelfelder, die nicht auf andere Felder oder Berechnungen verweisen, zeigen keine Werte an. Beispiel: Ein Feld mit einer `STRING`-Formel zeigt den Wert „K. A.“ an.
   * Formelfelder, die auf Währungsfelder verweisen, zeigen die Werte ohne Berücksichtigung von Wechselkursen an.
   * Die Werte der Absatzfelder zeigen auf dem Anfrageformular den Wert „K. A.“ an und auf der Seite mit den Anfragedetails werden HTML-Tags anstelle des formatierten Texts angezeigt.
 
 * Sie können keine Anfrageformulare zu globalen Datensatztypen in ihrem sekundären Arbeitsbereich hinzufügen.
 
-  Weitere Informationen finden Sie unter [Übersicht über Workspace-Datensatztypen](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
+  Weitere Informationen finden Sie unter [Übersicht über Workspace-übergreifende Datensatztypen](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
 
 ## Anfrageformular erstellen
 
@@ -156,22 +156,27 @@ Um ein Anfrageformular zu erstellen, müssen Sie Folgendes ausfüllen:
 
    Der Arbeitsbereich wird geöffnet und die Datensatztypen werden als Karten angezeigt.
 
-1. Klicken Sie auf eine Karte vom Typ Datensatz. Weitere Informationen zum Erstellen eines Datensatztyps finden Sie unter [Erstellen von Datensatztypen](/help/quicksilver/planning/architecture/create-record-types.md).
+1. Klicken Sie auf eine Karte vom Typ Datensatz. Informationen zum Erstellen eines Datensatztyps finden Sie unter [Erstellen von Datensatztypen](/help/quicksilver/planning/architecture/create-record-types.md).
 
    Die Seite Datensatztyp wird in der Ansicht geöffnet, auf die Sie zuletzt zugegriffen haben. Standardmäßig wird eine Seite mit dem Datensatztyp in der Listenansicht geöffnet.
 
-1. Klicken Sie auf das **Mehr** Menü ![Mehr](assets/more-menu.png) rechts neben dem Namen des Datensatztyps in der Seitenkopfzeile und dann auf **Anforderungsformular erstellen**, wenn Sie das Formular zum ersten Mal erstellen. Klicken Sie auf **Formulare anfordern**.
+1. Klicken Sie auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png) rechts neben dem Namen des Datensatztyps in der Seitenkopfzeile und dann auf **Anfrageformular erstellen**, wenn Sie das Formular zum ersten Mal erstellen. Klicken Sie auf **Formulare anfordern**.
 
-   Die **Anforderungsformulare** wird geöffnet und die Anforderungen werden in der Listenansicht angezeigt.
+   Die Seite **Anfrageformulare** wird geöffnet, und die Anfragen werden in der Listenansicht angezeigt.
 
-   ![Formular-Seite anfordern](assets/request-forms-in-list-view.png)
+   ![Seite mit Anfrageformularen](assets/request-forms-in-list-view.png)
 
-1. Klicken Sie auf **Neues Anforderungsformular**, um ein neues Formular hinzuzufügen.
+1. Klicken Sie auf **Neues Anfrageformular**, um ein neues Formular hinzuzufügen.
 
-   Das **Anforderungsformular erstellen** wird geöffnet.
+   Das Feld **Anforderungsformular erstellen** wird geöffnet.
 
-1. Aktualisieren Sie **Feld &quot;** erstellen“ den Namen des Anfrageformulars. Standardmäßig lautet der Name des Formulars &quot;**Formular**. <!--check this; you logged a bug to rename it to 'Untitled request form' but was it fixed?-->
-1. (Optional) Fügen Sie **Anfrageformular eine** Beschreibung“ hinzu.
+1. Aktualisieren Sie im Feld **Anfrageformular erstellen** den Namen des Anfrageformulars. Standardmäßig lautet der Name des Formulars **Unbenanntes Formular**. <!--check this; you logged a bug to rename it to 'Untitled request form' but was it fixed?-->
+1. (Empfohlen) Klicken Sie auf das Menü **Mehr** neben dem Namen des Anfrageformulars und dann auf **Umbenennen**, um den Namen zu aktualisieren
+
+   ODER
+
+   <span class="preview">Klicken Sie in der Vorschau-Umgebung im Anfrageformular in das Feld für den Formularnamen, um den Namen zu aktualisieren.</span>
+1. (Optional) Fügen Sie eine **Beschreibung** für das Anfrageformular hinzu.
 
    <!--Not possible yet: The Description is visible when you access the request form from the Requests area of Workfront.-->
 
@@ -179,7 +184,7 @@ Um ein Anfrageformular zu erstellen, müssen Sie Folgendes ausfüllen:
 
    Der Builder für Anfragen für den ausgewählten Datensatztyp wird auf der Registerkarte **Formular** geöffnet.
 
-   ![Kampagnen-Anfrage Formular - Bearbeitungsmodus](assets/campaigns-request-form-edit-mode.png)
+   ![Bearbeitungsmodus für Kampagnenanfragen](assets/campaigns-request-form-edit-mode.png)
 
    Das Anfrageformular enthält standardmäßig die folgenden Informationen:
 
@@ -188,43 +193,43 @@ Um ein Anfrageformular zu erstellen, müssen Sie Folgendes ausfüllen:
      Die im Anfrageformular enthaltenen Felder sind für alle sichtbar, die eine Anfrage an diesen Datensatztyp senden.
 
    * **Standardabschnitt**: Dies ist der standardmäßige Abschnittsumbruch, den Workfront auf das Anfrageformular anwendet. Alle Datensatzfelder werden im Bereich **Standardabschnitt** angezeigt.
-   * **Betreff** Feld: Das Feld, das die Anfrage in Workfront identifiziert. Die Konfiguration und der Wert des Felds **Betreff** können nicht bearbeitet werden.
+   * Feld **Betreff**: Das Feld, das die Anfrage in Workfront identifiziert. Die Konfiguration und der Wert des Felds **Betreff** können nicht bearbeitet werden.
 
      >[!NOTE]
      >
-     >* Das **Betreff** Feld erfordert einen Wert, wenn er im Anfrageformular sichtbar ist. Sie können jedoch bei Bedarf das Feld **Betreff** entfernen. Anfordernde sehen es nicht im Formular, wenn sie die Anfrage senden.
-     >* Wenn das **Betreff**-Feld in einem Anfrageformular fehlt, aber ein Namensfeld für den Namen des zukünftigen Datensatzes vorhanden ist, wird dem Namen der Anfrage automatisch derselbe Name zugewiesen wie dem erstellten Datensatz.
-     >* Wenn sowohl das **Betreff** als auch das **Name**-Feld im Anfrageformular fehlen, wird die Anfrage nach dem folgenden Muster benannt: `< Request form name > < Entry date of the request >`; der Datensatz heißt **Ohne Titel**.
-     >* Um die Informationen des **Betreffs** in Workfront Planning anzuzeigen, können Sie das Verbindungsfeld **Original-Anfrage** zu dem Datensatztyp hinzufügen, der mit dem Anfrageformular verknüpft ist. Weitere Informationen finden Sie unter [Verbinden von Datensatztypen](/help/quicksilver/planning/architecture/connect-record-types.md).
+     >* Für das Feld **Betreff** ist ein Wert erforderlich, wenn er im Anfrageformular sichtbar ist. Sie können jedoch bei Bedarf das Feld **Betreff** entfernen. Anfordernde sehen es nicht im Formular, wenn sie die Anfrage senden.
+     >* Wenn in einem Anfrageformular das Feld **Betreff** fehlt, aber ein Namensfeld für den Namen des zukünftigen Datensatzes vorhanden ist, wird dem Namen der Anfrage automatisch derselbe Name zugewiesen wie dem erstellten Datensatz.
+     >* Wenn sowohl das Feld **Betreff** als auch das Feld **Name** im Anfrageformular fehlen, wird die Anfrage nach dem folgenden Muster benannt: `< Request form name > < Entry date of the request >`. Der Datensatz heißt **Nicht benannt**.
+     >* Um die Informationen des Felds **Betreff** in Workfront Planning anzuzeigen, können Sie das Verbindungsfeld **Ursprüngliche Anfrage** zu dem Datensatztyp hinzufügen, der mit dem Anfrageformular verknüpft ist. Weitere Informationen finden Sie unter [Verbinden von Datensatztypen](/help/quicksilver/planning/architecture/connect-record-types.md).
 
 
-1. (Optional) Bewegen Sie den Mauszeiger über die Felder im Formular, die Sie entfernen möchten, und klicken Sie dann auf das Symbol **x**, um sie zu entfernen. Sie werden der Registerkarte **Felder** links neben dem Formular hinzugefügt.
+1. (Optional) Bewegen Sie den Mauszeiger über alle Felder im Formular, die Sie entfernen möchten, und klicken Sie dann auf das Symbol **x**, um sie zu entfernen. Sie werden der Registerkarte **Felder** links neben dem Formular hinzugefügt.
 
-1. (Optional) Gehen Sie wie **vor, um den** „Standardabschnitt“ aus dem Formular zu entfernen:
+1. (Optional) Gehen Sie wie folgt vor, um den **Standardabschnitt** aus dem Formular zu entfernen:
 
    1. Entfernen Sie alle Felder aus dem **Standardabschnitt**.
-   1. Klicken Sie auf **Inhaltselemente** und fügen Sie einen neuen Abschnitt und dann einen Namen für den Abschnitt hinzu.
+   1. Klicken Sie auf die Registerkarte **Inhaltselemente** und fügen Sie einen neuen Abschnitt und dann einen Namen für den Abschnitt hinzu.
    1. Fügen Sie Felder zum neuen Abschnitt hinzu.
-   1. Klicken Sie auf das **x**-Symbol, um den **Standardabschnitt“** entfernen.
+   1. Klicken Sie auf das Symbol **x**, um den **Standardabschnitt** zu entfernen.
 1. Klicken Sie auf ein beliebiges Feld und verwenden Sie dann die Steuerelemente im rechten Bereich im Formular, um ihre Größe oder eine der folgenden Informationen zu definieren:
 
-   * **Size**: Steuert den Platz, den das Feld im Formular einnimmt. Nicht für alle Feldtypen verfügbar.
-   * **label**: Dies ist der Name des Felds, wie er im Anfrageformular angezeigt wird. Der Name des Datensatzfelds wird dadurch nicht geändert.
+   * **Größe**: Steuert den Platz, den das Feld im Formular einnimmt. Nicht für alle Feldtypen verfügbar.
+   * **Beschriftung**: Dies ist der Name des Felds, wie er im Anfrageformular angezeigt wird. Der Name des Datensatzfelds wird dadurch nicht geändert.
    * **Anweisungen**: Fügen Sie weitere Informationen über das Feld hinzu.
 
    * **Wahlen**: Dies ist nur für ausgewählte Felder verfügbar. Führen Sie einen der folgenden Schritte aus:
 
-     * Klicken Sie **Auswahl A-Z sortieren** um sie automatisch zu sortieren.
+     * Klicken Sie auf **Auswahl A-Z sortieren**, um sie automatisch zu sortieren.
      * Auswahl per Drag-and-Drop ziehen oder manuell sortieren.
-     * Klicken Sie auf das **Einstellungen**-Symbol ![Einstellungen](assets/settings-icon.png) und dann auf **Standardmäßig auswählen**, um anzugeben, welche Auswahl die Standardoption ist, oder **Auswahl ausblenden**, um sie auszublenden.
+     * Klicken Sie auf das Symbol **Einstellungen** ![Einstellungssymbol](assets/settings-icon.png), dann auf **Select by Default**, um anzugeben, welche Option die Standardoption ist, oder auf **Auswahl ausblenden**, um sie auszublenden.
 
    >[!TIP]
    >
    >Sie können Optionen in einem Planungsanfrageformular nicht umbenennen oder entfernen. Sie müssen die Feldoptionen in der Tabellenansicht des Datensatztyps bearbeiten.
 
-1. Wählen **im Bereich „Erweiterte**&quot; eine der unten aufgeführten Optionen aus. Nicht alle Optionen stehen für alle Feldtypen zur Verfügung.
+1. Wählen Sie im Bereich **Erweiterte Einstellungen** eine der unten aufgeführten Optionen aus. Nicht alle Optionen stehen für alle Feldtypen zur Verfügung.
 
-   * **Erforderliches Feld festlegen**: Wenn diese Option aktiviert ist, muss das Feld einen Wert enthalten. Andernfalls kann das Formular nicht gesendet werden.
+   * **Pflichtfeld festlegen**: Wenn diese Option aktiviert ist, muss das Feld einen Wert enthalten. Andernfalls kann das Formular nicht gesendet werden.
    * **Logik hinzufügen**: Definieren Sie, welche Bedingungen erfüllt sein müssen, damit das Feld angezeigt oder ausgeblendet wird. Logik hinzufügen ist nur verfügbar, wenn Felder Einzel- und Mehrfachauswahlfelder sind oder diesen vorangestellt sind. Die Regeln Validierung und Standardwert sind nicht für alle Feldtypen verfügbar.
 
    Wählen Sie aus den folgenden Optionen aus:
@@ -236,14 +241,14 @@ Um ein Anfrageformular zu erstellen, müssen Sie Folgendes ausfüllen:
    * **Formatierung**
    * **Bearbeitbarkeit**
 
-   Weitere Informationen finden Sie unter [Hinzufügen von Logikregeln zu benutzerdefinierten Formularen und Feldern](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/display-skip-logic-form-designer.md).
+   Weitere Informationen finden Sie unter [Logikregeln zu benutzerdefinierten Formularen und Feldern hinzufügen](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/display-skip-logic-form-designer.md).
 
    >[!TIP]
    >
    >Der Feldtyp der einzelnen Felder wird oben im rechten Bereich angezeigt, nachdem Sie das Feld im Formular ausgewählt haben.
 
 1. (Optional) Klicken Sie mit der rechten Maustaste auf ein Feld und ziehen Sie es per Drag-and-Drop an eine andere Position im Formular.
-1. (Optional) Klicken Sie auf **Registerkarte** Inhaltselemente“ auf der linken Seite des Formulars und fügen Sie eines der folgenden Elemente hinzu:
+1. (Optional) Klicken Sie auf die Registerkarte **Inhaltselemente** auf der linken Seite des Formulars und fügen Sie eines der folgenden Elemente hinzu:
 
    * **Beschreibender Text**: Fügen Sie beispielsweise Anweisungen für einen neuen Abschnitt hinzu.
    * **Abschnittsumbruch**: Dies ist ein Bereich im Formular, der mehrere Felder enthält.
@@ -255,9 +260,9 @@ Um ein Anfrageformular zu erstellen, müssen Sie Folgendes ausfüllen:
 1. (Optional) Klicken Sie auf **Vorschau**, um anzuzeigen, wie das Formular für andere Benutzer angezeigt wird, wenn diese es zum Senden einer Anfrage verwenden.
 1. Fahren Sie mit einer der folgenden Aktionen fort:
 
-   * [Konfigurieren von &#x200B;](#configure-form-settings), wenn Sie weitere Details für das Formular konfigurieren möchten
+   * [Formulareinstellungen konfigurieren](#configure-form-settings), wenn Sie weitere Details für das Formular konfigurieren möchten
    * [Formular veröffentlichen](#publish-form), um das Formular zu veröffentlichen, damit Benutzer Anfragen an es senden können
-   * [Anforderungsformular freigeben](#share-a-request-form) um das Formular für andere Personen oder öffentlich freizugeben
+   * [Anfrageformular freigeben](#share-a-request-form), um das Formular für andere freizugeben oder öffentlich zu machen
 
 ### Konfigurieren von Formulareinstellungen
 
@@ -269,26 +274,26 @@ Wenn beispielsweise ein Anfrageformular das Feld „Kampagnentyp“ aufweist, ka
 
 Im Genehmigungsprozess werden mehrere Phasen unterstützt. Wenn alle erforderlichen Entscheidungen in einem Schritt getroffen wurden, beginnt der nächste Schritt, und die genehmigenden Personen des neuen Schritts erhalten eine E-Mail-Benachrichtigung.
 
-Weitere Informationen zum Hinzufügen von Genehmigungen finden Sie [Genehmigung zu einem Anfrageformular hinzufügen](/help/quicksilver/planning/requests/add-approval-to-request-form.md).
+Weitere Informationen zum Hinzufügen von Genehmigungen finden Sie unter [Hinzufügen einer Genehmigung zu einem Anfrageformular](/help/quicksilver/planning/requests/add-approval-to-request-form.md).
 
 Mit Abschlussoptionen können Sie festlegen, ob eine Anfrage beim Erstellen des angeforderten Objekts als „abgeschlossen“ markiert wird oder wann das erstellte Objekt abgeschlossen ist. Sie definieren, wann das Objekt basierend auf einer angegebenen Bedingung abgeschlossen sein soll.
 
-Verwenden Sie den Abschnitt Berechtigungen im Bereich Einstellungen eines Anfrageformulars, um die Standardberechtigungen von Anfragenden <!--and non-requestors--> den mit dem Formular erstellten Anfragen zu definieren.
+Verwenden Sie den Abschnitt Berechtigungen im Bereich Einstellungen eines Anfrageformulars, um die Standardberechtigungen von Anfragenden <span class="preview"> und Nicht-Anfragenden</span> für die mit dem Formular erstellten Anfragen zu definieren.
 
 So konfigurieren Sie Formulareinstellungen:
 
-1. Erstellen oder bearbeiten Sie ein Anfrageformular, wie im Abschnitt [Erstellen eines Anfrageformulars](#begin-creating-a-request-form) beschrieben.
+1. Beginnen Sie mit der Erstellung oder Bearbeitung eines Anfrageformulars, wie im Abschnitt [Erstellen eines Anfrageformulars](#begin-creating-a-request-form) beschrieben.
 
    Das Anfrageformular für den ausgewählten Datensatztyp wird auf der Registerkarte Formular geöffnet.
 1. (Optional) Richten Sie alle Formulardetails ein, wie in [Einrichten von Formulardetails](#set-up-form-details) beschrieben.
 
-1. Um mit der Konfiguration von Genehmigungsregeln zu beginnen, klicken Sie **Genehmigungen** ![Genehmigungssymbol](assets/approvals-icon-on-form.png) im linken Navigationsbereich.
+1. Um mit der Konfiguration von Genehmigungsregeln zu beginnen, klicken Sie im linken Navigationsbereich auf das Symbol **Genehmigungen** ![Genehmigungen](assets/approvals-icon-on-form.png).
 
    Sie können ein- oder mehrstufige Genehmigungsregeln erstellen und einer Genehmigung Benutzer oder Teams zuweisen.
 
-   Weitere Informationen zum Hinzufügen von Genehmigungen finden Sie [Genehmigung zu einem Anfrageformular hinzufügen](/help/quicksilver/planning/requests/add-approval-to-request-form.md).
+   Weitere Informationen zum Hinzufügen von Genehmigungen finden Sie unter [Hinzufügen einer Genehmigung zu einem Anfrageformular](/help/quicksilver/planning/requests/add-approval-to-request-form.md).
 
-1. Klicken Sie **linken Bedienfeld auf** Optionen für Anforderungsabschluss“.
+1. Klicken Sie im linken Bedienfeld auf **Optionen für das Abschließen von Anfragen**.
 1. Wählen Sie aus den folgenden Optionen aus:
 
    * **Die Anfrage wird abgeschlossen, wenn das angeforderte Objekt erstellt wird**: Dadurch wird die Anfrage abgeschlossen, wenn der Datensatz erstellt wird.
@@ -296,60 +301,68 @@ So konfigurieren Sie Formulareinstellungen:
 
 1. (Bedingt) Wenn Sie ausgewählt haben, dass die Anfrage als abgeschlossen markiert werden soll, wenn das angeforderte Objekt abgeschlossen ist, wählen Sie das Feld und den Wert aus, der angibt, wann das Objekt abgeschlossen ist. Sie können beispielsweise das Feld Status und den Wert Abgeschlossen auswählen, um die Anfrage abzuschließen, wenn der Status des erstellten Objekts auf Abgeschlossen gesetzt ist.
 
-1. Klicken Sie **linken** auf „Berechtigungen“, um die Berechtigungen zu konfigurieren, die Benutzer standardmäßig für Anfragen haben, die mit diesem Formular gesendet werden. Die hier erteilten Berechtigungen werden für zukünftige Anfragen sofort wirksam und wirken sich nicht auf bestehende Anfragen aus.
-1. &#x200B;<!--<span class="preview">In the **Requestor access** section,</span>--> Wählen Sie die Berechtigungsstufe für die Anfragen aus, die an dieses Formular gesendet werden, damit die Benutzer Anfragen über dieses Formular senden können:
+1. Klicken Sie im linken Bedienfeld auf **Berechtigungen**, um die Berechtigungen zu konfigurieren, die Benutzende standardmäßig für Anfragen haben, die mit diesem Formular gesendet werden. Die hier erteilten Berechtigungen werden für zukünftige Anfragen sofort wirksam und wirken sich nicht auf bestehende Anfragen aus.
+1. <span class="preview">Im Abschnitt **Anfordererzugriff**</span> Select die Berechtigungsstufe für die an dieses Formular gesendeten Anfragen für die Benutzer, die Anfragen mithilfe dieses Formulars senden:
 
    * **Anzeigen**: Alle Antragsteller können das Formular kommentieren und freigeben.
-   * **Beitragen**: Alle Anfragenden können das Formular kommentieren, freigeben und bearbeiten.
-   * **Verwalten**: Alle Anfordernden können das Formular kommentieren, freigeben, bearbeiten und löschen. Dies ist die Standardberechtigung.
+   * **Mitwirken**: Alle Anfragenden können Kommentare abgeben, das Formular freigeben und bearbeiten.
+   * **Verwalten**: Alle Anfragenden können das Formular kommentieren, freigeben, bearbeiten und löschen. Dies ist die Standardberechtigung.
 
-1. (Optional) <!--<span class="preview">In the **Requestor access** section,</span>--> Deaktivieren Sie eine der granularen Berechtigungen für jede Berechtigungsstufe, um zu verhindern, dass Anfragende die folgenden Aktionen ausführen:
+1. (Optional) <span class="preview">Deaktivieren Sie im Abschnitt **Anfordererzugriff**</span> für jede Berechtigungsstufe die granularen Berechtigungen, um zu verhindern, dass **jeder, der diese Anfrage sendet**, die folgenden Aktionen ausführt:
 
    * Kommentar
    * Freigeben
    * Bearbeiten. Nicht für Ansicht verfügbar.
    * Löschen. Nicht verfügbar für Contribute und Ansicht.
 
+     >[!TIP]
+     >
+     >Die granulare Berechtigung, deren Auswahl Sie hier aufheben, wird abgeblendet, wenn Sie die Anfrage für diese Benutzer auf der Anfrageseite freigeben.
+
+1. <span class="preview">Im Abschnitt **Zugriff anderer Benutzer** wählen Sie die Berechtigungsstufe für die an dieses Formular gesendeten Anfragen für **Alle in diesem Arbeitsbereich**: </span>
+
+   <div class="preview">
+
+   * **Kein Zugriff**: Kein Benutzer im Arbeitsbereich kann auf Anfragen zugreifen, die mit diesem Formular gesendet wurden.
+   * **Anzeigen**: Workspace-Benutzer können das Formular kommentieren und freigeben. Dies ist die Standardberechtigung.
+   * **Mitwirken**: Workspace-Benutzer können das Formular kommentieren, freigeben und bearbeiten.
+   * **Verwalten**: Workspace-Benutzer können das Formular kommentieren, freigeben, bearbeiten und löschen.
+
+   </div>
+
+1. <span class="preview">(Optional) Deaktivieren Sie in der Liste der möglichen Berechtigungen eine der granularen Berechtigungen für jede Berechtigungsstufe, um zu verhindern, dass Workspace-Benutzer die folgenden Aktionen ausführen:</span>
+
+   <div class="preview">
+
+   * Kommentar
+   * Freigeben
+   * Bearbeiten. Nicht für Ansicht verfügbar.
+   * Löschen. Nicht verfügbar für Contribute und Ansicht.
+
+   </div>
+
+1. <span class="preview"> Fügen Sie in dem im unteren Teil dieses Abschnitts angegebenen Feld Personen, Gruppen, Teams und Rollen von Unternehmen hinzu, um anzugeben, welche Benutzenden, die die Anfrage nicht gesendet haben, über die angegebenen Berechtigungen verfügen. </span>
+
+1. <span class="preview"> Beginnen Sie im Feld **Nach Personen, Gruppen, Teams, Rollen und Unternehmen suchen** mit dem Hinzufügen von Entitäten und gewähren Sie ihnen Berechtigungen zum Anzeigen, Mitwirken oder Verwalten.</span>
    >[!TIP]
    >
-   >Die granulare Berechtigung, deren Auswahl Sie hier aufheben, wird abgeblendet, wenn Sie die Anfrage für diese Benutzer auf der Anfrageseite freigeben.
+   ><span class="preview">Die granulare Berechtigung, deren Auswahl Sie hier aufheben, wird bei der Freigabe der Anfrage für diese Benutzer auf der Anfrageseite abgeblendet.</span>
 
-   <!--
-   1. <span class="preview">In the **Additional access** section (*************check UI name, submitted a bug********), select the permission level to the requests submitted to this form for **Everyone in this workspace**: </span>
-      <div class="preview">
-      * **No access**: No users in the workspace can access requests submitted using this form. 
-      * **View**: Workspace users can comment on and share the form. This is the default permission. 
-      * **Contribute**: Workspace users can comment on, share, and edit the form.
-      * **Manage**: Workspace users can comment on, share, edit, and delete the form. 
-      </div>
-   1. <span class="preview">(Optional) In the **Additional access** section,</span>, deselect any of the granular permissions for each permission level to prevent workspace users to perform the following actions:</span>
-      <div class="preview">
-      * Comment
-      * Share
-      * Edit. Not available for View. 
-      * Delete. Not available for Contribute and View. 
-      </div>
-   1. <span class="preview"> In the **Search for people, groups, teams, roles and companies** field, start adding entities and grant them View, Contribute, or Manage permissions.</span> 
-      >[!TIP]
-      >
-      ><span class="preview">The granular permission you deselect here will be dimmed when sharing the request with those users from the request page.</span>
-   -->
-
-1. <span class="preview">Klicken Sie auf **AI-Formular ausfüllen**, um eine benutzerdefinierte Eingabeaufforderung zu konfigurieren, wenn die Funktion **Formular ausfüllen** beim Senden von Anfragen verwendet wird. </span>
+1. <span class="preview">Klicken Sie auf **Ausfüllen eines KI-Formulars**, um eine benutzerdefinierte Eingabeaufforderung zu konfigurieren, wenn die Funktion **Formular ausfüllen** beim Senden von Anfragen verwendet wird. </span>
 
    >[!TIP]
    >
-   ><span class="preview">Sie müssen eine Datei anhängen, wenn Sie KI verwenden, um das Anfrageformular auszufüllen, damit die Eingabeaufforderung wirksam wird. </span>
+   ><span class="preview">Sie müssen eine Datei anhängen, wenn Sie KI verwenden, um das Anfrageformular auszufüllen, damit die Aufforderung wirksam wird. </span>
 
 1. <span class="preview">Aktivieren Sie die Einstellung **Standardaufforderung aktivieren** und fügen Sie dann eine Standardaufforderung hinzu. </span>
 
    <span class="preview">Machen Sie die Eingabeaufforderung so detailliert wie möglich. Wenn Sie beispielsweise bei Verwendung des Formulars zum Ausfüllen immer Dateien mit Datumsangaben verwenden, können Sie der Eingabeaufforderung „Datumsangaben immer im europäischen Format speichern“ hinzufügen. </span>
 
-   <span class="preview">Wenn Sie die Funktion **Formular ausfüllen** verwenden und beim Senden einer Anfrage mit diesem Formular eine Datei anhängen, führt AI bei der neuen Anfrage die Änderungen durch, die Sie in dieser Standardaufforderung vorschreiben. Sie haben die Möglichkeit, die Änderungen zu überprüfen, bevor Sie sie übermitteln. </span>
+   <span class="preview">Wenn Sie die Funktion **Formular ausfüllen** verwenden und beim Senden einer Anfrage mit diesem Formular eine Datei anhängen, führt AI bei der neuen Anfrage die Änderungen durch, die Sie an dieser Standardaufforderung vornehmen. Sie haben die Möglichkeit, die Änderungen zu überprüfen, bevor Sie sie übermitteln. </span>
 
-   ![Beispiel für eine Standardaufforderung zum Ausfüllen eines KI-Formulars](assets/ai-form-fill-with-default-prompt-example.png)
+   Beispiel für eine ![Standardaufforderung zum Ausfüllen eines KI-Formulars](assets/ai-form-fill-with-default-prompt-example.png)
 
-1. Fahren Sie mit [Formular veröffentlichen](#publish-form) fort.
+1. Weiter zu [Formular veröffentlichen](#publish-form).
 
 1. Klicken Sie auf **Speichern**.
 
@@ -359,46 +372,46 @@ So konfigurieren Sie Formulareinstellungen:
 
    Folgendes geschieht:
 
-   * Die Schaltfläche **Veröffentlichen** wird entfernt.
+   * Die Schaltfläche **Veröffentlichen** wurde entfernt.
 
      Das Formular wird im Bereich Anfragen des Hauptmenüs in Workfront verfügbar.
    * Die Schaltfläche **Veröffentlichung aufheben** ersetzt die Schaltfläche **Veröffentlichen**. Wenn Sie darauf klicken, ist der Zugriff auf das Formular nicht möglich.
-   * Eine **Freigeben**-Schaltfläche wird dem Formular hinzugefügt.
+   * Dem Formular wird eine Schaltfläche **Freigeben** hinzugefügt.
 
-1. Klicken Sie **Freigeben**, um das Formular für andere freizugeben.
+1. Klicken Sie auf **Freigeben**, um das Formular für andere freizugeben.
 
-   Informationen zum Freigeben eines Anfrageformulars finden Sie [&#x200B; Abschnitt „Freigeben eines &#x200B;](#share-a-request-form)&quot; in diesem Artikel
+   Informationen zum Freigeben eines Anfrageformulars finden Sie im Abschnitt [Freigeben eines Anfrageformulars](#share-a-request-form) in diesem Artikel
 1. Klicken Sie auf den nach links zeigenden Pfeil links neben dem Namen des Formulars in der Kopfzeile, um das Formular zu schließen.
 
-   Die Liste **Formulare anfragen** wird geöffnet, und das Formular wird in der Liste angezeigt.
+   Die Liste **Anfrageformulare** wird geöffnet, und das Formular wird in der Liste angezeigt.
 
 ## Anforderungsformular freigeben
 
 1. Navigieren Sie zu einer Liste von Anfrageformularen und führen Sie einen der folgenden Schritte aus:
 
-   * Klicken Sie auf **Mehr** Menü ![Mehr](assets/more-menu.png) rechts neben dem Namen des Anfrageformulars auf der Seite des Datensatztyps.
+   * Klicken Sie auf der Seite des Datensatztyps rechts neben dem Namen des Anfrageformulars auf das Menü **Mehr** ![Menü](assets/more-menu.png).
    * Klicken Sie auf den Namen eines Anfrageformulars in der Liste, um es zu öffnen.
 
-1. Klicken Sie **Freigeben**, um das Formular für andere freizugeben.
+1. Klicken Sie auf **Freigeben**, um das Formular für andere freizugeben.
 
-1. Um das Formular intern freizugeben, wählen Sie die Registerkarte **Interne Freigabe** aus, suchen Sie im Feld **Zugriff zum Senden dieses Formulars gewähren** nach dem Namen eines Benutzers, Teams, Aufgabengebiets, einer Gruppe oder eines Unternehmens und wählen Sie es aus, wenn es in der Liste angezeigt wird. Die **Senden**-Berechtigung ist für jede Entität standardmäßig ausgewählt.
+1. Um das Formular intern freizugeben, wählen Sie die Registerkarte **Interne Freigabe** aus, suchen Sie im Feld **Zugriff gewähren zum Senden dieses Formulars** nach dem Namen eines Benutzers, Teams, Aufgabengebiets, einer Gruppe oder eines Unternehmens und wählen Sie es aus, wenn es in der Liste angezeigt wird. Die Berechtigung **Senden** ist für jede Entität standardmäßig ausgewählt.
 
-1. (Optional) Klicken Sie auf das Dropdown-Menü nach dem Namen einer Entität und klicken Sie dann auf **Entfernen**, um sie aus der Liste zu entfernen und die Freigabe des Formulars für sie zu beenden.
+1. (Optional) Klicken Sie auf das Dropdown-Menü nach dem Namen einer Entität und dann auf **Entfernen**, um diese aus der Liste zu entfernen und die Freigabe des Formulars für sie aufzuheben.
 
    >[!NOTE]
    >
    >Zusätzlich zu Teams, Gruppen, Unternehmen und Aufgabengebieten können Sie nur für Benutzende freigeben, die der Adobe Admin Console hinzugefügt wurden. Benutzende, die nur Workfront unterstützen, können nicht hinzugefügt werden. Weitere Informationen finden Sie unter [Verwalten von Benutzern in der Adobe Admin Console](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/admin-console.md).
 
-1. Wählen Sie im Abschnitt **Wer kann Anfragen über dieses Formular senden** eine der folgenden Optionen aus, um anzugeben, welche Benutzertypen auf dieses Formular zugreifen können:
+1. Wählen Sie im Abschnitt **Wer Anfragen über dieses Formular senden kann** eine der folgenden Optionen, um anzugeben, welche Benutzertypen auf dieses Formular zugreifen können:
 
    * Nur eingeladene Personen haben Zugriff
    * Jede Person mit Zugriff auf den Arbeitsbereich (Ansicht oder höher)
    * Jede Person mit Zugriff auf den Arbeitsbereich (Beitrag oder höher)
 
-   ![Feld „Freigeben“ für das Anfrageformular](assets/share-box-for-request-form.png)
+   ![Feld für Anfrage freigeben](assets/share-box-for-request-form.png)
 
-1. (Optional) Klicken Sie auf **Link kopieren**, um den Link zum Formular für Personen freizugeben, die Zugriff auf das Formular haben und Anfragen senden. Der Link wird in die Zwischenablage kopiert und kann für andere freigegeben werden.
-1. Um das Formular öffentlich freizugeben, wählen Sie die Registerkarte **Öffentliche Freigabe** und aktivieren Sie dann die Einstellung **Öffentlichen Link erstellen**. Er ist standardmäßig deaktiviert.
+1. (Optional) Klicken Sie auf **Link kopieren**, um den Link zum Formular für Personen freizugeben, die Zugriff auf das Formular haben und Anfragen senden können. Der Link wird in die Zwischenablage kopiert und kann für andere freigegeben werden.
+1. Um das Formular öffentlich freizugeben, wählen Sie die Registerkarte **Öffentliche Freigabe** aus und aktivieren Sie dann die Einstellung **Öffentlichen Link erstellen**. Er ist standardmäßig deaktiviert.
 
    ![Öffentliche Freigabe für Anfrageformular](assets/share-request-form-publicly-tab.png)
 
@@ -412,7 +425,7 @@ So konfigurieren Sie Formulareinstellungen:
    >     * Personen
    >
 
-1. Wählen Sie ein **Link-Ablaufdatum** aus.
+1. Wählen Sie ein Ablaufdatum für **Links** aus.
 
    Sie können zukünftige Termine innerhalb von 180 Tagen ab dem aktuellen Datum auswählen.
 
@@ -427,7 +440,7 @@ So konfigurieren Sie Formulareinstellungen:
 
    Die Formularfreigabeoptionen werden gespeichert und der Link wird in die Zwischenablage kopiert. Sie können sie jetzt für andere freigeben.
 
-   Weitere Informationen zum Erstellen von Datensätzen über einen Link zu einem Anfrageformular finden Sie unter [Senden von Adobe Workfront Planning-Anfragen](/help/quicksilver/planning/requests/submit-requests.md).
+   Informationen zum Erstellen von Datensätzen mithilfe eines Links zu einem Anfrageformular finden Sie unter [Senden von Adobe Workfront-Planungsanfragen](/help/quicksilver/planning/requests/submit-requests.md).
 
 1. (Bedingt) Wenn Sie das Formular geöffnet haben, klicken Sie auf **Speichern** in der rechten unteren Ecke der Registerkarte **Formular**, um das Formular zu speichern.
 
@@ -437,30 +450,30 @@ So konfigurieren Sie Formulareinstellungen:
 
    Der Arbeitsbereich wird geöffnet und die Datensatztypen werden als Karten angezeigt.
 
-1. Klicken Sie auf eine Karte vom Typ Datensatz. Weitere Informationen zum Erstellen eines Datensatztyps finden Sie unter [Erstellen von Datensatztypen](/help/quicksilver/planning/architecture/create-record-types.md).
+1. Klicken Sie auf eine Karte vom Typ Datensatz. Informationen zum Erstellen eines Datensatztyps finden Sie unter [Erstellen von Datensatztypen](/help/quicksilver/planning/architecture/create-record-types.md).
 
-1. Klicken Sie auf das **Mehr** Menü ![Mehr](assets/more-menu.png) rechts neben dem Namen des Datensatztyps in der Seitenkopfzeile und dann auf **Formulare anfordern**.
+1. Klicken Sie auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png) rechts neben dem Namen des Datensatztyps in der Seitenkopfzeile und dann auf **Formulare anfordern**.
 
-   Die **Anforderungsformulare** wird geöffnet, und alle mit dem Datensatztyp verknüpften Anforderungsformulare werden in einer Listenansicht angezeigt.
+   Die Seite **Anforderungsformulare** wird geöffnet, und alle mit dem Datensatztyp verknüpften Anforderungsformulare werden in einer Listenansicht angezeigt.
 1. (Optional) Aktualisieren Sie die folgenden Ansichtselemente auf der Seite **Anfrageformulare**, um die Anzeige von Informationen in der Tabelle zu ändern:
 
    * Spalten
    * Gruppierung
    * Zeilenhöhe
 
-   Weitere Informationen finden Sie unter [Verwalten der Listenansicht](/help/quicksilver/planning/views/manage-the-list-view.md).
+   Weitere Informationen finden Sie unter [Listenansicht verwalten](/help/quicksilver/planning/views/manage-the-list-view.md).
 
-1. (Optional) Bewegen Sie den Mauszeiger über den Namen eines Anfrageformulars in der Listenansicht, klicken Sie dann auf das Menü **Mehr** ![Mehr](assets/more-menu.png) rechts neben dem Formularnamen und klicken Sie auf eine der folgenden Optionen:
+1. (Optional) Bewegen Sie den Mauszeiger über den Namen eines Anfrageformulars in der Listenansicht, klicken Sie dann auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png) rechts neben dem Formularnamen und klicken Sie auf eine der folgenden Optionen:
 
-   * **Formular bearbeiten**: Klicken Sie hier, um weitere Informationen zum Formular zu bearbeiten.
-   * **Veröffentlichung aufheben**: Klicken Sie hierauf, um die Veröffentlichung des Formulars aufzuheben. Dadurch wird es aus dem Bereich „Anfragen“ in Workfront entfernt.
+   * **Formular bearbeiten**: Klicken Sie hier, um weitere Informationen über das Formular zu bearbeiten.
+   * **Veröffentlichung aufheben**: Klicken Sie auf diese Option, um die Veröffentlichung des Formulars aufzuheben, wodurch es aus dem Bereich „Anfragen“ in Workfront entfernt wird.
    * **Freigeben**: Klicken Sie hier, um zu ändern, wer Zugriff auf das Formular hat.
    * **Link kopieren**: Klicken Sie hier, um den Link des Anfrageformulars schnell zu kopieren, ohne das Formular zu öffnen.
-   * **Löschen**: Klicken Sie hier, um das Formular zu löschen. Alle über das Formular hinzugefügten Anfragen und Datensätze werden nicht gelöscht. Das Formular kann nicht wiederhergestellt werden.
+   * **Löschen**: Klicken Sie hierauf, um das Formular zu löschen. Alle über das Formular hinzugefügten Anfragen und Datensätze werden nicht gelöscht. Das Formular kann nicht wiederhergestellt werden.
 
    ![Menü „Mehr“ auf dem Anfrageformular aus der Liste der Anfrageformulare](assets/more-menu-on-request-form-from-request-forms-list.png)
 
-1. Klicken Sie auf den nach links zeigenden Pfeil links neben **Anfrageformulare** in der Kopfzeile, um die Liste der Anfrageformulare zu schließen.
+1. Klicken Sie in der Kopfzeile auf den nach links zeigenden Pfeil links neben **Anfrageformulare**, um die Liste der Anfrageformulare zu schließen.
 
    <!--
    Not possible anymore: 
@@ -471,7 +484,7 @@ So konfigurieren Sie Formulareinstellungen:
       1. Click **Copy link to request form**  to share the link to the form with others. 
    -->
 
-1. (Optional) Wechseln Sie zum Bereich **Anfragen** in Workfront und suchen Sie das freigegebene Formular, um eine Anfrage zu senden. Weitere Informationen finden Sie unter [Senden von Adobe Workfront-Planungsanfragen zum Erstellen von Datensätzen](/help/quicksilver/planning/requests/submit-requests.md).
+1. (Optional) Wechseln Sie zum Bereich **Anfragen** in Workfront und suchen Sie das freigegebene Formular, um eine Anfrage zu senden. Weitere Informationen finden Sie unter [Adobe Workfront-Planungsanfragen zum Erstellen von Datensätzen einreichen](/help/quicksilver/planning/requests/submit-requests.md).
 
 <!--
 

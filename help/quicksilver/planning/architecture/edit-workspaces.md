@@ -30,18 +30,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 578d30796b90bde9123847cc231e1a7948de4d52
 workflow-type: tm+mt
-source-wordcount: '819'
+source-wordcount: '952'
 ht-degree: 3%
 ---
 # Bearbeiten von Arbeitsbereichen
 
-<!--
-<span class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">Die Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Sie ist nur in der Vorschau -Umgebung für alle Kunden verfügbar. Nach der Veröffentlichung in der Vorschau sind dieselben Funktionen auch monatlich in der Produktionsumgebung für Kunden verfügbar, die schnelle Versionen aktiviert haben. </span>
+
+<span class="preview">Informationen zu Schnellversionen finden Sie unter [Aktivieren oder Deaktivieren von Schnellversionen für Ihre Organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
 
 
 {{planning-important-intro}}
@@ -62,7 +62,7 @@ Sie können einen Arbeitsbereich wie folgt bearbeiten:
 
 * Verwenden der KI-gestützten Planungs-Designer. Diese Funktion ist derzeit nur in einem eingeschränkten Beta-Programm verfügbar.
 
-  Weitere Informationen finden Sie [Erste Schritte mit der Adobe Workfront Planning Designer](/help/quicksilver/planning/general/planning-ai-designer.md).
+  Weitere Informationen finden Sie unter [Erste Schritte mit der Adobe Workfront Planning Designer](/help/quicksilver/planning/general/planning-ai-designer.md).
 
 ## Zugriffsanforderungen
 
@@ -177,19 +177,25 @@ Old:
 
 1. (Bedingt) Wenn Sie Workfront-Administrator sind, klicken Sie auf eine der folgenden Optionen:
 
-   * **Workspaces I&#39;m on**, um auf von Ihnen erstellte Workspaces zuzugreifen
+   * **Arbeitsbereiche, an denen ich mitarbeite**, um auf von Ihnen erstellte Arbeitsbereiche zuzugreifen
    * **Alle Arbeitsbereiche**, um auf für Sie freigegebene Arbeitsbereiche oder von Ihnen erstellte Arbeitsbereiche zuzugreifen
 
    >[!NOTE]
    >
-   >Sie können die Arbeitsbereiche nicht auf der Registerkarte **Beispiel-Arbeitsbereiche** bearbeiten. Es wird empfohlen, das Vorlagenpaket für mehrere Arbeitsbereiche zu verwenden, um Arbeitsbereiche zu erstellen, die denen auf der Registerkarte Beispielarbeitsbereich ähneln, und Ihre eigenen zu bearbeiten. Weitere Informationen finden Sie unter [Erstellen von Arbeitsbereichen](/help/quicksilver/planning/architecture/create-workspaces.md).
-1. (Optional) Klicken Sie auf **Alle anzeigen**, um zusätzliche Arbeitsbereiche anzuzeigen. Der **Alle anzeigen** wird nur angezeigt, wenn Sie mehr als zwei Zeilen Arbeitsbereichskarten haben.
-1. (Optional) Klicken Sie auf **Weniger anzeigen**, um die Anzahl der Arbeitsbereiche zu begrenzen, die auf dem Bildschirm angezeigt werden.
+   >Die Arbeitsbereiche auf der Registerkarte **Beispiel-Arbeitsbereiche** können nicht bearbeitet werden. Es wird empfohlen, das Vorlagenpaket für mehrere Arbeitsbereiche zu verwenden, um Arbeitsbereiche zu erstellen, die denen auf der Registerkarte Beispielarbeitsbereich ähneln, und Ihre eigenen zu bearbeiten. Weitere Informationen finden Sie unter [Erstellen von Arbeitsbereichen](/help/quicksilver/planning/architecture/create-workspaces.md).
+1. (Optional) Klicken Sie auf **Alle anzeigen**, um zusätzliche Arbeitsbereiche anzuzeigen. Der Link **Alle anzeigen** wird nur angezeigt, wenn mehr als zwei Zeilen Arbeitsbereichskarten vorhanden sind.
+1. (Optional) Klicken Sie auf K **Weniger anzeigen**, um die Anzahl der Arbeitsbereiche zu begrenzen, die auf dem Bildschirm angezeigt werden.
+1. <span class="preview">(Optional und bedingt) Bewegen Sie auf der Registerkarte **Arbeitsbereiche, die ich verwende**, den Mauszeiger über eine Arbeitsbereichskarte, klicken Sie auf das Menü **Mehr** und dann auf **Pin**.</span>
+
+   <span class="preview">Der Arbeitsbereich ist oben auf der Registerkarte angeheftet. Alle anderen Arbeitsbereiche werden nach den fixierten Arbeitsbereichen in alphabetischer Reihenfolge angezeigt.</span>
+
+1. <span class="preview">(Optional und bedingt) Klicken Sie auf das Symbol **Anheften** ![](assets/pin-icon.png) in einem angehefteten Arbeitsbereich oder auf das Menü **Mehr** und dann auf **Loslösen**, um einen Arbeitsbereich aus dem Bereich Angeheftete Arbeitsbereiche oben auf der Registerkarte zu entfernen.</span>
+
 1. Führen Sie einen der folgenden Schritte aus, um einen Arbeitsbereich zu bearbeiten:
 
-   * Bewegen Sie den Mauszeiger über die Arbeitsbereichskarte und klicken Sie dann auf **Mehr** Menü ![Mehr](assets/more-menu.png) in der oberen rechten Ecke der Karte
+   * Bewegen Sie den Mauszeiger über die Arbeitsbereichskarte und klicken Sie dann auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png) in der oberen rechten Ecke der Karte
      ODER
-   * Klicken Sie auf **search**-Symbol ![search-Symbol](assets/search-icon.png) in der rechten oberen Ecke der Seite „Workspace“, um nach einem Workspace anhand des Namens zu suchen, und klicken Sie auf eine Workspace-Karte, um den Workspace zu öffnen. Klicken Sie dann auf das **More**-Menü ![More-Menü](assets/more-menu.png) rechts neben dem Workspace-Namen.
+   * Klicken Sie auf das **Suchsymbol** ![Suchsymbol](assets/search-icon.png) in der oberen rechten Ecke der Seite „Arbeitsbereiche“, um nach einem Arbeitsbereich anhand des Namens zu suchen, und klicken Sie auf eine Arbeitsbereichskarte, um den Arbeitsbereich zu öffnen. Klicken Sie dann auf das Menü **Mehr** ![Weitere Menüs](assets/more-menu.png) rechts neben dem Arbeitsbereichsnamen.
 
    >[!TIP]
    >
@@ -202,32 +208,32 @@ Old:
 
 1. Klicken Sie auf **Bearbeiten**.
 
-   Das **Arbeitsbereich bearbeiten** wird angezeigt.
+   Das Feld **Arbeitsbereich bearbeiten** wird angezeigt.
 
-   ![Feld Arbeitsbereich bearbeiten](assets/edit-workspace-box.png)
+   ![Feld „Arbeitsbereich bearbeiten“](assets/edit-workspace-box.png)
 
 1. Aktualisieren Sie die folgenden Informationen im Feld **Arbeitsbereich bearbeiten**:
 
    * Fügen Sie einen Namen für den Arbeitsbereich hinzu. <!--did they add a label for this field?-->
    * **Beschreibung**: Fügen Sie Informationen über den Arbeitsbereich hinzu.
-   * Wählen Sie ein Symbol aus, das mit dem Arbeitsbereich verknüpft werden soll.
+   * Select : Ein Symbol, das mit dem Arbeitsbereich verknüpft werden soll.
 
-1. Klicken Sie **Speichern**, um das Feld Arbeitsbereich bearbeiten zu schließen und Ihre Änderungen anzuwenden.
+1. Klicken Sie auf **Speichern**, um das Feld „Arbeitsbereich bearbeiten“ zu schließen und Ihre Änderungen anzuwenden.
 
 1. (Optional) Führen Sie einen der folgenden Schritte aus, um einen neuen Arbeitsbereich hinzuzufügen:
 
-   * Klicken **unten** Arbeitsbereich auf „Abschnitt hinzufügen“.
-   * Bewegen Sie den Mauszeiger über den Namen eines Abschnitts und klicken Sie auf das Menü **Mehr** ![Mehr](assets/more-menu.png) und klicken Sie dann **Abschnitt hinzufügen oben** oder **Abschnitt hinzufügen unten**.
+   * Klicken Sie unten im Arbeitsbereich auf **Abschnitt hinzufügen**.
+   * Bewegen Sie den Mauszeiger über den Namen eines Abschnitts und klicken Sie auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png) und klicken Sie dann auf **Abschnitt hinzufügen über** oder **Abschnitt hinzufügen unter**.
 
 1. (Optional) Führen Sie einen der folgenden Schritte aus, um die Position eines Abschnitts zu ändern:
 
-   * Bewegen Sie den Mauszeiger über den Namen eines Abschnitts und klicken Sie auf das **grab**-Symbol ![grab icon](assets/grab-icon.png) und ziehen Sie ihn dann an die rechte Stelle.
-   * Bewegen Sie den Mauszeiger über den Namen eines Abschnitts und klicken Sie auf das Menü **Mehr** ![Mehr](assets/more-menu.png) und klicken Sie dann auf **Nach oben** oder **Nach unten**. Der Abschnitt wird innerhalb des Arbeitsbereichs nach oben oder unten verschoben.
+   * Bewegen Sie den Mauszeiger über den Namen eines Abschnitts und klicken Sie auf das **grab**-Symbol ![grab-Symbol](assets/grab-icon.png). Ziehen Sie ihn dann per Drag-and-Drop an die rechte Stelle.
+   * Bewegen Sie den Mauszeiger über den Namen eines Abschnitts und klicken Sie auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png) und dann auf **Nach oben** oder **Nach unten**. Der Abschnitt wird innerhalb des Arbeitsbereichs nach oben oder unten verschoben.
 
 1. (Optional) Gehen Sie wie folgt vor, um einen Workspace-Abschnitt zu löschen:
 
-   1. Bewegen Sie den Mauszeiger über den Namen eines Abschnitts und klicken Sie dann auf das Menü **Mehr** ![Mehr](assets/more-menu.png) und anschließend auf **Löschen** <!--add screen shot when UI is final?-->
-   1. Wählen Sie einen neuen Abschnitt aus, in den alle Datensatztypen verschoben werden sollen, und klicken Sie auf **Löschen**. <!--check the button name; logged a bug to change it to "Delete" from "Delete section".-->
+   1. Bewegen Sie den Mauszeiger über den Namen eines Abschnitts und klicken Sie dann auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png) und dann auf **Löschen**. <!--add screen shot when UI is final?-->
+   1. Select erstellt einen neuen Abschnitt, in den alle Datensatztypen verschoben werden sollen, und klickt dann auf **Löschen**. <!--check the button name; logged a bug to change it to "Delete" from "Delete section".-->
 
       Alle Datensatztypen werden in den Auswahlabschnitt verschoben, und der Abschnitt wird gelöscht.
 
@@ -235,18 +241,18 @@ Old:
 
    Weitere Informationen finden Sie unter [Erstellen von Eintragstypen](/help/quicksilver/planning/architecture/create-record-types.md).
 
-1. (Optional) Zeigen Sie mit der Maus auf eine Karte für den Datensatztyp und klicken Sie oben rechts auf **Mehr** Menü ![Mehr](assets/more-menu.png) und dann auf **Bearbeiten**, um das Erscheinungsbild eines Datensatztyps zu ändern.
+1. (Optional) Bewegen Sie den Mauszeiger über eine Karte vom Typ Datensatz, klicken Sie auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png) in der oberen rechten Ecke und dann auf **Bearbeiten**, um das Erscheinungsbild eines Datensatztyps zu ändern.
 
-   Weitere Informationen finden Sie [Datensatztypen bearbeiten](/help/quicksilver/planning/architecture/edit-record-types.md).
+   Weitere Informationen finden Sie unter [Datensatztypen bearbeiten](/help/quicksilver/planning/architecture/edit-record-types.md).
 
-1. (Optional) Zeigen Sie mit der Maus auf eine Karte für den Datensatztyp und klicken Sie oben rechts auf **Mehr** Menü ![Mehr](assets/more-menu.png) und dann auf **Löschen**, um einen Datensatztyp zu löschen.
+1. (Optional) Bewegen Sie den Mauszeiger über eine Karte vom Typ Datensatz, klicken Sie auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png) in der oberen rechten Ecke und klicken Sie dann auf **Löschen**, um einen Datensatztyp zu löschen.
 
-   Weitere Informationen finden Sie [Löschen von Datensatztypen](/help/quicksilver/planning/architecture/delete-record-types.md).
+   Weitere Informationen finden Sie unter [Datensatztypen löschen](/help/quicksilver/planning/architecture/delete-record-types.md).
 
 1. (Optional) Klicken Sie auf eine Karte vom Typ Datensatz, um sie per Drag-and-Drop an eine neue Position zu ziehen. Sie können Datensatztypen per Drag-and-Drop von einem Workspace-Abschnitt in einen anderen ziehen.
 
    ![Datensatztypen per Drag-and-Drop in einen Arbeitsbereich ziehen](assets/drag-and-drop-record-types-in-a-workspace.png)
 
-1. (Optional) Klicken Sie **Freigeben** in der oberen rechten Ecke des Arbeitsbereichs, um den Arbeitsbereich für andere freizugeben.
+1. (Optional) Klicken Sie oben rechts im Arbeitsbereich auf **Freigeben**, um den Arbeitsbereich für andere freizugeben.
 
    Weitere Informationen finden Sie unter [Freigeben von Arbeitsbereichen](/help/quicksilver/planning/access/share-workspaces.md).

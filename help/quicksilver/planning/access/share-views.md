@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '2111'
+source-wordcount: '2113'
 ht-degree: 1%
 ---
 # Freigeben von Ansichten
@@ -259,7 +259,7 @@ Sie können von Ihnen erstellte Ansichten oder Ansichten, für die Sie über Ver
 
 1. Klicken Sie auf **Speichern**.
 
-   Die Benutzenden, für die Sie die Ansicht freigegeben haben, erhalten sowohl eine In-App- als auch eine E-Mail-Benachrichtigung über die entsprechenden Berechtigungen. <!--<span class="preview">Shared views display in users' **Shared views** section. </span>-->
+   Die Benutzenden, für die Sie die Ansicht freigegeben haben, erhalten sowohl eine In-App- als auch eine E-Mail-Benachrichtigung über die entsprechenden Berechtigungen. <!--<span class="preview">Shared views display in users' **Shared Views** section. </span>-->
 
 1. Geben Sie den kopierten Link für andere frei. Benutzer, die den Link erhalten, müssen aktive Benutzer sein und sich bei Workfront anmelden, um auf die Seite für den Datensatztyp zugreifen und sie in der ausgewählten Ansicht anzeigen zu können.
 
@@ -293,9 +293,9 @@ So geben Sie eine Ansicht in Workfront Planning öffentlich frei:
 
    Dadurch wird die Seite „Datensatztyp“ geöffnet.
 
-1. Führen Sie auf der Registerkarte Ansicht eine der folgenden Aktionen aus:
+1. Führen Sie aus dem Dropdown-Menü Ansicht eine der folgenden Aktionen aus:
 
-   * Bewegen Sie den Mauszeiger über den Registerkartennamen der Ansicht, die Sie freigeben möchten, und klicken Sie auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png) rechts neben dem Ansichtsnamen. Klicken Sie dann auf **Freigeben**.
+   * Bewegen Sie den Mauszeiger über den Ansichtsnamen der Ansicht, die Sie freigeben möchten, und klicken Sie auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png) rechts neben dem Ansichtsnamen. Klicken Sie dann auf **Freigeben**.
 
    ![Mehr Menü für Ansichten mit Freigabeoption erweitert](assets/more-menu-for-views-expanded-with-share-option.png)
    * Klicken Sie auf **Freigeben** > **Aktuelle Ansicht freigeben**
@@ -390,9 +390,9 @@ Klicken Sie in der E-Mail-Benachrichtigung auf **Alle Benachrichtigungen anzeige
 {{step1-to-planning}}
 
 1. Öffnen Sie den Arbeitsbereich, dessen Ansicht Sie nicht mehr freigeben möchten, und klicken Sie dann auf eine Karte vom Typ Datensatz . Dadurch wird die Seite „Datensatztyp“ geöffnet.
-1. Führen Sie auf der Registerkarte Ansicht eine der folgenden Aktionen aus:
+1. Führen Sie aus dem Dropdown-Menü Ansicht eine der folgenden Aktionen aus:
 
-   * Bewegen Sie den Mauszeiger über den Registerkartennamen der Ansicht, die Sie freigeben möchten, und klicken Sie auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png) rechts neben dem Ansichtsnamen. Klicken Sie dann auf **Freigeben**.
+   * Bewegen Sie den Mauszeiger über den Namen der Ansicht, die Sie freigeben möchten, und klicken Sie auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png) rechts neben dem Ansichtsnamen. Klicken Sie dann auf **Freigeben**.
 
    * Klicken Sie auf **Freigeben** > **Aktuelle Ansicht freigeben**
 

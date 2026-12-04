@@ -38,9 +38,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4ee702aeded88e330ec456a0e6b5cf1813bfb64e
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '2873'
+source-wordcount: '2953'
 ht-degree: 3%
 ---
 # Erstellen und Senden von Anfragen
@@ -52,6 +52,10 @@ ht-degree: 3%
 <p>(NOTE: this article is linked from Submitting Workfront Requests from Salesforce) </p>
 -->
 
+<span class="preview">Die hervorgehobenen Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Sie ist nur in der Vorschau -Umgebung für alle Kunden verfügbar. Nach der Veröffentlichung in der Vorschau sind dieselben Funktionen auch monatlich in der Produktionsumgebung für Kunden verfügbar, die schnelle Versionen aktiviert haben. </span>
+
+<span class="preview">Informationen zu Schnellversionen finden Sie unter [Aktivieren oder Deaktivieren von Schnellversionen für Ihre Organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
 Geplante Arbeiten werden in Adobe Workfront durch Projekte und Aufgaben dargestellt. Sie können jedoch in einer Umgebung arbeiten, in der ungeplante Arbeit in Form von Anfragen jederzeit eintreffen kann. Workfront bietet einen Workflow, der diesen Umgebungstyp durch die Verwendung von Anfrage-Warteschlangen unterstützt.
 
 Nachdem Sie eine Anfrage in einer Anfragewarteschlange erstellt haben, können Sie sie entweder dem Abschluss zuweisen oder in eine Aufgabe oder ein Projekt konvertieren.\
@@ -60,8 +64,8 @@ Weitere Informationen zum Konvertieren von Problemen in eine Aufgabe oder ein Pr
 Sie können eine Workfront-Anfrage wie folgt erstellen:
 
 * Von Grund auf wie in diesem Artikel beschrieben.
-* Aus Entwürfen. Weitere Informationen finden Sie unter [Erstellen von Anfragen aus Entwürfen](../../../manage-work/requests/create-requests/create-requests-from-drafts.md).
-* von einer vorhandenen Anfrage durch Kopieren und Senden einer Kopie. Weitere Informationen finden Sie unter [Anforderungen kopieren und senden](../../../manage-work/requests/create-requests/copy-and-submit-requests.md).
+* Aus Entwürfen. Weitere Informationen finden Sie unter [Anfragen aus Entwürfen erstellen](../../../manage-work/requests/create-requests/create-requests-from-drafts.md).
+* von einer vorhandenen Anfrage durch Kopieren und Senden einer Kopie. Weitere Informationen finden Sie unter [Kopieren und Senden von Anfragen](../../../manage-work/requests/create-requests/copy-and-submit-requests.md).
 
 Wenn Ihr Unternehmen Adobe Workfront Planning erworben hat, können Sie auch eine Workfront Planning-Anfrage wie folgt von Grund auf neu erstellen:
 
@@ -71,7 +75,7 @@ Wenn Ihr Unternehmen Adobe Workfront Planning erworben hat, können Sie auch ein
 
 In Planungsanfragen werden Datensätze in Workfront Planning erstellt.
 
-Weitere Informationen finden Sie im Abschnitt [Erstellen von Anfragen mit einem Workfront Planning-](#create-requests-using-a-workfront-planning-request-form)) in diesem Artikel.
+Weitere Informationen finden Sie im Abschnitt [Erstellen von Anfragen mit einem Workfront-Planungsanfrageformular](#create-requests-using-a-workfront-planning-request-form) in diesem Artikel.
 
 In diesem Artikel wird beschrieben, wie Sie Workfront-Anfragen mithilfe von Workfront-Anfragewarteschlangen erstellen und senden können.
 
@@ -112,7 +116,7 @@ Die Informationen in diesem Abschnitt beziehen sich auf Workfront-Anfrage-Wartes
 
 Ein Workfront-Administrator muss Anfrage-Warteschlangen erstellen und Benutzern zur Verfügung stellen, bevor sie diese Funktion verwenden können. Benutzende mit einer Planerlizenz und mit Bearbeitungszugriff auf Projekte und Verwaltungsberechtigungen für ein bestimmtes Projekt können ebenfalls Anfragewarteschlangen erstellen.
 
-Informationen zum Erstellen von Anforderungswarteschlangen finden Sie im Artikel [Erstellen einer Anforderungswarteschlange](../../../manage-work/requests/create-and-manage-request-queues/create-request-queue.md).
+Informationen zum Erstellen von Anfrage-Warteschlangen finden Sie im Artikel [Erstellen einer Anfrage-Warteschlange](../../../manage-work/requests/create-and-manage-request-queues/create-request-queue.md).
 
 Ein Workfront-Administrator muss die folgenden Komponenten einer Anfrage-Warteschlange erstellen:
 
@@ -121,7 +125,7 @@ Ein Workfront-Administrator muss die folgenden Komponenten einer Anfrage-Wartesc
   Weitere Informationen finden Sie im Artikel [Warteschlangenthemen erstellen](../../../manage-work/requests/create-and-manage-request-queues/create-queue-topics.md).
 
 * Routingregeln.\
-  Weitere Informationen finden Sie im Artikel [Routing-Regeln erstellen](../../../manage-work/requests/create-and-manage-request-queues/create-routing-rules.md).
+  Weitere Informationen finden Sie im Artikel [Routingregeln erstellen](../../../manage-work/requests/create-and-manage-request-queues/create-routing-rules.md).
 
 * (Optional) Themengruppen.\
   Weitere Informationen finden Sie im Artikel [Themengruppen erstellen](../../../manage-work/requests/create-and-manage-request-queues/create-topic-groups.md).
@@ -152,36 +156,40 @@ Entworfene Anfragen finden Sie in den folgenden Bereichen der folgenden anfragen
 >
 >* Entwürfe werden nie gelöscht. Sie werden in Workfront aufbewahrt, bis Sie sie entweder absenden und sie zu gesendeten Anfragen werden oder Sie sie löschen.
 
-Weitere Informationen zum Erstellen von Anfragen aus vorhandenen Entwürfen finden Sie unter [Anfragen aus Entwürfen erstellen](../../../manage-work/requests/create-requests/create-requests-from-drafts.md). Informationen zum Löschen von Anfrageentwürfen finden Sie unter [Löschen einer gesendeten Anfrage oder eines Anfrageentwurfs](../../../manage-work/requests/create-requests/delete-request-draft.md).
+Informationen zum Erstellen von Anfragen aus vorhandenen Entwürfen finden Sie unter [Anfragen aus Entwürfen erstellen](../../../manage-work/requests/create-requests/create-requests-from-drafts.md). Informationen zum Löschen von Anfrageentwürfen finden Sie auch unter [Löschen einer gesendeten Anfrage oder eines Anfrageentwurfs](../../../manage-work/requests/create-requests/delete-request-draft.md).
 
 So erstellen Sie eine Anfrage in der Workfront-Web-App:
 
 {{step1-to-requests}}
 
-1. (Optional und bedingt) Wählen Sie oben rechts **Bildschirm die Einstellung** Zu neuem Erlebnis wechseln) aus.
+1. (Optional und bedingt) Select legt die Einstellung **Zu neuem Erlebnis wechseln** oben rechts im Bildschirm fest.
 
-1. (Bedingt) Wenn Sie das alte anfragende Erlebnis verwenden, klicken Sie **Neue Anfrage** in der oberen rechten Ecke der Seite.
+1. (Bedingt) Wenn Sie das alte anfordernde Erlebnis verwenden, klicken Sie oben rechts auf der Seite auf **Neue Anfrage**.
 
    >[!TIP]
    >
    >* Die Option Neue Anfrage kann aus jedem Abschnitt im Bereich Anfragen aufgerufen werden.
    >* Die Option Neue Anfrage ist abgeblendet, wenn Sie keinen Zugriff zum Erstellen von Problemen haben.
 
-   Das **Neue Anfrage**-Feld wird geöffnet.
+   Das Feld **Neue Anfrage** wird geöffnet.
 
-1. (Bedingt) Wenn Sie zu der neuen -Version gewechselt sind, wählen Sie einen der Pfade oder Formulare für die Workfront-Anfrage-Warteschlange aus oder klicken Sie auf die Suchleiste.
+1. (Bedingt) Führen Sie beim Wechsel zur neuen -Version einen der folgenden Schritte aus:
 
-   Wenn Sie auf die Suchleiste klicken, wird ein Dropdown-Menü mit den zuletzt verwendeten Warteschlangen und Formularen angezeigt. Wählen Sie eine aus der Liste aus oder beginnen Sie mit der Eingabe und wählen Sie die Warteschlange oder das Formular aus, wenn es angezeigt wird.
+   * Select - Einer der Pfade für Workfront-Anfragen oder -Formulare
+   * Klicken Sie oben auf der Seite auf das Feld Konversation .
+   * <span class="preview">Klicken Sie in der Vorschau-Umgebung im Feld „Konversation“ auf **Anfrage**.</span>
 
-   >[!TIP]
-   >
-   >Die Liste enthält die Workfront-Anfragewarteschlangen und Workfront Planning-Anfrageformulare
+     Wenn Sie auf das Feld Konversation klicken, wird ein Dropdown-Menü angezeigt, in dem zuerst die zuletzt verwendeten Warteschlangen und Formulare angezeigt werden. Select eine aus der Liste oder beginnen Sie mit der Eingabe und wählen Sie die Warteschlange oder das Formular aus, wenn es angezeigt wird.
+
+     >[!TIP]
+     >
+     >Die Liste enthält die Workfront-Anfragewarteschlangen und Workfront Planning-Anfrageformulare.
 
 1. (Bedingt) Wenn Sie zu der neuen -Version gewechselt sind, wählen Sie Ihre Themengruppen und Warteschlangenthemen aus und aktualisieren Sie das Formular weiter.
 
    Klicken Sie in der Legacy-Version in das Feld **Anfragetyp** und führen Sie einen der folgenden Schritte aus:
 
-   * Wählen Sie im Abschnitt **Letzte Pfade** einen Pfad aus, den Sie kürzlich zum Öffnen einer Anfrage-Warteschlange verwendet haben. Ein Pfad enthält die Anfrage-Warteschlange, die Themengruppen und das Warteschlangenthema, das Sie kürzlich übermittelt haben. Die letzten drei Pfade werden standardmäßig angezeigt.
+   * Wählen Sie im Abschnitt **Zuletzt verwendete Pfade** einen Pfad aus, den Sie kürzlich zum Öffnen einer Anfrage-Warteschlange verwendet haben. Ein Pfad enthält die Anfrage-Warteschlange, die Themengruppen und das Warteschlangenthema, das Sie kürzlich übermittelt haben. Die letzten drei Pfade werden standardmäßig angezeigt.
 
      >[!NOTE]
      >
@@ -189,7 +197,7 @@ So erstellen Sie eine Anfrage in der Workfront-Web-App:
 
      ![Liste der letzten Pfade und Anfrage-Warteschlangen bei der Eingabe einer neuen Anfrage](assets/list-of-recent-paths-and-request-queues-when-entering-new-request-nwe-350x295.png)
 
-   * Wählen Sie im **Anfrage** Warteschlangen) eine Anfrage-Warteschlange aus.
+   * Wählen Sie im Abschnitt **Anfrage-Warteschlangen** eine Anfrage-Warteschlange aus.
    * Geben Sie ein Keyword ein, der zu einem zuvor aufgerufenen Pfad gehört, um nach einer Anfrage-Warteschlange zu suchen.
 
      Wenn Sie beispielsweise eine Anfrage-Warteschlange mit dem Namen „Helpdesk“ mit einer Themengruppe mit dem Namen „Standort“ und ein Warteschlangenthema mit dem Namen „Remote“ haben, können Sie „remote“ eingeben und alle Anfrage-Warteschlangen, die „remote“ in einem beliebigen Pfadelement enthalten, werden angezeigt.
@@ -225,16 +233,16 @@ So erstellen Sie eine Anfrage in der Workfront-Web-App:
    >* Der Name der Anfrage-Warteschlange ist der Name des Projekts, das als Hilfe-Anfrage-Warteschlange veröffentlicht wurde.
    >* Die Beschreibung des Projekts, das als ausgewählte Anfrage-Warteschlange konfiguriert wurde, wird rechts neben dem Namen der Anfrage-Warteschlange angezeigt.
    >   
-   >Weitere Informationen zum Veröffentlichen eines Projekts als Warteschlange für Hilfeanfragen finden Sie im Artikel [Erstellen einer Anfragewarteschlange](../../../manage-work/requests/create-and-manage-request-queues/create-request-queue.md).
+   >Weitere Informationen zum Veröffentlichen eines Projekts als Warteschlange für Hilfeanfragen finden Sie im Artikel [Erstellen einer Warteschlange für Anfragen](../../../manage-work/requests/create-and-manage-request-queues/create-request-queue.md).
 
-1. (Bedingt) Wenn Sie eine Anfrage über das Erlebnis Neue Anfrage senden und Ihr Unternehmen das Ausfüllen des **Formulars** auf der Grundlage von KI zulässt, können Sie Dokumente, E-Mails oder Links zu anderen Objekten (Projekten, Aufgaben oder Problemen) als Eingabeaufforderung hochladen. KI verwendet diese Elemente, um das Formular auszufüllen, und Sie können die KI-Vorschläge akzeptieren oder ablehnen, bevor Sie die Anfrage senden.
+1. (Bedingt) Wenn Sie eine Anfrage über das Erlebnis „Neue Anfrage“ senden und Ihr Unternehmen das Ausfüllen von **Formularen** auf Basis von KI zulässt, können Sie Dokumente, E-Mails oder Links zu anderen Objekten (Projekten, Aufgaben oder Problemen) bei Bedarf hochladen. KI verwendet diese Elemente, um das Formular auszufüllen, und Sie können die KI-Vorschläge akzeptieren oder ablehnen, bevor Sie die Anfrage senden.
 
 
-   Anweisungen finden Sie unter [Verwenden von Formularausfüllen mit KI zum Ausfüllen einer Anfrage mithilfe von Eingabeaufforderungen oder Dokumenten](/help/quicksilver/manage-work/requests/create-requests/autofill-from-prompt-document.md).
+   Anweisungen finden Sie unter [Verwenden von Form Fill powered by AI zum Ausfüllen einer Anfrage mithilfe von Eingabeaufforderungen oder Dokumenten](/help/quicksilver/manage-work/requests/create-requests/autofill-from-prompt-document.md).
 
-1. Führen Sie im **Neue Anfrage**-Formular einen der folgenden Schritte aus:
+1. Führen Sie im Formular **Neue Anfrage** einen der folgenden Schritte aus:
 
-   * (Bedingt) Wählen Sie einen verfügbaren Entwurf aus der Benachrichtigungsmeldung aus, die im Feld Anfragetyp angezeigt wird.
+   * (Bedingt) Select erstellt einen verfügbaren Entwurf aus der Benachrichtigungsmeldung, die im Feld Anfragetyp angezeigt wird.
 
      Dieser Bereich wird nur angezeigt, wenn Sie Entwürfe zuvor gespeichert haben, ohne sie zu übermitteln.
 
@@ -244,7 +252,7 @@ So erstellen Sie eine Anfrage in der Workfront-Web-App:
 
    * Beginnen Sie mit der Eingabe einer neuen Anfrage in die ausgewählte Warteschlange.
 
-     Ein neuer Entwurf wird automatisch im Abschnitt **Entwürfe** gespeichert, nachdem Sie mit der Eingabe von Informationen für die neue Anfrage begonnen haben und der Anfrage im Feld Betreff einen Namen gegeben haben.
+     Ein neuer Entwurf wird automatisch im Abschnitt **Entwürfe** gespeichert, nachdem Sie mit der Eingabe von Informationen für die neue Anfrage begonnen haben und der Anfrage im Feld „Betreff“ einen Namen gegeben haben.
 
 1. (Optional) Wenn die Anfrage-Warteschlange Themengruppen enthält, wählen Sie den Namen der Themengruppe im ersten Dropdown-Feld aus. Wählen Sie andernfalls ein Warteschlangenthema aus.
 
@@ -253,17 +261,17 @@ So erstellen Sie eine Anfrage in der Workfront-Web-App:
    >Wenn Sie den Mauszeiger über eine Themengruppe oder ein Warteschlangenthema bewegen, wird das Feld Beschreibung rechts angezeigt. Enthält zusätzliche Informationen zur Themengruppe oder zum Warteschlangenthema.
    >
    >
-   >![Beschreibung zum Warteschlangen-Thema beim Senden einer Anfrage anzeigen](assets/show-description-on-queue-topic-when-submitting-request-nwe-350x81.png)
+   >![Beim Senden einer Anfrage eine Beschreibung zum Warteschlangen-Thema anzeigen](assets/show-description-on-queue-topic-when-submitting-request-nwe-350x81.png)
    >
 
    Ihre Anfrage-Warteschlange kann bis zu 10 Ebenen von Themengruppen enthalten.\
-   Weitere Informationen zum Erstellen von Themengruppen finden Sie im Artikel [Themengruppen erstellen](../../../manage-work/requests/create-and-manage-request-queues/create-topic-groups.md). Weitere Informationen zum Erstellen von Warteschlangenthemen finden Sie im Artikel [Erstellen von Warteschlangenthemen](../../../manage-work/requests/create-and-manage-request-queues/create-queue-topics.md).
+   Weitere Informationen zum Erstellen von Themengruppen finden Sie im Artikel [Themengruppen erstellen](../../../manage-work/requests/create-and-manage-request-queues/create-topic-groups.md). Weitere Informationen zum Erstellen von Warteschlangenthemen finden Sie im Artikel [Warteschlangenthemen erstellen](../../../manage-work/requests/create-and-manage-request-queues/create-queue-topics.md).
 
    >[!TIP]
    >
    >Wenn Sie einen Entwurf oder einen vorherigen Pfad ausgewählt haben, sind die Themengruppen und Warteschlangenthemen bereits ausgewählt. Sie können bei Bedarf ein anderes auswählen.
 
-1. Je nachdem, welche Felder der Workfront-Administrator im Abschnitt **Neue Problemfelder** der Unterregisterkarte **Warteschlangendetails** im Projekt aktiviert hat, finden Sie beim Senden einer neuen Anfrage möglicherweise eines der folgenden Felder:
+1. Je nachdem, welche Felder der Workfront-Administrator im Abschnitt **Neue Problemfelder** der Unterregisterkarte **Warteschlangendetails** im Projekt aktiviert hat, werden beim Senden einer neuen Anfrage möglicherweise die folgenden Felder angezeigt:
 
    <table style="table-layout:auto"> 
     <col> 
@@ -309,7 +317,7 @@ So erstellen Sie eine Anfrage in der Workfront-Web-App:
      </tr> 
      <tr data-mc-conditions="QuicksilverOrClassic.Quicksilver"> 
       <td role="rowheader"><strong>Arbeitsaufträge</strong> </td> 
-      <td> <p><span>Geben Sie den Namen eines aktiven Benutzers, Aufgabengebiets oder Teams an, dem die Anfrage zugewiesen werden soll.</span> </p> <p>Es kann nur ein Team angegeben werden.</p>
+      <td> <p><span>Geben Sie den Namen eines aktiven Benutzers, ein Aufgabengebiet oder ein Team an, dem die Anfrage zugewiesen werden soll.</span> </p> <p>Es kann nur ein Team angegeben werden.</p>
 
    <p> Je nach Einrichtung der Anfrage-Warteschlange können Sie der Anfrage möglicherweise nur einen oder zwei Ressourcentypen anstelle von allen drei zuweisen (z. B. können Sie die Anfrage nur Benutzern zuweisen).</p>
 
@@ -318,10 +326,10 @@ So erstellen Sie eine Anfrage in der Workfront-Web-App:
    <p> Weitere Informationen finden Sie in den folgenden Artikeln:</p> 
       <ul> 
       <li> <p><a href="../../../manage-work/requests/create-and-manage-request-queues/create-request-queue.md" class="MCXref xref">Anfrage-Warteschlange erstellen</a> </p> </li> 
-      <li> <p><a href="../../../manage-work/requests/create-and-manage-request-queues/create-routing-rules.md" class="MCXref xref">Routing-Regeln erstellen</a> <br> </p> </li> 
+      <li> <p><a href="../../../manage-work/requests/create-and-manage-request-queues/create-routing-rules.md" class="MCXref xref">Routingregeln erstellen</a> <br> </p> </li> 
       </ul> </p>
 
-   <p><span>Es wird empfohlen, Routing-Regeln für Ihre Anfrage-Warteschlangen zu verwenden, damit sie automatisch an die entsprechenden Ressourcen weitergeleitet werden können.</span> </p> </td> 
+   <p><span>Es wird empfohlen, Routing-Regeln für die Anfrage-Warteschlangen zu verwenden, damit sie automatisch an die entsprechenden Ressourcen weitergeleitet werden können.</span> </p> </td> 
      </tr>
 
    <tr> 
@@ -345,10 +353,10 @@ So erstellen Sie eine Anfrage in der Workfront-Web-App:
       <td> <p>Dokumente zu Ihrer Anfrage hinzufügen. </p> <p> Je nachdem, wie die Anfrage-Warteschlange eingerichtet wurde, wird der Abschnitt Dokumente möglicherweise vor oder nach den benutzerdefinierten Feldern angezeigt. </p> <p>Dokumente, die Sie in Workfront hochladen, werden in einer entworfenen Anfrage 24 Stunden lang gespeichert. Danach müssen Sie sie erneut anhängen, wenn Sie zur Bearbeitung und Übermittlung des Entwurfs zurückkehren. Dokumente, die von externen Laufwerken verknüpft sind, werden dauerhaft im Entwurf gespeichert. </p> 
       <p>Je nachdem, welchen Dokumentspeichertyp Ihr Workfront-Administrator für Ihre Umgebung ausgewählt hat, werden die an Anfragen angehängten Dokumente zu Folgendem hinzugefügt:</p>
       <ul><li>Bei Anfragen, die den Workfront-Speicher verwenden, werden die Dokumente zum Abschnitt Dokumente der neu erstellten Anfrage hinzugefügt.</li>
-      <li>Bei Anfragen, die den Adobe Cloud-Speicher verwenden, werden die Dokumente einem neu erstellten Ordner mit demselben Namen wie der Anfrage hinzugefügt und der Anfrage während des Übermittlungsprozesses automatisch hinzugefügt. </li></ul>
+      <li>Bei Anfragen, die den Adobe Cloud-Speicher verwenden, werden die Dokumente einem neu erstellten Ordner mit demselben Namen wie der Anfrage hinzugefügt und der Anfrage während des Sendevorgangs automatisch hinzugefügt. </li></ul>
       <p>Ihre Workfront-Instanz verfügt möglicherweise nicht über beide Arten von Dokumentspeicher.</p>
       <p>Speichertyp für Probleme und Anfragen wird vom Projekt übernommen. </p>
-      <p>Weitere Informationen finden Sie unter <a href="/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md">Übersicht über das Dokumentenmanagement für Projekte und verwandte Objekte</a>.</p> 
+      <p>Weitere Informationen finden Sie unter <a href="/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md">Übersicht über die Dokumentverwaltung für Projekte und zugehörige Objekte</a>.</p> 
       </td> 
      </tr> 
     </tbody> 
@@ -360,11 +368,11 @@ So erstellen Sie eine Anfrage in der Workfront-Web-App:
 
 1. (Optional und bedingt) Klicken Sie während der Eingabe der Anfrage jederzeit auf [!UICONTROL **Entwurf verwerfen**], wenn Sie den automatisch erstellten Entwurf löschen möchten. Dadurch wird der Entwurf gelöscht, der nicht wiederhergestellt werden kann. Eine Bestätigungsmeldung wird angezeigt, die bestätigt, dass Sie den Entwurf löschen.
 
-1. (Optional) Klicken Sie auf [!UICONTROL **Rückgängig**] in der Bestätigungsmeldung, wenn Sie Ihre Aktion rückgängig machen und den Entwurf beibehalten möchten.
+1. (Optional) Klicken Sie in der Bestätigungsmeldung auf [!UICONTROL **Rückgängig**], wenn Sie Ihre Aktion rückgängig machen und den Entwurf beibehalten möchten.
 
 1. Führen Sie einen der folgenden Schritte aus:
 
-   * Klicken Sie **Senden**, wenn Sie bereit sind, die Anfrage zu senden. Die Anfrage wird im Abschnitt Gesendet gespeichert. Abhängig von der Routing-Regel der Anfrage-Warteschlange kann diese Anfrage an ein anderes Projekt als das als Anfrage-Warteschlange bezeichnete weitergeleitet werden. Weitere Informationen zu Routingregeln finden Sie unter [Routingregeln erstellen](../../../manage-work/requests/create-and-manage-request-queues/create-routing-rules.md).
+   * Klicken Sie auf **Senden**, wenn Sie bereit sind, die Anfrage zu senden. Die Anfrage wird im Abschnitt Gesendet gespeichert. Abhängig von der Routing-Regel der Anfrage-Warteschlange kann diese Anfrage an ein anderes Projekt als das als Anfrage-Warteschlange bezeichnete weitergeleitet werden. Weitere Informationen zu Routing-Regeln finden Sie unter [Routing-Regeln erstellen](../../../manage-work/requests/create-and-manage-request-queues/create-routing-rules.md).
 
      ODER
 
@@ -404,7 +412,7 @@ Der Textkörper der E-Mail wird als Anfragebeschreibung hinzugefügt.
 >
 >Die HTML-Formatierung wird entfernt, wenn die Anfrage in Workfront eingeht, aber Signaturen und vorhandene Inhalte im Antwort-an-Thread werden nicht entfernt und erscheinen in der Anfragebeschreibung.
 
-Informationen zum Aktivieren einer Anfrage-Warteschlange für den Empfang von Anfragen per E-Mail finden Sie unter [Benutzer können ein Problem per E-Mail an ein Anfrage-Warteschlangen-Projekt senden](../../../manage-work/requests/create-requests/enable-email-issues-into-projects.md).
+Informationen dazu, wie Sie eine Anfrage-Warteschlange für den Empfang von Anfragen per E-Mail aktivieren, finden Sie unter [Benutzern die Möglichkeit geben, ein Problem per E-Mail an ein Anfrage-Warteschlangen-Projekt zu senden](../../../manage-work/requests/create-requests/enable-email-issues-into-projects.md).
 
 ## Erstellen von Anfragen mit der Workfront Mobile App
 
@@ -431,8 +439,8 @@ Ihr Unternehmen muss ein Workfront Planning-Paket erwerben, um Planungsanfragen 
 Weitere Informationen finden Sie in den folgenden Artikeln:
 
 * [Erstellen und Verwalten eines Anfrageformulars in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
-* [Senden von Adobe Workfront-Planungsanfragen zum Erstellen von Datensätzen](/help/quicksilver/planning/requests/submit-requests.md).
+* [Planungsanfragen für Adobe Workfront einreichen, um Datensätze zu erstellen](/help/quicksilver/planning/requests/submit-requests.md).
 
 ## Auffinden gesendeter Anfragen
 
-Informationen zum Auffinden gesendeter oder entworfener Anfragen finden Sie unter [Anzeigen gesendeter Anfragen](../../../manage-work/requests/create-requests/locate-submitted-requests.md).
+Informationen zum Auffinden gesendeter oder entworfener Anfragen finden Sie unter [Gesendete Anfragen anzeigen](../../../manage-work/requests/create-requests/locate-submitted-requests.md).
