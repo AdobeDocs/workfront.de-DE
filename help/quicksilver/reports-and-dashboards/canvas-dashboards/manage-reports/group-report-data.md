@@ -21,16 +21,18 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f619f55cb5df1c0aabbf9bc9137b506e39882e1d
+source-git-commit: 67b9e51f20f9f585ff259c68977b45d4bb1e1305
 workflow-type: tm+mt
-source-wordcount: '455'
-ht-degree: 9%
+source-wordcount: '493'
+ht-degree: 8%
 ---
 # Gruppieren von Berichtsdaten in einem Arbeitsflächen-Dashboard
 
+{{highlighted-preview}}
+
 >[!IMPORTANT]
 >
->Die Funktion Canvas-Dashboards ist derzeit nur für Benutzer verfügbar, die an der Beta-Phase teilnehmen. Teile der Funktion sind in dieser Phase möglicherweise nicht vollständig oder funktionieren nicht wie vorgesehen. Bitte senden Sie Feedback zu Ihrem Erlebnis, indem Sie die Anweisungen im Abschnitt [Feedback geben](/help/quicksilver/product-announcements/betas/canvas-dashboards-beta/canvas-dashboards-beta-information.md#provide-feedback) im Artikel Beta-Übersicht für Arbeitsflächen-Dashboards befolgen.<br>
+>Die Funktion Canvas-Dashboards ist derzeit nur für Benutzer verfügbar, die an der Beta-Phase teilnehmen. Teile der Funktion sind in dieser Phase möglicherweise nicht vollständig oder funktionieren nicht wie vorgesehen. Bitte senden Sie Feedback zu Ihrem Erlebnis, indem Sie die Anweisungen im Abschnitt [Feedback geben](/help/quicksilver/product-announcements/betas/canvas-dashboards-beta/canvas-dashboards-beta-information.md#provide-feedback) im Artikel Beta-Übersicht über die Canvas-Dashboards befolgen.<br>
 >Wenn Sie Feedback zu einem möglichen Fehler oder einem technischen Problem haben, senden Sie bitte ein Ticket an den Workfront-Support. Weitere Informationen finden Sie unter [Kundensupport kontaktieren](/help/quicksilver/workfront-basics/tips-tricks-and-troubleshooting/contact-customer-support.md).<br>
 
 
@@ -84,9 +86,11 @@ Sie müssen über einen Bericht in einem Dashboard verfügen oder einen erstelle
 
 In einem Tabellenbericht werden die Zeilen des Berichts durch Gruppierung organisiert.
 
-1. Klicken Sie **Dialogfeld** Konfigurieren“ auf das Symbol **Gruppeneinstellungen** im linken Bereich.
+1. Klicken Sie im Dialogfeld **Konfigurieren** auf das Symbol **Gruppeneinstellungen** im linken Bedienfeld.
 
-1. Klicken Sie **Gruppierung hinzufügen** und wählen Sie dann das Feld aus, nach dem Sie gruppieren möchten. Die Gruppierung wird in der Vorschau rechts angezeigt.
+1. Klicken Sie auf **Gruppierung hinzufügen** und wählen Sie dann das Feld aus, nach dem Sie gruppieren möchten. Die Gruppierung wird in der Vorschau rechts angezeigt.
+
+1. <span class="preview">(Optional) Um ein Datumsfeld nach einem bestimmten Zeitraum zu gruppieren, klicken Sie auf **Gruppieren nach** und wählen Sie die gewünschte Option aus.</span>
 
 1. (Optional) Wiederholen, um weitere Gruppierungen hinzuzufügen.
 
@@ -94,20 +98,22 @@ In einem Tabellenbericht werden die Zeilen des Berichts durch Gruppierung organi
 
 In Diagramm- und KPI-Berichten wird die Hauptvisualisierung nicht gruppiert. Stattdessen können Sie konfigurieren, wie die Drilldown-Tabelle gruppiert wird, wenn ein Viewer einen Drilldown in einen Wert durchführt.
 
-1. Klicken Sie **Dialogfeld** Konfigurieren“ auf das Symbol **Drilldown-Gruppeneinstellungen** im linken Bedienfeld.
+1. Klicken Sie im Dialogfeld **Konfigurieren** auf das Symbol **Drilldown-Gruppeneinstellungen** im linken Bedienfeld.
 
-1. Klicken Sie **Gruppierung hinzufügen** und wählen Sie dann das Feld aus, nach dem Sie die Drilldown-Tabelle gruppieren möchten.
+1. Klicken Sie auf **Gruppierung hinzufügen** und wählen Sie dann das Feld aus, nach dem Sie die Drilldown-Tabelle gruppieren möchten.
+
+1. <span class="preview">(Optional) Um ein Datumsfeld nach einem bestimmten Zeitraum zu gruppieren, klicken Sie auf **Gruppieren nach** und wählen Sie die gewünschte Option aus.</span>
 
 ## Konfigurieren von Segmenten in Pivot-Tabellenberichten
 
 Pivot-Tabellenberichte verwenden keine Gruppierungen. Stattdessen können Sie bis zu zwei Segmente definieren, bei denen es sich um die Kategorien handelt, nach denen die Metriken des Pivot gruppiert und summiert werden.
 
-1. Klicken Sie **Dialogfeld** Konfigurieren“ auf das Symbol **Segmente** im linken Bereich.
+1. Klicken Sie im Dialogfeld **Konfigurieren** auf das Symbol **Segmente** im linken Bedienfeld.
 
-1. Klicken Sie **Segment hinzufügen** und wählen Sie dann das gewünschte Feld aus. Das Segment wird in der Vorschau als Spalte angezeigt.
+1. Klicken Sie auf **Segment hinzufügen** und wählen Sie dann das gewünschte Feld aus. Das Segment wird in der Vorschau als Spalte angezeigt.
 
 1. (Optional) Wiederholen Sie diesen Vorgang, um ein zweites Segment hinzuzufügen. Sie können maximal zwei Segmente hinzufügen.
 
 ## Gruppierte Daten in einem Dashboard anzeigen
 
-Report Viewer können gruppierte Daten erweitern, reduzieren und sortieren. Weitere Informationen finden Sie unter [Anzeigen von Berichten mit gruppierten Daten](/help/quicksilver/reports-and-dashboards/canvas-dashboards/use-canvas-dashboards.md#view-reports-with-grouped-data) in [Verwenden von Arbeitsflächen-Dashboards](/help/quicksilver/reports-and-dashboards/canvas-dashboards/use-canvas-dashboards.md).
+Report Viewer können gruppierte Daten erweitern, reduzieren und sortieren. Weitere Informationen finden Sie unter [Anzeigen von Berichten mit gruppierten Daten](/help/quicksilver/reports-and-dashboards/canvas-dashboards/use-canvas-dashboards.md#view-reports-with-grouped-data) in [Verwenden von Canvas-Dashboards](/help/quicksilver/reports-and-dashboards/canvas-dashboards/use-canvas-dashboards.md).

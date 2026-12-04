@@ -26,22 +26,24 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f619f55cb5df1c0aabbf9bc9137b506e39882e1d
+source-git-commit: 94d3b68729b0fec6c53a30a478a9177f5f813a3e
 workflow-type: tm+mt
-source-wordcount: '1318'
-ht-degree: 10%
+source-wordcount: '1425'
+ht-degree: 9%
 ---
 # Erstellen eines KPI-Berichts in einem Arbeitsflächen-Dashboard
 
+{{highlighted-preview}}
+
 >[!IMPORTANT]
 >
->Die Funktion Canvas-Dashboards ist derzeit nur für Benutzer verfügbar, die an der Beta-Phase teilnehmen. Teile der Funktion sind in dieser Phase möglicherweise nicht vollständig oder funktionieren nicht wie vorgesehen. Bitte senden Sie Feedback zu Ihrem Erlebnis, indem Sie die Anweisungen im Abschnitt [Feedback geben](/help/quicksilver/product-announcements/betas/canvas-dashboards-beta/canvas-dashboards-beta-information.md#provide-feedback) im Artikel Beta-Übersicht für Arbeitsflächen-Dashboards befolgen.<br>
+>Die Funktion Canvas-Dashboards ist derzeit nur für Benutzer verfügbar, die an der Beta-Phase teilnehmen. Teile der Funktion sind in dieser Phase möglicherweise nicht vollständig oder funktionieren nicht wie vorgesehen. Bitte senden Sie Feedback zu Ihrem Erlebnis, indem Sie die Anweisungen im Abschnitt [Feedback geben](/help/quicksilver/product-announcements/betas/canvas-dashboards-beta/canvas-dashboards-beta-information.md#provide-feedback) im Artikel Beta-Übersicht über die Canvas-Dashboards befolgen.<br>
 >Wenn Sie Feedback zu einem möglichen Fehler oder einem technischen Problem haben, senden Sie bitte ein Ticket an den Workfront-Support. Weitere Informationen finden Sie unter [Kundensupport kontaktieren](/help/quicksilver/workfront-basics/tips-tricks-and-troubleshooting/contact-customer-support.md).<br>
 
 
-Sie können einen KPI-Bericht erstellen und zu einem Arbeitsflächen-Dashboard hinzufügen, das Ihre wichtigsten Leistungsindikatordaten visuell als eine Zahl darstellt, mit der Sie dann sehen können, wie Ihre Projekte und Teams funktionieren.
+Sie können einen KPI-Bericht erstellen und zu einem Arbeitsflächen-Dashboard hinzufügen, das Ihre wichtigsten Leistungsindikatordaten visuell als Zahl darstellt, mit der Sie dann sehen können, wie Ihre Projekte und Teams funktionieren.
 
-![Beispiel für KPI-Bericht](assets/kpi-example-main.png)
+Beispiel für ![KPI-Bericht](assets/kpi-example-main.png)
 
 ## Zugriffsanforderungen
 
@@ -90,54 +92,60 @@ Es stehen viele Konfigurationsoptionen zum Erstellen eines KPI-Berichts zur Verf
 
 1. Klicken Sie im linken Bedienfeld auf **Arbeitsflächen-Dashboards** und klicken Sie dann auf den Namen des Dashboards, dem Sie den Bericht hinzufügen möchten.
 
-1. Klicken **oben rechts** der Seite auf „Bericht hinzufügen“.
+1. Klicken Sie oben rechts auf der Seite auf **Bericht hinzufügen**.
 
-1. Wählen Sie im **Bericht hinzufügen** die Option **Bericht erstellen** aus.
+1. Wählen Sie im Feld **Bericht hinzufügen** die Option **Bericht erstellen**.
 
-1. Wählen Sie auf der linken Seite &quot;**&quot;**.
+1. Wählen Sie auf der linken Seite **KPI**.
 
 1. Klicken Sie oben rechts auf **Bericht erstellen**.
 
 1. Gehen Sie wie folgt vor, um den Abschnitt **Details** zu konfigurieren:
 
-   1. Einen Bericht eingeben **Name**.
-   1. Einen Bericht eingeben **Beschreibung**.
+   1. Bericht eingeben **Name**.
+   1. Bericht eingeben **Beschreibung**.
 
       >[!NOTE]
       >
       >Die Beschreibung wird als Beschriftung unter dem KPI-Wert verwendet. Wenn Sie keine Beschreibung eingeben, wird eine Beschriftung für Sie basierend auf dem Aggregator und dem Aggregationstyp generiert, den Sie in den folgenden Schritten auswählen.
 
-   1. (Optional) Geben Sie **Feld „Diesen Bericht mit Zugriffsrechten ausführen von** den Namen des Benutzers ein, dessen Berechtigungen Sie für den Bericht verwenden möchten, und wählen Sie dann den Benutzer aus, wenn er in der Liste angezeigt wird. Wenn Sie einen Bericht so konfigurieren, dass er als ein anderer Benutzer ausgeführt wird, sehen alle Betrachter des Dashboards dieselben Daten, unabhängig von ihrer eigenen Zugriffsebene. Wenn Sie keinen Benutzer auswählen, sieht jeder Viewer Daten, die auf seinen eigenen Berechtigungen basieren.
+   1. (Optional) Geben Sie im Feld **Diesen Bericht ausführen mit Zugriffsrechten von** den Namen des Benutzers ein, dessen Berechtigungen Sie für den Bericht verwenden möchten, und wählen Sie dann den Benutzer aus, wenn er in der Liste erscheint. Wenn Sie einen Bericht so konfigurieren, dass er als ein anderer Benutzer ausgeführt wird, sehen alle Betrachter des Dashboards dieselben Daten, unabhängig von ihrer eigenen Zugriffsebene. Wenn Sie keinen Benutzer auswählen, sieht jeder Viewer Daten, die auf seinen eigenen Berechtigungen basieren.
 
       >[!IMPORTANT]
       >
       >Wenn der ausgewählte Benutzer deaktiviert ist oder den Zugriff auf die relevanten Arbeitsbereiche oder Datensatztypen verliert, kann der Bericht unvollständige Daten anzeigen oder nicht gerendert werden.
 
-1. Gehen Sie wie folgt vor, um den Abschnitt **KPI erstellen** zu konfigurieren:
+1. Gehen Sie wie folgt vor, um den Abschnitt **Build-KPI** zu konfigurieren:
 
-   1. Klicken Sie im linken Bedienfeld auf das Symbol **KPI erstellen** ![KPI erstellen](assets/build-kpi-icon.png) .
+   1. Klicken Sie im linken Bedienfeld auf das Symbol **KPI erstellen** ![KPI erstellen](assets/build-kpi-icon.png).
 
-   1. Klicken Sie **Feld auswählen** und geben Sie dann das Feld an, das Sie dem Bericht hinzufügen möchten.
+   1. Klicken Sie auf **Select-Feld** und geben Sie dann das Feld an, das Sie dem Bericht hinzufügen möchten.
 
-   1. Wählen Sie in **Dropdown-Liste** Aggregationstyp“ aus, wie die Daten aggregiert werden, um die KPI-Ausgabe zu erzeugen. Die Optionen in diesem Feld variieren je nach dem Typ des Felds, das im vorherigen Schritt ausgewählt wurde.
+   1. Wählen Sie in der Dropdown-Liste **Aggregationstyp** aus, wie die Daten aggregiert werden sollen, um die KPI-Ausgabe zu erzeugen. Die Optionen in diesem Feld variieren je nach dem Typ des Felds, das im vorherigen Schritt ausgewählt wurde.
 
-1. Klicken Sie im linken Bedienfeld auf das Symbol **Filter** ![Filter](assets/filter-icon.png) und konfigurieren Sie dann die Bedingungen, die bestimmen, welche Daten angezeigt werden.
+1. Klicken Sie im linken Bedienfeld auf das Symbol **Filter** ![Filtersymbol](assets/filter-icon.png) und konfigurieren Sie dann die Bedingungen, die bestimmen, welche Daten angezeigt werden.
 
    Weitere Informationen finden Sie unter [Filtern eines Berichts in einem Arbeitsflächen-Dashboard](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/filter-a-report.md).
 
-1. Gehen Sie wie folgt vor, um den Abschnitt **Spalteneinstellungen** zu konfigurieren:
+1. Gehen Sie wie folgt vor, um den Abschnitt **Drilldown-Spalteneinstellungen** zu konfigurieren:
 
-   1. Klicken Sie im linken Bedienfeld auf das Symbol **Drilldown-**![Spalten-Symbol](assets/drilldown-column.png). Die Felder aus dem Diagramm werden automatisch als Spalten im Vorschauabschnitt auf der rechten Seite angezeigt.
+   1. Klicken Sie im linken Bedienfeld auf das Symbol **Drilldown-Spalten** ![Drilldown-Spalten](assets/drilldown-column.png). Die Felder aus dem Diagramm werden automatisch als Spalten im Vorschauabschnitt auf der rechten Seite angezeigt.
 
    1. (Optional) Um eine der vorhandenen Spaltenkonfigurationen zu aktualisieren, wählen Sie die Spalte, die Sie aktualisieren möchten, im Abschnitt **Aktuelle Spalten** aus und aktualisieren Sie dann die gewünschten Informationen (z. B. Beschriftung, verknüpfter Status und Formatierungsregeln).
 
-   1. Klicken Sie **Spalte hinzufügen** und wählen Sie dann das Feld aus, das als Spalte in der Tabelle angezeigt werden soll. Wiederholen Sie diesen Vorgang für jede Spalte, die Sie hinzufügen möchten.
+   1. Klicken Sie auf **Spalte hinzufügen** und wählen Sie dann das Feld aus, das Sie als Spalte in der Tabelle anzeigen möchten. Wiederholen Sie diesen Vorgang für jede Spalte, die Sie hinzufügen möchten.
+
+   1. <span class="preview">Standard-Sortieroptionen konfigurieren:</span>
+
+      1. <span class="preview">Um die Sortierung für eine Spalte zu aktivieren, klicken Sie auf der Registerkarte **Spalten** auf das Symbol **Sortieren** ![Sortieren](assets/add-sort-icon.png).</span>
+      1. <span class="preview">Um auf- oder absteigend als Standard festzulegen, klicken Sie oben auf der Seite auf die Registerkarte **Sortieren** und dann auf das Symbol **Aufsteigend** ![Aufsteigend](assets/ascending-icon.png) oder **Absteigend** ![Absteigend](assets/descending-icon.png) Sortieren Sie das Symbol neben der gewünschten Spalte. Die Tabellenvorschau wird entsprechend der neuen Sortierreihenfolge aktualisiert.</span>
+      1. <span class="preview">Um die Möglichkeit zur Sortierung nach einer Spalte zu entfernen, klicken Sie oben auf der Seite auf die Registerkarte **Sortieren** und anschließend auf das Symbol **Löschen** ![Aufsteigend](assets/delete.png) neben der gewünschten Spalte. Die Tabellenvorschau wird entsprechend der neuen Sortierreihenfolge aktualisiert.</span>
 
 1. Klicken Sie im linken Bedienfeld auf das Symbol **Drilldown-Gruppeneinstellungen** ![Drilldown-Gruppensymbol](assets/drilldown-group-icon.png) und fügen Sie dann Gruppierungen für die Drilldown-Tabelle hinzu.
 
-   Weitere Informationen finden Sie unter [Konfigurieren von Drilldown-Gruppierungen in Diagramm- und KPI](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md#configure-drilldown-groupings-in-chart-and-kpi-reports)Berichten in [Gruppieren von Berichtsdaten in einem Arbeitsflächen-Dashboard](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md).
+   Weitere Informationen finden Sie unter [Konfigurieren von Drilldown-Gruppierungen in Diagramm- und KPI-Berichten](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md#configure-drilldown-groupings-in-chart-and-kpi-reports) in [Gruppieren von Berichtsdaten in einem Arbeitsflächen-Dashboard](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md).
 
-1. Klicken Sie **Speichern**, um den Bericht zu erstellen und zum Dashboard hinzuzufügen.
+1. Klicken Sie auf **Speichern**, um den Bericht zu erstellen und zum Dashboard hinzuzufügen.
 
 ## Beispiel für einen KPI-Bericht erstellen
 
@@ -149,43 +157,43 @@ Weitere Informationen zu KPI-Berichtsbeispielen finden Sie unter [Erstellen eine
 
 1. Klicken Sie im linken Bedienfeld auf **Arbeitsflächen-Dashboards** und klicken Sie dann auf den Namen des Dashboards, dem Sie den Bericht hinzufügen möchten.
 
-1. Klicken **oben rechts** der Seite auf „Bericht hinzufügen“.
+1. Klicken Sie oben rechts auf der Seite auf **Bericht hinzufügen**.
 
-1. Wählen Sie im **Bericht hinzufügen** die Option **Bericht erstellen** aus.
+1. Wählen Sie im Feld **Bericht hinzufügen** die Option **Bericht erstellen**.
 
-1. Wählen Sie auf der linken Seite &quot;**&quot;**.
+1. Wählen Sie auf der linken Seite **KPI**.
 
 1. Klicken Sie oben rechts auf **Bericht erstellen**.
 
 1. Gehen Sie wie folgt vor, um den Abschnitt **Details** zu konfigurieren:
 
    1. Geben Sie *Ausstehend* in das Feld **Name** ein.
-   1. Geben Sie *Feld **Beschreibung* „Ausstehende Genehmigungen** ein. Wird als Beschriftung unterhalb des KPI-Werts angezeigt.
+   1. Typ *Ausstehende Genehmigungen* im Feld **Beschreibung**. Wird als Beschriftung unterhalb des KPI-Werts angezeigt.
 
-1. Gehen Sie wie folgt vor, um den Abschnitt **KPI erstellen** zu konfigurieren:
+1. Gehen Sie wie folgt vor, um den Abschnitt **Build-KPI** zu konfigurieren:
 
    1. Klicken Sie im linken Bedienfeld auf das Symbol **KPI erstellen** ![KPI erstellen](assets/build-kpi-icon.png).
 
-   1. Klicken Sie **Feld auswählen**.
+   1. Klicken Sie auf das Feld **Select**.
 
-   1. Suchen Sie den Ordner **Dokumentengenehmigung** und wählen Sie ihn aus.
+   1. Suchen Sie den Ordner **Dokumentvalidierung** und wählen Sie ihn aus.
 
-   1. Wählen Sie **Status** aus.
+   1. Select **Status**.
 
-   1. Wählen **in der Dropdown** Liste Aggregationstyp die Option **Anzahl** aus.
+   1. Wählen Sie in der Dropdown-Liste **Aggregationstyp** **Anzahl** aus.
 
 1. Gehen Sie wie folgt vor, um den Abschnitt **Filter** zu konfigurieren:
 
-   1. Klicken Sie im linken Bedienfeld auf das Symbol **Filter** ![Filter](assets/filter-icon.png).
+   1. Klicken Sie im linken Bedienfeld auf das Symbol **Filter** ![Filtersymbol](assets/filter-icon.png).
 
-   1. Wählen Sie **Filter bearbeiten** aus.
+   1. Select **Filter bearbeiten**.
 
-   1. Klicken Sie **Bedingung hinzufügen**.
+   1. Klicken Sie auf **Bedingung hinzufügen**.
 
-   1. Klicken Sie in den leeren Bedingungsfilter, klicken Sie auf **Feld auswählen** und wählen Sie dann **Status** aus.
-   1. Belassen Sie den Operator **Gleich** und geben Sie dann _Überprüfung ausstehend_ in das Textfeld ein.
-      ![Beispiel für ausstehenden KPI-Filter](assets/pending-kpi-filter.png)
-1. Klicken **oben** auf dem Bildschirm auf „Speichern“.
+   1. Klicken Sie in den leeren Bedingungsfilter, klicken Sie auf **Feld auswählen** und wählen Sie dann **Status**.
+   1. Belassen Sie den Operator als **Gleich** und geben Sie dann _Überprüfung ausstehend_ in das Textfeld ein.
+      Beispiel für ![ausstehenden KPI-Filter](assets/pending-kpi-filter.png)
+1. Klicken Sie oben rechts im Bildschirm auf **Speichern**.
 
 ## Überlegungen beim Erstellen eines KPI-Berichts
 
@@ -201,23 +209,23 @@ Dies ist eine bekannte Grenze, und wir planen, sie in Zukunft anzugehen.
 
 ### Verwenden der Feldauswahl
 
-Die **Abschnitte** Dropdown-Liste im Abschnitt **KPI erstellen** soll die Auswahlmöglichkeiten in einer Feldauswahl einschränken, damit ein Objekt beim Erstellen eines Tabellenberichts leichter zu finden ist. Wählen Sie zunächst ein Basiseinheitsobjekt aus.
+Die Dropdown-Liste **Abschnitte** im Abschnitt **KPI erstellen** dient zur Eingrenzung der Auswahl in einer Feldauswahl, damit ein Objekt beim Erstellen eines Tabellenberichts leichter zu finden ist. Wählen Sie zunächst ein Basiseinheitsobjekt aus.
 
 * **Alle Abschnitte**: Alle Objekttypen in Workfront und Workfront Planning.
 * **Workfront-Objekte**: Native Workfront-Objekte.
-* **Planning-Datensatztypen**: Benutzerdefinierte Datensatztypen, die in Workfront Planning definiert sind.
+* **Planungs-Datensatztypen**: Benutzerdefinierte Datensatztypen wurden in Workfront Planning definiert.
 
-![Dropdown-Liste „Abschnitte](assets/sections-dropdown.png)
+![Dropdown-Liste „Abschnitte“](assets/sections-dropdown.png)
 
-Nachdem das Basisobjekt für die Entität ausgewählt wurde, wird **Dropdown-** „Abschnitte“ mit den entsprechenden Feldtypoptionen aktualisiert, aus denen Sie auswählen können.
+Nachdem das Basisobjekt für die Entität ausgewählt wurde, wird die Dropdown-Liste **Abschnitte** mit den entsprechenden Optionen für den Feldtyp aktualisiert, aus denen Sie auswählen können.
 
 * **Alle Abschnitte**: Native Felder, benutzerdefinierte Felder und verwandte Objekte.
 * **Alle Felder**: Sowohl native als auch benutzerdefinierte Felder (ohne Beziehungen).
 * **Benutzerdefinierte Felder**: Kundendefinierte Felder in einem benutzerdefinierten Formular oder einem Planungsdatensatz.
-* **Workfront-**: Nur native Felder.
+* **Workfront-Felder**: Nur native Felder.
 * **Beziehungen**: Verbundene Datensätze.
 
-![Auswahl berichtbarer Objekte](assets/reportable-objects-selection.png)
+![Auswahl der berichtbaren Objekte](assets/reportable-objects-selection.png)
 
 ### Verweisen auf untergeordnete Objekte
 
