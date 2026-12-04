@@ -26,10 +26,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9405aecd5043a8e626e5999461c28f08f81ae249
 workflow-type: tm+mt
-source-wordcount: '617'
-ht-degree: 11%
+source-wordcount: '651'
+ht-degree: 10%
 ---
 # Erstellen eines Korrekturabzugs für ein Dokument
 
@@ -82,15 +82,16 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 ## Dokument hochladen und Korrekturabzug erstellen
 
 1. Gehen Sie zum Projekt, zur Aufgabe oder zum Problem, in dem bzw. dem Sie einen neuen Korrekturabzug erstellen möchten.
-1. Klicken Sie auf die **Dokumente**.
-1. Klicken Sie ![&#x200B; linken Bedienfeld auf Dokumente &#x200B;](assets/document-icon.png)Dokumentensymbol).
-1. Klicken Sie **Neu hinzufügen** und klicken Sie dann **angezeigten Menü auf** Korrekturabzug.
+1. Klicken Sie auf die Registerkarte **Dokumente**.
+1. Klicken Sie im linken Bedienfeld auf Dokumente ![Dokumentensymbol](assets/document-icon.png).
+1. Klicken Sie auf **Neu hinzufügen** und anschließend im angezeigten Menü auf **Testversand**.
 
    >[!TIP]
    >
-   >Sie können die Einstellung **Korrekturabzüge beim Hochladen von Dokumenten automatisch generieren** in Ihrem Benutzerprofil aktivieren, um diesen Prozess zu automatisieren. Weitere Informationen finden Sie unter [Meine Einstellungen konfigurieren](../../../workfront-basics/manage-your-account-and-profile/configuring-your-user-profile/configure-my-settings.md) .
+   >Sie können die Einstellung **Korrekturabzüge beim Hochladen von Dokumenten automatisch generieren** in Ihrem Benutzerprofil aktivieren, um diesen Prozess zu automatisieren. Weitere Informationen finden Sie unter [Meine Einstellungen konfigurieren](../../../workfront-basics/manage-your-account-and-profile/configuring-your-user-profile/configure-my-settings.md). <br>
+   >Diese Einstellung funktioniert nicht, wenn das Dokument in einen mit Adobe Experience Manager Assets verknüpften Ordner hochgeladen wird. Weitere Informationen finden Sie unter [Testen eines verknüpften Assets für Experience Manager Assets oder Assets Essentials](/help/quicksilver/documents/adobe-workfront-for-experience-manager-assets-essentials/proof-linked-asset-aem.md).
 
-1. Auf der **Neuer Korrekturabzug** Seite, die angezeigt wird, haben Sie folgende Möglichkeiten
+1. Auf der Seite **Neuer Korrekturabzug**, die angezeigt wird, haben Sie folgende Möglichkeiten
 
    * [Erstellen eines erweiterten Korrekturabzugs mit einem einfachen Workflow](../../../review-and-approve-work/proofing/creating-proofs-within-workfront/configure-basic-proof-workflow.md)
    * [Erstellen eines erweiterten Korrekturabzugs mit einem automatisierten Workflow](../../../review-and-approve-work/proofing/creating-proofs-within-workfront/create-automated-proof-workflow.md)
@@ -98,10 +99,10 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 ## Hochladen eines Dokuments und Erstellen einer neuen Version eines Korrekturabzugs
 
 1. Gehen Sie zum Projekt, zur Aufgabe oder zum Problem, in dem bzw. dem Sie eine neue Version eines vorhandenen Korrekturabzugs erstellen möchten.
-1. Klicken Sie auf die **Dokumente**.
-1. Wählen Sie das Dokument aus, dem Sie eine neue Version hinzufügen möchten.
-1. Klicken Sie **Neu hinzufügen** > **Version** > **Testversand**.
-1. Auf der **Neue Korrekturabzugsversion** Seite, die angezeigt wird, haben Sie folgende Möglichkeiten
+1. Klicken Sie auf die Registerkarte **Dokumente**.
+1. Select : Das Dokument, dem Sie eine neue Version hinzufügen möchten.
+1. Klicken Sie auf **Neu hinzufügen** > **Version** > **Korrekturabzug**.
+1. Auf der Seite **Neue Korrekturabzugsversion**, die angezeigt wird, haben Sie folgende Möglichkeiten
 
    * [Erstellen eines erweiterten Korrekturabzugs mit einem einfachen Workflow](../../../review-and-approve-work/proofing/creating-proofs-within-workfront/configure-basic-proof-workflow.md)
    * [Erstellen eines erweiterten Korrekturabzugs mit einem automatisierten Workflow](../../../review-and-approve-work/proofing/creating-proofs-within-workfront/create-automated-proof-workflow.md)
@@ -110,23 +111,23 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
 Sie können ein Dokument per Drag-and-Drop aus Ihrem Dateisystem (z. B. Ihrem Desktop) ziehen, um einen neuen Korrekturabzug oder eine neue Version eines vorhandenen Korrekturabzugs zu erstellen. Der Korrekturabzug enthält die folgenden Einstellungen, je nachdem, ob Sie einen neuen Korrekturabzug oder eine neue Version erstellen:
 
-* **Neuer Korrekturabzug:** Erstellt einen einfachen Korrekturabzug, der nur für Sie freigegeben wird. Sie können die Freigabeeinstellungen ändern, nachdem der Korrekturabzug erstellt wurde, wie in [Bearbeiten der Korrekturabzugseinstellungen](../../../review-and-approve-work/proofing/managing-proofs-within-workfront/edit-proof-settings.md) beschrieben.
+* **Neuer Korrekturabzug:** Erstellt einen einfachen Korrekturabzug, der nur für Sie freigegeben wird. Sie können die Freigabeeinstellungen ändern, nachdem der Korrekturabzug erstellt wurde, wie unter [Bearbeiten der Korrekturabzugseinstellungen](../../../review-and-approve-work/proofing/managing-proofs-within-workfront/edit-proof-settings.md) beschrieben.
 
-* **Neue Version des vorhandenen Korrekturabzugs:** Erstellt eine neue Version mit denselben Korrekturabzugseinstellungen wie die vorherige Version.
+* **Neue Version des vorhandenen Korrekturabzugs:** Erstellt eine neue Version mit denselben Korrekturabzugseinstellungen wie bei der vorherigen Version.
 
 So erstellen Sie per Drag-and-Drop einen neuen Korrekturabzug oder eine neue Korrekturabzugsversion:
 
 1. Stellen Sie sicher, dass Korrekturabzüge so konfiguriert sind, dass sie automatisch generiert werden, wie in beschrieben.
-1. Fahren Sie mit [Dokumente aus Ihrem Dateisystem zu Adobe Workfront hinzufügen“ fort](../../../documents/adding-documents-to-workfront/add-documents-from-file-system.md) in dem die Drag-and-Drop-Methode zum Hinzufügen von Dokumenten erläutert wird. 
+1. Fahren Sie fort mit [Hinzufügen von Dokumenten zu Adobe Workfront aus Ihrem Dateisystem](../../../documents/adding-documents-to-workfront/add-documents-from-file-system.md). Hier wird die Drag-and-Drop-Methode zum Hinzufügen von Dokumenten erläutert. 
 
 ## Erstellen eines Korrekturabzugs für ein vorhandenes Dokument
 
-1. Wechseln Sie zum Projekt, zur Aufgabe oder zum Problem, in dem/der Sie den Korrekturabzug anzeigen möchten, und klicken Sie dann auf den Abschnitt **Dokumente**.
-1. Bewegen Sie den Mauszeiger über das Dokument und klicken Sie dann auf den **Korrekturabzug erstellen** Link, der unter dem Dokumentnamen angezeigt wird.
+1. Wechseln Sie zum Projekt, zur Aufgabe oder zum Problem, in dem/der Sie den Korrekturabzug erhalten möchten, und klicken Sie dann auf den Abschnitt **Dokumente**.
+1. Bewegen Sie den Mauszeiger über das Dokument und klicken Sie dann auf den Link **Korrekturabzug erstellen**, der unter dem Dokumentnamen angezeigt wird.
 
    >[!NOTE]
    >
-   >Wenn Sie in **Benutzerprofil „Korrekturabzüge beim Hochladen von Dokumenten automatisch generieren** aktiviert haben, erstellt das System automatisch einen einfachen Korrekturabzug.
+   >Wenn Sie **beim Hochladen von Dokumenten automatisch Korrekturabzüge generieren** in Ihrem Benutzerprofil aktiviert haben, erstellt das System automatisch einen einfachen Korrekturabzug.
 
 1. Wählen Sie eine der folgenden Optionen:
 
@@ -136,7 +137,7 @@ So erstellen Sie per Drag-and-Drop einen neuen Korrekturabzug oder eine neue Kor
     <tbody> 
      <tr> 
       <td role="rowheader">Einfacher Korrekturabzug</td> 
-      <td>Mit dieser Option wird ein Korrekturabzug ohne angehängten Workflow erstellt und die Standardeinstellungen für den Korrekturabzug angewendet. Sie können die Standardeinstellungen für den Korrekturabzug aktualisieren oder einen Workflow hinzufügen, nachdem Sie den Korrekturabzug erstellt haben. Weitere Informationen zu Korrekturabzugseinstellungen finden Sie unter <a href="../../../review-and-approve-work/proofing/managing-proofs-within-workfront/edit-proof-settings.md" class="MCXref xref">Bearbeiten von Korrekturabzugseinstellungen</a>.</td> 
+      <td>Mit dieser Option wird ein Korrekturabzug ohne angehängten Workflow erstellt und die Standardeinstellungen für den Korrekturabzug angewendet. Sie können die Standardeinstellungen für den Korrekturabzug aktualisieren oder einen Workflow hinzufügen, nachdem Sie den Korrekturabzug erstellt haben. Weitere Informationen zu den Korrekturabzugseinstellungen finden Sie unter <a href="../../../review-and-approve-work/proofing/managing-proofs-within-workfront/edit-proof-settings.md" class="MCXref xref">Bearbeiten der Korrekturabzugseinstellungen</a>.</td> 
      </tr> 
      <tr> 
       <td role="rowheader">Erweiterter Korrekturabzug</td> 
