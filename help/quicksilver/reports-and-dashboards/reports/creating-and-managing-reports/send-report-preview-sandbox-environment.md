@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 53a9b4426d38c1fb512933f2f027d3258735d88c
 workflow-type: tm+mt
-source-wordcount: '617'
-ht-degree: 9%
+source-wordcount: '520'
+ht-degree: 11%
 ---
 # Senden eines Berichts in der Sandbox-Umgebung in der Vorschau
 
@@ -46,7 +46,7 @@ Die Testumgebungen sollen zwar so nah wie möglich an der Produktionsumgebung fu
 
 Sie können Berichte in den Testumgebungen planen, die Art und Weise, wie sie bereitgestellt werden, unterscheidet sich jedoch von der Art und Weise, wie sie in der Produktionsumgebung bereitgestellt werden.
 
-Informationen zur Planung von Berichten für die Bereitstellung in der Produktionsumgebung finden Sie unter [Übersicht über die Berichtlieferung](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-report-deliveries.md).
+Informationen zur Planung von Berichten für die Bereitstellung in der Produktionsumgebung finden Sie unter [Übersicht über die Berichtbereitstellung](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-report-deliveries.md).
 
 Je nachdem, wo Sie die Berichte planen, unterscheidet sich die Versandfunktionalität zwischen der Vorschau und der benutzerdefinierten Aktualisierungs-Sandbox.
 
@@ -77,7 +77,7 @@ Je nachdem, wo Sie die Berichte planen, unterscheidet sich die Versandfunktional
   </tr> 
   <tr> 
    <td role="rowheader">Objektberechtigungen</td> 
-     <td> <p>Verwalten von Berechtigungen für einen Bericht</p></td> 
+     <td> <p>Berechtigungen für einen Bericht verwalten</p></td> 
   </tr> 
  </tbody> 
 </table>
@@ -88,32 +88,23 @@ Weitere Details zu den Informationen in dieser Tabelle finden Sie unter [Zugriff
 
 ## Berichte in der Vorschau-Umgebung planen
 
-* [Berichte in der Vorschau-Umgebung planen](#schedule-reports-in-the-preview-environment)
 
-### Berichte in der Vorschau-Umgebung planen
+Die Planung von Berichten für den Versand in der Vorschau -Umgebung ist identisch mit der Planung von Berichten in der Produktionsumgebung. Informationen zum Planen eines Berichts für den Versand finden Sie unter [Übersicht über die Berichtlieferung](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-report-deliveries.md).
 
-Ob ein zugestellter Bericht in der Vorschau-Umgebung erstellt wird oder nicht, hängt davon ab, ob **E-Mails von dieser Testumgebung empfangen** aktiviert ist oder nicht.
+>[!IMPORTANT]
+>
+>Wenn Sie einen Bericht für die Bereitstellung in der Vorschau-Umgebung planen, sendet das System keine E-Mail an den Benutzer, der den Bericht erhält, und es wird keine Datei erstellt, selbst wenn die Einstellung E-Mails von dieser Testumgebung empfangen aktiviert ist.
 
-Informationen zur Aktivierung von E-Mails aus der Sandbox-Umgebung finden Sie unter [Aktivieren des Versands von E-Mails aus der Sandbox-Vorschau-Umgebung](../../../workfront-basics/using-notifications/enable-delivery-emails-from-preview-sandbox-environment.md).
-
-![Option „E-Mails von Sandbox empfangen“](assets/receive-emails-from-sandbox-setting-edit-350x223.png)
-
-Die Planung von Berichten für den Versand in der Vorschau -Umgebung ist identisch mit der Planung von Berichten in der Produktionsumgebung. Informationen zur Planung eines Berichts für den Versand finden Sie unter [Übersicht über den Berichtsversand](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-report-deliveries.md).
-
-Wenn Sie einen Bericht für die Bereitstellung in der Vorschau-Umgebung planen, gibt es die folgenden Szenarien:
-
-* Wenn **E-Mails von dieser Testumgebung empfangen** für den Benutzer deaktiviert ist, der den Bericht erhält, wird beim Planen des Berichts für den Versand keine Datei erstellt.
-* Wenn **E-Mails von dieser Testumgebung empfangen** für den Benutzer aktiviert ist, der den Bericht erhält, wird die Datei, die bei der Planung des Berichts für den Versand erstellt wird, auf der Registerkarte Dokumente des Benutzers hinzugefügt.
 
 ## Berichte in der benutzerdefinierten Sandbox-Aktualisierungsumgebung planen
 
 Ob ein bereitgestellter Bericht in der benutzerdefinierten Aktualisierungs-Sandbox erstellt wird oder nicht, hängt davon ab, ob die Einstellung E-Mails von dieser Testumgebung empfangen aktiviert ist oder nicht.
 
-Informationen zur Aktivierung von E-Mails in der Vorschau-Umgebung finden Sie im Abschnitt [Anzeigen und Ändern Ihrer E-Mail](../../../workfront-basics/using-notifications/activate-or-deactivate-your-own-event-notifications.md#view)Benachrichtigungseinstellungen im Artikel [Ändern Ihrer eigenen E-Mail-Benachrichtigungen](../../../workfront-basics/using-notifications/activate-or-deactivate-your-own-event-notifications.md).
+Informationen zur Aktivierung von E-Mails in der Vorschau-Umgebung finden Sie im Abschnitt [Anzeigen und Ändern Ihrer E-Mail-Benachrichtigungseinstellungen](../../../workfront-basics/using-notifications/activate-or-deactivate-your-own-event-notifications.md#view) im Artikel [Ändern Ihrer eigenen E-Mail-Benachrichtigungen](../../../workfront-basics/using-notifications/activate-or-deactivate-your-own-event-notifications.md).
 
-![Option „E-Mails von Sandbox empfangen“](assets/receive-emails-from-sandbox-setting-edit-350x223.png)
+![E-Mails von Sandbox-Option empfangen](assets/receive-emails-from-sandbox-setting-edit-350x223.png)
 
-Die Planung von Berichten für die Bereitstellung in der benutzerdefinierten Aktualisierungs-Sandbox-Umgebung ist identisch mit der Planung von Berichten in der Produktionsumgebung. Informationen zur Planung eines Berichts für den Versand finden Sie unter [Übersicht über den Berichtsversand](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-report-deliveries.md).
+Die Planung von Berichten für die Bereitstellung in der benutzerdefinierten Aktualisierungs-Sandbox-Umgebung ist identisch mit der Planung von Berichten in der Produktionsumgebung. Informationen zum Planen eines Berichts für den Versand finden Sie unter [Übersicht über die Berichtlieferung](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-report-deliveries.md).
 
 Wenn Sie einen Bericht für die Bereitstellung in der benutzerdefinierten Aktualisierungs-Sandbox-Umgebung planen, gibt es die folgenden Szenarien:
 
