@@ -32,13 +32,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 55a9d9feae8cc1128e3427a8874414ba734dd467
+source-git-commit: fc4a98977aa187128daed5091bce6982d5978c32
 workflow-type: tm+mt
-source-wordcount: 1221
+source-wordcount: '1248'
 ht-degree: 3%
-
 ---
-
 # Grundlegendes zu Projektmetriken
 
 Projektmetriken bieten eine allgemeine Ansicht der Leistung eines Projekts im Diagrammformat.
@@ -109,7 +107,7 @@ Um über das linke Bedienfeld eines Projekts auf den Bereich Metriken zuzugreife
 
 * Lassen Sie die Option Metriken im linken Bedienfeld im Bereich Projekte Ihrer Layout-Vorlage aktivieren.
 
-  Informationen dazu, wie Workfront-Admins oder Gruppenadmins den linken Bereich mit einer Layout-Vorlage anpassen können, finden Sie unter [Anpassen des linken Bereichs mithilfe einer Layout-Vorlage](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-left-panel.md).
+  Informationen dazu, wie ein Workfront-Administrator oder Gruppenadministrator den linken Bereich mit einer Layout-Vorlage anpassen kann, finden Sie unter [Anpassen des linken Bereichs mithilfe einer Layout-Vorlage](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-left-panel.md).
 
 ## Übersicht über den Bereich Projektmetriken
 
@@ -123,9 +121,11 @@ Im Bereich Metriken können Sie den Gesamtzustand eines Projekts sowie Folgendes
 * Wer hat offene Arbeitselemente zugewiesen
 * Details zu Aufgaben oder Problemen, die überfällig sind oder kurz vor dem geplanten Abschlussdatum liegen
 
-Sie können auch ein Drilldown in jedes Diagramm durchführen, um Aufgaben oder Probleme in einer bestimmten Kategorie genauer zu untersuchen.
+Abgeschlossene, unvollständige und überfällige Aufgaben, das Taskleistendiagramm, das Ringdiagramm, das Balkendiagramm für den Empfänger und die Listen, die geöffnet sind, wenn Sie darauf klicken.
 
-Weitere Informationen zum Untersuchen dieser Aufgaben oder Probleme finden Sie unter [Metrikdetails anzeigen](#view-metrics-details).
+<!--old: You can also drill in to each chart to look more closely at tasks or issues in a specific category.-->
+
+Weitere Informationen zur Untersuchung dieser Aufgaben oder Probleme finden Sie unter [Details zu Metriken anzeigen](#view-metrics-details).
 
 <!--
 this was deprecated: 
@@ -143,11 +143,12 @@ Die wichtigsten Leistungsindikatoren (KPIs) werden oben im Bereich „Metriken�
 
 Diese KPIs sind in die folgenden Kategorien unterteilt:
 
-| Abgeschlossene Aufgaben | **Abgeschlossene Aufgaben** zeigt die Anzahl der Aufgaben mit dem Status Abgeschlossen an. Diese Zahl umfasst auch Aufgaben mit einem benutzerdefinierten Status, der „Abgeschlossen“ entspricht. |
+| KPI-Kategorien | Definition |
 |---|---|
-| Unvollständige Aufgaben | **Nicht abgeschlossene Aufgaben** zeigt die Anzahl der Aufgaben an, die sich nicht im Status Abgeschlossen oder Geschlossen bzw. einem Status befinden, der Abgeschlossen entspricht. |
+| Abgeschlossene Aufgaben | **Abgeschlossene Aufgaben** zeigt die Anzahl der Aufgaben mit dem Status Abgeschlossen an. Diese Zahl umfasst auch Aufgaben mit einem benutzerdefinierten Status, der „Abgeschlossen“ entspricht. |
+| Unvollständige Aufgaben | **Unvollständige Aufgaben** zeigt die Anzahl der Aufgaben an, die sich nicht im Status „Abgeschlossen“ oder „Geschlossen“ befinden oder deren Status „Abgeschlossen“ entspricht. |
 | Überfällige Aufgaben | **Überfällige Aufgaben** zeigt die Anzahl der Aufgaben an, die hinter dem geplanten Abschlussdatum liegen und sich nicht im Status Abgeschlossen oder Geschlossen oder in einem Status befinden, der Abgeschlossen oder Geschlossen entspricht. |
-| Aufgaben insgesamt | **Aufgaben insgesamt** zeigt die Gesamtzahl der Aufgaben im Projekt an. |
+| Aufgaben insgesamt | **Aufgaben insgesamt** zeigt die Anzahl der Aufgaben im Projekt an, die keine Teilaufgaben haben. Übergeordnete Aufgaben werden nicht gezählt. <!--old: shows the total number of tasks in the project--> |
 
 >[!TIP]
 >
@@ -170,25 +171,26 @@ Wenn in diesem Diagramm Priorität ausgewählt ist, können Sie alle Prioritäte
 >[!TIP]
 >
 >Um eine Liste von Arbeitselementen mit einem bestimmten Status oder einer bestimmten Priorität anzuzeigen, klicken Sie auf einen Balken im Diagramm. In dieser Liste können Sie auf ein bestimmtes Arbeitselement klicken, um weitere Details auf einer neuen Registerkarte anzuzeigen.\
->![Feld „Abgeschlossene Aufgaben“](assets/completed-tasks-dialog-350x75.png)\
+>![Abgeschlossene Aufgaben-Box](assets/completed-tasks-dialog-350x75.png)\
 >Weitere Informationen finden Sie unter [Metrikdetails anzeigen](#view-metrics-details).
 
 ## Ringdiagramm
 
 Das Ringdiagramm, das sich unter den Projekt-KPIs befindet, ermöglicht es Ihnen, das Verhältnis zwischen abgeschlossenen Arbeitselementen und unvollständigen Arbeitselementen in einem Projekt anzuzeigen.
 
-![Aufgaben oder Probleme nach abgeschlossenem Status](assets/tasks-issues-by-complete-status-350x250.png)
+![Aufgaben oder Probleme nach Abschlussstatus](assets/tasks-issues-by-complete-status-350x250.png)
 
-Im Dropdown-Menü über dem Diagramm können Sie Folgendes auswählen:
+Im Dropdown-Menü über dem Diagramm können Sie die folgenden Objekte auswählen:
 
-| Alle Aufgaben | Wenn Sie **Aufgaben** auswählen, werden die Gesamtzahl der Aufgaben im Projekt sowie das Verhältnis zwischen abgeschlossenen und unvollständigen Aufgaben angezeigt. |
+| Objekt | Beschreibung |
 |---|---|
-| Alle Probleme | Wenn Sie **Probleme** auswählen, werden die Gesamtzahl der Probleme im Projekt sowie das Verhältnis zwischen abgeschlossenen und unvollständigen Problemen angezeigt. |
+| Alle Aufgaben | Durch die Auswahl von **Aufgaben** wird die Anzahl der Aufgaben im Projekt ohne Teilaufgaben <!--old: shows you the total number of tasks in the project--> sowie das Verhältnis zwischen abgeschlossenen und unvollständigen Aufgaben angezeigt. Übergeordnete Aufgaben werden nicht gezählt. |
+| Alle Probleme | Durch die Auswahl von **Problemen** wird die Gesamtzahl der Probleme im Projekt sowie das Verhältnis zwischen abgeschlossenen und unvollständigen Problemen angezeigt. |
 
 >[!TIP]
 >
 >Um eine Liste der abgeschlossenen oder unvollständigen Arbeitselemente anzuzeigen, klicken Sie auf diesen Abschnitt im Ringdiagramm. In dieser Liste können Sie auf ein bestimmtes Arbeitselement klicken, um weitere Details auf einer neuen Registerkarte anzuzeigen.\
->![Feld „Abgeschlossene Aufgaben“](assets/completed-tasks-dialog-350x75.png)\
+>![Abgeschlossene Aufgaben-Box](assets/completed-tasks-dialog-350x75.png)\
 >Weitere Informationen finden Sie unter [Metrikdetails anzeigen](#view-metrics-details).
 
 ## Balkendiagramm für Zugewiesene
@@ -199,16 +201,16 @@ Das Balkendiagramm Zugewiesene Person zeigt die Anzahl der Aufgaben an, die den 
 
 Sie können Aufgabenzuweisungen für ein Projekt in den folgenden Kategorien anzeigen:
 
-| Abgeschlossen | Wenn Sie **Abschließen** auswählen, wird die Anzahl der Aufgaben angezeigt, die den einzelnen abgeschlossenen Benutzern zugewiesen wurden. |
+| Abgeschlossen | Wenn Sie **Abgeschlossen** auswählen, wird die Anzahl der Aufgaben angezeigt, die den einzelnen abgeschlossenen Benutzern zugewiesen wurden. |
 |---|---|
-| Unvollständig | Wenn Sie **Unvollständig** auswählen, wird die Anzahl der den einzelnen Benutzenden zugewiesenen Aufgaben angezeigt, die noch nicht abgeschlossen wurden. |
-| Bevorstehend | Wenn Sie **Kommend** auswählen, wird die Anzahl der Aufgaben angezeigt, die jedem Benutzer zugewiesen wurden und das geplante Startdatum noch nicht erreicht haben. |
-| Überfällig | Wenn Sie **Überfällig** auswählen, wird die Anzahl der Aufgaben angezeigt, die jedem Benutzer zugewiesen wurden und das geplante Abschlussdatum überschreiten und noch nicht abgeschlossen sind. |
+| Unvollständig | Durch Auswahl von **Unvollständig** wird die Anzahl der den einzelnen Benutzern zugewiesenen Aufgaben angezeigt, die noch nicht abgeschlossen wurden. |
+| Bevorstehend | Durch die Auswahl von **Kommend** wird die Anzahl der Aufgaben angezeigt, die jedem Benutzer zugewiesen wurden und das geplante Startdatum noch nicht erreicht haben. |
+| Überfällig | Durch die Auswahl von **Überfällig** wird die Anzahl der Aufgaben angezeigt, die jedem Benutzer zugewiesen wurden und das geplante Abschlussdatum überschreiten und noch nicht abgeschlossen sind. |
 
 >[!TIP]
 >
 >Um eine Liste der Arbeitselemente in der ausgewählten Kategorie anzuzeigen, die einem bestimmten Benutzer zugewiesen sind, klicken Sie auf den Balken neben dem Namen des Benutzers im Diagramm. In dieser Liste können Sie auf ein bestimmtes Arbeitselement klicken, um weitere Details auf einer neuen Registerkarte anzuzeigen.\
->![Feld „Abgeschlossene Aufgaben“](assets/completed-tasks-dialog-350x75.png)\
+>![Abgeschlossene Aufgaben-Box](assets/completed-tasks-dialog-350x75.png)\
 >Weitere Informationen finden Sie unter [Metrikdetails anzeigen](#view-metrics-details).
 
 ## Anzeigen von Metrikdetails {#view-metrics-details}
@@ -218,9 +220,9 @@ Sie können mit den Diagrammen im Bereich Metriken interagieren, um verschiedene
 1. Navigieren Sie zu dem Projekt, für das Sie Metriken anzeigen möchten.
 1. Klicken Sie im linken Bedienfeld auf **Metriken**.\
    Die Diagramme im Bereich Metriken zeigen standardmäßig Informationen zu Aufgaben an.\
-   ![Abschnitt Metriken](assets/metrics-section-350x298.png)
+   Abschnitt ![Metriken](assets/metrics-section-350x298.png)
 
-1. (Bedingt) Wenn in einem Diagramm ein Dropdown-Pfeil angezeigt wird, klicken Sie auf das Symbol **Dropdown-Pfeil** ![Dropdown-Pfeil](assets/dropdown-arrow.png) im Diagramm und wählen Sie die gewünschte Option aus dem Menü aus.\
+1. (Bedingt) Wenn in einem Diagramm ein Dropdown-Pfeil angezeigt wird, klicken Sie auf das **Dropdown-Pfeilsymbol** ![Dropdown-Pfeil](assets/dropdown-arrow.png) im Diagramm und wählen Sie die gewünschte Option aus dem Menü aus.\
    Informationen zu den Optionen, die in den Menüs der einzelnen Diagramme angezeigt werden, finden Sie im entsprechenden Abschnitt oben.
 
 1. (Optional) Gehen Sie wie folgt vor, um Aufgaben oder Probleme für eine Metrik auf der Seite genauer zu untersuchen:
@@ -229,17 +231,17 @@ Sie können mit den Diagrammen im Bereich Metriken interagieren, um verschiedene
 
       Eine Liste mit Aufgaben oder Problemen wird angezeigt.
 
-      ![Feld „Abgeschlossene Aufgaben“](assets/completed-tasks-dialog-350x75.png)
+      ![Abgeschlossene Aufgaben-Box](assets/completed-tasks-dialog-350x75.png)
 
    1. Verwenden Sie die Pfeile unten in der Liste, um die Aufgabe oder das Problem zu finden, die bzw. das Sie überprüfen möchten.
 
       ODER
 
-      Wählen Sie eine bestimmte Zahl aus, um Aufgaben oder Probleme auf einer bestimmten Seite anzuzeigen.
+      Select : Eine bestimmte Zahl, um Aufgaben oder Probleme auf einer bestimmten Seite anzuzeigen.
 
       ![Paginierung](assets/pagination-300x152.png)
 
-   1. Wählen Sie eine Aufgabe oder ein Problem aus, um weitere Details anzuzeigen.
+   1. Select eine Aufgabe oder ein Problem, um weitere Details anzuzeigen.
 
       Die Aufgabe oder das Problem wird in einer neuen Registerkarte geöffnet.
 
