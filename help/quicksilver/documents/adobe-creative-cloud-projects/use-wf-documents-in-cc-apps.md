@@ -66,9 +66,9 @@ Die Ordnerstruktur Dokumente in einem Workfront-Projekt wird im Bedienfeld Proje
 So greifen Sie auf ein Workfront-Projekt in Photoshop, Illustrator oder InDesign zu:
 
 1. Öffnen Sie Photoshop, Illustrator oder InDesign.
-1. Wählen **im Bedienfeld** Projekte“ auf der linken Seite der App das Workfront-Projekt aus, das Sie öffnen möchten.
+1. Wählen Sie im Bedienfeld **Projekte** auf der linken Seite der App das Workfront-Projekt aus, das Sie öffnen möchten.
 
-   ![Workfront-Projekte im Bedienfeld „Projekte“](assets/cc-projects.png)
+   ![Im Bedienfeld „Projekte“ aufgeführte Workfront-Projekte](assets/cc-projects.png)
 
 1. Öffnen Sie ein Dokument im Projekt, um es zu bearbeiten. Nachdem Sie Ihre Änderungen gespeichert haben, werden sie automatisch wieder im Workfront-Projekt gespeichert.
 
@@ -119,9 +119,9 @@ Sie können eine Genehmigung für die aktuelle Datei anfordern, anstatt eine neu
 So fordern Sie eine Genehmigung für die aktuelle Datei eines Dokuments in Workfront an:
 
 1. Gehen Sie zu dem Projekt in Workfront, das das Dokument enthält, für das Sie eine Genehmigung anfordern möchten.
-1. Öffnen Sie das Dokument und wechseln Sie zur Registerkarte **Versionen** .
+1. Öffnen Sie das Dokument und wechseln Sie zur Registerkarte **Versionen**.
 1. Klicken Sie in der aktuellen Datei auf das Menü **Mehr** und dann auf **Genehmigung anfordern**.
-1. Führen Sie im Dialogfeld **Genehmigung anfordern** die Schritte unter [Erstellen eines Workflow für &#x200B;](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/create-a-document-approval.md) Dokumentvalidierung“ aus, um die Validierung zu erstellen.
+1. Befolgen Sie im Dialogfeld **Genehmigung anfordern** die Schritte unter [Workflow für Dokumentgenehmigung erstellen](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/create-a-document-approval.md), um die Genehmigung zu erstellen.
 
    ![Genehmigung für aktuelle Datei anfordern](assets/request-update-on-current-file.png)
 

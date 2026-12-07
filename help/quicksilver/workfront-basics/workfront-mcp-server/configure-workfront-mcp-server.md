@@ -40,20 +40,20 @@ https://mcp.workfront.adobe.com/mcp/v1/workfront
 
 >[!NOTE]
 >
->Um die Größe des MCP-Katalogs für Clients zu reduzieren, die alle Tools im Voraus laden, können Sie den `toolsets` Abfrageparameter zur Workfront MCP-Server-URL hinzufügen. Beispiel:
+>Um die Größe des MCP-Katalogs für Clients zu reduzieren, die alle Tools im Voraus laden, können Sie den Abfrageparameter `toolsets` zur Workfront MCP-Server-URL hinzufügen. Beispiel:
 >
 >```
 >https://mcp.workfront.adobe.com/mcp/v1/workfront?toolsets=core,comment-stream
 >```
 >
->Weitere Informationen zu Toolsets finden Sie unter [Toolsets im Workfront MCP-Server](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md#toolsets-in-the-workfront-mcp-server) im Artikel Adobe Workfront MCP-Server-Tools .
+>Weitere Informationen zu Toolsets finden Sie unter [Toolsets im Workfront MCP-Server](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md#toolsets-in-the-workfront-mcp-server) im Artikel Adobe Workfront MCP-Server-Tools.
 
 ## Voraussetzungen
 
 Bevor Sie Workfront mit einer KI-Agentenplattform verbinden können, müssen Sie Folgendes tun:
 
-* Ein aktives [!DNL Adobe Workfront]-Konto mit der Berechtigung für den Zugriff auf die Daten haben, mit denen Sie arbeiten möchten
-* Zugriff auf eine KI-Agentenplattform wie [!DNL Claude]
+* Ein aktives [!DNL Adobe Workfront]-Konto mit der Berechtigung zum Zugriff auf die Daten haben, mit denen Sie arbeiten möchten
+* Zugriff auf eine KI-Agentenplattform wie [!DNL Claude] haben
 * Ihre Workfront-Instanz muss auf dem Adobe Identity Management System (IMS) aktiviert sein.
 * Um MCP mit Workfront Planning verwenden zu können, muss Ihr Unternehmen ein Workfront-Paket verwenden, das Adobe Workfront Planning enthält.
 
@@ -62,18 +62,18 @@ Bevor Sie Workfront mit einer KI-Agentenplattform verbinden können, müssen Sie
 
 Der Zugriff auf MCP-Server wird von zwei separaten Administratoren gesteuert.
 
-* Ihr Workfront-Administrator steuert den MCP-Serverzugriff für Ihre Workfront-Instanz über zwei Umschalter in den Systemeinstellungen: **Schreibgeschützte MCP-Tools** (standardmäßig aktiviert) und **Schreibgeschützte MCP-Tools** (standardmäßig deaktiviert). Wenn Sie Workfront-Elemente über die KI-Agentenplattform finden, sie jedoch nicht erstellen, aktualisieren oder löschen können, bitten Sie Ihren Workfront-Administrator, Schreibaktionen zu aktivieren.
+* Ihr Workfront-Administrator steuert den MCP-Serverzugriff für Ihre Workfront-Instanz über zwei Umschalter in den Systemeinstellungen: **Schreibgeschützte MCP-Tools** (standardmäßig aktiviert) und **MCP-Tools schreiben** (standardmäßig deaktiviert). Wenn Sie Workfront-Elemente über die KI-Agentenplattform finden, sie jedoch nicht erstellen, aktualisieren oder löschen können, bitten Sie Ihren Workfront-Administrator, Schreibaktionen zu aktivieren.
 
-  Weitere Informationen finden Sie unter [Systemvoreinstellungen konfigurieren](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
+  Weitere Informationen finden Sie unter [Systemeinstellungen konfigurieren](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
 
 * Wenn Sie eine Unternehmensversion einer KI-Agentenplattform verwenden, muss der Administrator für diese Plattform den [!DNL Adobe Workfront]-Connector für Ihr Unternehmen aktivieren oder Ihnen benutzerdefinierten URL-Zugriff gewähren, um eine Verbindung zum Workfront MCP-Server herzustellen.
 
-* Wenn Sie eine benutzerdefinierte Anwendung oder Agentenplattform mit einer eindeutigen OAuth-Rückruf-URL pro Kunde verbinden, muss Ihr Workfront-Administrator diese URL der Liste **Autorisierte Umleitungs-URLs** unter **Systemeinstellungen > MCP-Voreinstellungen** hinzufügen. Andernfalls wird die Authentifizierung abgelehnt. Weitere Informationen finden Sie unter [Verbinden mit OAuth](#connect-with-oauth) in diesem Artikel.
+* Wenn Sie eine benutzerdefinierte Anwendung oder Agentenplattform mit einer eindeutigen OAuth-Callback-URL pro Kunde verbinden, muss Ihr Workfront-Administrator diese URL der Liste **Autorisierte Umleitungs-URLs** in **Systemeinstellungen > MCP-Voreinstellungen** hinzufügen. Andernfalls wird die Authentifizierung abgelehnt. Weitere Informationen finden Sie unter [Verbindung mit OAuth herstellen](#connect-with-oauth) in diesem Artikel.
 
 
 ## Workfront mit Claude verbinden
 
-Sie stellen eine Verbindung zu Workfront einmal pro [!DNL Claude] her. Die Verbindung authentifiziert Sie für eine bestimmte Workfront-Instanz, und Sie bleiben in Verbindung, bis Sie die Verbindung trennen.
+Sie stellen eine Verbindung zu Workfront einmal pro [!DNL Claude]-Konto her. Die Verbindung authentifiziert Sie für eine bestimmte Workfront-Instanz, und Sie bleiben in Verbindung, bis Sie die Verbindung trennen.
 
 * [Verbinden mit Claude Desktop über das Connector-Verzeichnis](#connect-to-claude-desktop-from-the-connectors-directory)
 * [Verbindung mit Claude über eine URL herstellen](#connect-to-claude-with-a-url)
@@ -85,10 +85,10 @@ Sie stellen eine Verbindung zu Workfront einmal pro [!DNL Claude] her. Die Verbi
 
 So verbinden Sie Workfront mit [!DNL Claude]:
 
-1. Öffnen Sie [!DNL Claude].
-1. Klicken Sie **Anpassen**.
+1. [!DNL Claude] öffnen.
+1. Klicken Sie auf **Anpassen**.
 1. Klicken Sie in der linken Navigation auf **Connectoren**.
-1. Suchen Sie **[!DNL Adobe Workfront]** in der Connector-Liste.
+1. **[!DNL Adobe Workfront]** in der Connector-Liste suchen.
 
    Falls Sie sie nicht sehen, lesen Sie [Admin-Voraussetzungen](#admin-prerequisites) in diesem Artikel.
 1. Klicken Sie auf **Verbinden**.
@@ -102,20 +102,20 @@ So verbinden Sie Workfront mit [!DNL Claude]:
 
 ### Verbindung mit Claude über eine URL herstellen
 
-+++ Erweitern Sie , um eine schrittweise Anleitung zum Verbinden von Workfront mit [!DNL Claude] mit einer URL zu erhalten.
++++ Erweitern Sie , um eine schrittweise Anleitung zum Verbinden von Workfront mit [!DNL Claude] über eine URL zu erhalten.
 
 >[!NOTE]
 >
 >Sie müssen Eigentümer in einer Enterprise-Claude-Umgebung sein, um dieses Verfahren durchzuführen.
 >
->Eine Erklärung von Claude zur Eigentümeranforderung finden Sie unter [Hinzufügen eines benutzerdefinierten Connectors](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp#:~:text=Note%3A%20While,has%20access%20to) in der Claude-Dokumentation.
+>Claudes Aussage zur Eigentümeranforderung finden Sie unter [Hinzufügen eines benutzerdefinierten Connectors](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp#:~:text=Note%3A%20While,has%20access%20to) in der Claude-Dokumentation.
 
 So verbinden Sie Workfront mit [!DNL Claude] über eine URL:
 
-1. Melden Sie sich mit Ihren [&#x200B; bei &#x200B;](https://claude.ai)Claude“ an.
+1. Melden Sie sich mit Ihren Anmeldedaten bei [Claude](https://claude.ai) an.
 1. Wählen Sie im linken Menü das Symbol **Anpassen** aus.
 1. Wählen Sie in der linken Navigation **Connectoren** aus.
-1. Klicken Sie auf das Symbol **+** und dann auf **Benutzerdefinierten Connector hinzufügen**.
+1. Klicken Sie auf das Symbol **+** und wählen Sie dann **Benutzerdefinierten Connector hinzufügen** aus.
 1. Geben Sie dem Connector einen gewünschten Namen (z. B. &quot;Workfront„) und die MCP-Server-URL:
 
    ```
@@ -131,9 +131,9 @@ Möglicherweise müssen Sie ein Profil und eine Workfront-Instanz auswählen. Da
 
 ### Claude-Verhalten mit Fähigkeiten anpassen
 
-[!DNL Claude] unterstützt benutzerdefinierte Befehlssätze, die als „Skills“ bezeichnet werden. Sie können eine Kenntnis verwenden, um anzupassen, wie [!DNL Claude] sich bei Workfront verhält. Sie können beispielsweise eine Fähigkeit erstellen, die [!DNL Claude] anweist, immer neue Daten aus Workfront abzurufen, anstatt sich auf frühere Ergebnisse zu verlassen.
+[!DNL Claude] unterstützt von Benutzern erstellte Befehlssätze namens „Fähigkeiten“. Sie können eine Kenntnis verwenden, um anzupassen, wie sich [!DNL Claude] bei Workfront verhält. Sie können beispielsweise eine Fertigkeit erstellen, die [!DNL Claude] anweist, immer neue Daten aus Workfront abzurufen, anstatt sich auf frühere Ergebnisse zu verlassen.
 
-Um mehr über [!DNL Claude] Fähigkeiten zu erfahren, lesen Sie die [Claude-Benutzerdokumentation](https://code.claude.com/docs/en/skills) oder bitten Sie Claude um Hilfe bei den Fähigkeiten.
+Weitere Informationen zu [!DNL Claude] Kenntnissen finden Sie in der [Claude-Benutzerdokumentation](https://code.claude.com/docs/en/skills) oder bitten Sie Claude um Hilfe zu Kenntnissen.
 
 ## Mit ChatGPT verbinden
 
@@ -148,10 +148,10 @@ Das Verfahren zum Verbinden des Workfront MCP-Servers mit ChatGPT unterscheidet 
 +++ Erweitern Sie , um eine schrittweise Anleitung zum Verbinden von Workfront mit ChatGPT Desktop oder ChatGPT Codex anzuzeigen.
 
 1. Öffnen Sie in ChatGPT **Einstellungen**.
-1. Klicken Sie **linken Navigationsbereich auf** Plug-ins“.
-1. Klicken **oben rechts** Fenster auf „Server hinzufügen“.
+1. Klicken Sie im linken Navigationsbereich auf **Plug-ins**.
+1. Klicken Sie oben rechts im Fenster auf **Server hinzufügen**.
 1. Geben Sie einen Namen für den Server ein.
-1. Wählen Sie für den Typ **Streamable HTTP** aus.
+1. Wählen Sie als Typ **Streamable HTTP** aus.
 1. MCP-Server-URL festlegen:
 
    ```
@@ -170,19 +170,19 @@ Möglicherweise müssen Sie ein Profil und eine Workfront-Instanz auswählen. Da
 
 +++ Erweitern Sie , um eine schrittweise Anleitung zum Verbinden von Workfront mit ChatGPT im Web anzuzeigen.
 
-1. Melden Sie sich mit Ihren [&#x200B; bei &#x200B;](https://chatgpt.com)ChatGPT) an.
+1. Melden Sie sich mit Ihren Anmeldeinformationen bei [ChatGPT](https://chatgpt.com) an.
 1. Klicken Sie unten links auf Ihren Namen und dann auf **Einstellungen**.
-1. Wählen Sie in der linken Navigation die Option **Sicherheit und Anmeldung** aus.
+1. Wählen Sie in der linken Navigation **Sicherheit und Anmeldung** aus.
 1. Rufen Sie die Seite der ChatGPT-Plug-ins unter https://chatgpt.com/plugins auf.
 1. Klicken Sie auf das Pluszeichen oben rechts auf der Seite Plug-ins .
-1. Geben Sie **Feld** einen Namen für den MCP-Server ein.
-1. Wählen Sie im Feld **Verbindung** die Option **Server-URL** und geben Sie die MCP-Server-URL ein:
+1. Geben Sie im Feld **Name** einen Namen für den MCP-Server ein.
+1. Wählen Sie im Feld **Verbindung** die Option **Server-URL** aus und geben Sie die MCP-Server-URL ein:
 
    ```
    https://mcp.workfront.adobe.com/mcp/v1/workfront
    ```
 
-1. Stellen Sie sicher, dass die Authentifizierung auf **OAuth** festgelegt ist (standardmäßig festgelegt).
+1. Stellen Sie sicher, dass die Authentifizierung auf **OAuth** (standardmäßig festgelegt) eingestellt ist.
 1. Lesen Sie die Risikomeldung, und aktivieren Sie das Kontrollkästchen, um anzuzeigen, dass Sie sie gelesen haben.
 1. Klicken Sie auf **Erstellen**.
 1. Nachdem die App erstellt wurde, wird ein Workfront-Anmeldefenster angezeigt. Authentifizieren Sie sich mit Ihren Adobe ID-Anmeldeinformationen. Möglicherweise müssen Sie ein Profil und eine Workfront-Instanz auswählen. Das ausgewählte Profil bestimmt, welcher Arbeitsbereich verbunden ist.
@@ -193,7 +193,7 @@ Möglicherweise müssen Sie ein Profil und eine Workfront-Instanz auswählen. Da
 
 ChatGPT unterstützt von Benutzern erstellte Assistenten, die als benutzerdefinierte GPTs bezeichnet werden. Sie können ein benutzerdefiniertes GPT verwenden, um anzupassen, wie sich ChatGPT mit Ihrem Connector verhält. Sie können beispielsweise ein benutzerdefiniertes GPT erstellen, das ChatGPT anweist, immer neue Daten von Ihrem verbundenen Service abzurufen, anstatt sich auf frühere Ergebnisse zu verlassen.
 
-Weitere Informationen zu benutzerdefinierten GPTs finden Sie in der [ChatGPT-Benutzerdokumentation](https://help.openai.com/en/articles/8554397-creating-and-editing-gpts) oder wenden Sie sich an ChatGPT, um Hilfe zu benutzerdefinierten GPTs zu erhalten.
+Weitere Informationen zu benutzerdefinierten GPTs finden Sie in der [ChatGPT-Benutzerdokumentation](https://help.openai.com/en/articles/8554397-creating-and-editing-gpts) oder bitten Sie ChatGPT um Hilfe zu benutzerdefinierten GPTs.
 
 ## Workfront mit Copilot verbinden
 
@@ -207,13 +207,13 @@ Weitere Informationen zu benutzerdefinierten GPTs finden Sie in der [ChatGPT-Ben
 
 Verwenden Sie Copilot Studio, um einen benutzerdefinierten Copilot-Agenten zu erstellen, mit dem sich der Workfront-MCP verbinden kann.
 
-1. Klicken Sie in Copilot Studio **Leeren Agenten erstellen**.
+1. Klicken Sie in Copilot Studio auf **Leeren Agenten erstellen**.
 1. Benennen Sie den Agenten und klicken Sie auf **Erstellen**.
 Das Fenster des Agenten wird geöffnet.
 
-1. Beschreiben **im Feld**, was der Agent tun soll. Schließen Sie Informationen wie Ihre Prozesse und die Verwendung von Workfront ein. Es wird empfohlen, sehr viele Details anzugeben.
+1. Beschreiben Sie im Feld **Anweisungen**, was der Agent tun soll. Schließen Sie Informationen wie Ihre Prozesse und die Verwendung von Workfront ein. Es wird empfohlen, sehr viele Details anzugeben.
 1. Klicken Sie in der oberen Navigation auf **Tools** und dann auf **Tool hinzufügen**.
-1. Wählen Sie die Kachel **Modell-Kontextprotokoll** aus.
+1. Select die Kachel **Modellkontext-Protokoll**.
 1. Geben Sie im angezeigten Bedienfeld einen Namen und eine Beschreibung für diese Verbindung ein.
 1. Geben Sie in das Feld Server-URL die URL ein:
 
@@ -221,18 +221,18 @@ Das Fenster des Agenten wird geöffnet.
    https://mcp.workfront.adobe.com/mcp/v1/workfront`
    ```
 
-1. Wählen Sie für die Authentifizierung **OAuth 2.0** aus und klicken Sie dann auf **Dynamische Erkennung**.
-1. Klicken **unten** Bedienfeld auf „Erstellen“.
+1. Wählen Sie für die Authentifizierung **OAuth 2.0** und dann **Dynamische Erkennung** aus.
+1. Klicken Sie unten im Bedienfeld auf **Erstellen**.
 
    Die App ist registriert.
 
-1. Nachdem die App registriert wurde, klicken Sie im angezeigten Bedienfeld auf **Nicht verbunden** und klicken Sie dann auf **Neue Verbindung erstellen** und anschließend auf **Erstellen**.
-1. Richten Sie eine Verbindung ein, indem Sie auf **Nicht verbunden**, dann **Neue Verbindung erstellen** und dann **Erstellen** klicken.
-1. Melden Sie sich im angezeigten Anmelde-Panel bei Workfront an, wählen Sie die zu verwendende Instanz aus (wenn Sie Zugriff auf mehr als eine Instanz haben) und klicken Sie auf **Weiter**.
+1. Nachdem die App registriert wurde, klicken Sie im angezeigten Bedienfeld auf **Nicht verbunden**, klicken Sie dann auf **Neue Verbindung erstellen** und anschließend auf **Erstellen**.
+1. Richten Sie eine Verbindung ein, indem Sie auf **Nicht verbunden**, dann auf **Neue Verbindung erstellen** und dann auf **Erstellen** klicken.
+1. Melden Sie sich im angezeigten Anmelde-Panel bei Workfront an, wählen Sie die zu verwendende Instanz aus (wenn Sie Zugriff auf mehr als eine Instanz haben) und klicken Sie dann auf **Weiter**.
 1. Klicken Sie im Bedienfeld, das Ihren Server anzeigt, auf **Hinzufügen und konfigurieren**.
 
    Sie können jetzt mit der Verwendung und Konfiguration von Tools für Ihren MCP-Server beginnen.
-1. Klicken Sie nach Konfiguration und Test eines Tools auf **Veröffentlichen**.
+1. Wenn ein Tool konfiguriert und getestet wurde, klicken Sie auf **Veröffentlichen**.
 
    Sie sind möglicherweise nicht berechtigt, Folgendes zu veröffentlichen. Wenden Sie sich in diesem Fall an Ihren Copilot-Administrator.
 
@@ -247,7 +247,7 @@ Das Fenster des Agenten wird geöffnet.
 >
 >Wenn GitHub Copilot angibt, dass die dynamische Client-Registrierung nicht unterstützt wird, oder Sie um eine OAuth-Client-ID bittet, verwenden Sie die folgende Problemumgehung anstelle der standardmäßigen HTTP-Konfiguration. Einige GitHub-Copilot-MCP-Clients unterstützen den im Standardsetup verwendeten dynamischen Erkennungsfluss nicht.
 >
->Um dies zu umgehen, konfigurieren Sie GitHub Copilot so, dass der Workfront MCP-Server über `mcp-remote` gestartet und `NODE_OPTIONS=--use-system-ca`:
+>Um dies zu umgehen, konfigurieren Sie GitHub-Copilot, um den Workfront MCP-Server über `mcp-remote` zu starten und `NODE_OPTIONS=--use-system-ca` festzulegen:
 >
 >```json
 >{
@@ -268,11 +268,11 @@ Das Fenster des Agenten wird geöffnet.
 >```
 >
 
-1. Navigieren Sie in GitHub-Copilot zu **Anpassen**.
-1. Klicken Sie **Hinzufügen** > **MCP-Server**.
+1. Wechseln Sie in GitHub-Copilot zu **Anpassen**.
+1. Klicken Sie auf **Hinzufügen** > **MCP-Server**.
 1. Geben Sie als Namen &quot;Workfront&quot; ein.
-1. Legen Sie **Server-Typ** auf `HTTP` fest.
-1. Legen Sie die URL auf `https://mcp.workfront.adobe.com/mcp/v1/workfront` fest.
+1. Legen Sie den **Servertyp** auf `HTTP` fest.
+1. URL auf `https://mcp.workfront.adobe.com/mcp/v1/workfront` festlegen.
 
 +++
 
@@ -287,7 +287,7 @@ Es gibt zwei Möglichkeiten, eine Verbindung herzustellen:
 
 ### Verbindung mit einem Service-to-Service-Token herstellen
 
-1. Erstellen von Service-Anmeldeinformationen mit der Adobe Developer Console. Weitere Informationen finden Sie unter [Server-zu-Server-](https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/).
+1. Erstellen von Service-Anmeldeinformationen mit der Adobe Developer Console. Weitere Informationen finden Sie unter [Server-zu-Server-Authentifizierung](https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/).
 1. Stellen Sie mithilfe der folgenden Informationen eine Verbindung zum Workfront MCP-Server her:
 
    * **URL:** `https://mcp.workfront.adobe.com/mcp/v1/workfront`
@@ -330,11 +330,11 @@ Um zu bestätigen, dass die KI-Agentenplattform mit Workfront verbunden ist, bit
 * *Welche Workfront-Aktionen können Sie durchführen?*
 * *Listen Sie die Workfront-Tools auf, auf die Sie Zugriff haben.*
 
-Sie können auch die vollständige Liste der Tools in [Adobe Workfront MCP Server Tools](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md) anzeigen.
+Eine vollständige Liste der Tools finden Sie auch unter [Adobe Workfront MCP-Server-Tools](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md).
 
 ## Verfügbare Tools
 
-Der Workfront MCP-Server stellt eine Reihe von Tools bereit, die die verbundene KI-Agentenplattform in Ihrem Namen aufruft, z. B. Tools zum Durchsuchen von Workfront, Erstellen von Elementen, Aktualisieren von Feldern und Verwalten von Genehmigungen. Die vollständige Referenzliste, gruppiert nach Workfront-Bereich, finden Sie unter [Adobe Workfront MCP Server Tools](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md).
+Der Workfront MCP-Server stellt eine Reihe von Tools bereit, die die verbundene KI-Agentenplattform in Ihrem Namen aufruft, z. B. Tools zum Durchsuchen von Workfront, Erstellen von Elementen, Aktualisieren von Feldern und Verwalten von Genehmigungen. Die vollständige Referenzliste, gruppiert nach Workfront-Bereich, finden Sie unter [Adobe Workfront MCP-Server-Tools](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md).
 
 ## Zu einer anderen Workfront-Instanz wechseln
 
@@ -403,7 +403,7 @@ What happens next
 
 | Problem | Wahrscheinliche Ursache | Korrigieren |
 | --- | --- | --- |
-| Der [!DNL Adobe Workfront]-Connector wurde nicht in [!DNL Claude] gefunden. | Ihr [!DNL Claude] hat sie nicht aktiviert. | Wenden Sie sich an Ihren [!DNL Claude]-Administrator (nicht an Ihren Workfront-Administrator) und bitten Sie ihn, den [!DNL Adobe Workfront] Connector zu aktivieren. |
+| Der Connector [!DNL Adobe Workfront] wurde in [!DNL Claude] nicht gefunden. | Ihr [!DNL Claude]-Administrator hat sie nicht aktiviert. | Wenden Sie sich an Ihren [!DNL Claude]-Administrator (nicht an Ihren Workfront-Administrator) und bitten Sie ihn, den [!DNL Adobe Workfront]-Connector zu aktivieren. |
 | Sie haben verbunden, aber Sie können Ihre Daten nicht sehen. | Sie haben sich bei der falschen Workfront-Instanz authentifiziert. | Trennen Sie den Connector, stellen Sie erneut eine Verbindung her, und authentifizieren Sie sich bei der richtigen Instanz. |
 | Die Authentifizierung ist fehlgeschlagen, oder die Verbindung funktioniert nicht mehr. | Ihre Authentifizierungssitzung ist abgelaufen oder es liegt ein Verbindungsfehler vor. | Den Stecker abziehen und wieder anschließen. |
 | Sie möchten zu einer anderen Workfront-Instanz wechseln. | Eine einzige Verbindung verbindet Sie mit einer Instanz. | Trennen Sie die Verbindung zur neuen Instanz und stellen Sie erneut eine Verbindung her, und authentifizieren Sie sich für sie. |
@@ -429,7 +429,7 @@ Nein. Jede Verbindung verknüpft eine KI-Agentenplattform mit einer einzelnen Wo
 
 ### Welcher Administrator aktiviert dies?
 
-Sowohl der Workfront-Administrator als auch der Administrator für Ihre KI-Agentenplattform. Ihr Workfront-Administrator aktiviert den MCP-Serverzugriff auf der Workfront-Seite. Der Administrator für Ihre KI-Agentenplattform ermöglicht den Workfront-Zugriff auf der Plattformseite. Der [!DNL Claude] Enterprise-Administrator aktiviert [!DNL Claude] den [!DNL Adobe Workfront]-Connector.
+Sowohl der Workfront-Administrator als auch der Administrator für Ihre KI-Agentenplattform. Ihr Workfront-Administrator aktiviert den MCP-Serverzugriff auf der Workfront-Seite. Der Administrator für Ihre KI-Agentenplattform ermöglicht den Workfront-Zugriff auf der Plattformseite. Für [!DNL Claude] aktiviert der [!DNL Claude] Enterprise-Administrator den [!DNL Adobe Workfront]-Connector.
 
 ### Kann ich den Workfront MCP-Server verwenden, wenn meine Workfront-Instanz auf dem Adobe Identity Management System (IMS) nicht aktiviert ist?
 

@@ -4,7 +4,7 @@ content-type: reference;overview
 product-area: system-administration
 navigation-topic: single-sign-on-in-workfront
 title: Übersicht über Single Sign-On in Adobe Workfront
-description: Workfront bietet eine zentral verwaltete Single Sign-On (SSO)-Konfiguration, die Workfront einfach in Ihre bestehende SSO-Unternehmenslösung integriert. Diese Konfiguration lässt sich einfach einrichten und verwalten und steht sowohl OnDemand- als auch OnPremise-Unternehmenskunden zur Verfügung.
+description: Workfront bietet eine zentral verwaltete Single-Sign-On-Konfiguration (SSO), die Workfront einfach in Ihre bestehende SSO-Unternehmenslösung integriert. Diese Konfiguration lässt sich einfach einrichten und verwalten und steht sowohl OnDemand- als auch OnPremise-Unternehmenskunden zur Verfügung.
 author: Becky
 feature: System Setup and Administration
 role: Admin

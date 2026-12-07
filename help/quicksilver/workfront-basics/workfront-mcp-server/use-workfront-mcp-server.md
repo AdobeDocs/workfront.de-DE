@@ -28,7 +28,7 @@ Mit dem [!DNL Adobe Workfront] MCP-Server können Sie Workfront-Elemente suchen,
 * Sie müssen über ein Workfront-Konto mit der erforderlichen Zugriffsebene und den erforderlichen Objektberechtigungen für die Elemente verfügen, mit denen Sie arbeiten möchten.
 * Um MCP mit Workfront Planning verwenden zu können, muss Ihr Unternehmen ein Workfront-Paket verwenden, das Adobe Workfront Planning enthält.
 
-In diesem Artikel wird davon ausgegangen, dass Sie die Verbindung bereits eingerichtet haben. Weitere Informationen zum Setup finden Sie unter [Konfigurieren des Adobe Workfront MCP-Servers](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md).
+In diesem Artikel wird davon ausgegangen, dass Sie die Verbindung bereits eingerichtet haben. Informationen zum Setup finden Sie unter [Konfigurieren des Adobe Workfront MCP-Servers](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md).
 
 ## Verfügbare Tools
 
@@ -82,32 +82,32 @@ Geben Sie nach der Herstellung der Verbindung Anfragen in natürlicher Sprache i
 Um in Workfront nach Elementen zu suchen, die dem Gesuchten entsprechen, fragen Sie:
 
 * *Zeigen Sie mir alle aktiven Projekte für das Marken-Marketing-Team.*
-* *Erhalte alle Aufgaben, die Joan Harris zugewiesen sind.*
-* *Alle Ausgaben im Projekt „Website-Neugestaltung“ in der Kategorie „Technisch“ anzeigen.*
+* *Erhalten Sie mir alle Aufgaben, die Joan Harris zugewiesen wurden.*
+* *Zeigen Sie mir alle Probleme im Projekt „Website-Neugestaltung“ unter der Kategorie „Technisch“.*
 
 ### Elemente erstellen
 
 Um Projekte, Aufgaben oder andere Workfront-Elemente zu erstellen, fragen Sie:
 
 * *Erstellen Sie ein leeres Projekt mit dem Namen „Q2 Innovation Sandbox“, das am 10. März beginnt und am 30. April endet. Legen Sie mich als Besitzer fest.*
-* *Fügen Sie eine neue Aufgabe mit dem Namen „Landingpage-QA“ zum Projekt hinzu und planen Sie sie vom 22. April bis zum 26. April.*
-* *Erstellen Sie einen neuen Kampagnendatensatz mit dem Namen „Summer Sale 2026“*
+* *Fügen Sie eine neue Aufgabe mit dem Namen „Landingpage-QA“ zum Projekt hinzu und planen Sie sie vom 22. April bis zum 26. April*.
+* *Erstellen Sie einen neuen Kampagnendatensatz mit dem Namen „Sommerschlussverkauf 2026“.*
 
 ### Vorhandene Elemente aktualisieren
 
 Um Änderungen an Elementen vorzunehmen, die sich bereits in Workfront befinden, fragen Sie:
 
 * *Aktualisieren Sie die Aufgabe „Design Review“ so, dass sie am 18. April abgeschlossen ist, und weisen Sie sie dem Kreativ-Team zu.*
-* *Für das Projekt „Lucent AI Launch - NA“ schieben Sie die Ziellinie bis Mitte April und erhöhen Sie das Budget auf 150.000 Dollar.*
-* *Aktualisieren Sie das Budgetfeld im Datensatz „Sommerkampagne“ auf 75.000 US-Dollar.*
+* *Stellen Sie für das Projekt „Lucent AI Launch - NA“ die Ziellinie auf Mitte April und erhöhen Sie das Budget auf 150.000 Dollar.*
+* *Aktualisieren Sie das Budgetfeld im Datensatz „Sommerkampagne“ auf 75.000 $.*
 
 ### Elemente löschen
 
 Um Workfront-Elemente zu entfernen, fragen Sie:
 
-* *Löschen Sie das Projekt „Q1 Test Campaign“.*
+* *Löschen Sie das Projekt „Q1-Testkampagne“.*
 * *Entfernen Sie die Aufgabe „Asset-Produktion drucken“ aus dem Projekt.*
-* *Löschen Sie den Kampagnendatensatz mit dem Namen „Alte Promotion“*
+* *Löschen Sie den Kampagnendatensatz mit dem Namen „Alte Promotion“.*
 
 >[!WARNING]
 >
@@ -118,8 +118,8 @@ Um Workfront-Elemente zu entfernen, fragen Sie:
 Um Dokument- und Asset-Genehmigungen zu verwalten, fragen Sie:
 
 * *Fügen Sie Sarah Chen und Miguel Alvarez als genehmigende Personen für das aktuelle Dokument hinzu.*
-* *Erinnerung an genehmigende Personen, die nicht geantwortet haben, bezüglich des Assets „Frühlingskampagnenvideo“ senden.*
-* *Wenden Sie die Genehmigungsvorlage „Marketing-Launch“ auf das Asset „Frühling-Kampagnenvideo“ an*
+* *Senden Sie eine Erinnerung an genehmigende Personen, die nicht geantwortet haben, zum Asset „Frühlingsvideo für Kampagnen“.*
+* *Wenden Sie die Genehmigungsvorlage „Marketing-Launch“ auf das Asset „Frühling-Kampagnenvideo“ an.*
 
 <!--
 * *Remove Anna Jones from all approvals in this project, and replace with Sione Carter.*
@@ -147,17 +147,17 @@ Um Planungsdatensätze zu verwalten, fragen Sie:
 
 Um den Workflow zu verwalten, fragen Sie:
 
-* *Verlegen Sie das Projekt „Q2 Innovation Sandbox“ an das Innovation Review Board.*
-* *Aktualisieren des Datensatzes „Sommerkampagne“ auf den Status „Startbereit“.*
-* *Genehmigen Sie den Datensatz „Sommerkampagne“.*
+* *Führen Sie das Projekt „Q2 Innovation Sandbox“ an das Innovation Review Board weiter.*
+* *Aktualisieren Sie den Datensatz „Sommerkampagne“ auf den Status „Startbereit“.*
+* *Validieren des Datensatzes „Sommerkampagne“.*
 
 
 ### Anforderungen in einer Konversation verketten
 
 Sie können Anfragen in einer einzigen Konversation verketten. Die KI-Agent-Plattform behält den Kontext bei, sodass jede Anfrage auf der vorherigen aufbauen kann. Beispiel:
 
-1. Nach einer Reihe von Elementen fragen: *Finde meine überfälligen Aufgaben.*
-1. Nachdem Sie die Liste erhalten haben, bitten Sie um eine Aktion für die Ergebnisse: *Aktualisieren Sie alle bis zum nächsten Freitag.*
+1. Nach einem Satz von Elementen fragen: *Finde meine überfälligen Aufgaben.*
+1. Nachdem Sie die Liste erhalten haben, bitten Sie um eine Aktion bezüglich der Ergebnisse: *Aktualisieren Sie alle bis zum nächsten Freitag.*
 
 
 ## Zu beachten
@@ -170,7 +170,7 @@ KI-Agentenplattformen verwenden manchmal Daten aus früheren Konversationen, ans
 
 Um die KI-Agent-Plattform zu zwingen, neue Daten abzurufen, fragen Sie explizit danach. Beispiel:
 
-* *Erhalten Sie die neuesten Daten aus Workfront. Keine zwischengespeicherten Ergebnisse verwenden.*
+* *Aktuelle Daten von Workfront abrufen. Keine zwischengespeicherten Ergebnisse verwenden.*
 
 ### Insights-Daten sind nahezu in Echtzeit und nicht sofort verfügbar
 
@@ -178,7 +178,7 @@ Die Insights-Tools, die zum Suchen und Filtern von Workfront-Daten sowie zum Ers
 
 Wenn Sie eine kürzlich vorgenommene Änderung bestätigen müssen, warten Sie einige Minuten und fragen Sie erneut oder checken Sie direkt in Workfront ein.
 
-### Auf Updates für den Workfront MCP-Server prüfen
+### Suchen Sie nach Updates für den Workfront MCP-Server
 
 Sie sollten Ihre Verbindung zum Workfront MCP-Server regelmäßig aktualisieren, um sicherzustellen, dass Sie über die neuesten Tools und Funktionen verfügen.
 
@@ -206,7 +206,7 @@ Workfront hat keine Kontrolle darüber, wie der KI-Plattformanbieter Ihre Workfr
 
 | Problem | Wahrscheinliche Ursache | Korrigieren |
 | --- | --- | --- |
-| Die KI-Agent-Plattform liefert Ihnen veraltete Informationen. | Die KI-Agentenplattform verwendet Daten aus früheren Phasen der Konversation wieder. | Fordern Sie neue Daten von Workfront an. |
+| Die KI-Agent-Plattform liefert Ihnen veraltete Informationen. | Die KI-Agentenplattform verwendet Daten aus früheren Phasen der Konversation wieder. | Neue Daten von Workfront anfordern. |
 | Daten, die Sie gerade in Workfront geändert haben, werden noch nicht angezeigt. | Die Insights-Daten sind nahezu in Echtzeit, mit einem SLA von bis zu etwa 15 Minuten. | Warten Sie ein paar Minuten und fragen Sie erneut, oder überprüfen Sie direkt in Workfront. |
 | Die KI-Agent-Plattform hat Daten von falschen Workfront-Elementen zurückgegeben. | Die KI-Agentenplattform wählte die falschen Elemente basierend auf mehrdeutigen Formulierungen aus. | Fragen Sie erneut mit spezifischeren Namen, IDs oder Filtern. |
 | Eine Aktualisierung oder Löschung wurde in Workfront nicht wirksam. | Ihr Workfront-Administrator hat Schreibaktionen für den Workfront MCP-Server deaktiviert oder Sie sind nicht berechtigt, die Aktion für das jeweilige Element durchzuführen. | Bestätigen Sie mit der KI-Agent-Plattform, dass die Aktion ausgeführt wurde. Vergewissern Sie sich anschließend, dass Schreibaktionen für den Workfront MCP-Server aktiviert sind und dass Sie berechtigt sind, das Element zu ändern. |
@@ -285,7 +285,7 @@ Sie sind bereits mit der Workfront-API vertraut und die Aktionen werden Ihnen ve
 
 ### Werden meine Workfront-Daten an den Anbieter der KI-Agentenplattform gesendet oder von diesem gespeichert?
 
-Weitere Informationen finden Sie unter [Daten und Sicherheit](#data-and-security) in diesem Abschnitt
+Weitere Informationen finden Sie unter [Daten und Sicherheit](#data-and-security) in diesem Dokument
 Artikel.
 
 ### Was passiert, wenn eine neue Version des Workfront MCP-Servers veröffentlicht wird?
