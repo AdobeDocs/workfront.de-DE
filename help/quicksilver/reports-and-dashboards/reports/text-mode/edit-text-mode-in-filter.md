@@ -38,7 +38,7 @@ ht-degree: 7%
 
 Sie können einen Filter in einer Liste oder einem Bericht im Textmodus bearbeiten, um auf Felder zuzugreifen, die in der Standardschnittstelle nicht verfügbar sind, und komplexere Filter zu erstellen.
 
-Weitere Textmodusbeispiele beim Erstellen eines Filters finden Sie auch im Abschnitt [Beispiele für benutzerdefinierte Filter](../custom-view-filter-grouping-samples/custom-view-filter-grouping-samples.md#samples-of-custom-filters) im Artikel [Benutzerdefinierte Ansicht, Filter und Gruppierungsbeispiele: Artikelindex](../custom-view-filter-grouping-samples/custom-view-filter-grouping-samples.md).
+Weitere Textmodusbeispiele beim Erstellen eines Filters finden Sie auch im Abschnitt [Beispiele für benutzerdefinierte Filter](../custom-view-filter-grouping-samples/custom-view-filter-grouping-samples.md#samples-of-custom-filters) im Artikel [Beispiele für benutzerdefinierte Ansicht, Filter und Gruppierung: Artikelindex](../custom-view-filter-grouping-samples/custom-view-filter-grouping-samples.md).
 
 ## Zugriffsanforderungen
 
@@ -80,7 +80,7 @@ Bevor Sie mit der Verwendung des Textmodus in einem Bericht oder einer Liste beg
 
 Weitere Informationen finden Sie unter:
 
-* [Textmodus - Übersicht](../../../reports-and-dashboards/reports/text-mode/understand-text-mode.md)
+* [Übersicht über den Textmodus](../../../reports-and-dashboards/reports/text-mode/understand-text-mode.md)
 * [Übersicht über die Textmodus-Syntax](../../../reports-and-dashboards/reports/text-mode/text-mode-syntax-overview.md)
 * [Beispiele für benutzerdefinierte Ansichten, Filter und Gruppierungen: Artikelindex](../../../reports-and-dashboards/reports/custom-view-filter-grouping-samples/custom-view-filter-grouping-samples.md)
 
@@ -92,17 +92,17 @@ Die Bearbeitung eines Filters im Textmodus ist für Berichte und Listen identisc
 >
 >Es wird empfohlen, so viel Filter wie möglich im Standardmodus zu erstellen und den Filter dann in den Textmodus zu konvertieren, um ihn zu bearbeiten.
 
-Weitere Informationen zum Erstellen von Filtern finden Sie unter [Filter - Übersicht](../../../reports-and-dashboards/reports/reporting-elements/filters-overview.md).
+Weitere Informationen zum Erstellen von Filtern finden Sie unter [Übersicht über Filter](../../../reports-and-dashboards/reports/reporting-elements/filters-overview.md).
 
 Informationen zum Erstellen eines Berichts finden Sie unter [Erstellen eines benutzerdefinierten Berichts](../../../reports-and-dashboards/reports/creating-and-managing-reports/create-custom-report.md).
 
 1. Führen Sie einen der folgenden Schritte aus:
 
-   Um auf den Filter aus einer Liste zuzugreifen, wechseln Sie zur Liste, klicken Sie auf das Symbol **Filter**, bewegen Sie dann den Mauszeiger über den Filter im seitlichen Bedienfeld **Filter**, das Sie ändern möchten, und klicken Sie auf das Symbol **Bearbeiten** ![Bearbeiten](assets/edit-icon.png). Entweder wird im **Filter** Seitenbereich Ihr ausgewählter Filter angezeigt oder der Legacy-Filter-Builder wird geöffnet.
+   Um auf den Filter aus einer Liste zuzugreifen, wechseln Sie zur Liste, klicken Sie auf das Symbol **Filter**, bewegen Sie dann den Mauszeiger über den Filter im seitlichen Bedienfeld **Filter**, das Sie ändern möchten, und klicken Sie auf das Symbol **Bearbeiten** ![Symbol bearbeiten](assets/edit-icon.png). Entweder wird im seitlichen Bedienfeld **Filter** der ausgewählte Filter angezeigt oder der Legacy-Filter-Builder wird geöffnet.
 
    ODER
 
-   Um auf den Filter aus einem Bericht zuzugreifen, gehen Sie zum Bericht und klicken Sie dann auf **Berichtsaktionen** > **Bearbeiten** > **Filter** Registerkarte.
+   Um auf den Filter aus einem Bericht zuzugreifen, gehen Sie zum Bericht und klicken Sie dann auf die Registerkarte **Berichtsaktionen** > **Bearbeiten** > **Filter**.
 
 1. Führen Sie einen der folgenden Schritte aus:
 
@@ -110,7 +110,7 @@ Informationen zum Erstellen eines Berichts finden Sie unter [Erstellen eines ben
 
    ODER
 
-   Wenn Sie den alten Filter-Builder oder einen Bericht verwenden, klicken Sie auf **Filterregel hinzufügen**, um die Bedingungen Ihres Filters hinzuzufügen. Klicken Sie dann auf **Zum Textmodus wechseln** und dann **Textmodus bearbeiten** auf der rechten Seite des Builders.
+   Wenn Sie den alten Filter-Builder oder einen Bericht verwenden, klicken Sie auf **Filterregel hinzufügen**, um mit dem Hinzufügen der Bedingungen Ihres Filters zu beginnen. Klicken Sie dann auf **Wechseln Sie in den Textmodus** und dann auf **Textmodus bearbeiten** auf der rechten Seite des Builders.
 
 1. Fügen Sie Filteranweisungen im Textmodus hinzu. Jede Filteranweisung kann die folgenden Zeilen und zusätzliche Informationen enthalten:
 
@@ -159,7 +159,7 @@ Informationen zum Erstellen eines Berichts finden Sie unter [Erstellen eines ben
        </div> </td> 
      </tr> 
      <tr> 
-      <td> <p>Ein Platzhalter, mit dem Sie die Informationen in einem Filter generalisieren und auf die aktuelle Zeit des angemeldeten Benutzers verweisen können.</p> <p>Platzhalter sind optional.</p> <p>Tipp:   <p>Es wird empfohlen, nach Möglichkeit Platzhalter zu verwenden, um Ihre Filter dynamischer zu gestalten, und nicht dieselben Filter für jeden Benutzer oder ähnliche Zeitrahmen zu duplizieren.</p> <p>Informationen zu Filter-Platzhaltern finden Sie unter <a href="../../../reports-and-dashboards/reports/reporting-elements/understand-wildcard-filter-variables.md" class="MCXref xref">Übersicht über Platzhalterfiltervariablen</a>.</p> </p> </td> 
+      <td> <p>Ein Platzhalter, mit dem Sie die Informationen in einem Filter generalisieren und auf die aktuelle Zeit des angemeldeten Benutzers verweisen können.</p> <p>Platzhalter sind optional.</p> <p>Tipp:   <p>Es wird empfohlen, nach Möglichkeit Platzhalter zu verwenden, um Ihre Filter dynamischer zu gestalten, und nicht dieselben Filter für jeden Benutzer oder ähnliche Zeitrahmen zu duplizieren.</p> <p>Informationen zu Filter-Platzhaltern finden Sie unter Übersicht über <a href="../../../reports-and-dashboards/reports/reporting-elements/understand-wildcard-filter-variables.md" class="MCXref xref">Platzhalterfiltervariablen</a>.</p> </p> </td> 
       <td> <p><code>&lt;first field name in camel case&gt;=&lt;wildcard&gt;</code> </p> <p><code>&lt;first field name in camel case&gt;_Mod=&lt;modifier value&gt;</code> </p> 
        <div class="example" data-mc-autonum="<b>Example: </b>"> <span class="autonumber"><span><b>BEISPIEL</b></span></span> 
         <p>Um nach Aufgaben zu filtern, die dem aktuell angemeldeten Benutzer zugewiesen sind, verwenden Sie Folgendes:</p> 
@@ -172,11 +172,11 @@ Informationen zum Erstellen eines Berichts finden Sie unter [Erstellen eines ben
 
 1. Gehen Sie wie folgt vor, um eine Filteranweisung hinzuzufügen, die durch den Operator „OR“ verbunden ist:
 
-   1. Fügen Sie eine neue Codezeile hinzu und geben Sie ODER ein:1: gefolgt von dem Objekt oder Attribut, nach dem Sie filtern möchten, und dem Wert, mit dem Sie ihn vergleichen möchten. Um auf Aufgaben zu verweisen, die einen beliebigen Status außer Neu aufweisen, verwenden Sie die folgende Zeile:
+   1. Fügen Sie eine neue Codezeile hinzu und geben Sie OR:1: ein, gefolgt von dem Objekt oder Attribut, nach dem Sie filtern möchten, und dem Wert, mit dem Sie ihn vergleichen möchten. Um auf Aufgaben zu verweisen, die einen beliebigen Status außer Neu aufweisen, verwenden Sie die folgende Zeile:
 
       `OR:1:status=NEW`
 
-   1. Fügen Sie eine zweite Zeile hinzu und geben Sie :1: ein, gefolgt vom -Objekt, dem Modifikator und dem Modifikatorcode. Um den Modifikator für die Codezeile zu definieren, die auf alle Aufgabenstatus mit Ausnahme von Neu verweist, verwenden Sie die folgende Modifikatorzeile:
+   1. Fügen Sie eine zweite Zeile hinzu und geben Sie OR:1: ein, gefolgt vom Objekt, dem Modifikator und dem Modifikatorcode. Um den Modifikator für die Codezeile zu definieren, die auf alle Aufgabenstatus mit Ausnahme von Neu verweist, verwenden Sie die folgende Modifikatorzeile:
 
       `OR:1:status_Mod=notin`
 
@@ -188,7 +188,7 @@ Informationen zum Erstellen eines Berichts finden Sie unter [Erstellen eines ben
       >
       >Sie können mehrere „OR“-Anweisungen im selben Filter haben. Jedes Mal, wenn Sie eine neue „OR“-Anweisung haben, erhöht sich die Zahl nach „OR:“.
       >
-      >Um nach Aufgaben zu filtern, die sich im Status In Bearbeitung befinden oder der angemeldeten Person zugewiesen sind oder die das geplante Abschlussdatum heute aufweisen, verwenden Sie Folgendes:
+      >Um nach Aufgaben zu filtern, die den Status In Bearbeitung aufweisen oder dem angemeldeten Benutzer zugewiesen sind oder die das geplante Abschlussdatum heute aufweisen, verwenden Sie Folgendes:
       >
       >`status=INP`
       >`status_Mod=in`
@@ -200,7 +200,7 @@ Informationen zum Erstellen eines Berichts finden Sie unter [Erstellen eines ben
 
 
 1. Klicken Sie auf **Anwenden** oder **Fertig**, um Ihre Textmodusänderungen zu speichern und mit der Bearbeitung des Berichts oder Filters fortzufahren.
-1. Klicken Sie auf **Speichern + Schließen**, um Ihren Bericht zu speichern, oder **Filter speichern**, um den Filter in der Liste zu speichern.
+1. Klicken Sie auf **Speichern + schließen**, um Ihren Bericht zu speichern, oder auf **Filter speichern**, um den Filter in der Liste zu speichern.
 
 <!--
 

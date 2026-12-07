@@ -36,11 +36,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
 workflow-type: tm+mt
-source-wordcount: 1756
+source-wordcount: '1781'
 ht-degree: 3%
-
 ---
-
 # Kopieren und Duplizieren von Aufgaben
 
 Sie können eine Aufgabe aus einem Projekt in ein anderes Projekt kopieren oder innerhalb desselben Projekts duplizieren.
@@ -119,19 +117,19 @@ Beachten Sie beim Kopieren einer Aufgabe Folgendes:
 * Wenn Sie eine Aufgabe von einem Projekt in ein anderes kopieren, werden die Aufgabentermine möglicherweise neu berechnet. Bei der Neuberechnung werden der Zeitplan, den das neue Projekt verwendet, und die Zeitplaninformationen des Projekts aus berücksichtigt.
 * Benutzerdefinierte Formulare werden mit der Aufgabe kopiert. Die Informationen in den benutzerdefinierten Feldern werden nur dann an die kopierten Aufgaben übertragen, wenn Sie beim Kopieren der Aufgabe die Option Benutzerdefinierte Daten kopieren auswählen.
 * Sie haben während des Kopiervorgangs die Möglichkeit, einige mit der Aufgabe verknüpfte Elemente in die kopierte Aufgabe zu kopieren. Standardmäßig werden die folgenden Objekte jedoch nicht an die kopierte Aufgabe übertragen:
-   * Probleme
-   * Protokollierte Stunden
-   * &#x200B;<!--not sure about this, enable only if requested by users and verified by Product: System activity comments transfer to the new task if they relate to information that you specifically select to be copied. For example, if you select to copy Expenses to the new task, system comments that identify adding expenses to the task will transfer to the copied task. --> der Benutzerkommentare
+  * Probleme
+  * Protokollierte Stunden
+  * Benutzerkommentare <!--not sure about this, enable only if requested by users and verified by Product: System activity comments transfer to the new task if they relate to information that you specifically select to be copied. For example, if you select to copy Expenses to the new task, system comments that identify adding expenses to the task will transfer to the copied task. -->
 * Die folgenden Elemente werden standardmäßig zur kopierten Aufgabe verschoben:
 
-   * Meilensteine werden auf die kopierte Aufgabe übertragen und aus der ursprünglichen Aufgabe entfernt.
-   * Teilaufgaben werden auf die neue Aufgabe übertragen.
+  * Meilensteine werden auf die kopierte Aufgabe übertragen und aus der ursprünglichen Aufgabe entfernt.
+  * Teilaufgaben werden auf die neue Aufgabe übertragen.
 
 * Sie können jeweils nur eine Aufgabe kopieren oder mehrere Aufgaben gleichzeitig kopieren, wenn Sie Aufgaben in einer Liste bearbeiten.
 
 * Wenn Ihr Unternehmen sowohl den alten Workfront- als auch den Adobe-Cloud-Speicher verwendet, können Sie keine Aufgaben zwischen Projekten kopieren, die unterschiedliche Speichertypen verwenden.
 
-  Weitere Informationen finden Sie unter [Übersicht über das Dokumentenmanagement für Projekte und zugehörige Objekte](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+  Weitere Informationen finden Sie unter [Übersicht über die Dokumentenverwaltung für Projekte und zugehörige Objekte](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
 
 ## Aufgaben in eine Liste kopieren {#copy-tasks-in-a-list}
 
@@ -141,20 +139,20 @@ Beachten Sie beim Kopieren einer Aufgabe Folgendes:
 
    Zu einem Aufgabenbericht wechseln.
 
-1. (Bedingt) Klicken Sie **linken** auf „Aufgaben“, wenn Sie das Projekt geöffnet haben, das die Aufgaben enthält.
-1. Klicken Sie auf das **Planmodus**-Symbol ![Listenmodus oder Speichermodus-Symbol](assets/qs-list-mode-or-save-mode-icon-small.png) und stellen Sie sicher, dass die Option **Automatisches Speichern** aktiviert ist.
+1. (Bedingt) Klicken Sie im linken Bereich auf **Aufgaben**, wenn Sie das Projekt geöffnet haben, das die Aufgaben enthält.
+1. Klicken Sie auf das Symbol **Planmodus** ![Listenmodus oder Speichermodus-Symbol](assets/qs-list-mode-or-save-mode-icon-small.png), und stellen Sie sicher, dass die Option **Automatisches Speichern** aktiviert ist.
 
-   ![Symbol für automatisches Speichern auf und hervorgehoben](assets/autosave-icon-on-highlighted-350x202.png)
+   ![Symbol für automatisches Speichern unter und hervorgehoben](assets/autosave-icon-on-highlighted-350x202.png)
 
    >[!IMPORTANT]
    >
-   >Sie können Aufgaben nur dann in eine Liste kopieren, wenn Sie Ihre Änderungen automatisch speichern. Informationen zum Speichern von Optionen beim Bearbeiten von Aufgaben finden Sie unter [Bearbeiten von Aufgaben in einer Liste](../../../manage-work/tasks/manage-tasks/edit-tasks-in-a-list.md).
+   >Sie können Aufgaben nur dann in eine Liste kopieren, wenn Sie Ihre Änderungen automatisch speichern. Informationen zum Speichern von Optionen beim Bearbeiten von Aufgaben finden Sie unter [Aufgaben in einer Liste bearbeiten](../../../manage-work/tasks/manage-tasks/edit-tasks-in-a-list.md).
 
-1. Wählen Sie die Aufgabe(n) aus, die Sie kopieren möchten, und führen Sie einen der folgenden Schritte aus:
+1. Select : Die Aufgabe(n), die Sie kopieren möchten, und führen Sie einen der folgenden Schritte aus:
 
-   * Klicken Sie oben **der Aufgabenliste** das Menü „Mehr“ und dann auf **Kopieren nach**.
+   * Klicken Sie oben in der Aufgabenliste auf das Menü **Mehr** und dann auf **Kopieren nach**.
    * Klicken Sie mit der rechten Maustaste auf die ausgewählten Aufgaben und dann auf **Kopieren nach**.
-   * Klicken Sie bei der Auswahl einer Aufgabe auf das **Mehr** Menü ![Mehr Symbol in &#x200B;](assets/more-icon-task-list.png) Aufgabenliste neben dem Aufgabennamen in der Liste und klicken Sie dann auf **Kopieren nach**.
+   * Klicken Sie bei der Auswahl einer Aufgabe auf das **Mehr**-Menü ![Mehr-Symbol in der Aufgabenliste](assets/more-icon-task-list.png) neben dem Aufgabennamen in der Liste und dann auf **Kopieren nach**.
 
    ![Aufgabe in Liste kopieren](assets/copy-task-in-list-nwe-350x131.png)
 
@@ -170,9 +168,9 @@ Sie können Aufgaben nicht nur in eine Aufgabenliste kopieren, sondern auch nach
 
 1. Suchen Sie nach einer Aufgabe in Ihrem Workfront-System.
 1. Klicken Sie auf den Namen der Aufgabe, um sie zu öffnen.
-1. Klicken Sie auf **Mehr** Dropdown-Menü ![Mehr](assets/qs-more-menu.png) neben dem Namen der Aufgabe und dann auf **Kopieren nach**.
+1. Klicken Sie auf das Dropdown-Menü **Mehr** ![Mehr Menü](assets/qs-more-menu.png) neben dem Namen der Aufgabe und dann auf **Kopieren nach**.
 
-   ![Option „Aufgabe kopieren nach“ auf Aufgabenebene](assets/taskcopy-to-at-the-task-level-nwe-350x200.png)
+   ![Aufgabenkopie nach Option auf Aufgabenebene](assets/taskcopy-to-at-the-task-level-nwe-350x200.png)
 
    Das Feld Aufgabe kopieren wird angezeigt.
 
@@ -184,7 +182,7 @@ Sie können Aufgaben nicht nur in eine Aufgabenliste kopieren, sondern auch nach
    >
    >![Aufgabe in ein Feld mit mehreren Aufgaben kopieren](assets/copy-task-multiple-tasks-box-with-list-of-task-names-nwe-350x130.png)
 
-1. Geben Sie den Namen des **Zielprojekts** in das Feld **Zielprojekt auswählen** ein, in das Sie die Aufgabe kopieren möchten.
+1. Geben Sie den Namen des **Zielprojekts**, in das Sie die Aufgabe kopieren möchten, in das Feld **Select-Zielprojekt** ein.
 
    >[!TIP]
    >
@@ -197,17 +195,17 @@ Sie können Aufgaben nicht nur in eine Aufgabenliste kopieren, sondern auch nach
 1. (Bedingt) Klicken Sie auf **Zugriff anfordern**, um Zugriff auf das Projekt anzufordern, wenn Sie keinen Zugriff auf das ausgewählte Projekt haben.
 1. (Bedingt) Kopieren Sie die Aufgabe weiterhin in das ausgewählte Zielprojekt, ohne Zugriff anzufordern, wenn Sie Zugriff zum Hinzufügen von Aufgaben zu einer der Aufgaben im Zielprojekt haben.
 
-   ![Anforderungszugriff aus Projekt kopieren](assets/copy-task-request-access-from-project-nwe-350x125.png)
+   ![Anforderungszugriff für Aufgabe aus Projekt kopieren](assets/copy-task-request-access-from-project-nwe-350x125.png)
 
    >[!TIP]
    >
    >Ähnliche Meldungen werden angezeigt, wenn das ausgewählte Projekt ausstehend, genehmigt, abgeschlossen oder eingestellt ist und der Workfront-Administrator das Hinzufügen von Aufgaben zu diesen Projekten verhindert. Weitere Informationen finden Sie unter [Systemweite Projektvoreinstellungen konfigurieren](../../../administration-and-setup/set-up-workfront/configure-system-defaults/set-project-preferences.md).
 
-1. Klicken Sie **linken** auf „Optionen“ und heben Sie dann die Auswahl der Aufgabenattribute auf, die Sie nicht mit der Aufgabe kopieren möchten. Alle Optionen sind standardmäßig ausgewählt.
+1. Klicken Sie im linken Bedienfeld auf **Optionen** und heben Sie dann die Auswahl der Aufgabenattribute auf, die Sie nicht mit der Aufgabe kopieren möchten. Alle Optionen sind standardmäßig ausgewählt.
 
    >[!TIP]
    >
-   >Wenn Sie auswählen und **Alle auswählen** wird die Auswahl aller Optionen aufgehoben.
+   >Durch Auswählen und anschließendes Aufheben der Auswahl von **Select alle** werden alle Optionen aufgehoben.
 
    Deaktivieren Sie die Auswahl aus den folgenden Optionen, um sie nicht auf die kopierte Aufgabe zu übertragen. In der folgenden Tabelle wird beschrieben, was passiert, wenn die Optionen deaktiviert sind:
 
@@ -217,7 +215,7 @@ Sie können Aufgaben nicht nur in eine Aufgabenliste kopieren, sondern auch nach
     <tbody> 
      <tr> 
       <td role="rowheader">Beschränkung</td> 
-      <td> <p>Die Aufgabenbeschränkung wird auf So bald wie möglich oder So spät wie möglich basierend auf der Einstellung des Projektzeitplanmodus festgelegt.</p> <p> Wenn diese Option aktiviert ist, wird die aktuelle Einschränkung der Aufgabe auf die kopierte Aufgabe übertragen. </p> <p>Hinweis: Wenn ein Vorgang mit datumsspezifischen Einschränkungen in ein anderes Projekt verschoben oder kopiert wird und die Einschränkungstermine des Vorgangs außerhalb der Termine des neuen Projekts liegen, wird entweder die Aufgabenbeschränkung auf „So bald wie möglich“ oder „So spät wie möglich“ geändert oder die geplanten Start- oder Abschlussdaten der Projekte werden angepasst. Einige Beispiele für datumsspezifische Einschränkungen sind „Muss beginnen am“, „Muss enden am“, „Nicht früher als“, „Start nicht später als“ usw. Informationen zu Aufgabenbeschränkungen und dazu, wie sich Vorgangseinschränkungen oder Projekttermine auswirken können, finden Sie unter <a href="../../../manage-work/tasks/task-constraints/task-constraint-overview.md" class="MCXref xref">Übersicht über </a> Aufgabenbeschränkung“. Suchen Sie nach einer bestimmten Einschränkung.</p> </td> 
+      <td> <p>Die Aufgabenbeschränkung wird auf So bald wie möglich oder So spät wie möglich basierend auf der Einstellung des Projektzeitplanmodus festgelegt.</p> <p> Wenn diese Option aktiviert ist, wird die aktuelle Einschränkung der Aufgabe auf die kopierte Aufgabe übertragen. </p> <p>Hinweis: Wenn ein Vorgang mit datumsspezifischen Einschränkungen in ein anderes Projekt verschoben oder kopiert wird und die Einschränkungstermine des Vorgangs außerhalb der Termine des neuen Projekts liegen, wird entweder die Aufgabenbeschränkung auf „So bald wie möglich“ oder „So spät wie möglich“ geändert oder die geplanten Start- oder Abschlussdaten der Projekte werden angepasst. Einige Beispiele für datumsspezifische Einschränkungen sind „Muss beginnen am“, „Muss enden am“, „Nicht früher als“, „Start nicht später als“ usw. Informationen zu Aufgabenbeschränkungen und dazu, wie sich Vorgangseinschränkungen oder Projekttermine auswirken können, finden Sie unter <a href="../../../manage-work/tasks/task-constraints/task-constraint-overview.md" class="MCXref xref">Übersicht über die Aufgabenbeschränkung</a>. Suchen Sie nach einer bestimmten Beschränkung.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">Arbeitsaufträge</td> 
@@ -262,22 +260,22 @@ Sie können Aufgaben nicht nur in eine Aufgabenliste kopieren, sondern auch nach
     </tbody> 
    </table>
 
-1. (Optional) Klicken Sie **linken Bereich auf**&#x200B;Übergeordnetes Element auswählen) und wählen Sie dann die Aufgabe im Zielprojekt aus, die Sie zum übergeordneten Element der kopierten Aufgabe werden möchten.
+1. (Optional) Klicken Sie im linken Bereich auf **Übergeordnetes Select** und wählen Sie dann im Zielprojekt die Aufgabe aus, die Sie der kopierten Aufgabe übergeordnet machen möchten.
 
    >[!TIP]
    >
    >Wenn Sie auswählen, dass mehrere Aufgaben in einer Liste kopiert werden sollen, werden alle ausgewählten Aufgaben zu untergeordneten Aufgaben des ausgewählten übergeordneten Elements.
 
-   Wählen Sie ein übergeordnetes Element aus, indem Sie einen der folgenden Schritte ausführen:
+   Select ist ein übergeordnetes Element, indem Sie einen der folgenden Schritte ausführen:
 
    * Wählen Sie in der Aufgabenliste eines der übergeordneten Elemente im Projektplan aus.
    * Klicken Sie auf das Suchsymbol ![Suchsymbol](assets/search-icon.png) und suchen Sie nach einer übergeordneten Aufgabe anhand des Namens.
 
    Die Aufgabe wird in der Liste angezeigt.
 
-   ![Übergeordnete Aufgabe beim Verschieben einer Aufgabe mit Suchfunktion auswählen](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)
+   ![Übergeordnete Select-Aufgabe beim Verschieben einer Aufgabe mit Suchfunktion &#x200B;](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)
 
-1. Wählen Sie das Optionsfeld für das übergeordnete Element aus, nachdem Sie es gefunden haben.
+1. Nachdem Sie das Optionsfeld gefunden haben, wählen Sie Select für das übergeordnete Element aus.
 
    Wenn Sie keine übergeordnete Aufgabe auswählen, werden die Aufgaben als Hauptaufgaben anstatt als Teilaufgaben kopiert und an das Ende der Aufgabenliste im Zielprojekt gesetzt.
 
@@ -285,8 +283,8 @@ Sie können Aufgaben nicht nur in eine Aufgabenliste kopieren, sondern auch nach
 
    ODER
 
-   Klicken Sie **Aufgaben kopieren** wenn Sie mehrere Aufgaben in einer Liste auswählen.
-Die kopierten Aufgaben befinden sich nun im angegebenen Projekt und sind entweder Teilaufgaben der ausgewählten übergeordneten Aufgabe oder die letzten Aufgaben im Projekt.
+   Klicken Sie auf **Aufgaben kopieren**, wenn Sie mehrere Aufgaben in einer Liste auswählen.
+   Die kopierten Aufgaben befinden sich nun im angegebenen Projekt und sind entweder Teilaufgaben der ausgewählten übergeordneten Aufgabe oder die letzten Aufgaben im Projekt.
 
 ## Aufgaben duplizieren
 
@@ -302,14 +300,14 @@ Sie können eine Aufgabe schnell in einer Aufgabenliste duplizieren, wenn Sie ei
 * Es kann nicht ausgewählt werden, welche Informationen für die neue Aufgabe dupliziert werden sollen. Fast alle Informationen aus der ursprünglichen Aufgabe werden standardmäßig an die duplizierte Aufgabe übertragen, einschließlich der übergeordneten Beziehung.
 * Die folgenden Elemente werden nicht auf die neue Aufgabe übertragen:
 
-   * Protokollierte Stunden
-   * Anmerkungen
-   * Probleme
-   * Nur die Vorgänger, die derselben Gruppe kopierter Aufgaben angehören, werden ebenfalls mit ihren Nachfolgeaufgaben kopiert.
+  * Protokollierte Stunden
+  * Anmerkungen
+  * Probleme
+  * Nur die Vorgänger, die derselben Gruppe kopierter Aufgaben angehören, werden ebenfalls mit ihren Nachfolgeaufgaben kopiert.
 
-     **BEISPIEL**
+    **BEISPIEL**
 
-     Wenn Sie z. B. Aufgabe 2 und ihren Vorgänger, Aufgabe 1, gleichzeitig kopieren, verfügen Sie über eine Kopie von Aufgabe 2 und eine Kopie von Aufgabe 1. Die Kopie von Aufgabe 1 ist der Vorgänger der Kopie von Aufgabe 2. Wenn Sie jedoch nur Aufgabe 2 kopieren, ohne den Vorgänger zu kopieren, hat die Kopie keinen Vorgänger.
+    Wenn Sie z. B. Aufgabe 2 und ihren Vorgänger, Aufgabe 1, gleichzeitig kopieren, verfügen Sie über eine Kopie von Aufgabe 2 und eine Kopie von Aufgabe 1. Die Kopie von Aufgabe 1 ist der Vorgänger der Kopie von Aufgabe 2. Wenn Sie jedoch nur Aufgabe 2 kopieren, ohne den Vorgänger zu kopieren, hat die Kopie keinen Vorgänger.
 
 * Wenn Sie eine übergeordnete Aufgabe duplizieren, werden auch alle untergeordneten Aufgaben dupliziert, selbst wenn die untergeordneten Aufgaben nicht ausgewählt sind.
 * Sie können eine oder mehrere Aufgaben gleichzeitig duplizieren.
@@ -321,19 +319,19 @@ Sie können eine Aufgabe schnell in einer Aufgabenliste duplizieren, wenn Sie ei
 ### Aufgaben duplizieren
 
 1. Wechseln Sie zu dem Projekt, das die Aufgabe(n) enthält, die Sie duplizieren möchten.
-1. Klicken Sie **linken** auf „Aufgaben“.
+1. Klicken Sie im linken Bedienfeld auf **Aufgaben**.
 1. Führen Sie einen der folgenden Schritte aus:
 
-   * (Bedingt) Klicken Sie auf das Symbol **Planungsmodus** (![- oder Speichermodus-kleines Symbol](assets/qs-list-mode-or-save-mode-icon-small.png) und stellen Sie sicher, dass die Option **Automatisches Speichern** aktiviert ist, wählen Sie die Aufgaben aus, die Sie duplizieren möchten, und klicken Sie dann auf das Menü **Mehr**![Mehr](assets/qs-more-menu-29x11.png) > **Duplizieren**.
+   * (Bedingt) Klicken Sie auf das Symbol **Planmodus** ![Listenmodus oder Speichermodus-kleines Symbol](assets/qs-list-mode-or-save-mode-icon-small.png) und stellen Sie sicher, dass die Option **Automatisches Speichern** aktiviert ist, wählen Sie die Aufgaben aus, die Sie duplizieren möchten, und klicken Sie dann auf das Menü **Mehr** ![Menü erweitern](assets/qs-more-menu-29x11.png) > **Duplizieren**.
 
-     ![Aufgaben in Listenmenüelement duplizieren](assets/duplicate-tasks-in-list-nwe-350x196.png)
+     ![Doppelte Aufgaben in Listenmenüelement](assets/duplicate-tasks-in-list-nwe-350x196.png)
 
-   * (Bedingt) Klicken Sie auf das Symbol **Planungsmodus** (![- oder Speichermodus-kleines Symbol](assets/qs-list-mode-or-save-mode-icon-small.png) > **Manuelles Speichern** > **Standard** oder **Timeline Planning** und führen Sie dann einen der folgenden Schritte aus:
+   * (Bedingt) Klicken Sie auf das Symbol **Planungsmodus** ![Listenmodus oder Speichermodus-kleines Symbol](assets/qs-list-mode-or-save-mode-icon-small.png) > **Manuelles Speichern** > **Standard** oder **Timeline-Planung**, und führen Sie dann folgende Schritte aus:
 
-      1. Wählen Sie die Aufgabe(n) aus, die Sie duplizieren möchten, und klicken Sie auf **Duplizieren**.
-      1. (Optional) Klicken Sie auf **Rückgängig**, um Ihre Änderungen rückgängig zu machen und die Aufgaben nicht zu duplizieren.
-      1. (Optional und bedingt) Klicken Sie auf **Wiederholen** wenn Sie zuvor auf **Rückgängig** geklickt hatten, um die Änderungen beizubehalten und die Aufgaben zu duplizieren.
+     1. Select die Aufgabe(n), die/die Sie duplizieren möchten, und klicken Sie auf **Duplizieren**.
+     1. (Optional) Klicken Sie auf **Rückgängig**, um Ihre Änderungen rückgängig zu machen und die Aufgaben nicht zu duplizieren.
+     1. (Optional und bedingt) Klicken Sie auf **Wiederholen**, wenn Sie zuvor auf **Rückgängig** geklickt haben, um die Änderungen beizubehalten und die Aufgaben zu duplizieren.
 
-      1. Klicken Sie **Speichern**, um Ihre Änderungen zu speichern.
+     1. Klicken Sie auf **Speichern**, um Ihre Änderungen zu speichern.
 
-         Die Aufgaben werden dupliziert und demselben Projekt wie die ursprünglichen Aufgaben hinzugefügt.
+        Die Aufgaben werden dupliziert und demselben Projekt wie die ursprünglichen Aufgaben hinzugefügt.

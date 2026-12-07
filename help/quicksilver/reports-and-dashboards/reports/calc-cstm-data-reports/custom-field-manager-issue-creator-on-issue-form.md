@@ -89,7 +89,7 @@ Die folgenden Schritte zeigen, wie Sie ein berechnetes Feld für ein benutzerdef
    * [Erstellen eines benutzerdefinierten Formulars](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)
    * [Hinzufügen berechneter Felder zu einem Formular](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/add-a-calculated-field.md)
 
-1. Kopieren Sie den folgenden Textmoduscode und fügen Sie ihn in das Feld **Berechnung** des benutzerdefinierten Formulars ein:
+1. Kopieren Sie den folgenden Textmodus-Code und fügen Sie ihn in das Feld **Berechnung** des benutzerdefinierten Formulars ein:
 
    ```
    {owner}.{manager}.{name}

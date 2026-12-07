@@ -67,7 +67,7 @@ Sie können die folgenden Aufgabenfilter anwenden, um Arbeitsaufgaben anzuzeigen
   </tr> 
   <tr> 
    <td role="rowheader">Objektberechtigungen</td> 
-   <td> <p>Verwalten von Berechtigungen für einen Bericht</p>  </td> 
+   <td> <p>Berechtigungen für einen Bericht verwalten</p>  </td> 
   </tr> 
  </tbody> 
 </table>
@@ -80,20 +80,20 @@ Weitere Details zu den Informationen in dieser Tabelle finden Sie unter [Zugriff
 
 Sie können den folgenden Filter auf einen Aufgabenbericht anwenden, um Aufgaben ohne untergeordnete Elemente anzuzeigen. Sie könnten eigene Eltern haben und Kinder anderer Aufgaben sein.
 
-1. Klicken Sie im **Hauptmenü** ![Hauptmenüsymbol](assets/main-menu-icon.png) in der oberen rechten Ecke oder im **Hauptmenü** ![Hauptmenüsymbol](assets/lines-main-menu.png) in der oberen linken Ecke, falls verfügbar, auf **Berichte**.
+1. Vom **Hauptmenü** ![Hauptmenüsymbol](assets/main-menu-icon.png) in der oberen rechten Ecke oder vom **Hauptmenü** ![Hauptmengelinien](assets/lines-main-menu.png) in der oberen linken Ecke, falls verfügbar, klicken Sie auf **Berichte**.
 
-1. Klicken Sie **Neuer Bericht**.
-1. Wählen Sie einen **Aufgabenbericht**.
-1. Klicken Sie **Filter**.
-1. Klicken Sie **Filterregel hinzufügen**.
-1. Beginnen Sie in der Zeile **Feldname eingeben…** mit der Eingabe von **Anzahl der untergeordneten Elemente** und klicken Sie dann auf **Aufgabe >> Anzahl der untergeordneten Elemente** wenn es in der Liste angezeigt wird.
+1. Klicken Sie auf **Neuer Bericht**.
+1. Select a **Aufgabenbericht**.
+1. Klicken Sie auf **Filter**.
+1. Klicken Sie auf **Filterregel hinzufügen**.
+1. Beginnen Sie in der Zeile **Feldnamen eingeben …** mit der Eingabe von **Anzahl der untergeordneten Elemente**. Klicken Sie dann auf **Aufgabe >> Anzahl der untergeordneten Elemente**, wenn sie in der Liste angezeigt wird.
 
-1. Wählen Sie **Gleich (Groß- und Kleinschreibung** für Ihren Modifikator aus und geben Sie **0** für die Anzahl der untergeordneten Elemente ein.\
+1. Select **Gleich (von Schreibweise abhängig)** für Ihren Modifikator, dann **0** für die Anzahl der untergeordneten Elemente eingeben.\
    ![Filter der übergeordneten Aufgabe](assets/parent-task-filter-from-the-ui-350x76.png)
 
    ODER
 
-   Klicken Sie **Wechseln Sie in den Textmodus**, kopieren Sie im Textbearbeitungsfenster den folgenden Text und fügen Sie ihn ein
+   Klicken Sie auf **Wechseln Sie in den Textmodus**. Kopieren Sie im Textbearbeitungsfenster den folgenden Text und fügen Sie ihn ein
 
    ```
    numberOfChildren=0
@@ -109,20 +109,20 @@ Sie können den folgenden Filter auf einen Aufgabenbericht anwenden, um Aufgaben
 
 Sie können den folgenden Filter auf einen Aufgabenbericht anwenden, um Aufgaben mit übergeordneten Elementen anzuzeigen, d. h. es handelt sich um untergeordnete Aufgaben. Diese Aufgaben können jedoch auch eigene untergeordnete Elemente haben, da der Filter deren untergeordnete Elemente nicht ausschließt. Untergeordnete Aufgaben, die anderen Aufgaben ebenfalls übergeordnet sind, werden nicht als Arbeitsaufgaben betrachtet.
 
-1. Klicken Sie im **Hauptmenü** ![Hauptmenüsymbol](assets/main-menu-icon.png) in der oberen rechten Ecke oder im **Hauptmenü** ![Hauptmenüsymbol](assets/lines-main-menu.png) in der oberen linken Ecke, falls verfügbar, auf **Berichte**.
+1. Vom **Hauptmenü** ![Hauptmenüsymbol](assets/main-menu-icon.png) in der oberen rechten Ecke oder vom **Hauptmenü** ![Hauptmengelinien](assets/lines-main-menu.png) in der oberen linken Ecke, falls verfügbar, klicken Sie auf **Berichte**.
 
-1. Klicken Sie **Neuer Bericht**.
-1. Wählen Sie einen **Aufgabenbericht**.
-1. Klicken Sie **Filter**.
-1. Klicken Sie **Filterregel hinzufügen**.
-1. Beginnen Sie in der Zeile **Feldname eingeben …** mit der Eingabe **Übergeordnete ID** und wählen Sie dann **Aufgabe >> Übergeordnete ID** aus, wenn sie in der Liste angezeigt wird.
-1. Wählen Sie **Modifikator** Ist nicht leer“ aus.
+1. Klicken Sie auf **Neuer Bericht**.
+1. Select a **Aufgabenbericht**.
+1. Klicken Sie auf **Filter**.
+1. Klicken Sie auf **Filterregel hinzufügen**.
+1. Beginnen Sie in der Zeile **Feldnamen eingeben …** mit der Eingabe der **übergeordneten ID**. Wählen Sie dann **Aufgabe >> Übergeordnete ID** aus, wenn sie in der Liste angezeigt wird.
+1. Select **ist für Ihren Modifikator nicht leer**.
 
    ![Übergeordnete ID ist nicht leer](assets/filter-parent-id-not-blank-350x100.png)
 
    ODER
 
-   Klicken Sie **Wechseln Sie in den Textmodus**, kopieren Sie im Textbearbeitungsfenster den folgenden Text und fügen Sie ihn ein: 
+   Klicken Sie auf **Wechseln Sie in den Textmodus**. Kopieren Sie im Textbearbeitungsfenster den folgenden Text und fügen Sie ihn ein: 
 
    `parentID_Mod=notblank`
 
@@ -134,23 +134,23 @@ Sie können den folgenden Filter auf einen Aufgabenbericht anwenden, um Aufgaben
 
 Sie können den folgenden Filter auf einen Aufgabenbericht anwenden, um eigenständige Arbeitsaufgaben anzuzeigen. Diese Aufgaben haben keine Eltern und keine eigenen Kinder.
 
-1. Klicken Sie im **Hauptmenü** ![Hauptmenüsymbol](assets/main-menu-icon.png) in der oberen rechten Ecke oder im **Hauptmenü** ![Hauptmenüsymbol](assets/lines-main-menu.png) in der oberen linken Ecke, falls verfügbar, auf **Berichte**.
+1. Vom **Hauptmenü** ![Hauptmenüsymbol](assets/main-menu-icon.png) in der oberen rechten Ecke oder vom **Hauptmenü** ![Hauptmengelinien](assets/lines-main-menu.png) in der oberen linken Ecke, falls verfügbar, klicken Sie auf **Berichte**.
 
-1. Klicken Sie **Neuer Bericht**.
-1. Wählen Sie einen **Aufgabenbericht**.
-1. Klicken Sie **Filter**.
-1. Klicken Sie **Filterregel hinzufügen**.
-1. Geben Sie in **Feldname eingeben …** Zeile **Anzahl der untergeordneten Elemente** ein und wählen Sie dann **Aufgabe >> Anzahl der untergeordneten Elemente** aus der Liste aus.
-1. Wählen Sie **Gleich (Groß- und Kleinschreibung** für Ihren Modifikator aus und geben Sie **0** für die Anzahl der untergeordneten Elemente ein.
-1. Klicken Sie **Weitere Filterregel hinzufügen**.
-1. Geben Sie in **Feldnamen eingeben …** Zeile beginnen Sie mit der Eingabe **Übergeordnete ID** und wählen Sie dann **Aufgabe > Übergeordnete ID** aus der Liste aus.
-1. Wählen Sie **Modifikator &quot;**&quot; aus.
+1. Klicken Sie auf **Neuer Bericht**.
+1. Select a **Aufgabenbericht**.
+1. Klicken Sie auf **Filter**.
+1. Klicken Sie auf **Filterregel hinzufügen**.
+1. Beginnen Sie in der Zeile **Feldnamen eingeben …** mit der Eingabe von **Anzahl der untergeordneten Elemente**. Wählen Sie dann **Aufgabe >> Anzahl der untergeordneten Elemente** aus der Liste aus.
+1. Select **Gleich (von Schreibweise abhängig)** für Ihren Modifikator, dann **0** für die Anzahl der untergeordneten Elemente eingeben.
+1. Klicken Sie auf **Weitere Filterregel hinzufügen**.
+1. Beginnen Sie in der Zeile **Feldnamen eingeben …** mit der Eingabe der **übergeordneten ID**, und wählen Sie dann **Aufgabe >> Übergeordnete ID** aus der Liste aus.
+1. Select **ist für den Modifikator leer**.
 
    ![Übergeordnete ID ist leer und keine untergeordneten Elemente](assets/filter-parent-id-blank-and-zero-children-350x121.png)
 
    ODER
 
-   Anstelle der Schritte 6-10 <!--ensure steps above stay accurate--> klicken Sie auf **Wechseln zum Textmodus** und kopieren Sie im Textbearbeitungsfenster den folgenden Text:
+   Anstelle der Schritte 6-10 <!--ensure steps above stay accurate--> klicken Sie auf **Wechseln Sie in den Textmodus** und kopieren Sie im Textbearbeitungsfenster den folgenden Text und fügen Sie ihn ein:
 
    ```
    numberOfChildren=0

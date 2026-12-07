@@ -102,10 +102,10 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen in der Dokumentati
 
 Sie müssen Systemadministrator sein, um diese Integration zu aktivieren.
 
-1. Klicken Sie oben links auf **[!UICONTROL Hauptmenü]**-Symbol ![Hauptmenü](/help/_includes/assets/main-menu-icon-left-nav.png) und dann auf **[!UICONTROL Setup]** ![Setup-Symbol](/help/_includes/assets/gear-icon-setup.png).
-1. Klicken Sie im linken Bedienfeld auf **Überprüfen und** > **Adobe GenStudio**.
-1. Aktivieren **Korrekturabzugsgenehmigungen verwenden**.
-   ![Aktivieren des Proofings für die GenStudio-Einstellung](assets/enable-proofing-gs.png)
+1. Klicken Sie oben links auf das Symbol **[!UICONTROL Hauptmenü]** ![Hauptmenü](/help/_includes/assets/main-menu-icon-left-nav.png) und dann auf das Symbol **[!UICONTROL Setup]** ![Setup](/help/_includes/assets/gear-icon-setup.png).
+1. Klicken Sie im linken Bedienfeld auf **Überprüfen und genehmigen** > **Adobe GenStudio**.
+1. **Genehmigungen von Korrekturabzügen verwenden**.
+   ![Proofing für GenStudio-Einstellung aktivieren](assets/enable-proofing-gs.png)
 
 ## Verwenden von Workfront-Korrekturabzugsvorlagen zur Definition von Genehmigungs-Workflows
 
@@ -124,7 +124,7 @@ Weitere Informationen zum Erstellen automatisierter Workflows und Vorlagen in Wo
 
 Wenn ein(e) Benutzende(r) eine Überprüfung in GenStudio for Performance Marketing startet, wählt er/sie einfach die gewünschte Vorlage aus. Benutzer können jederzeit problemlos jede Korrekturabzugs-Workflow-Vorlage ändern und Prüfer und Phasen hinzufügen oder entfernen.
 
-Weitere Informationen finden Sie unter [Überprüfung und Genehmigung &#x200B;](https://experienceleague.adobe.com/de/docs/genstudio-for-performance-marketing/user-guide/approve/request-review).
+Weitere Informationen finden Sie unter [Überprüfung und Genehmigung anfordern](https://experienceleague.adobe.com/de/docs/genstudio-for-performance-marketing/user-guide/approve/request-review).
 
 ## Überprüfen und Genehmigen von GenStudio for Performance Marketing-Entwurfsinhalten im Workfront Proofing Viewer
 
@@ -141,7 +141,7 @@ Weitere Informationen finden Sie unter [Inhalt überprüfen und bearbeiten](http
 
 >[!IMPORTANT]
 >
->Benutzer müssen den [Überprüfen interaktiver Inhalte mit dem Adobe Workfront-Überprüfungs-Tool“ installieren](/help/quicksilver/review-and-approve-work/proofing/reviewing-proofs-within-workfront/review-a-proof/review-proof-in-web-viewer-extension.md) bevor sie Entwürfe in GenStudio for Performance Marketing überprüfen können.
+>Benutzer müssen [die interaktiven Inhalte mit dem Adobe Workfront-Überprüfungs-Tool überprüfen](/help/quicksilver/review-and-approve-work/proofing/reviewing-proofs-within-workfront/review-a-proof/review-proof-in-web-viewer-extension.md) installieren, bevor sie Entwürfe in GenStudio for Performance Marketing überprüfen können.
 
 
 ## Anzeigen von Überprüfungsentscheidungen in GenStudio for Performance Marketing zur endgültigen Genehmigung und Veröffentlichung

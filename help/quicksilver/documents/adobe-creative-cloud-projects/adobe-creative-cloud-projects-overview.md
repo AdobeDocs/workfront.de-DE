@@ -40,7 +40,7 @@ Wenn Sie ein Dokument mit einem Genehmigungs-Workflow speichern, erstellt Workfr
 * Öffnen Sie Workfront-Projektordner und -Dokumente direkt in Photoshop, Illustrator oder InDesign. Jedes Workfront-Projekt, auf das Sie Zugriff haben, wird im Bedienfeld Projekte angezeigt.
 * Bearbeiten Sie eine Datei und speichern Sie Ihre Änderungen wieder im Workfront-Projekt.
 
-Weitere Informationen finden Sie unter [Verwenden von Workfront-Dokumenten in Creative Cloud-Programmen](/help/quicksilver/documents/adobe-creative-cloud-projects/use-wf-documents-in-cc-apps.md).
+Weitere Informationen finden Sie unter [Verwenden von Workfront-Dokumenten in Creative Cloud-Apps](/help/quicksilver/documents/adobe-creative-cloud-projects/use-wf-documents-in-cc-apps.md).
 
 >[!NOTE]
 >

@@ -79,7 +79,7 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen in der Dokumentati
 
 * Workfront und GenStudio for Performance Marketing müssen in derselben Identity Management System (IMS)-Organisation bereitgestellt werden.
 
-* Für die Workfront-Instanz muss Adobe Cloud Storage aktiviert sein. Weitere Informationen finden Sie unter [Aktivieren von Adobe Cloud-Speicher](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-esm.md).
+* Für die Workfront-Instanz muss Adobe Cloud Storage aktiviert sein. Weitere Informationen finden Sie unter [Aktivieren von Adobe Cloud Storage](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-esm.md).
 
 
 ## Verwenden von einheitlichen Workfront-Genehmigungsvorlagen zum Definieren von Genehmigungs-Workflows
@@ -96,7 +96,7 @@ Weitere Informationen zum Erstellen von Validierungs-Workflow-Vorlagen in Workfr
 
 Wenn ein(e) Benutzende(r) eine Überprüfung in GenStudio for Performance Marketing startet, wählt er/sie einfach die gewünschte Vorlage aus. Benutzer können jederzeit problemlos jede einheitliche Validierungs-Workflow-Vorlage ändern und Validierungsverantwortliche und Phasen hinzufügen oder entfernen.
 
-Weitere Informationen finden Sie unter [Überprüfung und Genehmigung &#x200B;](https://experienceleague.adobe.com/de/docs/genstudio-for-performance-marketing/user-guide/approve/request-review).
+Weitere Informationen finden Sie unter [Überprüfung und Genehmigung anfordern](https://experienceleague.adobe.com/de/docs/genstudio-for-performance-marketing/user-guide/approve/request-review).
 
 ## Überprüfen und Genehmigen von GenStudio for Performance Marketing-Entwurfsinhalten im Frame.io-Viewer
 
@@ -108,7 +108,7 @@ Mit dem Frame.io-Viewer können Sie
 * Markup-Entwurf, um anzuzeigen, was geändert werden muss
 * Entscheidung treffen
 
-Weitere Informationen zur Verwendung des Frame.io-Viewers finden Sie unter [Kommentieren von Medien](https://help.frame.io/en/articles/9105251-commenting-on-your-media).
+Weitere Informationen zur Verwendung des Frame.io-Viewers finden Sie unter [Medien kommentieren](https://help.frame.io/en/articles/9105251-commenting-on-your-media).
 
 
 ## Anzeigen von Überprüfungsentscheidungen in GenStudio for Performance Marketing zur endgültigen Genehmigung und Veröffentlichung

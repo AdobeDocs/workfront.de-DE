@@ -4,7 +4,7 @@ content-type: tips-tricks-troubleshooting
 product-area: system-administration
 navigation-topic: tips-tricks-troubleshooting-setup-admin
 title: 'Anmeldefehler: Die folgenden Felder sind ungültig: emailAddr darf nicht null sein'
-description: Wenn ich versuche, mich [!DNL Adobe Workfront] der URL für meine Domain anzumelden, werde ich zum SAML-Anmeldeportal weitergeleitet und dann zurück zu [!DNL Workfront] mit der Fehlermeldung, dass das Feld „emailAddr“ nicht null sein darf.
+description: Wenn ich versuche, mich bei [!DNL Adobe Workfront] als URL für meine Domain anzumelden, werde ich zum SAML-Anmeldeportal weitergeleitet und dann zurück zu [!DNL Workfront] mit der Fehlermeldung, dass das Feld „emailAddr“ nicht null sein darf.
 author: Lisa
 feature: System Setup and Administration
 role: Admin

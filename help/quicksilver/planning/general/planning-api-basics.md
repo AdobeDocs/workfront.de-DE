@@ -59,9 +59,9 @@ Je nach Integrationstyp werden die folgenden beiden Flüsse unterstützt:
 
 * **Server-zu-Server-Authentifizierung (JWT)**: Für automatisierte Integrationen und Backend-Services ohne Benutzerinteraktion. Verwendet die OAuth Server-zu-Server-Anmeldedaten (Client-Anmeldedaten erteilen - Ihre Anwendung authentifiziert sich direkt mithilfe ihrer Client-ID und ihres Geheimnisses, um ein Zugriffstoken zu erhalten, ohne dass ein Benutzer-Login oder Einverständnisschritt erforderlich ist).
 
-  Weitere Informationen finden Sie unter [Server-zu-Server-](https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/).
+  Weitere Informationen finden Sie unter [Server-zu-Server-Authentifizierung](https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/).
 
-* **Benutzerauthentifizierung (Autorisierungs-Code-Fluss)** für Integrationen, die im Namen eines bestimmten Benutzers handeln. Verwendet die Anmeldeinformationen für die OAuth-Web-App oder die Einzelseiten-App (Autorisierungs-Code erteilen - der Benutzer meldet sich an und willigt ein, woraufhin Ihre Anwendung einen Autorisierungs-Code erhält und gegen ein Zugriffs-Token eintauscht).
+* **Benutzerauthentifizierung (Autorisierungs-Code-Fluss)**: für Integrationen, die im Namen eines bestimmten Benutzers handeln. Verwendet die Anmeldeinformationen für die OAuth-Web-App oder die Einzelseiten-App (Autorisierungs-Code erteilen - der Benutzer meldet sich an und willigt ein, woraufhin Ihre Anwendung einen Autorisierungs-Code erhält und gegen ein Zugriffs-Token eintauscht).
 
   Weitere Informationen finden Sie unter [Benutzerauthentifizierung](https://developer.adobe.com/developer-console/docs/guides/authentication/UserAuthentication/).
 
@@ -71,7 +71,7 @@ Eine Anleitung zur Authentifizierung finden Sie unter [Übersicht über die Adob
 
 >[!NOTE]
 >
->Der `/login`-Endpunkt und die API-Schlüsselauthentifizierung werden für Workfront Planning nicht unterstützt. Verwenden Sie keine `sessionID` oder `apiKey` Parameter.
+>Die Authentifizierung für den Endpunkt `/login` und den API-Schlüssel wird für Workfront Planning nicht unterstützt. Verwenden Sie keine `sessionID`- oder `apiKey`-Parameter.
 
 
 ## API-Versionierung
@@ -146,7 +146,7 @@ Die Planning-API gibt Standard-HTTP-Status-Codes zurück:
 
 >[!NOTE]
 >
->**Hinweis Version 1:** Version 1 gibt `200 OK` für alle erfolgreichen Vorgänge zurück, einschließlich POST und DELETE.
+>**Version 1 Hinweis:** Version 1 gibt `200 OK` für alle erfolgreichen Vorgänge zurück, einschließlich POST und DELETE.
 
 
 ## Umgang mit Fehlern
@@ -169,15 +169,15 @@ json
 }
 ```
 
-Verwenden Sie `errorCode` (nicht `status`), um die programmgesteuerte Fehlerbehandlung zu steuern. Er bietet die spezifischste Klassifizierung des Fehlers.
+Verwenden Sie `errorCode` (nicht `status`), um die programmgesteuerte Fehlerbehandlung zu steuern. Sie bietet die spezifischste Klassifizierung des Fehlers.
 
 >[!NOTE]
 >
->**Hinweis zu Version 1:** Fehlerantworten der Version 1 verwenden ein numerisches `type` (z. B. `40001`) anstelle eines `errorCode` und schließen Details in ein `report`-Objekt anstelle eines `detail`-Felds der obersten Ebene ein.
+>**Version 1 Hinweis:** Bei Fehlerantworten der Version 1 wird ein numerisches `type`-Feld (z. B. `40001`) anstelle einer Zeichenfolge `errorCode` verwendet, und die Details werden in ein `report`-Objekt und nicht in ein `detail`-Feld der obersten Ebene eingeschlossen.
 
 ## Datensätze filtern
 
-Verwenden Sie den `filter`-Parameter in Datensatzsuchanfragen, um nur Datensätze zurückzugeben, die bestimmten Kriterien entsprechen. Bei POST-Anfragen ist `filter` eine JSON-Eigenschaft im Anfragetext. Bei GET-Anfragen ist `filter` ein Abfrageparameter, der eine JSON-codierte Filtergruppe enthält. Filter verwenden eine typisierte zusammengesetzte Struktur mit expliziten logischen Operatoren.
+Verwenden Sie den Parameter `filter` in Anfragen zur Datensatzsuche, um nur Datensätze zurückzugeben, die bestimmten Kriterien entsprechen. Bei POST-Anfragen ist `filter` eine JSON-Eigenschaft im Anfragetext. Bei GET-Anfragen ist `filter` ein Abfrageparameter, der eine JSON-codierte Filtergruppe enthält. Filter verwenden eine typisierte zusammengesetzte Struktur mit expliziten logischen Operatoren.
 
 ```
 json
@@ -192,7 +192,7 @@ json
 }
 ```
 
-Filter können mit `AND`/`OR`-Operatoren verschachtelt werden, um zusammengesetzte Bedingungen zu erstellen:
+Filter können mit `AND` / `OR` Operatoren verschachtelt werden, um zusammengesetzte Bedingungen zu erstellen:
 
 ```
 json
@@ -221,7 +221,7 @@ json
 
 >[!NOTE]
 >
->**Version 1 Hinweis:** Version 1 verwendet nicht typisierte Operatoren im Mongo-Stil in einem `filters`. Operatoren erhalten das Präfix `$` (z. B. `$and`, `$or`, `$is`, `$contains`, `$isBetween`). Paginierungsparameter (`offset`, `limit`) und `recordTypeId` werden im Anfragetext und nicht als URL-Pfad und Abfrageparameter übergeben.
+>**Version 1 Hinweis:** Version 1 verwendet nicht typisierte Mongo-Operatoren in einem `filters`-Objekt. Operatoren erhalten das Präfix `$` (z. B. `$and`, `$or`, `$is`, `$contains`, `$isBetween`). Paginierungsparameter (`offset`, `limit`) und `recordTypeId` werden im Anfragetext und nicht als URL-Pfad und Abfrageparameter übergeben.
 
 
 ## Feldtypen und Suchmodifikatoren
@@ -272,7 +272,7 @@ Workfront Planning unterstützt die folgenden Suchmodifikatoren:
 
 >[!NOTE]
 >
->Version 1 Hinweis: V1-Modifikatornamen verwenden `$-prefixed camelCase` (z. B. `$contains`, `$isNot`, `$isEmpty`, `$greaterThan`, `$greaterThanOrEqual`, `$lessThan`, `$lessThanOrEqual`, `$isBetween`, `$isNotBetween`, `$isAnyOf`, `$hasAllOf`). Das Verhalten der einzelnen Modifikatoren ist identisch.
+>Hinweis zur Version 1: V1-Modifikatornamen verwenden `$-prefixed camelCase` (z. B. `$contains`, `$isNot`, `$isEmpty`, `$greaterThan`, `$greaterThanOrEqual`, `$lessThan`, `$lessThanOrEqual`, `$isBetween`, `$isNotBetween`, `$isAnyOf`, `$hasAllOf`). Das Verhalten der einzelnen Modifikatoren ist identisch.
 
 
 ## Unterstützte Filterbedingungen nach Feldtyp
@@ -299,9 +299,9 @@ Workfront Planning unterstützt die folgenden Suchmodifikatoren:
 
 ## Nach Personenfeldern filtern
 
-Personenfeldfilter (`user`, `created-by`, `updated-by`, `approved-by`) akzeptieren sowohl Adobe IMS- als auch Workfront-Benutzer-IDs. Ein einfacher Zeichenfolgenwert wird als Adobe IMS-Benutzer-ID interpretiert.
+Personenfeldfilter (`user`, `created-by`, `updated-by`, `approved-by`) akzeptieren sowohl Adobe IMS-Benutzer-IDs als auch Workfront-Benutzer-IDs. Ein einfacher Zeichenfolgenwert wird als Adobe IMS-Benutzer-ID interpretiert.
 
-Um den Kennungstyp zur Überprüfung der Workfront-Benutzer-ID festzulegen, müssen Sie explizit `id`- und `idType` übergeben. Unterstützte Werte für `idType` sind &quot;`WF`&quot; für Workfront-Benutzer-IDs und &quot;`IMS`&quot; für Adobe IMS-Benutzer-IDs.
+Um den Kennungstyp zur Überprüfung der Workfront-Benutzer-ID festzulegen, müssen Sie explizit die Parameter `id` und `idType` übergeben. Unterstützte Werte für `idType` sind &quot;`WF`&quot; für Workfront Benutzer-IDs und &quot;`IMS`&quot; für Adobe IMS Benutzer-IDs.
 
 ```
 { 
@@ -328,7 +328,7 @@ Um den Kennungstyp zur Überprüfung der Workfront-Benutzer-ID festzulegen, müs
 
 Externe Referenzfelder verknüpfen Datensätze mit Objekten in anderen Adobe-Systemen (z. B. Workfront-Projekten oder AEM Assets). Intern weist Planning diesen Objekten Planungsdatensatz-IDs zu. Um diese Felder direkt nach ihrer ursprünglichen Objekt-ID zu filtern, fügen Sie `"matchExternalId": true` zu einer Filterbedingung hinzu.
 
-Dieses Flag ist nur für Referenzfelder gültig, bei denen `referenceOptions.isExternal` `true` ist. Bei nicht externen Referenzfeldern wird es ignoriert. Wenn ein einzelner Zeichenfolgenwert nicht aufgelöst werden kann, schlägt die Anfrage mit `400 Bad Request` fehl. Wenn ein Listenwert angegeben wird, durchlaufen nicht aufgelöste Einträge unveränderte Elemente und stimmen einfach nicht überein.
+Dieses Flag ist nur für Referenzfelder gültig, bei denen `referenceOptions.isExternal` `true` ist. Es wird für nicht externe Referenzfelder ignoriert. Wenn ein einzelner Zeichenfolgenwert nicht aufgelöst werden kann, schlägt die Anfrage mit `400 Bad Request` fehl. Wenn ein Listenwert angegeben wird, durchlaufen nicht aufgelöste Einträge unveränderte Elemente und stimmen einfach nicht überein.
 
 ```
 { 
@@ -357,7 +357,7 @@ Dieses Flag ist nur für Referenzfelder gültig, bei denen `referenceOptions.isE
 
 Planungs-Datensatztypen können externe Referenzfelder hosten, die Datensätze mit Objekten in anderen Adobe-Systemen verknüpfen, anstatt mit anderen Planungs-Datensatztypen.
 
-Um ein externes Referenzfeld über die API zu erstellen, legen Sie `referenceOptions.recordTypeId` in einem neuen `REFERENCE` auf die ID des gewünschten externen Datensatztyps fest. Der Server leitet `referenceOptions.isExternal=true` und die Verbindungsmetadaten (`connectionName, objectName`) automatisch vom Zieldatensatztyp ab.
+Um ein externes Referenzfeld über die API zu erstellen, legen Sie `referenceOptions.recordTypeId` in einem neuen Feld `REFERENCE` auf die ID des gewünschten externen Datensatztyps fest. Der Server leitet `referenceOptions.isExternal=true` und die Verbindungsmetadaten (`connectionName, objectName`) automatisch vom Zieldatensatztyp ab.
 
 Zu den unterstützten externen Objekttypen gehören Workfront-Objekte (Projekte, Aufgaben, Programme, Portfolios, Unternehmen, Gruppen, Teams, Benutzer) und AEM Assets (Assets, Inhaltsfragmente).
 
@@ -393,11 +393,11 @@ Um Ergebnisse zu gruppieren, fügen Sie neben Sortieren ein Gruppen-Array ein:
 
 >[!NOTE]
 >
->Hinweis zu Version 1: V1 verwendet `sorting` (nicht `sort`), `groupingFieldIds` (Array von Feld-IDs, nicht `group` Objekte) und die jetzt nicht mehr unterstützte `rowOrderViewId`, um die Zeilenreihenfolge einer vorhandenen Ansicht anzuwenden. Keiner dieser V1-Parameter wird in der Version unterstützt
+>Hinweis zu Version 1: V1 verwendet `sorting` (nicht `sort`), `groupingFieldIds` (Array von Feld-IDs, nicht `group` Objekte) und das jetzt nicht mehr unterstützte `rowOrderViewId`, um die Zeilenreihenfolge einer vorhandenen Ansicht anzuwenden. Keiner dieser V1-Parameter wird in der Version unterstützt
 
 ## Feldprojektion
 
-Um zu begrenzen, welche Felder in einer Antwort zurückgegeben werden, verwenden Sie die `fieldIds` oder `fieldAliases` Abfrageparameter mit einer kommagetrennten Liste. Dies reduziert die Größe der Antwort-Payload und wird für Integrationen mit hohem Volumen oder Latenzabhängigkeit empfohlen.
+Um zu begrenzen, welche Felder in einer Antwort zurückgegeben werden, verwenden Sie die Abfrageparameter `fieldIds` oder `fieldAliases` mit einer kommagetrennten Liste. Dies reduziert die Größe der Antwort-Payload und wird für Integrationen mit hohem Volumen oder Latenzabhängigkeit empfohlen.
 
 >[!NOTE]
 >
@@ -407,8 +407,8 @@ Um zu begrenzen, welche Felder in einer Antwort zurückgegeben werden, verwenden
 
 Die Planning-API unterstützt paginierte Antworten zum Verwalten großer Datensätze.
 
-* **Cursor-basierte Paginierung** wird für Arbeitsbereiche, Datensatztypen, Felder und Ansichten verwendet. Übergeben Sie einen `cursor` aus der vorherigen Antwort, um die nächste Seite abzurufen. Cursor-basierte Antworten enthalten das Flag HasMore , das angibt, ob mehr Seiten vorhanden sind oder nicht.
-* **Seitenbasierte Paginierung** wird für die Datensatzsuche verwendet. Verwenden Sie `page` und `size` als Abfrageparameter. Wenden Sie bei der Paginierung immer eine Sortierung an, um eine konsistente Sortierung über Seiten hinweg sicherzustellen. Beachten Sie, dass die Paginierung auf Null basiert. Um die Ergebnisse der zweiten Seite abzurufen, verwenden Sie &quot;`page=1`&quot; als Parameter.
+* **Die Cursor-basierte Paginierung** wird für Arbeitsbereiche, Datensatztypen, Felder und Ansichten verwendet. Übergeben Sie einen `cursor`-Wert aus der vorherigen Antwort, um die nächste Seite abzurufen. Cursor-basierte Antworten enthalten das Flag HasMore , das angibt, ob mehr Seiten vorhanden sind oder nicht.
+* **Seitenbasierte Paginierung** wird für die Datensatzsuche verwendet. Verwenden Sie `page` und `size` als Abfrageparameter. Wenden Sie bei der Paginierung immer eine Sortierung an, um eine konsistente Sortierung über Seiten hinweg sicherzustellen. Die Paginierung basiert auf null. Um die Ergebnisse der zweiten Seite abzurufen, verwenden Sie &quot;`page=1`&quot; als Parameter.
 
 Verwenden Sie beispielsweise die folgende Anfrage, um die zweite Seite mit 500 Datensätzen aus einer Datensatzsuche abzurufen:
 
@@ -426,11 +426,11 @@ Alle paginierten Antworten enthalten einen strukturierten Umschlag, der angibt, 
 
 >[!NOTE]
 >
-> **Version 1 Hinweis:** V1 verwendet `offset` und `limit` im Anfrageinhalt übergeben (standardmäßig 500, max. 2.000). Um die Datensätze 2001-4000 abzurufen, legen Sie im Anfragetext &quot;`offset`&quot; fest: &quot;`2000`&quot;, &quot;`limit`&quot;: &quot;`2000`&quot;. Die Antwort gibt ein flaches Datensatz-Array mit einem `totalCount` zurück.
+> **Version 1 Hinweis:** V1 verwendet `offset` und `limit`, die im Anfragetext übergeben werden (Standard: 500, max. 2.000). Um die Datensätze 2001-4000 abzurufen, legen Sie &quot;`offset`&quot;: &quot;`2000`&quot;, &quot;`limit`&quot;: &quot;`2000`&quot; im Anfragetext fest. Die Antwort gibt ein flaches Datensatz-Array mit einem `totalCount`-Feld zurück.
 
 ## Massenvorgänge
 
-Die Planning-API unterstützt das Massenerstellen, Aktualisieren, Patchen und Löschen von Datensätzen in einer einzigen Anfrage. Informationen zu Endpunktpfaden **Anfrageformaten und Datensatzbeschränkungen pro Vorgang finden Sie in** API-Referenz[&#128279;](https://developer.adobe.com/wf-planning) unter developer.adobe.com/wf-planning.
+Die Planning-API unterstützt das Massenerstellen, Aktualisieren, Patchen und Löschen von Datensätzen in einer einzigen Anfrage. Informationen zu Endpunktpfaden, Anfrageformaten und Datensatzbeschränkungen pro Vorgang finden Sie in der **API-Referenz** unter [developer.adobe.com/wf-planning](https://developer.adobe.com/wf-planning).
 
 >[!NOTE]
 >
@@ -453,7 +453,7 @@ Sie können die Planning-API über ein externes Suchfeld in einem benutzerdefini
 
 Weitere Informationen zur API finden Sie in den folgenden Artikeln:
 
-* [Workfront Planning API](https://developer.adobe.com/wf-planning) Entwicklerdokumentation und Referenz
+* Entwicklerdokumentation und Referenz zur [Workfront Planning API](https://developer.adobe.com/wf-planning)
 * [Erste Schritte mit Adobe Workfront-Planung](/help/quicksilver/planning/general/planning-overview.md)
 * [Überblick über den Zugriff auf Adobe Workfront-Planung](/help/quicksilver/planning/access/access-overview.md)
 * [Übersicht über die Adobe Developer Console-Authentifizierung](https://developer.adobe.com/developer-console/docs/guides/authentication/)

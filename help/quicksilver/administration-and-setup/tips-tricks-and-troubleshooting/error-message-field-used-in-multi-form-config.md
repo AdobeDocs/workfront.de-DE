@@ -35,7 +35,7 @@ ht-degree: 1%
 
 ## Problem
 
-Wenn Sie eine Berechnung für ein berechnetes benutzerdefiniertes Feld in einem benutzerdefinierten Formular ändern, wird [!DNL Adobe Workfront] möglicherweise die folgende Warnung angezeigt:
+Wenn Sie eine Berechnung für ein berechnetes benutzerdefiniertes Feld in einem benutzerdefinierten Formular ändern, kann [!DNL Adobe Workfront] die folgende Warnung anzeigen:
 
 Hier gibt es ein kleines Problem.
 
@@ -43,9 +43,9 @@ Hier gibt es ein kleines Problem.
 
 ## Ursache
 
-Mindestens zwei benutzerdefinierte Formulare, die das berechnete benutzerdefinierte Feld enthalten, das Sie ändern möchten, werden an ein einzelnes Objekt in Ihrer [!DNL Workfront] angehängt.
+Mindestens zwei benutzerdefinierte Formulare, die das berechnete benutzerdefinierte Feld enthalten, das Sie ändern möchten, sind an ein einzelnes Objekt in Ihrer [!DNL Workfront]-Instanz angehängt.
 
-**Beispiel** Benutzerdefinierte Formulare A und B sind beide an dieselbe Aufgabe angehängt. Beide Formulare enthalten ein berechnetes benutzerdefiniertes Feld namens Gewinn . Der Fehler tritt auf, wenn Sie versuchen, die Berechnung im Feld „Gewinn“ im benutzerdefinierten Formular A zu bearbeiten.
+**Beispiel:** Benutzerdefinierte Formulare A und B sind beide derselben Aufgabe beigefügt. Beide Formulare enthalten ein berechnetes benutzerdefiniertes Feld namens Gewinn . Der Fehler tritt auf, wenn Sie versuchen, die Berechnung im Feld „Gewinn“ im benutzerdefinierten Formular A zu bearbeiten.
 
 Sie können die Berechnung für das benutzerdefinierte Feld in einem der Formulare nicht ändern, da dies mit der Formel im selben Feld im anderen Formular kollidieren würde.
 Um diesen Konflikt zu lösen, müssen Sie das -Objekt finden, an das mehrere Formulare mit demselben berechneten benutzerdefinierten Feld angehängt sind, und dann einen der folgenden Schritte ausführen:
@@ -69,34 +69,34 @@ In diesem Artikel wird erläutert, wie Sie das Objekt finden und dann das Proble
 
 {{step-1-to-setup}}
 
-1. Klicken Sie **[!UICONTROL Benutzerdefinierte Forms]** > **[!UICONTROL Felder]**.
+1. Klicken Sie auf **[!UICONTROL Benutzerdefinierte Forms]** > **[!UICONTROL Felder]**.
 1. Wenden Sie die Ansicht **[!UICONTROL Feldliste]** an, um das berechnete Feld zu finden, das Sie ändern möchten, und notieren Sie sich jedes benutzerdefinierte Formular, für das es verwendet wird (z. B. Formular 1, Formular 2, Formular 3) .
 1. Klicken Sie auf **[!UICONTROL Forms]** und wenden Sie dann die Ansicht **[!UICONTROL Formularliste]** an.
-1. Klicken Sie auf **[!UICONTROL Dropdown]** Liste „Filter“ und dann auf **[!UICONTROL Neuer Filter]**.
+1. Klicken Sie auf die Dropdownliste **[!UICONTROL Filter]** und dann auf **[!UICONTROL Neuer Filter]**.
 
-1. Klicken Sie **[!UICONTROL Filterregel hinzufügen]**, geben Sie dann „Name des benutzerdefinierten Formulars“ ein und wählen Sie diesen Wert aus, wenn er in der Liste angezeigt wird.
-1. Wählen Sie **[!UICONTROL Gleich]** für den Filtermodifikator, tippen Sie den Namen jedes Formulars ein, auf das Sie sich in Schritt 1 notiert haben, und wählen Sie es aus, wenn es angezeigt wird.
+1. Klicken Sie auf **[!UICONTROL Filterregel hinzufügen]**, geben Sie dann „Name des benutzerdefinierten Formulars“ ein und wählen Sie diesen Wert aus, wenn er in der Liste angezeigt wird.
+1. Select **[!UICONTROL Gleich]** Geben Sie für den Filtermodifikator den Namen jedes Formulars ein, auf das Sie sich in Schritt 1 notiert haben, und wählen Sie es aus, wenn es angezeigt wird.
 
-   **Beispiel:** benutzerdefinierte Formularname ist gleich Formular 1, Formular 2, Formular 3.
+   **Beispiel:** Benutzerdefinierter Formularname ist gleich Formular 1, Formular 2, Formular 3.
 
-1. Klicken Sie auf **[!UICONTROL Filter speichern]** benennen Sie dann den neuen Filter und klicken Sie auf **[!UICONTROL Filter speichern]**.
+1. Klicken Sie auf **[!UICONTROL Filter speichern]**, benennen Sie dann den neuen Filter und klicken Sie auf **[!UICONTROL Filter speichern]**.
 
 1. Notieren Sie sich in der Liste der Formulare den Objekttyp des Filters, z. B. Aufgabe oder Problem, der in der Spalte **[!UICONTROL Typ]** angezeigt wird.
 1. Erstellen Sie für jedes benutzerdefinierte Formular, das Sie in Schritt 1 gefunden haben, ein neues benutzerdefiniertes Kontrollkästchen mit dem einzigen Standardwert Ja .
 
    **Beispiel:** Feld 1 im Formular 1 = Ja, Feld 2 im Formular 2 = Ja, Feld 3 im Formular 3 = Ja. Dies bedeutet: „Das berechnete benutzerdefinierte Feld ist in Formular 1 vorhanden“ oder „Das berechnete benutzerdefinierte Feld ist in Formular 2 vorhanden“ usw.
 
-1. Klicken Sie **[!UICONTROL Suchsymbol]** ![Suchsymbol](assets/search-icon.png) in der rechten oberen Ecke des Bildschirms auf **[!UICONTROL Erweiterte Suche]**.
-1. Klicken Sie auf das Objekt Ihres benutzerdefinierten Formulars (z. B. „Problem„), klicken Sie **[!UICONTROL Ergebnisse filtern]** und dann auf **[!UICONTROL Filter hinzufügen]**.
+1. Klicken Sie unter **[!UICONTROL Suchsymbol]** ![Suchsymbol](assets/search-icon.png) oben rechts im Bildschirm auf **[!UICONTROL Erweiterte Suche]**.
+1. Klicken Sie auf das Objekt Ihres benutzerdefinierten Formulars (z. B. Problem), klicken Sie auf **[!UICONTROL Ergebnisse filtern]** und klicken Sie dann auf **[!UICONTROL Filter hinzufügen]**.
 1. Beginnen Sie mit der Eingabe des Namens eines Kontrollkästchenfelds in das Feld **[!UICONTROL Beginnen Sie mit der Eingabe des Feldnamens]** und wählen Sie es aus, wenn es in der Liste angezeigt wird. Wählen Sie dann **[!UICONTROL Gleich]** aus und geben Sie **[!UICONTROL Ja]** (ohne Anführungszeichen) in das folgende Feld ein.
 
    **Beispiel:** Feld 1 ist gleich (Groß-/Kleinschreibung beachten) Ja.
 
-1. Klicken Sie **[!UICONTROL Filter hinzufügen]** und fügen Sie alle Kontrollkästchen zu Ihrer erweiterten Suche hinzu.
+1. Klicken Sie auf **[!UICONTROL Filter hinzufügen]** und fügen Sie alle Kontrollkästchen-Felder zu Ihrer erweiterten Suche hinzu.
 
    Suchen Sie nach jeder möglichen Kombination.
 
-   **Beispiel** Erstellen Sie mehrere Filter mit den gefundenen Kombinationen, wie unten aufgeführt. Sie sollten Objekte mit mehreren angehängten benutzerdefinierten Formularen finden, die dieselben berechneten Felder enthalten. Möglicherweise werden die folgenden Szenarien angezeigt:
+   **Beispiel:** Erstellen Sie mehrere Filter mit den gefundenen Kombinationen, wie unten aufgeführt. Sie sollten Objekte mit mehreren angehängten benutzerdefinierten Formularen finden, die dieselben berechneten Felder enthalten. Möglicherweise werden die folgenden Szenarien angezeigt:
 
    * Feld 1= Ja + Feld 2 = Ja + Feld 3 = Ja (z. B. keine Objekte)
    * Feld 1= Ja + Feld 2 = Ja (z. B. keine Objekte)
@@ -114,7 +114,7 @@ In diesem Artikel wird erläutert, wie Sie das Objekt finden und dann das Proble
 
 ## Entfernen Sie eines der benutzerdefinierten Formulare aus dem Objekt und bearbeiten Sie dort die Berechnung {#remove-one-of-the-custom-forms-from-the-object-and-edit-the-calculation-there}
 
-1. Suchen Sie das -Objekt, an das die benutzerdefinierten Formulare angehängt sind, wie in [Suchen des -Objekts, an das die benutzerdefinierten Formulare angehängt sind](#find-the-object-where-the-custom-forms-are-attached) in diesem Artikel beschrieben, und öffnen Sie dann das -Objekt.
+1. Suchen Sie das Objekt, an das die benutzerdefinierten Formulare angehängt sind, wie in [Suchen Sie in diesem Artikel das Objekt, an das die benutzerdefinierten Formulare angehängt sind](#find-the-object-where-the-custom-forms-are-attached), und öffnen Sie dann das Objekt.
 1. Entfernen Sie eines der benutzerdefinierten Formulare aus dem -Objekt und speichern Sie dann das -Objekt.
 
    >[!NOTE]
@@ -123,17 +123,17 @@ In diesem Artikel wird erläutert, wie Sie das Objekt finden und dann das Proble
 
 1. Bearbeiten Sie im entfernten benutzerdefinierten Formular die Berechnung für das benutzerdefinierte Feld, das Sie ursprünglich aktualisieren wollten, und klicken Sie dann auf **[!UICONTROL Speichern]**.
 
-   Diesmal sollte [!DNL Workfront] auf keinen Konflikt stoßen.
+   Dieses Mal sollte [!DNL Workfront] auf keinen Konflikt stoßen.
 
-1. (Optional) Entfernen Sie die Kontrollkästchen-Felder aus den benutzerdefinierten Formularen oder löschen Sie sie aus [!DNL Workfront].
+1. (Optional) Entfernen Sie die Kontrollkästchen aus den benutzerdefinierten Formularen oder löschen Sie sie aus [!DNL Workfront].
 
 ## Nehmen Sie in der Berechnung in allen angehängten benutzerdefinierten Formularen identische Änderungen vor {#make-identical-edits-in-the-calculation-in-all-of-the-attached-custom-forms}
 
 >[!IMPORTANT]
 >
->Daten gehen in den Objekten verloren, an die das benutzerdefinierte Formular bereits angehängt ist, wenn Sie diese Schritte ausführen. Wenn das berechnete Feld jedoch auf statische Felder und nicht auf berechnete Felder verweist, können Sie die Option [!UICONTROL Benutzerdefinierte Ausdrücke neu berechnen] auf dem -Objekt verwenden, um die verlorenen Daten wiederherzustellen
+>Daten gehen in den Objekten verloren, an die das benutzerdefinierte Formular bereits angehängt ist, wenn Sie diese Schritte ausführen. Wenn das berechnete Feld jedoch auf statische Felder und nicht auf berechnete Felder verweist, können Sie die Option [!UICONTROL Benutzerdefinierte Ausdrücke neu berechnen] für das Objekt verwenden, um die verlorenen Daten wiederherzustellen
 
-1. Suchen Sie das -Objekt, an das die benutzerdefinierten Formulare angehängt sind, wie in [Suchen des -Objekts, an das die benutzerdefinierten Formulare angehängt sind](#find-the-object-where-the-custom-forms-are-attached) in diesem Artikel erläutert.
+1. Suchen Sie das Objekt, an das die benutzerdefinierten Formulare angehängt sind, wie unter [Suchen Sie das Objekt, an das die benutzerdefinierten Formulare angehängt sind](#find-the-object-where-the-custom-forms-are-attached) in diesem Artikel.
 1. Entfernen Sie das Feld aus allen benutzerdefinierten Formularen, die mit dem -Objekt verbunden sind, und speichern Sie dann die Formulare.
 
 1. Fügen Sie das benutzerdefinierte Feld, das die neue Berechnung enthält, wieder zu den benutzerdefinierten Formularen hinzu.
@@ -148,7 +148,7 @@ In diesem Artikel wird erläutert, wie Sie das Objekt finden und dann das Proble
 
 Um zu vermeiden, dass Daten im vorhandenen berechneten benutzerdefinierten Feld verloren gehen, oder wenn Sie die bearbeitete Berechnung in nur einem der benutzerdefinierten Formulare anhängen müssen, die an das gefundene Objekt angehängt sind:
 
-1. Suchen Sie das -Objekt, an das die benutzerdefinierten Formulare angehängt sind, wie in [Suchen des -Objekts, an das die benutzerdefinierten Formulare angehängt sind](#find-the-object-where-the-custom-forms-are-attached) in diesem Artikel erläutert.
+1. Suchen Sie das Objekt, an das die benutzerdefinierten Formulare angehängt sind, wie unter [Suchen Sie das Objekt, an das die benutzerdefinierten Formulare angehängt sind](#find-the-object-where-the-custom-forms-are-attached) in diesem Artikel.
 1. Fügen Sie ein neues berechnetes benutzerdefiniertes Feld hinzu, das die Berechnung enthält, die Sie für eines oder alle Formulare benötigen.
 1. Benennen Sie das alte berechnete benutzerdefinierte Feld um **Veraltet**.
 

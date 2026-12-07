@@ -170,20 +170,20 @@ Old:
 
 1. (Bedingt) Wenn Sie Workfront-Administrator sind, klicken Sie auf eine der folgenden Optionen:
 
-   * **Workspaces I&#39;m on**, um auf von Ihnen erstellte Workspaces zuzugreifen
+   * **Arbeitsbereiche, an denen ich mitarbeite**, um auf von Ihnen erstellte Arbeitsbereiche zuzugreifen
    * **Alle Arbeitsbereiche**, um auf für Sie freigegebene Arbeitsbereiche oder von Ihnen erstellte Arbeitsbereiche zuzugreifen
 
    >[!NOTE]
    >
    >Sie können die Arbeitsbereiche auf der Registerkarte **Beispiel-Arbeitsbereiche** nicht löschen. Es wird empfohlen, das Vorlagenpaket für mehrere Arbeitsbereiche zu verwenden, um Arbeitsbereiche zu erstellen, die denen auf der Registerkarte Beispielarbeitsbereich ähneln. Weitere Informationen finden Sie unter [Erstellen von Arbeitsbereichen](/help/quicksilver/planning/architecture/create-workspaces.md).
 
-1. (Optional) Klicken Sie auf **Alle anzeigen**, um zusätzliche Arbeitsbereiche anzuzeigen. Der **Alle anzeigen** wird nur angezeigt, wenn Sie mehr als zwei Zeilen Arbeitsbereichskarten haben.
-1. (Optional) Klicken Sie auf **Weniger anzeigen**, um die Anzahl der Arbeitsbereiche zu begrenzen, die auf dem Bildschirm angezeigt werden.
+1. (Optional) Klicken Sie auf **Alle anzeigen**, um zusätzliche Arbeitsbereiche anzuzeigen. Der Link **Alle anzeigen** wird nur angezeigt, wenn mehr als zwei Zeilen Arbeitsbereichskarten vorhanden sind.
+1. (Optional) Klicken Sie auf K **Weniger anzeigen**, um die Anzahl der Arbeitsbereiche zu begrenzen, die auf dem Bildschirm angezeigt werden.
 1. Führen Sie einen der folgenden Schritte aus, um einen Arbeitsbereich zu löschen:
 
-   * Bewegen Sie den Mauszeiger über die Arbeitsbereichskarte und klicken Sie dann auf **Mehr** Menü ![Mehr](assets/more-menu.png) in der oberen rechten Ecke der Karte
+   * Bewegen Sie den Mauszeiger über die Arbeitsbereichskarte und klicken Sie dann auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png) in der oberen rechten Ecke der Karte
      ODER
-   * Klicken Sie auf **search**-Symbol ![search-Symbol](assets/search-icon.png) in der rechten oberen Ecke der Seite „Workspace“, um nach einem Workspace anhand des Namens zu suchen, und klicken Sie auf eine Workspace-Karte, um den Workspace zu öffnen. Klicken Sie dann auf das **More**-Menü ![More-Menü](assets/more-menu.png) rechts neben dem Workspace-Namen.
+   * Klicken Sie auf das **Suchsymbol** ![Suchsymbol](assets/search-icon.png) in der oberen rechten Ecke der Seite „Arbeitsbereiche“, um nach einem Arbeitsbereich anhand des Namens zu suchen, und klicken Sie auf eine Arbeitsbereichskarte, um den Arbeitsbereich zu öffnen. Klicken Sie dann auf das Menü **Mehr** ![Weitere Menüs](assets/more-menu.png) rechts neben dem Arbeitsbereichsnamen.
 
    >[!TIP]
    >
@@ -196,7 +196,7 @@ Old:
 
    ![Arbeitsbereich-Bestätigung dauerhaft löschen](assets/permanently-delete-workspace-confirmation.png)
 
-1. Geben Sie &quot;**delete**&quot; in das bereitgestellte Feld ein und klicken Sie dann auf **Permanent delete**. Hierbei wird nicht zwischen Groß- und Kleinschreibung unterschieden.
+1. Geben Sie &quot;**delete**&quot; in das bereitgestellte Feld ein und klicken Sie dann auf **Dauerhaft löschen**. Hierbei wird nicht zwischen Groß- und Kleinschreibung unterschieden.
 
    Der Arbeitsbereich wurde gelöscht und kann nicht wiederhergestellt werden. Alle Datensatztypen, Datensätze, Felder und Ansichten, die mit ihnen verknüpft sind, werden ebenfalls gelöscht. <!--ensure this is right at or before GA-->
 

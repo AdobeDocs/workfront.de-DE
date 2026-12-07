@@ -2,7 +2,7 @@
 content-type: reference
 navigation-topic: workfront-navigation
 title: Glossar der Terminologie von [!DNL Adobe Workfront]
-description: Das [!DNL Adobe Workfront] Glossar listet häufig verwendete Begriffe in [!DNL Adobe Workfront] auf. Sie können das Glossar verwenden, wenn Sie die Begriffsdefinition in der [!UICONTROL Workfront]-Benutzeroberfläche oder in Berichten suchen oder versuchen möchten, die Bedeutung [!DNL Workfront] in der [!DNL Workfront] definierten Begriffe zu verstehen.
+description: Das Glossar [!DNL Adobe Workfront] listet häufig verwendete Begriffe in [!DNL Adobe Workfront] auf. Sie können das Glossar verwenden, wenn Sie die Begriffsdefinition in der [!UICONTROL Workfront]-Benutzeroberfläche oder in Berichten suchen oder versuchen möchten, die Bedeutung von [!DNL Workfront] in der [!DNL Workfront]-Dokumentation definierten Begriffen zu verstehen.
 author: Alina
 feature: Get Started with Workfront
 exl-id: 758072b3-775e-4771-9ae9-da0b38580c93
@@ -746,7 +746,7 @@ In der folgenden Tabelle finden Sie eine Liste häufig verwendeter Begriffe in A
   </tr> 
   <tr> 
    <td>[!UICONTROL Kosten]</td> 
-   <td> <p>Der Geldbetrag, den Sie beim Abschluss eines Projekts, einer Aufgabe oder eines Problems ausgeben müssen. </p> <p>Sie können verschiedene Arten von Kosten für Arbeit, Ausgaben und Risiken im Zusammenhang mit dem Projekt verfolgen.Informationen zur Kostennachverfolgung in [!DNL Workfront] finden Sie unter <a href="../../../manage-work/projects/project-finances/track-costs.md">Kosten nachverfolgen</a>.</p> 
+   <td> <p>Der Geldbetrag, den Sie beim Abschluss eines Projekts, einer Aufgabe oder eines Problems ausgeben müssen. </p> <p>Sie können verschiedene Arten von Kosten für Arbeit, Ausgaben und Risiken im Zusammenhang mit dem Projekt verfolgen.Informationen zu Tracking-Kosten in [!DNL Workfront] finden Sie unter <a href="../../../manage-work/projects/project-finances/track-costs.md">Kosten verfolgen</a>.</p> 
    </td> 
   </tr> 
   <tr> 
@@ -1455,7 +1455,7 @@ The designated full time equivalency for users. A full-time user should have 100
    <td>[!UICONTROL Anzahl der untergeordneten Elemente]</td> 
    <td> <p>In einem [!UICONTROL Project]-Bericht ist dies die Anzahl der untergeordneten Elemente oder Unteraufgaben, die eine Aufgabe hat. 
    <p><b>TIPP</b></p>
-   Sie können die <code>{numberOfChildren}</code> Berechnung einem berechneten benutzerdefinierten Feld im benutzerdefinierten Formular einer Aufgabe hinzufügen, um in einem benutzerdefinierten Feld die Anzahl der untergeordneten Elemente der Aufgabe anzuzeigen. Weitere Informationen finden Sie unter <a href="/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/add-a-calculated-field.md">Hinzufügen eines berechneten Felds zu einem Formular</a>. 
+   Sie können die <code>{numberOfChildren}</code>-Berechnung einem berechneten benutzerdefinierten Feld im benutzerdefinierten Formular einer Aufgabe hinzufügen, um in einem benutzerdefinierten Feld die Anzahl der untergeordneten Elemente der Aufgabe anzuzeigen. Weitere Informationen finden Sie unter <a href="/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/add-a-calculated-field.md">Hinzufügen eines berechneten Felds zu einem Formular</a>. 
     </td> 
   </tr> 
   <tr> 
@@ -1500,7 +1500,7 @@ The designated full time equivalency for users. A full-time user should have 100
 </tr>
   <tr> 
    <td>[!UICONTROL auf veraltetem Workfront-Speicher]</td> 
-   <td>  <p>Das alte Workfront-Speichersymbol <img src="assets/legacy-storage-project-icon.png"> zeigt an, dass ein Objekt mit dem Workfront-Dokumentspeicher verknüpft ist. </p> 
+   <td>  <p>Das Symbol für den alten Workfront-Speicher <img src="assets/legacy-storage-project-icon.png"> zeigt an, dass ein Objekt mit dem Workfront-Dokumentspeicher verknüpft ist. </p> 
    <p>Das Symbol wird neben dem Namen eines Objekts, in der Kopfzeile oder in einigen Listen angezeigt. </p>
    <p>Einige Kunden verfügen über ältere Workfront- und Adobe-Cloud-Dokumentenspeicher. Dokumente können für Kunden, die beide Speichertypen besitzen, in einer dieser Umgebungen gespeichert werden.</p>
    <p>Die folgenden Objekte können entweder über Workfront oder Adobe Cloud-Dokumentspeicher verfügen:</p>
@@ -1710,7 +1710,7 @@ The designated full time equivalency for users. A full-time user should have 100
      <li> <p>Bei Problemen können Sie dieses Feld manuell aktualisieren. Die geplanten Stunden für das Problem werden nicht zu den geplanten Stunden des Projekts hinzugefügt. </p> <p><b>TIPP</b></p> <p>In einem Problembericht wird eines der Felder „[!UICONTROL Geplante Stunden]“ durch das Feld „[!UICONTROL Arbeit]“ ersetzt. Das Feld enthält die Anzahl der für das Problem geplanten Stunden. Weitere Informationen finden Sie unter den Feldern „work“ oder „[!UICONTROL Arbeit]“ in dieser Tabelle. </p> </li> 
     </ul> 
     <ul> 
-     <li> <p>Bei Aufgaben können Sie dieses Feld manuell aktualisieren, wenn der [!UICONTROL Dauertyp] der Aufgabe „[!UICONTROL Berechneter Arbeitsauftrag]“ oder „[!UICONTROL Einfach]“ ist. Dieses Feld wird von [!DNL Workfront] berechnet, wenn der [!UICONTROL Duration Type] der Aufgabe [!UICONTROL Calculated Work] oder [!UICONTROL Effort Driven] ist.<br>Informationen zur [!UICONTROL Task Duration] finden Sie im Artikel <a href="../../../manage-work/tasks/taskdurtn/task-duration-and-duration-type.md" class="MCXref xref">Überblick über die [!UICONTROL Duration] und [!UICONTROL Duration Type]</a>.</p> </li> 
+     <li> <p>Bei Aufgaben können Sie dieses Feld manuell aktualisieren, wenn der [!UICONTROL Dauertyp] der Aufgabe „[!UICONTROL Berechneter Arbeitsauftrag]“ oder „[!UICONTROL Einfach]“ ist. Dieses Feld wird von [!DNL Workfront] berechnet, wenn der [!UICONTROL Duration Type] der Aufgabe [!UICONTROL Calculated Work] oder [!UICONTROL Effort Driven] ist.<br>Informationen zur [!UICONTROL Task Duration] finden Sie im Artikel <a href="../../../manage-work/tasks/taskdurtn/task-duration-and-duration-type.md" class="MCXref xref">Übersicht über die [!UICONTROL Duration] und [!UICONTROL Duration Type]</a>.</p> </li> 
     </ul> 
     <ul> 
      <li> <p>Bei Projekten berechnet [!DNL Workfront] die geplanten Stunden, indem alle geplanten Stunden aus allen Aufgaben im Projekt hinzugefügt werden. </p> </li> 

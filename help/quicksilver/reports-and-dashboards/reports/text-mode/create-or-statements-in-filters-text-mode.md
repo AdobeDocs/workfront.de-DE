@@ -37,17 +37,17 @@ Informationen zum Erstellen von Filtern finden Sie in den folgenden Artikeln:
 
 ## Textmodus-Filteroperatoren
 
-Weitere Informationen zu Adobe Workfront-Filteroperatoren in der Standardfilterschnittstelle finden Sie unter [Filterübersicht](/help/quicksilver/reports-and-dashboards/reports/reporting-elements/filters-overview.md).
+Informationen zu Adobe Workfront-Filteroperatoren in der Standardfilterschnittstelle finden Sie in der [Filterübersicht](/help/quicksilver/reports-and-dashboards/reports/reporting-elements/filters-overview.md).
 
 Workfront verfügt über zwei Filteroperatoren, die jede Filteranweisung verbinden:
 
-* **AND**: Wenn Sie zwei Filteranweisungen durch den AND-Operator verbinden, geben Sie an, dass beide Filteranweisungen gleichzeitig erfüllt werden sollen.
+* **AND**: Wenn Sie zwei Filteranweisungen vom AND-Operator verbinden, geben Sie an, dass beide Filteranweisungen gleichzeitig erfüllt werden sollen.
 
   Standardmäßig werden die Anweisungen in einem Filter durch den AND-Operator verbunden.
 
   Beim Erstellen eines AND-Filters in der Textmodus-Benutzeroberfläche müssen Sie den AND-Operator nicht verwenden. Es wird angenommen.
 
-  **Beispiel:** Um nach Aufgaben zu filtern, die ein geplantes Abschlussdatum von heute und einen Prozentsatz von Fertigstellungen unter 100 % haben, verwenden Sie den folgenden Textmodus-Code:
+  **Beispiel:** Um nach Aufgaben zu filtern, deren geplantes Abschlussdatum weniger als 100 % beträgt, verwenden Sie den folgenden Textmodus-Code:
 
   ```
   plannedCompletionDate=$$TODAY
@@ -56,7 +56,7 @@ Workfront verfügt über zwei Filteroperatoren, die jede Filteranweisung verbind
   Complete_Mod=lt
   ```
 
-* **OR**: Wenn Sie zwei Filteranweisungen mit dem OR-Operator verbinden, geben Sie an, dass eine der beiden Anweisungen erfüllt sein soll.
+* **ODER**: Wenn Sie zwei Filteranweisungen vom OR-Operator verbinden, geben Sie an, dass eine der beiden Anweisungen erfüllt sein soll.
 
   >[!TIP]
   >
@@ -64,7 +64,7 @@ Workfront verfügt über zwei Filteroperatoren, die jede Filteranweisung verbind
 
   Beim Erstellen eines OR-Filters mithilfe der Textmodus-Oberfläche müssen Sie den OR-Operator verwenden.
 
-  **Beispiel:** Um nach Aufgaben zu filtern, deren geplantes Abschlussdatum auf heute oder weniger als 100 % fällt, verwenden Sie den folgenden Textmodus-Code:
+  **Beispiel:** Um nach Aufgaben zu filtern, deren geplantes Abschlussdatum weniger als 100 % oder weniger als das geplante Abschlussdatum beträgt, verwenden Sie den folgenden Textmodus-Code:
 
   ```
   plannedCompletionDate=$$TODAY
@@ -94,7 +94,7 @@ Die Textmodussyntax für einen OR-Filter muss Folgendes enthalten:
 
   Ein Filter kann mehrere OR-Anweisungen enthalten. In diesem Fall erhält jede OR-Anweisung eine Nummer in der Reihenfolge, in der die Anweisungen angewendet werden sollen.
 
-  **Beispiel:** Um nach Aufgaben zu filtern, deren geplantes Abschlussdatum weniger als 100 % oder aber weniger als das geplante Abschlussdatum beträgt, oder den Status Neu verwenden Sie den folgenden Textmodus-Code:
+  **Beispiel:** Um nach Aufgaben zu filtern, deren geplantes Abschlussdatum weniger als 100 % des geplanten Abschlussdatums oder weniger als 100 % beträgt, ODER einen Status „Neu“ hat, verwenden Sie den folgenden Textmodus-Code:
 
   ```
   plannedCompletionDate=$$TODAY
@@ -105,10 +105,10 @@ Die Textmodussyntax für einen OR-Filter muss Folgendes enthalten:
   OR:2:percentComplete_Mod=lt
   ```
 
-* Der Name der Felder oder Attribute, auf die Sie in einem Filter verweisen, muss in Binnenmajuskel-Schreibweise geschrieben werden. Weitere Informationen zur Groß-/Kleinschreibung finden Sie unter [Übersicht über die Textmodus-Syntax](../../../reports-and-dashboards/reports/text-mode/text-mode-syntax-overview.md).
+* Der Name der Felder oder Attribute, auf die Sie in einem Filter verweisen, muss in Binnenmajuskel-Schreibweise geschrieben werden. Informationen zur Groß-/Kleinschreibung finden Sie unter [Übersicht über die Textmodus-Syntax](../../../reports-and-dashboards/reports/text-mode/text-mode-syntax-overview.md).
 * Wenn Sie auf benutzerdefinierte Felder in einem OR-Filter verweisen, müssen Sie zwischen der OR-Modifikatorsyntax und dem Namen des benutzerdefinierten Felds „DE:“ einfügen. Sie müssen den Namen des benutzerdefinierten Felds so buchstabieren, wie er in der Benutzeroberfläche von Workfront angezeigt wird.
 
-  **Beispiel:** Verwenden Sie den folgenden Textmodus-Code, um nach Aufgaben zu filtern, deren Status „Neu“ oder „Prozent abgeschlossen“ weniger als 100 % beträgt, ODER nach einem benutzerdefinierten Feld namens „Kontotyp“ mit dem Wert „Gleich“:
+  **Beispiel:** Um nach Aufgaben zu filtern, deren Status „Neu“ oder „Prozent abgeschlossen“ weniger als 100 % beträgt, ODER nach einem benutzerdefinierten Feld namens „Kontotyp“ mit dem Wert „Gleich“, verwenden Sie den folgenden Textmodus-Code:
 
   ```
   status=NEW

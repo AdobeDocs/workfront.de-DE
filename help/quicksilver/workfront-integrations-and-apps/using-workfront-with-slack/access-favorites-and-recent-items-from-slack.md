@@ -1,7 +1,7 @@
 ---
 product-area: workfront-integrations
 navigation-topic: workfront-for-slack
-title: Zugreifen auf Favoriten und aktuelle Elemente aus [!DNL Slack]
+title: Zugreifen auf Ihre Favoriten und die letzten Elemente von [!DNL Slack]
 description: Nachdem Sie [!DNL Adobe Workfront] für Slack installiert und konfiguriert haben, können Sie Ihre Workfront-Favoriten und die letzten Elemente anzeigen und in beiden Listen auf Elemente in Slack zugreifen.
 author: Becky
 feature: Workfront Integrations and Apps
@@ -31,9 +31,9 @@ workflow-type: tm+mt
 source-wordcount: '324'
 ht-degree: 9%
 ---
-# Zugreifen auf Favoriten und aktuelle Elemente aus [!DNL Slack]
+# Zugreifen auf Ihre Favoriten und die letzten Elemente von [!DNL Slack]
 
-Nachdem Sie [!DNL Adobe Workfront for Slack] installiert und konfiguriert haben, können Sie Ihre [!UICONTROL Workfront]-Favoriten und die letzten Elemente anzeigen und in beiden Listen auf Elemente zugreifen[!DNL Slack].
+Nachdem Sie [!DNL Adobe Workfront for Slack] installiert und konfiguriert haben, können Sie Ihre [!UICONTROL Workfront]-Favoriten und die letzten Elemente anzeigen und in beiden Listen auf Elemente zugreifen [!DNL Slack].
 
 Weitere Informationen zum Konfigurieren von [!DNL Workfront with Slack] finden Sie unter [Konfigurieren [!DNL Adobe Workfront for Slack]](../../workfront-integrations-and-apps/using-workfront-with-slack/configure-workfront-for-slack.md).
 
@@ -64,12 +64,12 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
 Bevor Sie über [!DNL Slack] auf Ihre Favoriten und zuletzt verwendeten Elemente zugreifen können, müssen Sie Folgendes tun
 
-* Konfigurieren von [!DNL Workfront for Slack]\
+* [!DNL Workfront for Slack] konfigurieren\
    Anweisungen zum Konfigurieren von [!DNL Workfront for Slack] finden Sie unter [Konfigurieren [!DNL Adobe Workfront for Slack]](../../workfront-integrations-and-apps/using-workfront-with-slack/configure-workfront-for-slack.md).
 
-## Zugreifen auf Ihre [!UICONTROL Favoriten]-Liste über [!DNL Slack]
+## Zugriff auf Ihre [!UICONTROL Favoritenliste] von [!DNL Slack]
 
-1. Melden Sie sich bei Ihrer [!DNL Slack]-Instanz an und melden Sie sich von [!DNL Slack] aus bei [!DNL Workfront] an.\
+1. Melden Sie sich bei Ihrer [!DNL Slack]-Instanz an und melden Sie sich von [!DNL Slack] bei [!DNL Workfront] an.\
    Weitere Informationen zum Anmelden bei [!DNL Workfront] von [!DNL Slack] finden Sie im Abschnitt „Anmelden bei [!DNL Workfront] von [!DNL Slack]&quot; in [Zugriff [!DNL Adobe Workfront] von [!DNL Slack]](../../workfront-integrations-and-apps/using-workfront-with-slack/access-workfront-from-slack.md).
 
 1. Geben Sie in einem beliebigen Kanal den folgenden Befehl in das Feld [!UICONTROL Nachricht] ein: `/workfront favorites`
@@ -85,7 +85,7 @@ Bevor Sie über [!DNL Slack] auf Ihre Favoriten und zuletzt verwendeten Elemente
 
 ## Zugriff auf die Liste der zuletzt verwendeten Elemente über [!DNL Slack]
 
-1. Melden Sie sich bei Ihrer [!DNL Slack] an und melden Sie sich von Slack aus bei [!DNL Workfront] an.\
+1. Melden Sie sich bei Ihrer [!DNL Slack]-Instanz an und melden Sie sich von Slack aus bei [!DNL Workfront] an.\
    Weitere Informationen zum Anmelden bei [!DNL Workfront] von [!DNL Slack] finden Sie im Abschnitt „Anmelden bei [!DNL Workfront] von [!DNL Slack]&quot; in [Zugriff [!DNL Adobe Workfront] von [!DNL Slack]](../../workfront-integrations-and-apps/using-workfront-with-slack/access-workfront-from-slack.md).
 
 1. Geben Sie in einem beliebigen Kanal den folgenden Befehl in das Feld [!UICONTROL Nachricht] ein: `/workfront recent`

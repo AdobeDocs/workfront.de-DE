@@ -67,7 +67,7 @@ Persönliche Aufgaben sind nicht mit einem Projekt verbunden, können jedoch bei
   </tr> 
   <tr> 
    <td role="rowheader">Objektberechtigungen</td> 
-   <td> <p>Verwalten von Berechtigungen für einen Bericht</p>  </td> 
+   <td> <p>Berechtigungen für einen Bericht verwalten</p>  </td> 
   </tr> 
  </tbody> 
 </table>
@@ -81,12 +81,12 @@ Weitere Details zu den Informationen in dieser Tabelle finden Sie unter [Zugriff
 So erstellen Sie diesen Filter:
 
 1. Zu einer Aufgabenliste oder einem Aufgabenbericht wechseln.
-1. Klicken Sie **Dropdown-** „Filter“ auf **Neuer Filter**.
+1. Klicken Sie im Dropdownmenü **Filter** auf **Neuer Filter**.
 1. (Bedingt) Klicken Sie auf **Filterregel hinzufügen**, wenn Sie auf den Filter in einem Bericht zugreifen, oder beginnen Sie mit der Auswahl Ihrer Filterkriterien im ersten Feld, wenn Sie auf den Filter in einer Liste zugreifen.
-1. (Bedingt) Wählen Sie die folgenden Filterkriterien aus:
+1. (Bedingt) Select erfüllt die folgenden Filterkriterien:
 
    * Aus einem Listenfilter: **Aufgabe** > **Persönlich** **Ist wahr**
-   * Über einen Berichtsfilter: **Aufgabe** > **Persönlich** > **Gleich (Groß-/Kleinschreibung beachten)** > **True**.
+   * Von einem Berichtsfilter: **Aufgabe** > **Persönlich** > **Gleich (Groß-/Kleinschreibung beachten)** > **Wahr**.
 1. Speichern Sie den Filter.
 
    In der Liste werden nur persönliche Aufgaben angezeigt, die sich in keinem Projekt befinden.

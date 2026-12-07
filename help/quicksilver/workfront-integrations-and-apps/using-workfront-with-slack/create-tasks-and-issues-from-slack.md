@@ -31,15 +31,15 @@ workflow-type: tm+mt
 source-wordcount: '429'
 ht-degree: 8%
 ---
-# Erstellen von Aufgaben und Problemen aus [!DNL Slack]
+# Aufgaben und Probleme aus [!DNL Slack] erstellen
 
-Nachdem Sie [!DNL Adobe Workfront for Slack] installiert und konfiguriert haben, können Sie Aufgaben und Probleme aus [!DNL Slack] erstellen und sie mit Projekten in [!DNL Workfront] verknüpfen.
+Nach der Installation und Konfiguration von [!DNL Adobe Workfront for Slack] können Sie Aufgaben und Probleme aus [!DNL Slack] erstellen und sie mit Projekten in [!DNL Workfront] verknüpfen.
 
 Weitere Informationen zum Konfigurieren von [!DNL Workfront] mit [!DNL Slack] finden Sie unter [Konfigurieren [!DNL Adobe Workfront for Slack]](../../workfront-integrations-and-apps/using-workfront-with-slack/configure-workfront-for-slack.md).
 
-Sie müssen Zugriff haben, um Aufgaben und Probleme in Ihrer Zugriffsebene zu erstellen, und Sie müssen [!UICONTROL Beitragen] für das Projekt haben, mit dem Sie sie verknüpfen.
+Sie müssen Zugriff haben, um Aufgaben und Probleme in Ihrer Zugriffsebene zu erstellen, und Sie müssen [!UICONTROL Beitragen]-Berechtigungen für das Projekt haben, mit dem Sie sie verknüpfen.
 
-Weitere Informationen zu Zugriffsebenen finden Sie unter [Zugriffsebenen - Übersicht](../../administration-and-setup/add-users/access-levels-and-object-permissions/access-levels-overview.md). Weitere Informationen zu Berechtigungen für Objekte finden Sie unter [Übersicht über Freigabeberechtigungen für Objekte](../../workfront-basics/grant-and-request-access-to-objects/sharing-permissions-on-objects-overview.md).
+Weitere Informationen zu Zugriffsebenen finden Sie unter [Übersicht über Zugriffsebenen](../../administration-and-setup/add-users/access-levels-and-object-permissions/access-levels-overview.md). Weitere Informationen zu Berechtigungen für Objekte finden Sie unter [Übersicht über Freigabeberechtigungen für Objekte](../../workfront-basics/grant-and-request-access-to-objects/sharing-permissions-on-objects-overview.md).
 
 ## Zugriffsanforderungen
 
@@ -66,15 +66,15 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
 ## Voraussetzungen
 
-Bevor Sie Aufgaben und Probleme aus [!DNL Slack] erstellen können, müssen Sie
+Bevor Sie Aufgaben und Probleme aus [!DNL Slack] erstellen können, müssen Sie Folgendes tun
 
-* Konfigurieren von [!DNL Workfront] für Slack\
+* [!DNL Workfront] für Slack konfigurieren\
    Anweisungen zum Konfigurieren von [!DNL Workfront for Slack] finden Sie unter [Konfigurieren [!DNL Adobe Workfront for Slack]](../../workfront-integrations-and-apps/using-workfront-with-slack/configure-workfront-for-slack.md).
 
-## Erstellen von Aufgaben aus [!DNL Slack]
+## Aufgaben aus [!DNL Slack] erstellen
 
-1. Melden Sie sich bei Ihrer [!DNL Slack]-Instanz an und melden Sie sich von [!DNL Slack] aus bei [!DNL Workfront] an.\
-   Weitere Informationen zur Anmeldung bei Workfront von [!DNL Slack] aus finden Sie im Abschnitt „Anmelden bei [!DNL Workfront] von [!DNL Slack]&quot; in [Zugriff [!DNL Adobe Workfront] von [!DNL Slack]](../../workfront-integrations-and-apps/using-workfront-with-slack/access-workfront-from-slack.md).
+1. Melden Sie sich bei Ihrer [!DNL Slack]-Instanz an und melden Sie sich von [!DNL Slack] bei [!DNL Workfront] an.\
+   Weitere Informationen zum Anmelden bei Workfront von [!DNL Slack] finden Sie im Abschnitt „Anmelden bei [!DNL Workfront] von [!DNL Slack]&quot; in [Zugriff [!DNL Adobe Workfront] von [!DNL Slack]](../../workfront-integrations-and-apps/using-workfront-with-slack/access-workfront-from-slack.md).
 
 1. Geben Sie in einem beliebigen Kanal den folgenden Befehl in das Feld Nachricht ein:
 
@@ -84,7 +84,7 @@ Bevor Sie Aufgaben und Probleme aus [!DNL Slack] erstellen können, müssen Sie
    >
    >Bei Befehlen wird zwischen Groß- und Kleinschreibung unterschieden. Sie können Ihren Befehl mit `/wf` anstelle von `/workfront` starten.
    >  
-   >Der Aufgabenname muss so eingegeben werden, wie er in der [!DNL Workfront] ohne Klammern oder Anführungszeichen angezeigt wird.
+   >Der Aufgabenname muss so eingegeben werden, wie er in der [!DNL Workfront]-Oberfläche ohne Klammern oder Anführungszeichen angezeigt wird.
 
 1. (Optional) Geben Sie den Namen eines Projekts ein, mit dem Sie die neue Aufgabe verknüpfen möchten, und wählen Sie sie aus, wenn sie in der Liste angezeigt wird.\
    Sie erhalten eine Bestätigung, dass die Aufgabe zum ausgewählten Projekt hinzugefügt wurde.
@@ -92,7 +92,7 @@ Bevor Sie Aufgaben und Probleme aus [!DNL Slack] erstellen können, müssen Sie
 
 ## Anfragen aus [!DNL Slack] erstellen
 
-1. Melden Sie sich bei Ihrer [!DNL Slack]-Instanz an und melden Sie sich von [!DNL Slack] aus bei [!DNL Workfront] an.\
+1. Melden Sie sich bei Ihrer [!DNL Slack]-Instanz an und melden Sie sich von [!DNL Slack] bei [!DNL Workfront] an.\
    Weitere Informationen zum Anmelden bei [!DNL Workfront] von [!DNL Slack] finden Sie im Abschnitt „Anmelden bei [!DNL Workfront] von [!DNL Slack]&quot; in [Zugriff [!DNL Adobe Workfront] von [!DNL Slack]](../../workfront-integrations-and-apps/using-workfront-with-slack/access-workfront-from-slack.md).
 
 1. Geben Sie in einem beliebigen Kanal den folgenden Befehl in das Feld Nachricht ein:

@@ -40,7 +40,7 @@ Im Folgenden finden Sie häufig gestellte Fragen zu Kickstarts:
 
 Eine der folgenden drei Angaben könnte in der Kickstart-Datei fehlen:
 
-1. Die Spalte **isNew** muss für **Elemente, die Sie importieren möchten, auf** TRUE“ gesetzt werden. **isNew** muss **TRUE** sein, da neue Daten nur mit Kickstart importiert werden können. Bestehende Daten können nicht per Kickstart geändert werden. Es können weitere Zeilen in der Tabelle mit **isNew = FALSE** enthalten sein, diese Zeilen werden jedoch nicht importiert.
+1. Die Spalte **isNew** muss für alle Elemente, die Sie importieren möchten, auf **TRUE** gesetzt werden. **isNew** muss **TRUE** sein, da neue Daten nur mit einem Kickstart importiert werden können. Bestehende Daten können nicht per Kickstart geändert werden. Mit **isNew = FALSE** können andere Zeilen in der Tabelle enthalten sein, diese Zeilen werden jedoch nicht importiert.
 
 1. &#x200B;Die Datei muss eine leere Zeile haben, bevor die Kopfzeilen Ihrer Daten beginnen.
 1. &#x200B;Die Excel-Tabelle(n) muss/müssen den richtigen Namen haben.
@@ -57,7 +57,7 @@ Der Fehler bezieht sich auf die GUID des Benutzers, der mit den Stunden verknüp
 
 Gehen Sie wie folgt vor:
 
-1. Exportieren Sie eine leere Kickstart-Vorlage nur für das **Stunden**-Objekt.\
+1. Exportieren Sie eine leere Kickstart-Vorlage nur für das Objekt **Stunden**.\
    Weitere Informationen zum Exportieren einer leeren Kickstart-Datei finden Sie unter „Exportieren der Kickstart-Vorlage“ in [Daten mithilfe einer Kickstart-Vorlage in Adobe Workfront importieren](../../../administration-and-setup/manage-workfront/using-kick-starts/import-data-via-kickstarts.md).
 
 1. Kopieren Sie die Daten aus dem ursprünglichen Kickstart manuell und fügen Sie sie in die leere Datei ein.\
@@ -69,10 +69,10 @@ Gehen Sie wie folgt vor:
 
 ### Problem
 
-Beim Importieren eines Benutzer-Kickstarts mit dem Feld **setCountry** werden diese Daten nicht an das Land im Benutzerprofil übertragen.
+Beim Importieren eines Benutzer-Kickstarts mit dem Feld **setCountry** werden diese Daten nicht an das Land im Benutzerprofil übermittelt.
 
 ### Antwort
 
-Wenn die Benutzerin bzw. der Benutzer für Unified User Management (UUM) oder Adobe Identity Management System (IMS) aktiviert ist, akzeptiert das **Country**-Feld nur Ländercodewerte (z. B. US, GB, IN). Stellen Sie sicher **dass im Feld** setCountry“ in Ihrer Kickstart-Vorlage vor dem Import Ländercodewerte verwendet werden.
+Wenn der Benutzer für Unified User Management (UUM) oder Adobe Identity Management System (IMS) aktiviert ist, akzeptiert das Feld **Land** nur Ländercodewerte (z. B. US, GB, IN). Stellen Sie sicher, dass das Feld **setCountry** in Ihrer Kickstart-Vorlage vor dem Import Ländercodewerte verwendet.
 
 Weitere Informationen zum korrekten Importieren von Daten in Workfront mithilfe von Kickstarts finden Sie unter [Daten mithilfe einer Kickstart-Vorlage in Adobe Workfront importieren](/help/quicksilver/administration-and-setup/manage-workfront/using-kick-starts/import-data-via-kickstarts.md).

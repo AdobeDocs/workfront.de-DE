@@ -323,7 +323,7 @@ In den folgenden Abschnitten werden die folgenden Themen beschrieben:
     * Manuell, in jeder Ansicht in Workfront Planning
     * Durch Senden einer Anfrage an ein Anfrageformular für einen Datensatztyp in Workfront.
 
-  Weitere Informationen finden Sie unter [Erstellen von Datensätzen](/help/quicksilver/planning/records/create-records.md).
+  Weitere Informationen finden Sie unter [Einträge erstellen](/help/quicksilver/planning/records/create-records.md).
 * Sie können Datensatzinformationen für alle Datensätze im Arbeitsbereich von GenStudio in Workfront Planning bearbeiten.
 
   Weitere Informationen finden Sie unter [Datensätze bearbeiten](/help/quicksilver/planning/records/edit-records.md).
@@ -407,7 +407,7 @@ Beachten Sie Folgendes zu Datensatztypfeldern in GenStudio:
 #### Die Felder Erstellt von und Genehmigt von
 
 * Sie können die Felder Erstellt von und Genehmigt von für die GenStudio-Datensatztypen in Workfront Planning aus Workfront Planning hinzufügen.
-* Die Datensätze, die in den Datensatztypen „Kanal“ und „Region“ angezeigt werden, zeigen „System“ als vom Benutzer erstellt an. Diese Datensätze werden automatisch erstellt, wenn der GenStudio-Arbeitsbereich in Workfront Planning erstellt wird.
+* Die Datensätze, die in den Datensatztypen „Kanal“ und „Region“ angezeigt werden, zeigen als vom Benutzer erstellte „System“ an. Diese Datensätze werden automatisch erstellt, wenn der GenStudio-Arbeitsbereich in Workfront Planning erstellt wird.
 * Die Datensätze, die in GenStudio erstellt wurden, nachdem der Arbeitsbereich in Workfront Planning verfügbar gemacht wurde, zeigen den Namen des IMS-Benutzers an, der den Datensatz im Feld Erstellt von erstellt hat, auch wenn der Benutzer die Datensätze in GenStudio erstellt hat und kein Workfront-Benutzer ist.
 * Das Feld Genehmigt von zeigt den Namen der genehmigenden Person an, wenn ein Anfrageformular gesendet wird, um in Workfront Planning einen Datensatz vom Typ &quot;GenStudio-Datensatz“ zu erstellen.
 * Die Felder Erstellt von und Genehmigt von werden in den Details der Datensätze in GenStudio for Performance Marketing angezeigt. Sie werden nicht in der Listenansicht angezeigt.
@@ -466,7 +466,7 @@ Wenn AEM-Objekttypen (Assets und Inhaltsfragmente) über den GenStudio Workspace
 
 * Sie können in Workfront Planning Anfrageformulare zu einem GenStudio-Datensatztyp hinzufügen. Sie können Planning-Verbindungsfelder zu einem Anfrageformular hinzufügen, das mit einem GenStudio Workspace-Datensatztyp verknüpft ist.
 
-  Weitere Informationen finden Sie unter [Erstellen und Verwalten eines Anfrageformulars in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
+  Weitere Informationen finden Sie unter [Anforderungsformular erstellen und verwalten in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
 * Sie können Automatisierungen für einen GenStudio-Datensatztyp in Workfront Planning konfigurieren.
 
   Weitere Informationen finden Sie unter [Konfigurieren von Adobe Workfront Planning Automations](/help/quicksilver/planning/records/configure-automations-to-create-records.md).
