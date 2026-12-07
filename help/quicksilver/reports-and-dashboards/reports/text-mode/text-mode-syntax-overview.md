@@ -224,7 +224,7 @@ Die folgenden Regeln gelten für den Verweis auf Workfront-Objekte mit einer `va
 
 * Sie können einen Platzhalter in einer `valueexpression`, aber nicht in einer `valuefield`-Zeile verwenden.
 
-  Weitere Informationen zu Platzhaltern finden Sie unter Übersicht über Platzhalterfiltervariablen [](../../../reports-and-dashboards/reports/reporting-elements/understand-wildcard-filter-variables.md).
+  Weitere Informationen zu Platzhaltern finden Sie unter Übersicht über Platzhalterfiltervariablen [&#128279;](../../../reports-and-dashboards/reports/reporting-elements/understand-wildcard-filter-variables.md).
 
 
 #### `Valueformat` Übersicht für Ansichten und Gruppierungen
@@ -298,4 +298,4 @@ Sie können die folgenden Elemente verwenden, um Filter und benutzerdefinierte E
     >
     >Bei Anweisungs-Connectoren wird zwischen Groß- und Kleinschreibung unterschieden. „AND“ kann im Textmodus weggelassen werden.
 
-* Platzhalter, um Filter dynamischer zu gestalten und sie für die aktuelle Zeit oder den angemeldeten Benutzer anzupassen. Weitere Informationen zu Platzhaltern finden Sie unter Übersicht über Platzhalterfiltervariablen [](../../../reports-and-dashboards/reports/reporting-elements/understand-wildcard-filter-variables.md).
+* Platzhalter, um Filter dynamischer zu gestalten und sie für die aktuelle Zeit oder den angemeldeten Benutzer anzupassen. Weitere Informationen zu Platzhaltern finden Sie unter Übersicht über Platzhalterfiltervariablen [&#128279;](../../../reports-and-dashboards/reports/reporting-elements/understand-wildcard-filter-variables.md).

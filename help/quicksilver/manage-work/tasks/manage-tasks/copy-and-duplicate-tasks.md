@@ -273,7 +273,7 @@ Sie können Aufgaben nicht nur in eine Aufgabenliste kopieren, sondern auch nach
 
    Die Aufgabe wird in der Liste angezeigt.
 
-   ![Übergeordnete Select-Aufgabe beim Verschieben einer Aufgabe mit Suchfunktion ](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)
+   ![Übergeordnete Select-Aufgabe beim Verschieben einer Aufgabe mit Suchfunktion &#x200B;](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)
 
 1. Nachdem Sie das Optionsfeld gefunden haben, wählen Sie Select für das übergeordnete Element aus.
 

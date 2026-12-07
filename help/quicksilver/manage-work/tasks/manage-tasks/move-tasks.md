@@ -299,7 +299,7 @@ Sie können eine Aufgabe nicht nur aus einer Aufgabenliste verschieben, sondern 
 
    Die Aufgabe wird in der Liste angezeigt.
 
-   ![Übergeordnete Select-Aufgabe beim Verschieben einer Aufgabe mit Suchfunktion ](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)
+   ![Übergeordnete Select-Aufgabe beim Verschieben einer Aufgabe mit Suchfunktion &#x200B;](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)
 
    >[!NOTE]
    >
