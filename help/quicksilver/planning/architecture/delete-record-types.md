@@ -51,7 +51,7 @@ Sie können Datensatztypen löschen, wenn sie nicht mehr relevant sind.
 
 Beim Löschen von Datensatztypen werden jedoch auch alle mit den Datensatztypen verknüpften Informationen gelöscht. Weitere Informationen finden Sie im Abschnitt [Überlegungen beim Löschen von Datensatztypen](#considerations-when-deleting-record-types) in diesem Artikel.
 
-Weitere Informationen zu Datensatztypen finden Sie unter [Datensatztypen - Übersicht](/help/quicksilver/planning/architecture/overview-of-record-types.md).
+Informationen zu Datensatztypen finden Sie in der Übersicht über [Datensatztypen](/help/quicksilver/planning/architecture/overview-of-record-types.md).
 
 <!-- last sentence might need to be deleted when we can recover or replace deleted record types-->
 
@@ -187,7 +187,7 @@ Old:
 
 * Ein globaler Datensatztyp, der anderen Arbeitsbereichen hinzugefügt wurde, kann nicht gelöscht werden.
 
-  Weitere Informationen finden Sie im Abschnitt [Löschen globaler &#x200B;](#delete-global-record-types)) in diesem Artikel.
+  Weitere Informationen finden Sie im Abschnitt [Löschen globaler Datensatztypen](#delete-global-record-types) in diesem Artikel.
 
 ## Löschen von Eintragstypen
 
@@ -210,16 +210,16 @@ Old:
 1. Führen Sie einen der folgenden Schritte aus:
 
    * Zeigen Sie mit der Maus auf die Karte für den Datensatztyp und klicken Sie auf das Menü **Mehr** und dann auf **Löschen**.
-   * Klicken Sie auf die Karte für den Datensatztyp, den Sie löschen möchten, und klicken Sie auf der Seite Datensatztyp auf das Menü **Mehr** ![Mehr](assets/more-menu.png) rechts neben dem Namen des Datensatztyps und dann auf **Löschen**.
+   * Klicken Sie auf die Karte für den Datensatztyp, den Sie löschen möchten, und klicken Sie auf der Seite „Datensatztyp“ auf das Menü **Mehr** ![Weitere Menüs](assets/more-menu.png) rechts neben dem Namen des Datensatztyps. Klicken Sie dann auf **Löschen**.
 
      >[!TIP]
      >
      >Sie können einen globalen Datensatztyp nicht aus dem sekundären Arbeitsbereich löschen, in dem er von der Seite „Datensatztyp“ hinzugefügt wurde. Sie können sie nur aus der Karte „Datensatztyp“ im Arbeitsbereich löschen.
 
-     ![Datensatztyp-Bestätigung dauerhaft löschen](assets/permanently-delete-record-type-confirmation.png)
+     ![Bestätigung für Datensatztyp dauerhaft löschen](assets/permanently-delete-record-type-confirmation.png)
 
 
-1. Geben Sie **Bestätigungsfeld** Löschen“ ein und klicken Sie dann auf **Dauerhaft löschen**. Hierbei wird nicht zwischen Groß- und Kleinschreibung unterschieden.
+1. Geben Sie **delete** in das Bestätigungsfeld ein und klicken Sie dann auf **Dauerhaft löschen**. Hierbei wird nicht zwischen Groß- und Kleinschreibung unterschieden.
 
    Der ausgewählte Datensatztyp wird zusammen mit den zugehörigen Feldern, zugehörigen Datensätzen und Ansichten gelöscht und kann nicht wiederhergestellt werden.
 
@@ -241,10 +241,10 @@ Alle Datensätze und Felder werden ebenfalls gelöscht und können nicht wiederh
 
 1. (Bedingt) Führen Sie einen der folgenden Schritte aus, je nachdem, ob der globale Datensatztyp zu sekundären Arbeitsbereichen hinzugefügt wurde:
 
-   * Wenn der Datensatztyp nicht zu einem sekundären Arbeitsbereich hinzugefügt wurde, klicken Sie auf das Menü **Mehr** ![Mehr](assets/more-menu.png) auf der Karte des Datensatztyps oder rechts neben dem Namen des Datensatztyps auf seiner Seite und klicken Sie dann auf **Löschen**.
+   * Wenn der Datensatztyp nicht zu einem sekundären Arbeitsbereich hinzugefügt wurde, klicken Sie auf das Menü **Mehr** ![Mehr](assets/more-menu.png) auf der Karte des Datensatztyps oder rechts neben dem Namen des Datensatztyps auf seiner Seite. Klicken Sie dann auf **Löschen**.
    * Wenn der Datensatztyp mindestens einem anderen sekundären Arbeitsbereich hinzugefügt wurde, wechseln Sie zunächst zum sekundären Arbeitsbereich und löschen Sie den globalen Datensatz aus diesem Bereich.
 
-     Weitere Informationen finden Sie im Abschnitt [Löschen eines globalen Datensatztyps aus einem sekundären &#x200B;](#delete-a-global-record-type-from-a-secondary-workspace)) in diesem Artikel.
+     Weitere Informationen finden Sie im Abschnitt [Löschen eines globalen Datensatztyps aus einem sekundären Arbeitsbereich](#delete-a-global-record-type-from-a-secondary-workspace) in diesem Artikel.
 
 1. (Bedingt) Löschen Sie den Datensatztyp weiter, wie im Abschnitt [Löschen von Datensatztypen](#delete-record-types-1) in diesem Artikel beschrieben.
 
@@ -277,17 +277,17 @@ So löschen Sie einen globalen Datensatztyp aus einem sekundären Arbeitsbereich
 
 1. Wechseln Sie zum Typ Globaler Datensatz im sekundären Arbeitsbereich.
 
-1. (Optional) Klicken Sie auf das **Mehr** Menü ![Mehr](assets/more-menu.png) auf der Karte des Datensatztyps und dann auf **Löschen**.
-1. (Bedingt) Geben Sie **Löschen** in das bereitgestellte Feld ein und klicken Sie dann auf **Dauerhaft löschen**.
+1. (Optional) Klicken Sie auf das Menü **Mehr** ![Mehr](assets/more-menu.png) auf der Karte des Datensatztyps und dann auf **Löschen**.
+1. (Bedingt) Geben Sie **delete** in das bereitgestellte Feld ein und klicken Sie dann auf **Dauerhaft löschen**.
 
-   ![Bestätigungsfeld Sekundärer globaler Datensatztyp löschen](assets/delete-secondary-global-record-type.png)
+   ![Bestätigungsfeld für sekundären globalen Datensatztyp löschen](assets/delete-secondary-global-record-type.png)
 
    Folgendes geschieht:
 
    * Der von einem globalen Datensatztyp erstellte Datensatztyp wird aus dem ausgewählten sekundären Arbeitsbereich entfernt.
    * Der ursprüngliche Datensatztyp mit den Feldern verbleibt im ursprünglichen Arbeitsbereich.
    * Der Datensatztyp verbleibt in allen anderen Arbeitsbereichen, in denen er hinzugefügt wurde.
-   * Die Datensätze, die dem Datensatztyp aus dem sekundären Arbeitsbereich hinzugefügt <!--and fields-->, werden gelöscht. Alle anderen Datensätze, die von zusätzlichen Arbeitsbereichen hinzugefügt wurden, in denen der globale Datensatztyp hinzugefügt wurde, bleiben in ihren jeweiligen Arbeitsbereichen und im ursprünglichen Arbeitsbereich erhalten.
+   * Die Datensätze <!--and fields-->, die dem Datensatztyp aus dem sekundären Arbeitsbereich hinzugefügt wurden, werden gelöscht. Alle anderen Datensätze, die von zusätzlichen Arbeitsbereichen hinzugefügt wurden, in denen der globale Datensatztyp hinzugefügt wurde, bleiben in ihren jeweiligen Arbeitsbereichen und im ursprünglichen Arbeitsbereich erhalten.
 
      <!--Fields are preserved in the workspaces where they were added.-->
 

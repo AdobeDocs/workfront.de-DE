@@ -87,7 +87,7 @@ Informationen zu Objekten in Workfront und dazu, für welche Sie Berichte erstel
 
 Weitere Informationen zu Filtern in Listen und Berichten finden Sie in den folgenden Artikeln:
 
-* [Erstellen oder Bearbeiten von Filtern in Adobe Workfront](../../../reports-and-dashboards/reports/reporting-elements/create-filters.md)
+* [Filter in Adobe Workfront erstellen oder bearbeiten](../../../reports-and-dashboards/reports/reporting-elements/create-filters.md)
 * [Filter, Ansichten und Gruppierungen entfernen](../../../reports-and-dashboards/reports/reporting-elements/remove-filters-views-groupings.md)
 * [Freigeben von Filtern, Ansichten oder Gruppierungen](../../../reports-and-dashboards/reports/reporting-elements/share-filter-view-grouping.md)
 
@@ -97,11 +97,11 @@ Sie können in den folgenden Bereichen von Workfront entweder integrierte Filter
 
 * Startseite
 
-  Weitere Informationen finden Sie unter [Elemente in der Arbeitsliste im Bereich Startseite anzeigen](../../../workfront-basics/using-home/using-the-home-area/display-items-in-home-work-list.md).
+  Weitere Informationen finden Sie unter [Elemente in der Arbeitsliste im Bereich „Startseite“ anzeigen](../../../workfront-basics/using-home/using-the-home-area/display-items-in-home-work-list.md).
 
 * Bereich „Anfragen“. Filter im Bereich Anfragen können nicht angepasst werden.
 
-  Weitere Informationen finden Sie [Suchen gesendeter Anfragen](../../../manage-work/requests/create-requests/locate-submitted-requests.md).
+  Weitere Informationen finden Sie unter [Gesendete Anfragen suchen](../../../manage-work/requests/create-requests/locate-submitted-requests.md).
 
 * Ressourcenplaner
 
@@ -109,7 +109,7 @@ Sie können in den folgenden Bereichen von Workfront entweder integrierte Filter
 
 * Nutzungsbericht
 
-  Weitere Informationen finden Sie im Abschnitt [Filtern von Nutzungsinformationen](../../../resource-mgmt/resource-utilization/view-utilization-information.md#filter-utilization-information) im Artikel [Anzeigen von Informationen zur Ressourcenauslastung](../../../resource-mgmt/resource-utilization/view-utilization-information.md).
+  Weitere Informationen finden Sie im Abschnitt [Nutzungsinformationen filtern](../../../resource-mgmt/resource-utilization/view-utilization-information.md#filter-utilization-information) im Artikel [Informationen zur Ressourcenauslastung anzeigen](../../../resource-mgmt/resource-utilization/view-utilization-information.md).
 
 * Workload Balancer
 
@@ -133,13 +133,13 @@ Sie können in den folgenden Bereichen von Workfront entweder integrierte Filter
 
   Weitere Informationen finden Sie in den folgenden Artikeln:
 
-  * [Erstellen und Bearbeiten von Plänen im Szenario-Planer](../../../scenario-planner/create-and-edit-plans.md)
-  * [Aktualisieren oder Erstellen von Projekten durch Veröffentlichung von Initiativen im Szenario-Planer](../../../scenario-planner/publish-scenarios-update-projects.md)
+  * [Pläne im Szenario-Planer erstellen und bearbeiten](../../../scenario-planner/create-and-edit-plans.md)
+  * [Projekte aktualisieren oder erstellen, indem Initiativen im Szenario-Planer veröffentlicht werden](../../../scenario-planner/publish-scenarios-update-projects.md)
   * [Importieren von Projekten in Pläne im Szenarienplaner](../../../scenario-planner/import-projects-to-plans.md)
 
 * Ziele
 
-  Für Ziele ist eine zusätzliche Lizenz erforderlich. Informationen zu Workfront-Zielen finden Sie unter [Adobe Workfront-Ziele - Übersicht](../../../workfront-goals/goal-management/wf-goals-overview.md).
+  Für Ziele ist eine zusätzliche Lizenz erforderlich. Informationen zu Workfront-Zielen finden Sie unter [Übersicht über Adobe Workfront-Ziele](../../../workfront-goals/goal-management/wf-goals-overview.md).
 
   Sie können integrierte Filterkriterien verwenden, jedoch keine benutzerdefinierten Filter erstellen, die für den Bereich Ziele wiederverwendet werden können.
 
@@ -167,7 +167,7 @@ Beim Arbeiten mit Listen und Berichten können Sie Informationen auf dem Bildsch
 
 Informationen zu Workfront-Listen finden Sie unter [Erste Schritte mit Listen in Adobe Workfront](../../../workfront-basics/navigate-workfront/use-lists/view-items-in-a-list.md).
 
-Informationen zu Workfront-Berichten finden Sie [Erste Schritte mit Berichten](../../../reports-and-dashboards/reports/reporting/get-started-reports-workfront.md).
+Informationen zu Workfront-Berichten finden Sie unter [Erste Schritte mit Berichten](../../../reports-and-dashboards/reports/reporting/get-started-reports-workfront.md).
 
 Beachten Sie beim Arbeiten mit Filtern in Listen oder Berichten Folgendes:
 
@@ -183,7 +183,7 @@ Beachten Sie beim Arbeiten mit Filtern in Listen oder Berichten Folgendes:
   >
   >Beachten Sie, dass sich Änderungen an einem Filter, den Sie für andere freigegeben haben, auch auf diese auswirken, wenn Sie ihn ändern.
 
-* Sie können einen Filter, der für Sie freigegeben wurde, nur anpassen, wenn Ihnen der Benutzer, der ihn freigegeben hat, Zugriff gewähren konnte. Informationen zur Freigabe eines Filters finden Sie unter [Freigeben eines Filters, einer Ansicht oder einer Gruppierung](../../../reports-and-dashboards/reports/reporting-elements/share-filter-view-grouping.md).
+* Sie können einen Filter, der für Sie freigegeben wurde, nur anpassen, wenn Ihnen der Benutzer, der ihn freigegeben hat, Zugriff gewähren konnte. Informationen zur Freigabe eines Filters finden Sie unter [Filter, Ansichten oder Gruppierungen freigeben](../../../reports-and-dashboards/reports/reporting-elements/share-filter-view-grouping.md).
 
 ## Elemente eines Filters
 
@@ -234,7 +234,7 @@ Workfront verfügt über zwei Filteroperatoren, die jede Filteranweisung verbind
 
   Standardmäßig werden die Anweisungen in einem Filter durch den AND-Operator verbunden.
 
-* **OR**: Wenn Sie zwei Filteranweisungen durch den OR-Operator verbinden, geben Sie an, dass eine der beiden Anweisungen erfüllt sein soll.
+* **ODER**: Wenn Sie zwei Filteranweisungen des OR-Operators verbinden, geben Sie an, dass eine der beiden Anweisungen erfüllt sein soll.
 
   >[!TIP]
   >
@@ -261,7 +261,7 @@ Sie können einen Filter mithilfe der Standard- oder Legacy-Builder-Oberfläche 
 * Vorhandenen Filter ändern
 * Kopieren eines vorhandenen Filters
 
-Informationen zum Erstellen eines Filters mithilfe der standardmäßigen oder veralteten Builder-Oberfläche finden Sie unter [Erstellen oder Bearbeiten von Filtern in Adobe Workfront](../../../reports-and-dashboards/reports/reporting-elements/create-filters.md).
+Informationen zum Erstellen eines Filters mithilfe der Standard- oder Legacy-Builder-Oberfläche finden Sie unter [Erstellen oder Bearbeiten von Filtern in Adobe Workfront](../../../reports-and-dashboards/reports/reporting-elements/create-filters.md).
 
 ## Erstellen von Filtern mithilfe der Textmodus-Oberfläche
 
@@ -295,7 +295,7 @@ Wenn Sie einen Filter erstellen möchten, der nur Projekte findet, bei denen die
 
 Diese Syntax stellt sicher, dass die Werte als eine Option zusammen gelesen werden. Wenn Sie den Schrägstrich weglassen, liest Workfront das Komma als ODER, wobei nur die Projekte mit der ersten oder zweiten Option ausgewählt werden.
 
-Diese Syntax gilt auch bei der Erstellung von Eingabeaufforderungen. Weitere Informationen zur Verwendung von Eingabeaufforderungen finden Sie unter [Hinzufügen einer Eingabeaufforderung zu einem Bericht](../../../reports-and-dashboards/reports/creating-and-managing-reports/add-prompt-report.md).
+Diese Syntax gilt auch bei der Erstellung von Eingabeaufforderungen. Weitere Informationen zur Verwendung von Eingabeaufforderungen finden Sie unter [Eingabeaufforderung zu einem Bericht hinzufügen](../../../reports-and-dashboards/reports/creating-and-managing-reports/add-prompt-report.md).
 
 ### Erstellen von Filtern, deren Werte ein benutzerdefiniertes Mehrfachauswahl-Feld sind {#create-filters-for-whose-values-are-a-multi-select-custom-field}
 

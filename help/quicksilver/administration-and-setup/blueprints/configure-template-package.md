@@ -73,7 +73,7 @@ Weitere Details zu den Informationen in dieser Tabelle finden Sie unter [Zugriff
 ## Konfigurieren eines Blueprints für Projektvorlagen
 
 1. Suchen Sie die Blueprint, die Sie verwenden möchten.
-1. Klicken Sie **[!UICONTROL Installieren]** und wählen Sie dann eine Umgebung aus:
+1. Klicken Sie auf **[!UICONTROL Installieren]** und wählen Sie dann eine Umgebung aus:
 
    <table style="table-layout:auto">
         <tr>
@@ -106,7 +106,7 @@ Sie können auch den Vorlagenbesitzer bestimmen, bevor Sie die Blueprint install
 
 ![[!UICONTROL Vorlageneinstellungen] Abschnitt](assets/Blueprints_TemplatePreferences.png)
 
-1. Geben [!UICONTROL &#x200B; im Abschnitt „Vorlageneinstellungen] einen neuen Vorlagennamen an.
+1. Geben Sie im Abschnitt [!UICONTROL Vorlageneinstellungen] einen neuen Vorlagennamen an.
 1. Geben Sie Folgendes an:
 
    <table style="table-layout:auto">
@@ -128,10 +128,10 @@ Sie können auch den Vorlagenbesitzer bestimmen, bevor Sie die Blueprint install
     </tr>
    </table>
 
-1. Auswählen, ob die Vorlage als aktiv oder inaktiv installiert werden soll.
-1. Wählen Sie aus, ob die Voreinstellungen für definierte neue Probleme verwendet werden sollen, sofern Voreinstellungen verfügbar sind.
+1. Select, ob die Vorlage als aktiv oder inaktiv installiert ist.
+1. Select Gibt an, ob die Voreinstellungen für definierte neue Probleme verwendet werden sollen, sofern Voreinstellungen verfügbar sind.
 
-   Klicken Sie **[!UICONTROL Siehe Problemeinstellungen]**, um die spezifischen Einstellungen zu überprüfen, die mit der Blueprint installiert werden. Projekte, die aus der importierten Vorlage erstellt wurden, verwenden diese Voreinstellungen für neue Probleme, die im Abschnitt [!UICONTROL Probleme] hinzugefügt wurden.
+   Klicken Sie auf **[!UICONTROL Siehe Problemeinstellungen]**, um die spezifischen Einstellungen zu überprüfen, die mit der Blueprint installiert werden. Über die importierte Vorlage erstellte Projekte verwenden diese Voreinstellungen für neue Probleme, die im Abschnitt [!UICONTROL Probleme] hinzugefügt wurden.
 
    <table style="table-layout:auto"> 
     <col> 
@@ -156,13 +156,13 @@ Sie können auch den Vorlagenbesitzer bestimmen, bevor Sie die Blueprint install
    >
    >**Beispiel:** Die Voreinstellungen für neue Probleme in diesem Blueprint enthalten vier Warteschlangenthemen. Der/die Benutzende wählt beim Erstellen eines Problems eines dieser Themen aus. (Da nur eine Themengruppe vorhanden ist, wird sie automatisch angewendet und der/die Benutzende muss sie nicht auswählen.) Wenn der/die Benutzende das Problem abschließt und übermittelt, bestimmen Routing-Regeln, welchem Aufgabengebiet oder Team sie zugewiesen ist.
    >![Beispieleinstellungen für neue Probleme](assets/Blueprints_IssuePrefsDetails.png)
-   >![Warteschlangenthemen für neue Anfrage](assets/blueprints-newissueqtopicsexample-350x204.png)
-   >![Problem wurde an Aufgabengebiet weitergeleitet](assets/Blueprints_ProjectShowsIssueAssignment.png)
+   >![Warteschlangenthemen für neues Problem](assets/blueprints-newissueqtopicsexample-350x204.png)
+   >![Problem an Aufgabengebiet weitergeleitet](assets/Blueprints_ProjectShowsIssueAssignment.png)
 
    >[!TIP]
    >
    >* Die Verwendung der Problemvoreinstellungen hilft bei der Erstellung von Konsistenz bei der Erfassung neuer Probleme oder Anfragen in Ihren Projekten.
-   >* Durch das Festlegen dieser Voreinstellungen werden die aus der Vorlage erstellten Projekte nicht automatisch in Anfragewarteschlangen umgewandelt. Weitere Informationen zum Einrichten einer Anfrage-Warteschlange finden Sie unter [Erstellen einer Anfrage-Warteschlange](../../manage-work/requests/create-and-manage-request-queues/create-request-queue.md).
+   >* Durch das Festlegen dieser Voreinstellungen werden die aus der Vorlage erstellten Projekte nicht automatisch in Anfragewarteschlangen umgewandelt. Informationen zum Einrichten einer Anfrage-Warteschlange finden Sie unter [Erstellen einer Anfrage-Warteschlange](../../manage-work/requests/create-and-manage-request-queues/create-request-queue.md).
    >* Nicht alle Blueprints enthalten Voreinstellungen für neue Probleme.
 
 
@@ -172,7 +172,7 @@ Sie können auch den Vorlagenbesitzer bestimmen, bevor Sie die Blueprint install
 >
 >Dieser Abschnitt wird in einigen Blueprints möglicherweise nicht angezeigt.
 
-Einige Vorlagen enthalten vorgeschriebene Aufgabengebiete. Mit Aufgabengebieten können Sie die richtigen Personen zuweisen, wenn die Vorlage in ein Projekt konvertiert wird. Sie können vor der Installation der Blueprint anpassen, wie die Rollen zugeordnet werden. Klicken Sie **[!UICONTROL Siehe Rollenbeschreibungen]**, um mehr über die in der Blueprint verfügbaren Rollen zu erfahren.
+Einige Vorlagen enthalten vorgeschriebene Aufgabengebiete. Mit Aufgabengebieten können Sie die richtigen Personen zuweisen, wenn die Vorlage in ein Projekt konvertiert wird. Sie können vor der Installation der Blueprint anpassen, wie die Rollen zugeordnet werden. Klicken Sie auf **[!UICONTROL Siehe Rollenbeschreibungen]**, um mehr über die in der Blueprint verfügbaren Rollen zu erfahren.
 
 Der Blueprint sucht anhand des Rollennamens, um festzustellen, ob vorhandene Rollen übereinstimmen. Bei der Suche wird zwischen Groß- und Kleinschreibung unterschieden, sodass die Namen exakt übereinstimmen müssen. Wenn keine vorhandenen Rollen übereinstimmen, können Sie sie mit der Blueprint erstellen lassen.
 
@@ -186,14 +186,14 @@ Der Blueprint sucht anhand des Rollennamens, um festzustellen, ob vorhandene Rol
 
 1. Wenn keine Rolle vorhanden ist, können Sie eine der folgenden Optionen auswählen:
 
-   1. Erstellen Sie eine neue Rolle. Mit dieser Option wird die Rolle erstellt, die der Blueprint empfiehlt.
+   1. Erstellen Sie eine neue Rolle. Mit dieser Option wird die vom Blueprint empfohlene Rolle erstellt.
    1. Erstellen Sie eine neue Rolle mit einem anderen Namen und geben Sie dann den Namen in das Textfeld ein.
    1. Vorhandene Rolle verwenden und im Auswahlfeld eine Rolle auswählen.
    1. Keine zugeordnete Rolle verwenden. Diese Option wird nicht empfohlen, da einigen Aufgaben keine Rollen zugewiesen sind.
 
 >[!NOTE]
 >
->Der Installationsprozess gilt nicht für Rollen für bestimmte Personen. Überprüfen Sie die Mitarbeiter in diesen Rollen nach der Installation der Blueprint-Lösung, und weisen Sie ggf. Mitarbeiter zu. Weitere Informationen finden Sie [Aktionen, die nach der Installation eines Blueprints durchgeführt werden sollen](../../administration-and-setup/blueprints/best-next-actions-after-install.md).
+>Der Installationsprozess gilt nicht für Rollen für bestimmte Personen. Überprüfen Sie die Mitarbeiter in diesen Rollen nach der Installation der Blueprint-Lösung, und weisen Sie ggf. Mitarbeiter zu. Weitere Informationen finden Sie unter [Nach der Installation einer Blueprint durchzuführende Aktionen](../../administration-and-setup/blueprints/best-next-actions-after-install.md).
 
 Weitere Informationen zu Aufgabengebieten in [!DNL Workfront] finden Sie unter [Erstellen und Verwalten von Aufgabengebieten](../../administration-and-setup/set-up-workfront/organizational-setup/create-manage-job-roles.md).
 
@@ -203,28 +203,28 @@ Weitere Informationen zu Aufgabengebieten in [!DNL Workfront] finden Sie unter [
 >
 >Dieser Abschnitt wird in einigen Blueprints möglicherweise nicht angezeigt.
 
-Einige Vorlagen enthalten vorgeschriebene Teams. Einem Team zugewiesene Arbeiten können von jedem Teammitglied abgeschlossen werden. Sie können vor der Installation der Blueprint anpassen, wie Teams zugeordnet werden. Klicken Sie **[!UICONTROL Siehe Teambeschreibungen]**, um mehr über die in der Blueprint verfügbaren Teams zu erfahren.
+Einige Vorlagen enthalten vorgeschriebene Teams. Einem Team zugewiesene Arbeiten können von jedem Teammitglied abgeschlossen werden. Sie können vor der Installation der Blueprint anpassen, wie Teams zugeordnet werden. Klicken Sie auf **[!UICONTROL Weitere Informationen zu den in der Blueprint verfügbaren Teams finden Sie unter Teambeschreibungen]**.
 
-Der Blueprint sucht nach dem Team-Namen, um festzustellen, ob vorhandene Teams übereinstimmen. Bei der Suche wird zwischen Groß- und Kleinschreibung unterschieden, sodass die Namen exakt übereinstimmen müssen. Wenn keine vorhandenen Teams übereinstimmen, können Sie sie mit der Blueprint erstellen lassen.
+Der Blueprint sucht nach dem Team-Namen, um festzustellen, ob vorhandene Teams übereinstimmen. Bei der Suche wird zwischen Groß- und Kleinschreibung unterschieden, sodass die Namen exakt übereinstimmen müssen. Wenn keine vorhandenen Teams übereinstimmen, können Sie sie von der Blueprint erstellen lassen.
 
-Abschnitt ![[!UICONTROL Team]Zuordnung](assets/Blueprints_TeamMapping.png)
+![[!UICONTROL Team-Zuordnung] Abschnitt](assets/Blueprints_TeamMapping.png)
 
 1. Wenn ein Team vorhanden ist, können Sie eine der folgenden Optionen auswählen:
 
    1. Erstellen Sie ein neues Team mit einem anderen Namen und geben Sie dann den Namen in das Textfeld ein.
-   1. Verwenden Sie [!UICONTROL Vorhandenes Team] und wählen Sie dann im Auswahlfeld ein Team aus.
+   1. [!UICONTROL Vorhandenes Team verwenden] und im Auswahlfeld ein Team auswählen.
    1. Keine zugeordneten Teams verwenden. Diese Option wird nicht empfohlen, da einigen Aufgaben keine Teams zugewiesen sind.
 
 1. Wenn kein Team vorhanden ist, können Sie eine der folgenden Optionen auswählen:
 
    1. Erstellen Sie ein neues Team. Mit dieser Option wird das von der Blueprint empfohlene Team erstellt.
    1. Erstellen Sie ein neues Team mit einem anderen Namen und geben Sie dann den Namen in das Textfeld ein.
-   1. Verwenden Sie [!UICONTROL Vorhandenes Team] und wählen Sie dann im Auswahlfeld ein Team aus.
+   1. [!UICONTROL Vorhandenes Team verwenden] und im Auswahlfeld ein Team auswählen.
    1. Keine zugeordneten Teams verwenden. Diese Option wird nicht empfohlen, da einigen Aufgaben keine Teams zugewiesen sind.
 
 >[!NOTE]
 >
->Beim Installationsprozess werden den Teams keine Personen hinzugefügt. Überprüfen Sie die Mitarbeiter in den Teams, nachdem Sie die Blueprint-Lösung installiert haben, und weisen Sie ggf. Personen zu. Weitere Informationen finden Sie [Aktionen, die nach der Installation eines Blueprints durchgeführt werden sollen](../../administration-and-setup/blueprints/best-next-actions-after-install.md).
+>Beim Installationsprozess werden den Teams keine Personen hinzugefügt. Überprüfen Sie die Mitarbeiter in den Teams, nachdem Sie die Blueprint-Lösung installiert haben, und weisen Sie ggf. Personen zu. Weitere Informationen finden Sie unter [Nach der Installation einer Blueprint durchzuführende Aktionen](../../administration-and-setup/blueprints/best-next-actions-after-install.md).
 
 Weitere Informationen zur Funktionsweise von Teams in [!DNL Workfront] finden Sie unter [Erstellen und Verwalten von Teams](../../people-teams-and-groups/create-and-manage-teams/create-and-mange-teams.md).
 
@@ -234,11 +234,11 @@ Weitere Informationen zur Funktionsweise von Teams in [!DNL Workfront] finden Si
 >
 >Dieser Abschnitt wird in einigen Blueprints möglicherweise nicht angezeigt.
 
-Einige Blueprints umfassen vorgeschriebene Unternehmen. Ein Unternehmen ist eine Organisationseinheit, die Ihre Organisation, eine Abteilung innerhalb der Organisation oder einen Kunden, mit dem Sie zusammenarbeiten, repräsentieren kann. Sie können vor der Installation der Blueprint anpassen, wie Unternehmen zugeordnet werden. Klicken Sie **[!UICONTROL Siehe Unternehmensbeschreibungen]**, um mehr über die in der Blueprint verfügbaren Unternehmen zu erfahren.
+Einige Blueprints umfassen vorgeschriebene Unternehmen. Ein Unternehmen ist eine Organisationseinheit, die Ihre Organisation, eine Abteilung innerhalb der Organisation oder einen Kunden, mit dem Sie zusammenarbeiten, repräsentieren kann. Sie können vor der Installation der Blueprint anpassen, wie Unternehmen zugeordnet werden. Klicken Sie auf **[!UICONTROL Siehe Unternehmensbeschreibungen]**, um mehr über die in der Blueprint verfügbaren Unternehmen zu erfahren.
 
 Der Blueprint sucht nach dem Firmennamen, um festzustellen, ob vorhandene Unternehmen übereinstimmen. Bei der Suche wird zwischen Groß- und Kleinschreibung unterschieden, sodass die Namen exakt übereinstimmen müssen. Wenn keine vorhandenen Unternehmen übereinstimmen, können Sie sie mit der Blueprint erstellen lassen. Die primäre Firma in der Blueprint wird der primären Firma in Ihrer Umgebung zugeordnet, auch wenn diese nicht denselben Namen haben.
 
-Abschnitt ![[!UICONTROL Unternehmenszuordnung] &#x200B;](assets/Blueprints_CompanyMapping.png)
+![[!UICONTROL Abschnitt zur Unternehmenszuordnung]](assets/Blueprints_CompanyMapping.png)
 
 1. Wenn eine Firma vorhanden ist, können Sie eine der folgenden Optionen auswählen:
 
@@ -257,7 +257,7 @@ Abschnitt ![[!UICONTROL Unternehmenszuordnung] &#x200B;](assets/Blueprints_Compa
 
 >[!NOTE]
 >
->Informationen zum Konfigurieren der Unternehmen nach der Installation der Blueprint finden Sie unter [Nach der Installation einer Blueprint auszuführende Aktionen](../../administration-and-setup/blueprints/best-next-actions-after-install.md).
+>Informationen zum Konfigurieren der Unternehmen nach der Installation der Blueprint finden Sie unter [Nach der Installation einer Blueprint durchzuführende Aktionen](../../administration-and-setup/blueprints/best-next-actions-after-install.md).
 
 Informationen zum Verknüpfen einer Vorlage mit einer Firma finden Sie unter [Projektvorlagen bearbeiten](../../manage-work/projects/create-and-manage-templates/edit-templates.md).
 
@@ -269,16 +269,16 @@ Informationen zur Funktionsweise von Unternehmen in [!DNL Workfront] finden Sie 
 >
 >Dieser Abschnitt wird in einigen Blueprints möglicherweise nicht angezeigt.
 
-Einige Blueprints enthalten vorgeschriebene Gruppen. Eine Gruppe ist eine Benutzergruppe, die mit Ihrer Abteilungsstruktur übereinstimmt. Gruppen ähneln Teams und Unternehmen in Workfront, unterscheiden sich aber von ihnen. Sie können vor der Installation der Blueprint anpassen, wie Gruppen zugeordnet werden. Klicken Sie **[!UICONTROL Siehe Gruppenbeschreibungen]**, um mehr über die in der Blueprint verfügbaren Gruppen zu erfahren.
+Einige Blueprints enthalten vorgeschriebene Gruppen. Eine Gruppe ist eine Benutzergruppe, die mit Ihrer Abteilungsstruktur übereinstimmt. Gruppen ähneln Teams und Unternehmen in Workfront, unterscheiden sich aber von ihnen. Sie können vor der Installation der Blueprint anpassen, wie Gruppen zugeordnet werden. Klicken Sie auf **[!UICONTROL Weitere Informationen zu den in der Blueprint verfügbaren Gruppen finden Sie unter Gruppenbeschreibungen]**.
 
 Der Blueprint sucht nach dem Gruppennamen, um festzustellen, ob eine vorhandene Gruppe übereinstimmt. Bei der Suche wird zwischen Groß- und Kleinschreibung unterschieden, sodass die Namen exakt übereinstimmen müssen. Wenn keine vorhandenen Gruppen übereinstimmen, können Sie diese mit der Blueprint erstellen lassen.
 
-Abschnitt ![[!UICONTROL Gruppenzuordnung] &#x200B;](assets/Blueprints_GroupMapping.png)
+![[!UICONTROL Gruppenzuordnung] Abschnitt](assets/Blueprints_GroupMapping.png)
 
 1. Wenn eine Gruppe vorhanden ist, können Sie **[!UICONTROL Gruppe neu zuordnen]** und eine der folgenden Optionen auswählen:
 
    1. **[!UICONTROL Erstellen Sie eine neue Gruppe mit einem anderen Namen]** und geben Sie dann den Namen ein, der dieser Gruppe zugewiesen werden soll. Verweise auf die Gruppe in der Blueprint-Definition werden stattdessen dieser neuen Gruppe zugeordnet.
-   1. **[!UICONTROL Ersetzen Sie durch eine vorhandene Gruppe]** suchen Sie dann im Auswahlfeld nach einer Gruppe und wählen Sie sie aus.
+   1. **[!UICONTROL Ersetzen Sie durch eine vorhandene Gruppe]**, suchen Sie dann im Auswahlfeld nach einer Gruppe und wählen Sie sie aus.
 
       >[!NOTE]
       >
@@ -287,11 +287,11 @@ Abschnitt ![[!UICONTROL Gruppenzuordnung] &#x200B;](assets/Blueprints_GroupMappi
 1. Wenn keine Gruppe vorhanden ist, haben Sie folgende Möglichkeiten:
 
    1. Ändern Sie den vorgeschlagenen Gruppennamen, indem Sie ihn in das Textfeld eingeben.
-   1. Wählen Sie **[!UICONTROL Gruppe neu zuordnen]** und wählen Sie [!UICONTROL Mit vorhandener Gruppe ersetzen] aus. Suchen Sie dann im Auswahlfeld nach einer Gruppe und wählen Sie sie aus.
-   1. Wählen Sie **[!UICONTROL Gruppe neu zuordnen]** und wählen Sie **[!UICONTROL Einfügen unter einer vorhandenen Gruppe]** aus. Suchen Sie dann im Auswahlfeld nach einer Gruppe und wählen Sie sie aus. Diese Option erstellt eine neue Untergruppe unter der vorhandenen Gruppe.
+   1. Select **[!UICONTROL Gruppe neu zuordnen]** und [!UICONTROL Durch bestehende Gruppe ersetzen] auswählen, dann nach einer Gruppe suchen und diese im Auswahlfeld auswählen.
+   1. Select **[!UICONTROL Gruppe neu zuordnen]** und **[!UICONTROL Unter einer bestehenden Gruppe einfügen]** wählen, dann eine Gruppe im Auswahlfeld suchen und auswählen. Diese Option erstellt eine neue Untergruppe unter der vorhandenen Gruppe.
 
 >[!NOTE]
 >
 >Informationen zum Konfigurieren der Gruppen nach der Installation der Blueprint finden Sie unter [Nach der Installation einer Blueprint auszuführende Aktionen](../../administration-and-setup/blueprints/best-next-actions-after-install.md).
 
-Informationen zur Verwendung von Gruppen in [!DNL Workfront] finden Sie unter [Gruppen - Übersicht](../../administration-and-setup/manage-groups/groups-overview/groups.md).
+Informationen zur Verwendung von Gruppen in [!DNL Workfront] finden Sie in der [Gruppenübersicht](../../administration-and-setup/manage-groups/groups-overview/groups.md).

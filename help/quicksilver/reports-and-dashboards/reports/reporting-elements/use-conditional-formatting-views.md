@@ -102,13 +102,13 @@ Informationen zum Erstellen eines Berichts finden Sie unter [Erstellen eines Ber
 
    ODER
 
-   Klicken Sie **Neuer Bericht** und wählen Sie dann einen Objekttyp aus, um einen neuen Bericht zu erstellen.
+   Klicken Sie auf **Neuer Bericht** und wählen Sie dann einen Objekttyp aus, um einen neuen Bericht zu erstellen.
 
-1. (Bedingt) Wenn Sie einen vorhandenen Bericht bearbeiten, klicken Sie auf **Berichtsaktionen** und dann auf **Bearbeiten**.
+1. (Bedingt) Wenn Sie einen vorhandenen Bericht bearbeiten, klicken Sie auf **Berichtsaktionen** und anschließend auf **Bearbeiten**.
 
-1. Klicken Sie auf der **Spalten (Ansicht** auf eine vorhandene Spalte, um sie auszuwählen, oder klicken Sie auf **Spalte hinzufügen**, um eine Spalte zu erstellen.
-1. Wählen Sie **Feld „In dieser** anzeigen“ in der oberen linken Ecke von Report Builder das Feld aus, das Sie in der neuen Spalte anzeigen möchten.
-1. Klicken Sie **Erweiterte Optionen**.
+1. Klicken Sie auf der Registerkarte **Spalten (Ansicht)**, um eine vorhandene Spalte auszuwählen, oder klicken Sie auf **Spalte hinzufügen**, um eine Spalte zu erstellen.
+1. Wählen Sie im Feld **In dieser Spalte anzeigen** in der oberen linken Ecke von Report Builder das Feld aus, das Sie in der neuen Spalte anzeigen möchten.
+1. Klicken Sie auf **Erweiterte Optionen**.
 
 1. Geben Sie die folgenden Informationen an:
 
@@ -126,7 +126,7 @@ Informationen zum Erstellen eines Berichts finden Sie unter [Erstellen eines Ber
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Diese Spalte im Dashboard anzeigen</strong></td> 
-      <td>Wählen Sie dieses Feld aus, wenn die Spalte angezeigt werden soll, wenn der Bericht auf einem Dashboard platziert wird. Die Spalte wird immer angezeigt, wenn Sie den Bericht außerhalb eines Dashboards betrachten.</td> 
+      <td>Select verwendet dieses Feld, wenn die Spalte angezeigt werden soll, wenn der Bericht in einem Dashboard platziert wird. Die Spalte wird immer angezeigt, wenn Sie den Bericht außerhalb eines Dashboards betrachten.</td> 
      </tr> 
     </tbody> 
    </table>
@@ -139,10 +139,10 @@ Informationen zum Erstellen eines Berichts finden Sie unter [Erstellen eines Ber
    </note>
    -->
 
-1. Legen Sie im **Wenn:**-Abschnitt eine Bedingungsanweisung für die Spalte fest.
+1. Legen Sie im Abschnitt **Wenn:** eine Bedingungsanweisung für die Spalte fest.
 
    Beispiel: „Wenn der Prozentsatz der abgeschlossenen Aufgabe 50 (von Schreibweise abhängig) entspricht.“
-1. Geben Sie im Abschnitt **Feld wie folgt anzeigen** an, wie dieses Feld aussehen soll, wenn die oben definierte Bedingung erfüllt ist.
+1. Geben Sie im Abschnitt **Feld wie folgt anzeigen:** an, wie dieses Feld aussehen soll, wenn die oben definierte Bedingung erfüllt ist.
 
    Geben Sie die folgenden Informationen an:
 
@@ -152,36 +152,36 @@ Informationen zum Erstellen eines Berichts finden Sie unter [Erstellen eines Ber
     <tbody> 
      <tr> 
       <td role="rowheader"><strong>Textfarbe</strong></td> 
-      <td> <p>Wählen Sie mit dem Farbselektor die Farbe aus, in der der Text angezeigt werden soll.</p> <p><b>NOTIZ</b></p> <p> Wenn das Feld einen Hyperlink enthält, wird die Auswahl der Textfarbe nicht auf dieses Feld angewendet.</p> </td> 
+      <td> <p>Select : Die Farbe, in der der Text mithilfe der Farbauswahl angezeigt wird.</p> <p><b>NOTIZ</b></p> <p> Wenn das Feld einen Hyperlink enthält, wird die Auswahl der Textfarbe nicht auf dieses Feld angewendet.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Textformat</strong></td> 
-      <td>Auswählen, ob Text fett oder kursiv angezeigt werden soll.</td> 
+      <td>Select, ob Text fett oder kursiv angezeigt werden soll.</td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Textausrichtung</strong></td> 
-      <td>Wählen Sie aus, ob der Text innerhalb der Spalte rechts, zentriert oder links ausgerichtet werden soll.</td> 
+      <td>Select, ob der Text rechts, zentriert oder links in der Spalte ausgerichtet werden soll.</td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Hintergrund</strong></td> 
-      <td>Wählen Sie mit dem Farbselektor die Hintergrundfarbe für den Text aus.</td> 
+      <td>Select : Die Hintergrundfarbe für den Text mit dem Farbselektor.</td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Symbol anzeigen</strong></td> 
-      <td>Wählen Sie eines von 16 Symbolen aus, wenn Sie ein Symbol anstelle des tatsächlichen Werts für diese Spalte anzeigen möchten.</td> 
+      <td>Select von einem der 16 Symbole aus, wenn Sie ein Symbol anstelle des tatsächlichen Werts für diese Spalte anzeigen möchten.</td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Text anzeigen</strong></td> 
-      <td> <p>Wählen Sie diese Option aus, um eine benutzerdefinierte Beschriftung für diese Spalte anstelle des tatsächlichen Werts anzuzeigen. Geben Sie den Text an, der anstelle des Werts in dem entsprechenden Feld angezeigt werden soll.</p> <p><b>WICHTIG</b></p> <p>Wenn Sie <strong>Text anzeigen</strong> auswählen, können Sie den Text in dieser Spalte nicht inline bearbeiten.<br>Außerdem können Sie den Wert einer Vorgängerspalte nicht ändern, da sie eine integrierte Logik enthält.</p> </td> 
+      <td> <p>Select : Mit dieser Option zeigen Sie eine benutzerdefinierte Beschriftung für diese Spalte anstelle des tatsächlichen Werts an. Geben Sie den Text an, der anstelle des Werts in dem entsprechenden Feld angezeigt werden soll.</p> <p><b>WICHTIG</b></p> <p>Wenn Sie <strong>Text anzeigen</strong> auswählen, können Sie den Text in dieser Spalte nicht inline bearbeiten.<br>Außerdem können Sie den Wert einer Vorgängerspalte nicht ändern, da sie eine integrierte Logik enthält.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Auf die gesamte Zeile anwenden</strong></td> 
-      <td>Wählen Sie diese Option aus, um Einstellungen auf die gesamte Zeile anzuwenden, anstatt nur auf die ausgewählte Spalte Einstellungen anzuwenden.</td> 
+      <td>Select : Mit dieser Option werden Einstellungen auf die gesamte Zeile angewendet, anstatt nur auf die ausgewählte Spalte.</td> 
      </tr> 
     </tbody> 
    </table>
 
-1. Klicken Sie **Regel hinzufügen**.\
+1. Klicken Sie auf **Regel hinzufügen**.\
    Sie können derselben Spalte zusätzliche Regeln oder anderen Spalten Regeln hinzufügen.
 
    Regeln werden in der Reihenfolge angewendet, in der sie erstellt wurden. Sie werden kombiniert, überschreiben einander jedoch nicht, obwohl eine Spaltenregel Vorrang vor einer Zeilenregel in derselben Zelle hat.

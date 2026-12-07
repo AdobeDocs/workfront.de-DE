@@ -124,16 +124,16 @@ Wenn Sie die Benutzereinstellungen zurücksetzen, werden einige Einstellungen au
 | Gruppierungen | Auf Systemstandard zurückgesetzt <p>Vorhandene Gruppierungen werden nicht gelöscht. Sie können sie erneut auswählen.</p> |
 | Liste der letzten Elemente | Gelöscht |
 | Favoritenliste | unberührt |
-| Benutzervoreinstellungen | Auf Systemstandard zurückgesetzt <p>E-Mail-Benachrichtigungen werden auf die Systemstandardwerte zurückgesetzt. Die Standardbenachrichtigungen werden unter [Ereignisbenachrichtigungen in Adobe Workfront verfügbar](/help/quicksilver/administration-and-setup/manage-workfront/emails/event-notifications-available-in-wf.md) aufgeführt.</p> |
+| Benutzervoreinstellungen | Auf Systemstandard zurückgesetzt <p>E-Mail-Benachrichtigungen werden auf die Systemstandardwerte zurückgesetzt. Die Standardbenachrichtigungen sind in [Ereignisbenachrichtigungen aufgeführt, die in Adobe Workfront verfügbar sind](/help/quicksilver/administration-and-setup/manage-workfront/emails/event-notifications-available-in-wf.md).</p> |
 
 ## Benutzereinstellungen zurücksetzen
 
 {{step-1-to-setup}}
 
-1. Wählen Sie **Anmelden als** aus.
+1. Select **Melden Sie sich als** an.
 1. Geben Sie den Namen des Benutzers ein, dessen Voreinstellungen Sie zurücksetzen möchten, und klicken Sie auf den Namen, wenn er in der Dropdown-Liste angezeigt wird.
-1. Wählen Sie **Anmelden** aus.
-1. Fügen Sie im URL-Feld oben in Ihrem Webbrowser nach der `workfront` `/resetUser` hinzu.
+1. Select **Anmelden**.
+1. Fügen Sie im URL-Feld oben in Ihrem Webbrowser `/resetUser` nach `workfront` hinzu.
 
    >[!NOTE]
    >
@@ -141,9 +141,9 @@ Wenn Sie die Benutzereinstellungen zurücksetzen, werden einige Einstellungen au
    >
    >`https://experience.adobe.com/#/@company/so:(domain)-(environment)/workfront/resetUser`
 
-1. Drücken Sie **ENTER**.
+1. **Eingabetaste** drücken.
 
-1. Um alle Benutzereinstellungen zurückzusetzen, klicken Sie auf &quot;**&quot;**.
+1. Um alle Benutzereinstellungen zurückzusetzen, klicken Sie auf **Zurücksetzen**.
 
    ODER
 

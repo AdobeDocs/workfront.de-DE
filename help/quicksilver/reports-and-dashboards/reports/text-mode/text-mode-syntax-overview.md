@@ -35,7 +35,7 @@ Sie können die Benutzeroberfläche des Textmodus verwenden, um komplexere Ansic
 
 Informationen und Überlegungen zum Textmodus vor dem Start finden Sie unter [Übersicht über den Textmodus](../../../reports-and-dashboards/reports/text-mode/understand-text-mode.md).
 
-Eine vollständige Liste aller unserer berichtspflichtigen Felder und ihrer Attribute finden Sie im [API-Explorer](../../../wf-api/general/api-explorer.md).
+Eine vollständige Liste aller unserer berichtspflichtigen Felder und ihrer Attribute finden Sie im [API Explorer](../../../wf-api/general/api-explorer.md).
 
 Weitere Informationen zum Erstellen von Berichten im Textmodus, einschließlich Klassen, Videos und Tutorials, finden Sie im Abschnitt Lernen auf der Adobe Experience League-Website.
 
@@ -55,7 +55,7 @@ Im Folgenden finden Sie allgemeine Richtlinien zum Erstellen von Reporting- oder
   * Sie können ein -Objekt anzeigen, das drei Objekte vom Bericht entfernt ist, oder ein Listenobjekt in einer Ansicht.
   * Sie können in einer Gruppierungs-, Filter- oder benutzerdefinierten Eingabeaufforderung nicht auf Objekte verweisen, die mehr als zwei Objekte vom Hauptobjekt entfernt sind.
 
-  **Beispiel** Sie können den Namen oder die GUID des Portfolio-Verantwortlichen in einer Aufgabenansicht anzeigen:
+  **Beispiel:** Sie können den Namen oder die GUID des Portfolio-Verantwortlichen in einer Aufgabenansicht anzeigen:
 
   `valuefield=project:portfolio:ownerID`
 
@@ -67,7 +67,7 @@ Im Folgenden finden Sie allgemeine Richtlinien zum Erstellen von Reporting- oder
 
   Informationen zur Objekthierarchie in Workfront finden Sie unter:
 
-  * [Verstehen von Objekten in Adobe Workfront](../../../workfront-basics/navigate-workfront/workfront-navigation/understand-objects.md)
+  * [Objekte in Adobe Workfront verstehen](../../../workfront-basics/navigate-workfront/workfront-navigation/understand-objects.md)
   * [API Explorer](../../../wf-api/general/api-explorer.md)
 
 * Verwenden Sie nach Möglichkeit Platzhalter, um Ihre Berichte und Listen dynamischer zu gestalten und um zu vermeiden, dass sie für verschiedene Benutzer und ähnliche Timelines dupliziert werden.
@@ -88,7 +88,7 @@ Die Merkmale des Camel Case sind:
 * Die folgenden Wörter beginnen immer mit einem Großbuchstaben.
 * Zwischen den Wörtern gibt es keine Leerzeichen.
 
-**Beispiel** Um auf das tatsächliche Abschlussdatum eines Projekts zu verweisen, würde der Name des Felds, den Sie beim Erstellen von Berichtselementen im Textmodus verwenden würden, lauten
+**Beispiel:** Um auf das tatsächliche Abschlussdatum eines Projekts zu verweisen, würde der Name des Felds, den Sie beim Erstellen von Berichtselementen im Textmodus verwenden würden, wie folgt lauten
 
 `actualCompletionDate`
 
@@ -100,14 +100,14 @@ Die Syntax der unten aufgeführten Sätze von Reporting-Elementen weist beim Ers
 
   Informationen zu den Schlüsselzeilen von Codes für Ansichten und Gruppierungen beim Erstellen im Textmodus finden Sie unter:
 
-  * [Bearbeiten einer Ansicht im Textmodus](../../../reports-and-dashboards/reports/text-mode/edit-text-mode-in-view.md)
+  * [Ansicht im Textmodus bearbeiten](../../../reports-and-dashboards/reports/text-mode/edit-text-mode-in-view.md)
   * [Bearbeiten einer Gruppierung im Textmodus](../../../reports-and-dashboards/reports/text-mode/edit-text-mode-in-grouping.md)
 
 * Die Code- und Syntaxzeilen für Filter und benutzerdefinierte Eingabeaufforderungen sind ähnlich.
 
   Weitere Informationen finden Sie unter:
 
-  * [Bearbeiten eines Filters im Textmodus](../../../reports-and-dashboards/reports/text-mode/edit-text-mode-in-filter.md)
+  * [Filter im Textmodus bearbeiten](../../../reports-and-dashboards/reports/text-mode/edit-text-mode-in-filter.md)
   * [Hinzufügen eines Prompts zu einem Bericht](../../../reports-and-dashboards/reports/creating-and-managing-reports/add-prompt-report.md)
 
 ### Syntax für Ansichten und Gruppierungen
@@ -116,7 +116,7 @@ Die Codezeilen beim Erstellen von Ansichten und Gruppierungen sind ähnlich.
 
 Informationen zum Erstellen von Ansichten und Gruppierungen finden Sie in den folgenden Artikeln:
 
-* [Ansichten - Übersicht in Adobe Workfront](../../../reports-and-dashboards/reports/reporting-elements/views-overview.md)
+* [Überblick über Ansichten in Adobe Workfront](../../../reports-and-dashboards/reports/reporting-elements/views-overview.md)
 * [Überblick über Gruppierungen in Adobe Workfront](../../../reports-and-dashboards/reports/reporting-elements/groupings-overview.md)
 
 Die wichtigste Codezeile für eine Ansicht oder eine Gruppierung ist die Zeile, die das Objekt identifiziert, auf das in der Spalte der Ansicht oder in der Gruppierung verwiesen wird. Diese Codezeile kann mit `valuefield` oder `valueexpression` beginnen, je nachdem, ob dieses Feld ein direkter Verweis auf ein Workfront-Datenbankfeld oder eine Berechnung zwischen mehreren Feldern ist.
@@ -145,40 +145,40 @@ In der folgenden Tabelle sind die häufigsten Codezeilen in einer Ansicht oder G
 >
 >  `column.0.valuefield=name`
 >  
->  Informationen zur gemeinsamen Nutzung von Spalten finden Sie unter [Anzeigen: Zusammenführen von Informationen aus mehreren Spalten in einer gemeinsamen Spalte](../../../reports-and-dashboards/reports/custom-view-filter-grouping-samples/view-merge-columns.md).
+>  Informationen zur Freigabe von Spalten finden Sie unter [Anzeigen: Zusammenführungsinformationen aus mehreren Spalten in einer freigegebenen Spalte](../../../reports-and-dashboards/reports/custom-view-filter-grouping-samples/view-merge-columns.md).
 >
 
-#### Übersicht über die `Valuefield` für Ansichten und Gruppierungen
+#### Übersicht über die `Valuefield`-Syntax für Ansichten und Gruppierungen
 
 `Valuefield=` ist eine Schlüsselzeile von Code in Ansichten und Gruppierungen, die das Objekt identifiziert, auf das Sie direkt verweisen.
 
 Die Syntax für den direkten Verweis auf Felder ist für Gruppierungen und Ansichten identisch.
 
-Die folgenden Regeln gelten für den Verweis auf Workfront-Objekte mithilfe einer `valuefield`:
+Die folgenden Regeln gelten für den Verweis auf Workfront-Objekte mit einer `valuefield`-Zeile:
 
 * Verwenden Sie Groß-/Kleinschreibung, um direkt auf Felder zu verweisen.
 
-  **Beispiel** Verwenden Sie die folgende Zeile, um in einer Aufgabenansicht auf das tatsächliche Abschlussdatum der Aufgabe zu verweisen:
+  **Beispiel:** Um in einer Aufgabenansicht auf das tatsächliche Abschlussdatum der Aufgabe zu verweisen, verwenden Sie die folgende Zeile:
 
   `valuefield=actualCompletionDate`
 
 * Verwenden Sie Binnenmajuskeln und Doppelpunkte, um Felder für dasselbe Objekt zu trennen, die miteinander verknüpft sind.
 
-  **Beispiel** Verwenden Sie die folgende Zeile, um in einer Aufgabenansicht auf das geplante Abschlussdatum des Projekts zu verweisen:
+  **Beispiel:** Um in einer Aufgabenansicht auf das geplante Abschlussdatum des Projekts zu verweisen, verwenden Sie die folgende Zeile:
 
   `valuefield=project:plannedCompletionDate`
 
-  Weitere Informationen dazu, wie Objekte in der Workfront-Datenbank aufeinander verweisen, finden Sie unter [API-Explorer](../../../wf-api/general/api-explorer.md).
+  Informationen dazu, wie Objekte in der Workfront-Datenbank aufeinander verweisen, finden Sie im [API-Explorer](../../../wf-api/general/api-explorer.md).
 
 * Verwenden Sie beim Referenzieren eines benutzerdefinierten Felds den Namen des Felds genau so, wie er in der Benutzeroberfläche angezeigt wird.
 
-  **Beispiel** Verwenden Sie die folgende Zeile, um in einer Aufgabenansicht auf ein benutzerdefiniertes Feld des Projekts mit der Bezeichnung „Zusätzliche Details“ zu verweisen:
+  **Beispiel:** Um in einer Aufgabenansicht auf ein benutzerdefiniertes Feld des Projekts mit der Bezeichnung „Zusätzliche Details“ zu verweisen, verwenden Sie die folgende Zeile:
 
   `valuefield=project:Additional Details`
 
-#### Übersicht über die `Valueexpression` für Ansichten und Gruppierungen
+#### Übersicht über die `Valueexpression`-Syntax für Ansichten und Gruppierungen
 
-Sie können die `valuefield=` Codezeile beim Erstellen von Ansichten und Gruppierungen im Textmodus durch `valueexpression=` ersetzen, wenn Sie auf eine Berechnung zwischen zwei oder mehr Feldern verweisen möchten.
+Sie können die Codezeile `valuefield=` beim Erstellen von Ansichten und Gruppierungen im Textmodus durch `valueexpression=` ersetzen, wenn Sie auf eine Berechnung zwischen zwei oder mehr Feldern verweisen möchten.
 
 >[!TIP]
 >
@@ -188,18 +188,18 @@ Sie können die `valuefield=` Codezeile beim Erstellen von Ansichten und Gruppie
 
 Das Erstellen einer berechneten Gruppierung ähnelt dem Erstellen einer berechneten Spalte in einer Ansicht.
 
-Die folgenden Regeln gelten für den Verweis auf Workfront-Objekte mithilfe einer `valueexpression`:
+Die folgenden Regeln gelten für den Verweis auf Workfront-Objekte mit einer `valueexpression`-Zeile:
 
 * Verwenden Sie Groß-/Kleinschreibung, um Felder direkt zu referenzieren und jedes Feld in geschweifte Klammern einzuschließen.
 
-  **Beispiel:** Um das Feld „Aufgabenname“ in einer Aufgabenspalte mithilfe von &quot;`valueexpression`&quot; anzuzeigen, verwenden Sie die folgende Zeile:
+  **Beispiel:** Um das Feld „Aufgabenname“ mithilfe von `valueexpression` in einer Aufgabenspalte anzuzeigen, verwenden Sie die folgende Zeile:
 
   `valueexpression={name}`
 
 
 * Verwenden Sie Binnenmajuskeln und Punkte, um miteinander verknüpfte Felder voneinander zu trennen.
 
-  **Beispiel** Um den Namen eines Projekts in Verbindung mit dem Namen der Aufgabe in einem Aufgabenbericht anzuzeigen, verwenden Sie die folgenden Zeilen:
+  **Beispiel:** Um den Namen eines Projekts in Verbindung mit dem Namen der Aufgabe in einem Aufgabenbericht anzuzeigen, verwenden Sie die folgenden Zeilen:
 
   * In einer Ansicht:
 
@@ -209,7 +209,7 @@ Die folgenden Regeln gelten für den Verweis auf Workfront-Objekte mithilfe eine
 
     `group.0.valueexpression=CONCAT({project}.{name},' - ',{name})`
 
-  Weitere Informationen dazu, wie Objekte in der Workfront-Datenbank aufeinander verweisen, finden Sie unter [API-Explorer](../../../wf-api/general/api-explorer.md).
+  Informationen dazu, wie Objekte in der Workfront-Datenbank aufeinander verweisen, finden Sie im [API-Explorer](../../../wf-api/general/api-explorer.md).
 
 * Verwenden Sie beim Referenzieren eines benutzerdefinierten Felds die folgenden Regeln:
 
@@ -218,27 +218,27 @@ Die folgenden Regeln gelten für den Verweis auf Workfront-Objekte mithilfe eine
   * Schließen Sie das Feld in geschweiften Klammern ein.
   * Trennen Sie die mit dem Objekt verbundenen Felder durch Punkte.
 
-  **Beispiel:** Um das benutzerdefinierte Feld „Projekt Zusätzliche Details“ in einer Aufgabenansicht in einer Ausdruckszeile für Werte anzuzeigen, verwenden Sie die folgende Zeile:
+  **Beispiel:** Um das benutzerdefinierte Feld „Projekt Zusätzliche Details“ in einer Aufgabenansicht in einer Zeile mit einem Wert-Ausdruck anzuzeigen, verwenden Sie die folgende Zeile:
 
   `valueexpression={project}.{DE:Additional Details}`
 
-* Sie können einen Platzhalter in einem `valueexpression`, aber nicht in einer `valuefield` verwenden.
+* Sie können einen Platzhalter in einer `valueexpression`, aber nicht in einer `valuefield`-Zeile verwenden.
 
-  Informationen zu Platzhaltern finden Sie unter [Übersicht über Platzhalterfiltervariablen](../../../reports-and-dashboards/reports/reporting-elements/understand-wildcard-filter-variables.md).
+  Weitere Informationen zu Platzhaltern finden Sie unter Übersicht über Platzhalterfiltervariablen [](../../../reports-and-dashboards/reports/reporting-elements/understand-wildcard-filter-variables.md).
 
 
-#### `Valueformat` für Ansichten und Gruppierungen
+#### `Valueformat` Übersicht für Ansichten und Gruppierungen
 
-Die zweitwichtigste Codezeile in einer Ansicht oder Gruppierung ist die `valueformat=`. Dadurch wird Workfront mitgeteilt, in welchem Format der Wert zurückgegeben werden soll, den Sie in den `valuefield` oder `valueexpression` Zeilen angeben. Obwohl Sie verschiedene Formate für die `valueformat` verwenden können, empfehlen wir, bei der Verwendung von `valueexpression` immer den folgenden Wert zu verwenden:
+Die zweitwichtigste Codezeile in einer Ansicht oder Gruppierung ist die Zeile `valueformat=`. Dadurch wird Workfront mitgeteilt, in welchem Format der Wert zurückgegeben werden soll, den Sie in den Zeilen `valuefield` oder `valueexpression` angeben. Obwohl Sie verschiedene Formate für die `valueformat` Zeilen verwenden können, empfehlen wir, bei der Verwendung von `valueexpression` immer den folgenden Wert zu verwenden:
 
 `valueformat=HTML`
 
-Weitere `valueformat` finden Sie in den folgenden Artikeln:
+Weitere `valueformat`-Werte finden Sie auch in den folgenden Artikeln:
 
 * [Formatieren von Datumsangaben in Berichten im Textmodus](../../reports/text-mode/format-dates-in-text-mode-reports.md)
 * [Formatieren von Zahlen, Währungs- und Prozentwerten in Berichten im Textmodus](../../reports/text-mode/format-numbers-in-text-mode-reports.md)
 
-#### `width` für Ansichten
+#### `width` Übersicht für Ansichten
 
 `width=` ist die Codezeile, in der Sie die Breite jeder Spalte in Pixel angeben können. Workfront bietet eine empfohlene Breite für jedes Feld. Je nach Typ des Feldes und Format können Sie jedoch Anpassungen vornehmen.
 
@@ -250,13 +250,13 @@ Sie müssen die zusätzliche Code-Zeile `usewidths=true` verwenden, um die für 
 
 `usewidths=true`
 
-#### `stretch` für Ansichten
+#### `stretch` Übersicht für Ansichten
 
 Mit `stretch` wird ermittelt, welche Spalten zusätzlichen Platz belegen, der für die Ansicht nicht benötigt wird. Die Breite der Benutzeroberfläche des Arbeitsbereichs beträgt für typische Benutzende etwa 850 Pixel. Das bedeutet, dass eine Ansicht mit vier Spalten (jeweils 150 Pixel) 600 von 850 Pixeln einnimmt. Es gibt 250 zusätzliche Pixel in der Benutzeroberfläche, die zu den Spalten hinzugefügt werden, für die ein Ausdehnungsprozentsatz angegeben ist.
 
 Die Ausdehnung einer Spalte wird erzwungen, wenn Sie die zusätzliche Code-Zeile `usewidths=true` für mindestens eine der Spalten in der Ansicht verwenden.
 
-**Beispiel:** Verwenden Sie die folgenden Zeilen, um anzugeben, dass eine Spalte 70 % des leeren Bereichs in einer Ansicht verwenden könnte:
+**Beispiel:** Um anzugeben, dass eine Spalte 70 % des leeren Bereichs in einer Ansicht verwenden könnte, verwenden Sie die folgenden Zeilen:
 
 `stretch=70`
 
@@ -275,7 +275,7 @@ Informationen zum Erstellen von Filtern und benutzerdefinierten Eingabeaufforder
 * [Übersicht über Filter](../../../reports-and-dashboards/reports/reporting-elements/filters-overview.md)
 * [Hinzufügen eines Prompts zu einem Bericht](../../../reports-and-dashboards/reports/creating-and-managing-reports/add-prompt-report.md)
 
-Weitere Informationen zum Erstellen von Filtern im Textmodus finden Sie unter [Bearbeiten eines Filters im Textmodus](../../../reports-and-dashboards/reports/text-mode/edit-text-mode-in-filter.md).
+Informationen zum Erstellen von Filtern im Textmodus finden Sie unter [Bearbeiten eines Filters im Textmodus](../../../reports-and-dashboards/reports/text-mode/edit-text-mode-in-filter.md).
 
 Sie können die folgenden Elemente verwenden, um Filter und benutzerdefinierte Eingabeaufforderungen im Textmodus zu erstellen:
 
@@ -298,4 +298,4 @@ Sie können die folgenden Elemente verwenden, um Filter und benutzerdefinierte E
     >
     >Bei Anweisungs-Connectoren wird zwischen Groß- und Kleinschreibung unterschieden. „AND“ kann im Textmodus weggelassen werden.
 
-* Platzhalter, um Filter dynamischer zu gestalten und sie für die aktuelle Zeit oder den angemeldeten Benutzer anzupassen. Informationen zu Platzhaltern finden Sie unter [Übersicht über Platzhalterfiltervariablen](../../../reports-and-dashboards/reports/reporting-elements/understand-wildcard-filter-variables.md).
+* Platzhalter, um Filter dynamischer zu gestalten und sie für die aktuelle Zeit oder den angemeldeten Benutzer anzupassen. Weitere Informationen zu Platzhaltern finden Sie unter Übersicht über Platzhalterfiltervariablen [](../../../reports-and-dashboards/reports/reporting-elements/understand-wildcard-filter-variables.md).

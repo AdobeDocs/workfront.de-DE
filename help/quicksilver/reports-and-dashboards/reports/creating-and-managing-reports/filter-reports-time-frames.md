@@ -63,7 +63,7 @@ Sie können einen Bericht nach dem Zeitraum eines Datums filtern, das in einem O
   </tr> 
   <tr> 
    <td role="rowheader">Objektberechtigungen</td> 
-   <td> <p>Verwalten von Berechtigungen für einen Bericht</p></td> 
+   <td> <p>Berechtigungen für einen Bericht verwalten</p></td> 
   </tr> 
  </tbody> 
 </table>
@@ -84,11 +84,11 @@ Weitere Informationen zum Erstellen von Berichten finden Sie unter [Erstellen ei
 
 1. Klicken Sie oben links auf **Neuer Bericht** und wählen Sie dann den Berichtstyp aus, den Sie erstellen möchten.
 
-1. Wählen Sie auf der **Neuer Bericht** die Registerkarte **Filter** aus.
+1. Wählen Sie auf der Seite **Neuer Bericht** die Registerkarte **Filter** aus.
 
-1. Klicken Sie **Filterregel hinzufügen** und dann **Feld auswählen**.
+1. Klicken Sie auf **Filterregel hinzufügen**, dann auf **Select ein Feld hinzufügen**.
 
-1. Wählen **im Dialogfeld „Feld**&quot; die Option **Stunde** und dann **Eingabedatum**.
+1. Wählen Sie im Dialogfeld **Select a** die Option **Stunde** und dann **Eingabedatum** aus.
    ![Stundenbericht nach Zeitrahmen filtern](assets/qs-filtering-hour-report-by-timeframe-350x357.png)
 
 1. Wählen Sie in der angezeigten Dropdown-Liste eine der folgenden Optionen aus:
@@ -98,12 +98,12 @@ Weitere Informationen zum Erstellen von Berichten finden Sie unter [Erstellen ei
     <col> 
     <tbody> 
      <tr> 
-      <td role="rowheader">Gleich</td> 
+      <td role="rowheader">Gleich (Groß-/Kleinschreibung berücksichtigen)</td> 
       <td>Nachdem Sie diesen Modifikator ausgewählt haben, geben Sie das Datum an, an dem die Stunden eingegeben wurden.</td> 
      </tr>
 
    <tr> 
-      <td role="rowheader">Ungleich</td> 
+      <td role="rowheader">Ungleich (Groß-/Kleinschreibung berücksichtigen)</td> 
       <td>Nachdem Sie diesen Modifikator ausgewählt haben, geben Sie das Datum an, an dem die Stunden eingegeben wurden, um dieses Datum aus Ihrem Bericht auszuschließen. Der Bericht zeigt die in allen Datumsangaben protokollierten Stunden an. Erwarten Sie für das angegebene Datum.</td> 
      </tr>
 
@@ -134,12 +134,12 @@ Weitere Informationen zum Erstellen von Berichten finden Sie unter [Erstellen ei
 
    <tr> 
       <td role="rowheader">Null</td> 
-      <td>Wählen Sie diesen Modifikator, um nur Stunden anzuzeigen, in denen das Eingabedatum fehlt.</td> 
+      <td>Mit diesem Modifikator zeigt Select nur Stunden an, in denen das Eingabedatum fehlt.</td> 
      </tr>
 
    <tr> 
       <td role="rowheader">Nicht null</td> 
-      <td>Wählen Sie diesen Modifikator, um nur Stunden anzuzeigen, für die das Eingabedatum einen Wert aufweist.</td> 
+      <td>Select verwendet diesen Modifikator, um nur Stunden anzuzeigen, in denen das Eingabedatum einen Wert aufweist.</td> 
      </tr>
 
    </tbody> 

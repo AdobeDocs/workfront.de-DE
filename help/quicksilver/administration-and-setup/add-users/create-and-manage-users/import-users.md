@@ -36,7 +36,7 @@ ht-degree: 11%
 >
 >The procedure described on this page applies only to organizations that have not yet been onboarded to the Admin Console. If your organization has been onboarded to the Adobe Admin Console, you must perform this action through the Adobe Admin Console.
 >
->For instructions on editing a user's profile in the Adobe Admin Console, see the section "Add users" in the article [Bulk Upload Users](https://helpx.adobe.com/de/enterprise/using/bulk-upload-users.html) or contact your Adobe Admin Console Administrator.
+>For instructions on editing a user's profile in the Adobe Admin Console, see the section "Add users" in the article [Bulk Upload Users](https://helpx.adobe.com/enterprise/using/bulk-upload-users.html) or contact your Adobe Admin Console Administrator.
 >
 >For a list of procedures that differ based on whether your organization has been onboarded to the Adobe Admin Console, see [Administration differences between Adobe Workfront and Adobe Business Platform](../../../administration-and-setup/get-started-wf-administration/actions-in-admin-console.md).
 
@@ -67,7 +67,7 @@ Bevor Sie einen neuen Benutzer erstellen, stellen Sie zunächst sicher, dass Sie
    <td> <p>Sie müssen eine der folgenden Möglichkeiten haben:</p> 
     <ul> 
      <li> <p>Die Zugriffsebene des Systemadministrators. </li> 
-     <li> <p><b>Benutzer</b> Einstellung in Ihrer Zugriffsebene konfiguriert auf <b>Bearbeiten</b> Zugriff, mit <b>Erstellen</b> und mindestens einer der beiden <b>Benutzeradmin</b> Optionen unter <b>Optimieren Sie Ihre Einstellungen</b> <img src="assets/gear-icon-in-access-levels.png">. </p> <p>Wenn diese beiden Optionen <b>Benutzeradministrator (Gruppenbenutzer)) aktiviert </b>, müssen Sie Gruppenadministrator einer Gruppe sein, in der der Benutzer Mitglied ist.</p> </li> 
+     <li> <p><b>Benutzer</b>-Einstellung in Ihrer Zugriffsebene konfiguriert zum <b>Bearbeiten</b>-Zugriff, mit <b>Erstellen</b> und mindestens einer der beiden <b>Benutzeradministratoroptionen</b>, die unter <b>Optimieren Sie Ihre Einstellungen</b><img src="assets/gear-icon-in-access-levels.png"> aktiviert sind. </p> <p>Wenn <b>Benutzeradministrator (Gruppenbenutzer)</b> aktiviert ist, müssen Sie Gruppenadministrator einer Gruppe sein, bei der der Benutzer Mitglied ist.</p> </li> 
     </ul> </td> 
   </tr> 
  </tbody> 
@@ -81,15 +81,15 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
 {{step-1-to-users}}
 
-1. Klicken Sie auf **Dropdown** Pfeil „Neuer Benutzer“ und dann auf **Benutzer importieren**.
+1. Klicken Sie auf den Dropdownpfeil **Neuer Benutzer** und dann auf **Benutzer importieren**.
 
-1. Laden **im angezeigten** „Benutzer importieren“ die Beispieldatei herunter und aktualisieren Sie dann die Beispieldatei, um die persönlichen Informationen Ihrer eigenen Benutzer einzuschließen.
+1. Laden Sie im angezeigten Feld **Benutzer importieren** die Beispieldatei herunter und aktualisieren Sie dann die Beispieldatei, um die persönlichen Informationen Ihrer eigenen Benutzer einzuschließen.
 
    Jede Zeile enthält die folgenden Felder:
 
    * **Vorname**
    * **Nachname**
-   * **E-Mail-**
+   * **E-Mail-Adresse**
 
      E-Mail-Adressen müssen eindeutig sein.
 
@@ -97,7 +97,7 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
      Bei Zugriffsebenen wird zwischen Groß- und Kleinschreibung unterschieden.
 
-   * **SSO Anmelde-ID**
+   * **SSO-Anmelde-ID**
 
      Dieses Feld ist nur enthalten, wenn SSO in Ihrem System aktiviert ist. Sie müssen für jeden Benutzer die Federation ID in diesem Feld hinzufügen. Wenn Sie einen Benutzer über die Registerkarte Personen erstellen, können Sie ein Kennwort für den Benutzer einrichten, wenn Sie Benutzern die Anmeldung ohne SSO ermöglichen möchten. Die Importfunktion erlaubt es jedoch nicht, die SSO-ANMELDE-ID leer zu lassen.
 
@@ -105,10 +105,10 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
    Wenn Sie mit einer Zeile fertig sind, sollte sie wie folgt aussehen:
 
-   ![import-new-users.png](assets/importing-new-users.png)
+   ![importing-new-users.png](assets/importing-new-users.png)
 
 1. Speichern Sie die Datei an einem Speicherort auf Ihrer Workstation.
-1. Klicken Sie **Feld** Benutzer importieren **auf „Datei**&quot;.
+1. Klicken Sie auf **Datei auswählen** im Feld **Benutzer importieren**.
 
 1. Navigieren Sie zu und wählen Sie die Datei aus, die Sie gespeichert haben.
 
@@ -119,9 +119,9 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
 -->
 
-1. Klicken Sie **Importieren**.
+1. Klicken Sie auf **Importieren**.
 
-   Sie erhalten eine Bestätigungsmeldung am oberen Bildschirmrand, dass die Benutzer erfolgreich importiert wurden.
+   Sie erhalten oben im Bildschirm eine Bestätigungsmeldung, dass die Benutzer erfolgreich importiert wurden.
 
 >[!NOTE]
 >

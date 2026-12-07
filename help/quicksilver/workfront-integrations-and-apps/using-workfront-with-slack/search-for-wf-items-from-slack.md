@@ -1,8 +1,8 @@
 ---
 product-area: workfront-integrations
 navigation-topic: workfront-for-slack
-title: Suche nach [!DNL Adobe Workfront] Elementen aus [!DNL Slack]
-description: Sie können in [!DNL Slack] nach [!DNL Adobe Workfront] Elementen suchen, wenn die [!DNL Workfront] App in Ihrer Instanz von Slack installiert war.
+title: Nach [!DNL Adobe Workfront] Elementen aus [!DNL Slack] suchen
+description: Sie können in [!DNL Slack] nach [!DNL Adobe Workfront] Elementen suchen, wenn die [!DNL Workfront]-App in Ihrer Instanz von Slack installiert war.
 author: Becky
 feature: Workfront Integrations and Apps
 exl-id: 85821f21-d4fd-4f28-bd7a-0c109a4433a8
@@ -31,9 +31,9 @@ workflow-type: tm+mt
 source-wordcount: '219'
 ht-degree: 19%
 ---
-# Suche nach [!DNL Adobe Workfront] Elementen aus [!DNL Slack]
+# Nach [!DNL Adobe Workfront] Elementen aus [!DNL Slack] suchen
 
-Sie können in [!DNL Slack] nach [!DNL Adobe Workfront] Elementen suchen, wenn die [!DNL Workfront]-App in Ihrer Instanz von [!DNL Slack] installiert war.
+Sie können in [!DNL Slack] nach [!DNL Adobe Workfront] Elementen suchen, wenn die [!DNL Workfront]-App auf Ihrer Instanz von [!DNL Slack] installiert war.
 
 Weitere Informationen zum Konfigurieren von [!DNL Workfront] mit [!DNL Slack] finden Sie unter [Konfigurieren [!DNL Adobe Workfront] für [!DNL Slack]](../../workfront-integrations-and-apps/using-workfront-with-slack/configure-workfront-for-slack.md).
 
@@ -62,14 +62,14 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
 ## Voraussetzungen
 
-Bevor Sie nach [!DNL Workfront] Elementen in [!DNL Slack] suchen können, müssen Sie
+Bevor Sie in [!DNL Slack] nach [!DNL Workfront] Elementen suchen können, müssen Sie
 
-* Konfigurieren von [!DNL Workfront] für [!DNL Slack]\
+* [!DNL Workfront] für [!DNL Slack] konfigurieren\
    Anweisungen zum Konfigurieren von [!DNL Workfront for Slack] finden Sie unter [Konfigurieren [!DNL Adobe Workfront for Slack]](../../workfront-integrations-and-apps/using-workfront-with-slack/configure-workfront-for-slack.md).
 
-## Suche nach [!DNL Workfront] Elementen aus [!DNL Slack]:
+## Nach [!DNL Workfront] Elementen aus [!DNL Slack] suchen:
 
-1. Melden Sie sich bei Ihrer [!DNL Slack]-Instanz an und melden Sie sich von [!DNL Slack] aus bei [!DNL Workfront] an.\
+1. Melden Sie sich bei Ihrer [!DNL Slack]-Instanz an und melden Sie sich von [!DNL Slack] bei [!DNL Workfront] an.\
    Weitere Informationen zum Anmelden bei [!DNL Workfront] von [!DNL Slack] finden Sie im Abschnitt „Anmelden bei [!DNL Workfront] von [!DNL Slack]&quot; in [Zugriff [!DNL Adobe Workfront] von [!DNL Slack]](../../workfront-integrations-and-apps/using-workfront-with-slack/access-workfront-from-slack.md).
 
 1. Geben Sie in einem beliebigen Kanal einen der folgenden Befehle in das Feld Nachricht ein:
