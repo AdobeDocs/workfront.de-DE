@@ -230,7 +230,7 @@ Durch die Neukonfiguration der Legacy-[!DNL SharePoint]-Integration können Ihre
 
 1. Klicken Sie auf das Symbol **[!UICONTROL Hauptmenü]** ![Hauptmenü](/help/_includes/assets/main-menu-icon-left-nav.png) oben links in Workfront und dann auf das Symbol **[!UICONTROL Setup]** ![Setup](/help/_includes/assets/gear-icon-setup.png).
 1. Select **[!UICONTROL Dokumente]** im linken Navigationsbereich und anschließend **[!UICONTROL Cloud-Anbieter]** auswählen.
-1. Stellen Sie sicher, dass die Optionen **[!DNL SharePoint]** und **[!UICONTROL [!DNL SharePoint](Graph-API)]** aktiviert sind.
+1. Stellen Sie sicher, dass die Optionen **[!DNL SharePoint]** und **[!UICONTROL [!DNL SharePoint] (Graph-API)]** aktiviert sind.
 1. Klicken Sie auf **[!UICONTROL Speichern]**.
 1. Select **[!UICONTROL Dokumente]** im linken Navigationsbereich und anschließend **[!UICONTROL [!DNL SharePoint]Integration]** auswählen.
 1. Setzen Sie für alle vorhandenen Integrationen das Select-Häkchen links in der Liste und wählen Sie dann **[!UICONTROL Deaktivieren]**.
@@ -502,7 +502,7 @@ Benutzer mit [!UICONTROL Vollzugriff] verfügen über alle erforderlichen Berech
    <td> <p>Kann Listenelemente und Dokumente anzeigen, hinzufügen, aktualisieren und löschen</p> </td> 
   </tr> 
   <tr> 
-   <td role="rowheader"> <p>[!Nur UICONTROL-Ansicht]</p> </td> 
+   <td role="rowheader"> <p>[!UICONTROL Nur-Ansicht]</p> </td> 
    <td> <p>Kann Seiten, Listenelemente und Dokumente anzeigen (Dokumenttypen mit Server-seitigen Datei-Handlern können im Browser angezeigt, aber nicht heruntergeladen werden)</p> </td> 
   </tr> 
  </tbody> 
