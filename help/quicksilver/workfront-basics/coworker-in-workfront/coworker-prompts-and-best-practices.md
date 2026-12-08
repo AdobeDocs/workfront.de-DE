@@ -10,24 +10,20 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 58aec1c9c7dc45c5ecb6ad5d070a4e34b29c458c
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '2366'
+source-wordcount: '2332'
 ht-degree: 2%
 ---
 # CX Enterprise Coworker-Eingabeaufforderungen und Best Practices
 
 &lt;!—VERWENDEN SIE DIESE NICHT—Verweisen Sie stattdessen auf den Artikel MCP-Beispiel-Eingabeaufforderungen , stellen Sie sicher, dass er mit den neuesten Versionen von MCP aktualisiert wurde—>
 
->[!IMPORTANT]
->
->CX Enterprise Coworker ist derzeit nicht für Organisationen im Gesundheits- und Finanzwesen oder in einigen anderen Branchen mit sensiblen Daten verfügbar. KI-Assistent steht diesen Organisationen zur Verfügung. Weitere Informationen finden Sie unter [Übersicht über den KI-Assistenten](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
-
 Mit CX Enterprise Coworker können Sie natürliche Sprache verwenden, um mit Workfront Workflow und Workfront Planning zu interagieren.
 
 Coworker ist Teil von Adobe Experience Cloud Agent Orchestrator.
 
-Weitere Informationen zu Agent Orchestrator finden Sie unter [Adobe Experience Platform Agent Orchestrator &#x200B;](https://experienceleague.adobe.com/de/docs/experience-cloud-ai/experience-cloud-ai/agents/agent-orchestrator).
+Weitere Informationen zu Agent Orchestrator finden Sie unter [Adobe Experience Platform Agent Orchestrator](https://experienceleague.adobe.com/de/docs/experience-cloud-ai/experience-cloud-ai/agents/agent-orchestrator).
 
 ## Zugriffsanforderungen
 
@@ -41,7 +37,7 @@ Weitere Informationen zu Agent Orchestrator finden Sie unter [Adobe Experience P
  <tbody> 
   <tr> 
    <td role="rowheader">Adobe Workfront-Paket</td> 
-   <td> <p>Auswählen von, Prime oder Ultimate </p> </td> 
+   <td> <p>Select, Prime oder Ultimate </p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">Adobe Workfront-Lizenz</td> 
@@ -66,7 +62,7 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
 * Ihr Workfront-Administrator muss den KI-Assistenten für Ihr Unternehmen aktiviert haben.
 
-  Weitere Informationen finden Sie unter [Voraussetzungen für den KI-](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant)) im Artikel KI-Assistent - Übersicht.
+  Weitere Informationen finden Sie unter [Voraussetzungen für den KI-Assistenten](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant) im Artikel KI-Assistent - Übersicht.
 * Ihr Workfront-Administrator muss den KI-Assistenten für Ihre Zugriffsebene aktiviert haben.
 
   Weitere Informationen finden Sie unter [Aktivieren oder Deaktivieren des KI-Assistenten](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md).
@@ -109,15 +105,15 @@ Best Practices und Eingabeaufforderungen für diese allgemeinen Fähigkeiten fin
 
 Mitarbeiter können Anweisungen oder Referenzinformationen aus der Workfront-Dokumentation bereitstellen.
 
-Weitere Informationen zum Abrufen von Informationen aus der Workfront-Dokumentation finden [&#x200B; unter „Hilfe vom KI-Assistenten &#x200B;](/help/quicksilver/workfront-basics/ai-assistant/use-ai-to-retrieve-instructions.md).
+Weitere Informationen zum Abrufen von Informationen aus der Workfront-Dokumentation finden Sie unter [Hilfe vom KI-Assistenten abrufen](/help/quicksilver/workfront-basics/ai-assistant/use-ai-to-retrieve-instructions.md).
 
 Beispiel: Wie ändere ich den Aufgabendauer-Typ?
 
 ### Zusammenfassung von Projekten, Aufgaben und Problemen
 
-Mitarbeiter können Projekte, Aufgaben oder Probleme zusammenfassen<!--, or documents--> die in Workfront hochgeladen wurden.
+Mitarbeiter können Projekte, Aufgaben oder Probleme<!--, or documents--> zusammenfassen, die in Workfront hochgeladen wurden.
 
-Weitere Informationen zu Projekt-, Aufgaben- und Problemzusammenfassungen finden Sie unter [Zusammenfassen mit dem KI-Assistenten](/help/quicksilver/workfront-basics/ai-assistant/summarize-this.md).
+Weitere Informationen zu Projekt-, Aufgaben- und Problem-Zusammenfassungen finden Sie unter [Zusammenfassen mit dem KI-Assistenten](/help/quicksilver/workfront-basics/ai-assistant/summarize-this.md).
 
 Beispiel: Fassen Sie das Projekt Herbstkampagne 2026 zusammen.
 
@@ -290,12 +286,12 @@ Siehe Beispiel-Eingabeaufforderungen für Dokument- und Asset-Genehmigungen in d
 * Fügen Sie Sarah Chen und Miguel Alvarez als genehmigende Personen für das aktuelle Dokument hinzu.
 * Entfernen Jennifer Otto von dieser Genehmigung.
 * Alle entfernen, die keine Genehmigungsentscheidung getroffen haben.
-* Fügen Sie der Datei „spring-campaign.pdf“ einen neuen Schritt namens „Endprüfung“ hinzu.
-* Fügen Sie Mark und Sarah als genehmigende Personen und Phil als Prüferin bzw. Prüfer auf der zweiten Stufe der Winterkampagne hinzu.pdf
-* Geben Sie für die Winterkampagne.pdf der ersten Phase eine Frist für heute um 17 Uhr und für die abschließende Überprüfung eine Frist für morgen um 17 Uhr
-* Fügen Sie der Datei fall-campaign.png eine abschließende Prüfphase mit einer Frist bis Donnerstag um 17 Uhr hinzu und beziehen Sie Jim und Pam als genehmigende Personen sowie Oscar als Prüfer mit ein
-* Fügen Sie Mark Jones in der Datei fall-campaign.png zur ersten und letzten Phase als Prüferin bzw. Prüfer hinzu.
-* Lassen Sie uns eine mehrstufige Genehmigung für die fall-campaign.png mit 3 Phasen, 1 Design 2 Copywriting und 3 Legal erstellen. Für jede Phase brauche ich nur eine Entscheidung. Mike, Sally, Jane zu Design hinzufügen, Chris, Richard, Mark zu Copywriting und Phil, Tom und Sarah zu Legal.
+* Fügen Sie eine neue Phase in spring-campaign.pdf namens „Endprüfung“.
+* Fügen Sie Mark und Sarah als genehmigende Personen und Phil als Prüferin bzw. Prüfer auf der zweiten Stufe der winter-campaign.pdf hinzu.
+* Für die winter-campaign.pdf geben Sie der ersten Phase eine Frist für heute um 17 Uhr und der abschließenden Überprüfung eine Frist für morgen um 17 Uhr
+* Fügen Sie der fall-campaign.png eine abschließende Prüfphase mit einer Frist bis Donnerstag um 17 Uhr hinzu und schließen Sie Jim und Pam als genehmigende Personen sowie Oscar als Prüferin bzw. Prüfer ein
+* Fügen Sie Mark Jones auf der Website fall-campaign.png der ersten und letzten Phase als Prüfer hinzu.
+* Lassen Sie uns eine mehrstufige Genehmigung für die fall-campaign.png mit 3 Phasen, 1 Design 2 Copywriting und 3 Legal erstellen. Für jede Phase brauche ich nur eine Entscheidung. Mike, Sally, Jane and Design, Chris, Richard, Mark to Copywriting und Phil, Tom and Sarah to Legal.
 
 #### Erinnern von Stakeholdern an ein einzelnes Asset, das auf Überprüfung wartet
 

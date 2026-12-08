@@ -5,10 +5,10 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 08273a42d24aa68533cc5c2034a09e85e61e5627
+source-git-commit: 09f33910db3807bcee5701199224fcd96be6ed71
 workflow-type: tm+mt
-source-wordcount: '2723'
-ht-degree: 9%
+source-wordcount: '2796'
+ht-degree: 8%
 ---
 
 # Übersicht über die Version im ersten Quartal 2027
@@ -705,6 +705,18 @@ Der Desktop Proofing Viewer wurde auf Version 2.3.0 aktualisiert. Dieses Update 
 Informationen zum Herunterladen und Aktualisieren der Desktop Proofing Viewer finden Sie unter [Aktualisieren der Desktop Proofing Viewer](https://experienceleague.adobe.com/de/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer).
 
 ## Ankündigungen
+
+<!--
+becky check me: Draft announcement for the AI Assistant end of availability, based on the banner text in the AI Assistant articles. Confirm the wording and the date (April 15, 2027). Check whether Workfront Planning is affected and update the note as necessary.
+-->
+
+### AI Assistant wird nach dem 15. April 2027 nicht mehr verfügbar sein
+
+Ab September 2026 wechselt der KI-Assistent zu CX Enterprise Coworker, einer Gesprächsoberfläche zur Erledigung von Aufgaben. Der KI-Assistent ist nach dem 15. April 2027 nicht mehr verfügbar.
+
+Wenn Sie derzeit den KI-Assistenten verwenden, um Arbeiten zusammenzufassen, Informationen zu finden oder Hilfe zu erhalten, planen Sie, stattdessen vor diesem Datum einen Kollegen zu verwenden.
+
+Informationen zu Coworker finden Sie unter [Übersicht über CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
 
 ### Ideenraum für Workfront Planning jetzt in Open Beta verfügbar
 

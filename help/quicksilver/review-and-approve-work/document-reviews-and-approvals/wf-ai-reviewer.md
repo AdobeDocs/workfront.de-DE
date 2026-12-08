@@ -30,9 +30,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: bc354886dc8c2f1dae24513f1d74e800e19fb3ab
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '958'
+source-wordcount: '954'
 ht-degree: 4%
 ---
 # Erste Schritte mit dem Workfront AI Reviewer
@@ -53,7 +53,7 @@ Jeder Benutzer kann den KI-Reviewer zu einer Überprüfungs- und Genehmigungsanf
 * Ihr Unternehmen muss über GenStudio Foundation verfügen.
   * KI-Reviewer in Workfront bietet die in GenStudio Foundation verfügbaren Funktionen für Asset-Prüfungs- und Genehmigungs-Workflows. Sie müssen nicht direkt auf GenStudio Foundation zugreifen, um Ihre Arbeit abzuschließen. Ihr Zugriff auf GenStudio Foundation-Funktionen über AI Reviewer fällt unter die Bedingungen Ihres Workfront-Vertrags.
 * Adobe muss eine unterzeichnete Adobe Gen AI-Vereinbarung in der Datei haben.
-Weitere Informationen zur Unterzeichnung des Abkommens finden Sie unter [Unterzeichnung des Adobe Gen AI-Abkommens](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement).
+Weitere Informationen zum Unterzeichnen des Vertrags finden Sie unter [Unterschreiben des Adobe Gen AI-Vertrags](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
 * KI-Reviewer ist in Sandbox-Umgebungen nicht verfügbar.
 
 
@@ -83,7 +83,7 @@ Der Workfront AI Reviewer verwendet bei der Überprüfung Ihrer Inhalte die Mark
 Um Markenrichtlinien einzurichten, müssen Systemadministratoren:
 
 1. [Zugriff auf Markenberechtigungen gewähren](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-brands.md)
-1. [Erstellen und Verwalten von Marken für den KI-Reviewer](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/create-a-brand.md).
+1. [Erstellen und Verwalten von Marken für den KI-Prüfer](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/create-a-brand.md).
 
 
 ## Erstellen von KI-Prüfern
@@ -92,7 +92,7 @@ Sobald mindestens eine Marke eingerichtet ist, können Workfront-Administratoren
 
 * **Bild**: Dieser KI-Reviewer überprüft das Asset anhand der Image-Markenrichtlinien, die Sie in Workfront festgelegt haben. [!BADGE Beta]{type=Positive tooltip="Diese Funktion befindet sich derzeit in der Betaphase."}
   * Systemadministratoren müssen die Beta-Vereinbarung unterzeichnen, um diese Funktion zu aktivieren.
-* **Markensprache**: Der KI-Reviewer überprüft das Asset anhand der Markensprachrichtlinien, die Sie in Workfront eingerichtet haben.
+* **Markensprache**: Die KI-Überprüfenden überprüfen das Asset anhand der Markensprachrichtlinien, die Sie in Workfront eingerichtet haben.
 
 KI-Reviewer können dann Validierungsvorlagen und individuellen Überprüfungs- und Validierungsanfragen zugewiesen werden.
 
@@ -107,8 +107,8 @@ Der KI-Reviewer bewertet Inhalte je nach Richtlinientyp unterschiedlich: Bild od
 KI-Reviewer wertet aus:
 
 * **Komposition**: Fokus, Hintergrund, Zuschnitt, kreatives Framing
-* **Beleuchtung &amp; Stimmung**: Einsatz von Licht, Lebendigkeit, Optimismus
-* **Diversität und Inklusion**: Vertretung von Menschen (Rasse, Geschlecht, Alter, Fähigkeit)
+* **Beleuchtung und Stimmung**: Einsatz von Licht, Lebendigkeit, Optimismus
+* **Vielfalt und Inklusion**: Vertretung von Menschen (Rasse, Geschlecht, Alter, Fähigkeit)
 
 KI-Reviewer bewertet nicht:
 
@@ -116,19 +116,19 @@ KI-Reviewer bewertet nicht:
 * **Farbpalette**: Einhaltung der Markenfarben, Vermeidung nicht genehmigter Farben
 * **Typografie**: Schriftfamilie, Gewichtung, Abstand, Ausrichtung
 * **Illustrationsstil**: Konsistenz mit dem Illustrationsansatz der Marke
-* **Barrierefreiheit**: Kontrasttreue, Lesbarkeit
+* **Barrierefreiheit**: Kontrast-Compliance, Lesbarkeit
 
 ### Markenstimme
 
 KI-Reviewer wertet aus:
 
-* **Ton der Stimme**: Konversativ, klar, menschlich, mit Markenpersönlichkeit abgestimmt
+* **Tonfall der Stimme**: Konversativ, klar, menschlich, auf Markenpersönlichkeit abgestimmt
 * **Jargon/Formalität**: Vermeidung von Schlagwörtern, Elitismus oder übermäßiger Formalität
-* **Messaging**: Ermutigung, Ehrlichkeit, verantwortungsvolle Positionierung (z. B. für KI-Themen)
+* **Nachrichten**: Ermutigung, Ehrlichkeit, verantwortliche Positionierung (z. B. für KI-Themen)
 
 KI-Reviewer bewertet nicht:
 
-* **Legal/Compliance**: Markennutzung, Haftungsausschlüsse, Lokalisierungsregeln
+* **Rechtliche Hinweise/Konformität**: Markennutzung, Haftungsausschlüsse, Lokalisierungsregeln
 
 Eine Anleitung zum Erstellen von Markenrichtlinien, die den Bewertungen durch den KI-Reviewer entsprechen, finden Sie unter [Erstellen und Verwalten von Marken für den KI-Reviewer](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/create-a-brand.md).
 
@@ -144,7 +144,7 @@ Benutzer können KI-Reviewer zu Genehmigungsvorlagen hinzufügen, um automatisch
 
 Nach der Erstellung können Validierungsvorlagen auf Assets im Dokumentbereich eines Projekts, einer Aufgabe oder eines Problems angewendet werden.
 
-Weitere Informationen finden Sie unter [Erstellen einer Workflow-Vorlage für Genehmigungen für Dokumente](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/create-approval-template.md).
+Weitere Informationen finden Sie unter [Erstellen einer Validierungs-Workflow-Vorlage für Dokumente](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/create-approval-template.md).
 
 ![Vorlagenliste mit KI-Reviewern](assets/ai-review-templates.png)
 
@@ -155,17 +155,17 @@ Wenn Benutzer einzelne Prüfungs- und Genehmigungsanfragen erstellen, können si
 Weitere Informationen finden Sie unter [Erstellen eines Dokumentgenehmigungs-Workflows](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/manage-document-approvals/create-a-document-approval.md).
 
 
-![KI-Prüfer wurde der individuellen Genehmigungsanfrage hinzugefügt](assets/new-stage.png)
+![KI-Prüfer wurde zur individuellen Genehmigungsanfrage hinzugefügt](assets/new-stage.png)
 
 ## Anzeigen von KI-Prüfer-Bewertung und -Feedback
 
 Sekunden nach der Übermittlung der Prüfungs- und Genehmigungsanfrage mit einem KI-Reviewer sind die Punktzahl und das Feedback vom KI-Reviewer im Bedienfeld Dokumentzusammenfassung verfügbar - auch wenn andere Teilnehmer noch immer Prüfungs- und Entscheidungsfindungsprozesse durchführen.
 
-Genehmigungsinhaber erhalten außerdem eine E-Mail, die sie darüber informiert, dass eine Überprüfung des Assets abgeschlossen wurde. Klicken Sie in der E **Mail auf Zum Überprüfen wechseln** die Punktzahl und das Feedback in Workfront anzeigen.
+Genehmigungsinhaber erhalten außerdem eine E-Mail, die sie darüber informiert, dass eine Überprüfung des Assets abgeschlossen wurde. Klicken Sie in der E-Mail auf **Zur Überprüfung** wechseln und die Punktzahl und das Feedback in Workfront anzeigen.
 
 Der KI-Reviewer ist nicht als Entscheidungsträger im Überprüfungs- und Genehmigungs-Workflow vorgesehen. Es werden nur eine Bewertung und Empfehlungen bereitgestellt, um das Asset an den festgelegten Markenanforderungen auszurichten.
 
 Wenn das Asset nicht den Markenrichtlinien entspricht, kann der Kreative eine neue Version hochladen und der Genehmigungsinhaber kann eine zweite Überprüfungs- und Genehmigungsanfrage mit dem KI-Reviewer erstellen.
 
-Weitere Informationen zum Anzeigen von Bewertungen und Feedback finden Sie unter [Anzeigen von Bewertungen und Feedback von KI-Prüfern](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/view-ai-reviewer-feedback.md).
+Weitere Informationen zum Anzeigen von Scores und Feedback finden Sie unter [Anzeigen des Scores und Feedbacks von KI-Prüfern](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/view-ai-reviewer-feedback.md).
 

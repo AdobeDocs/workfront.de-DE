@@ -17,9 +17,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 36439072c82a799e02dc30103292c16a65a52a46
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '2681'
+source-wordcount: '2674'
 ht-degree: 2%
 ---
 # KI-Mitwirkende konfigurieren
@@ -110,7 +110,7 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
 * Ihr Unternehmen muss eine unterzeichnete Adobe Gen AI-Vereinbarung in der Datei haben.
 
-  Weitere Informationen finden Sie unter [Unterschreiben der Adobe Gen AI-Vereinbarung](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement) im Artikel KI-Assistent in Workfront.
+  Weitere Informationen finden Sie unter [Adobe Gen AI-Vereinbarung unterzeichnen](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
 * Sie müssen eine Marke in Workfront konfiguriert haben, bevor Sie sie für einen KI-Reviewer verwenden können.
 
   Anweisungen finden Sie unter [Erstellen und Verwalten von Marken für den KI-Prüfer](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/create-a-brand.md).

@@ -31,9 +31,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bc354886dc8c2f1dae24513f1d74e800e19fb3ab
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '627'
+source-wordcount: '623'
 ht-degree: 7%
 ---
 # Erstellen und Verwalten von Marken für KI-Prüfer
@@ -79,7 +79,7 @@ Weitere Details zu den Informationen in dieser Tabelle finden Sie unter [Zugriff
 * Ihr Unternehmen muss über GenStudio Foundation verfügen.
   * KI-Reviewer in Workfront bietet die in GenStudio Foundation verfügbaren Funktionen für Asset-Prüfungs- und Genehmigungs-Workflows. Sie müssen nicht direkt auf GenStudio Foundation zugreifen, um Ihre Arbeit abzuschließen. Ihr Zugriff auf GenStudio Foundation-Funktionen über AI Reviewer fällt unter die Bedingungen Ihres Workfront-Vertrags.
 * Adobe muss eine unterzeichnete Adobe Gen AI-Vereinbarung in der Datei haben.
-Weitere Informationen zur Unterzeichnung des Abkommens finden Sie unter [Unterzeichnung des Adobe Gen AI-Abkommens](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement).
+Weitere Informationen zum Unterzeichnen des Vertrags finden Sie unter [Unterschreiben des Adobe Gen AI-Vertrags](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
 
 
 ## Voraussetzungen
@@ -91,11 +91,11 @@ Weitere Informationen zur Unterzeichnung des Abkommens finden Sie unter [Unterze
 
 {{step-1-to-setup}}
 
-1. Navigieren Sie im linken Bereich zu **Überprüfen und**) > **Marken**.
-1. Klicken **oben rechts** Bildschirm auf „Marke hinzufügen“.
+1. Wechseln Sie im linken Bedienfeld zu **Überprüfen und genehmigen** > **Marken**.
+1. Klicken Sie oben rechts im Bildschirm auf **Marke hinzufügen**.
 1. Benennen Sie die Marke.
 1. Klicken Sie auf **PDF hochladen**, um Markendateien hochzuladen.
-   ![Marken-PDFs hochladen](assets/upload-PDF.png)
+   ![Marken-PDF hochladen](assets/upload-PDF.png)
 1. Klicken Sie auf **Fortfahren**.
 1. Laden Sie eine oder mehrere PDF-Dateien hoch, die Ihre Markenrichtlinien enthalten, und klicken Sie dann auf **Marke hinzufügen**.
 1. Überprüfen Sie nach dem Hochladen der Dateien die extrahierten Markenelemente, um sicherzustellen, dass sie mit Ihren Markenrichtlinien übereinstimmen.
@@ -104,21 +104,21 @@ Weitere Informationen zur Unterzeichnung des Abkommens finden Sie unter [Unterze
    >
    >Richtlinien werden mithilfe Ihrer -Dateien und der Technologie der generativen KI generiert und können ungenau sein. Lesen Sie die extrahierten Richtlinien auf fehlende oder falsche Details und bearbeiten Sie sie, bevor Sie diese Marke veröffentlichen.
 
-1. Klicken Sie abschließend auf **Veröffentlichen**, um die Marke für den KI-Reviewer verfügbar zu machen.
+1. Klicken Sie abschließend auf **Veröffentlichen**, um die Marke für den KI-Prüfer verfügbar zu machen.
 
 ## Manuelles Erstellen einer Marke
 
 {{step-1-to-setup}}
 
-1. Navigieren Sie im linken Bereich zu **Überprüfen und**) > **Marken**.
-1. Klicken **oben rechts** Bildschirm auf „Marke hinzufügen“.
+1. Wechseln Sie im linken Bedienfeld zu **Überprüfen und genehmigen** > **Marken**.
+1. Klicken Sie oben rechts im Bildschirm auf **Marke hinzufügen**.
 1. Benennen Sie die Marke.
-1. Klicken Sie **Manuell hinzufügen**, um eine Marke mit einzelnen Elementen zu erstellen.
+1. Klicken Sie auf **Manuell hinzufügen**, um eine Marke mit einzelnen Elementen zu erstellen.
 1. Füllen Sie die Markendetails nach Bedarf aus. Sie können die folgenden Elemente hinzufügen:
 
    <table>
     <tr>
-        <td>Verwendungszeitpunkt</td>
+        <td>Einsatzzweck</td>
         <td>Informieren Sie die Marketing-Fachleute darüber, wann diese Marke verwendet werden sollte.</td>
     </tr>
     <tr>
@@ -143,15 +143,15 @@ Weitere Informationen zur Unterzeichnung des Abkommens finden Sie unter [Unterze
     </tr>
     </table>
 
-   ![Manuelles Hinzufügen von Markenelementen](assets/brand-elements.png)
+   ![Markenelemente manuell hinzufügen](assets/brand-elements.png)
 
 
-1. Klicken Sie abschließend auf **Veröffentlichen**, um die Marke für den KI-Reviewer verfügbar zu machen.
+1. Klicken Sie abschließend auf **Veröffentlichen**, um die Marke für den KI-Prüfer verfügbar zu machen.
 
 
 ## Best Practices für das Schreiben von Markenrichtlinien
 
-Bevor Sie Ihre Richtlinien schreiben, lesen Sie [Was der KI-Reviewer bewertet](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/wf-ai-reviewer.md#what-ai-reviewer-evaluates) für die Richtlinientypen für Bilder und Markensprache. Richtlinien außerhalb dieser Bewertungsbereiche werden nicht bewertet.
+Bevor Sie Ihre Richtlinien schreiben, lesen Sie [Was der KI-Reviewer](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/wf-ai-reviewer.md#what-ai-reviewer-evaluates) für die Richtlinientypen für Bild und Markensprache bewertet. Richtlinien außerhalb dieser Bewertungsbereiche werden nicht bewertet.
 
 *  Schreiben Sie Markenrichtlinien, die messbare Kriterien beschreiben. Der KI-Reviewer wertet Inhalte wörtlich aus, sodass objektive Regeln konsistentere Ergebnisse liefern als subjektive.
 

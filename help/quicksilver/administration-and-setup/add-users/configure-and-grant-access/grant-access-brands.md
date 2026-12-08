@@ -17,9 +17,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: bc354886dc8c2f1dae24513f1d74e800e19fb3ab
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '722'
+source-wordcount: '718'
 ht-degree: 7%
 ---
 # Zugriff auf Markenberechtigungen gewähren
@@ -64,7 +64,7 @@ Weitere Details zu den Informationen in dieser Tabelle finden Sie unter [Zugriff
 * Ihr Unternehmen muss über GenStudio Foundation verfügen.
   * KI-Reviewer in Workfront bietet die in GenStudio Foundation verfügbaren Funktionen für Asset-Prüfungs- und Genehmigungs-Workflows. Sie müssen nicht direkt auf GenStudio Foundation zugreifen, um Ihre Arbeit abzuschließen. Ihr Zugriff auf GenStudio Foundation-Funktionen über AI Reviewer fällt unter die Bedingungen Ihres Workfront-Vertrags.
 * Adobe muss eine unterzeichnete Adobe Gen AI-Vereinbarung in der Datei haben.
-Weitere Informationen zur Unterzeichnung des Abkommens finden Sie unter [Unterzeichnung des Adobe Gen AI-Abkommens](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement).
+Weitere Informationen zum Unterzeichnen des Vertrags finden Sie unter [Unterschreiben des Adobe Gen AI-Vertrags](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
 
 ## &#x200B;1. Konfigurieren von Markenberechtigungen in der Admin Console
 
@@ -79,16 +79,16 @@ Die mit dem zugewiesenen Profil verknüpfte Berechtigung gibt allen Benutzenden 
 So weisen Sie ein Profil zu:
 
 1. Navigieren Sie zur neu erstellten Benutzergruppe.
-1. Klicken Sie auf **Registerkarte Zugewiesene** .
-1. Klicken Sie **Profil zuweisen**.
-1. Wählen Sie im Popup **Adobe GenStudio** aus der Produktliste aus und klicken Sie dann auf **Apply**.
-1. Wählen Sie das Profil **Adobe GenStudio Foundation Editors** aus.
+1. Klicken Sie auf die Registerkarte **Zugewiesene Produktprofile**.
+1. Klicken Sie auf **Profil zuweisen**.
+1. Wählen Sie im Popup **Adobe GenStudio** aus der Produktliste aus und klicken Sie dann auf **Anwenden**.
+1. Select Das Profil **Adobe GenStudio Foundation Editors**.
 1. Klicken Sie auf **Übernehmen**.
 1. Klicken Sie auf **Speichern**.
 
 ### Schritt 3: Benutzer zur Benutzergruppe hinzufügen
 
-Um Benutzern Berechtigungen zum Erstellen, Bearbeiten und Veröffentlichen von Marken zuzuweisen, fügen Sie sie der Benutzergruppe hinzu.
+Um Benutzern Berechtigungen zum Erstellen, Bearbeiten und Veröffentlichen von Marken zuzuweisen, fügen Sie sie zur Benutzergruppe hinzu.
 
 >[!NOTE]
 >
@@ -96,10 +96,10 @@ Um Benutzern Berechtigungen zum Erstellen, Bearbeiten und Veröffentlichen von M
 
 Hinzufügen von Benutzern:
 
-1. Navigieren Sie zu **Admin Console** > **Benutzer** > **Benutzergruppen**.
-1. Wählen Sie Ihre Benutzergruppe aus.
+1. Wechseln Sie zu **Admin Console** > **Benutzer** > **Benutzergruppen**.
+1. Select - Ihre Benutzergruppe.
 1. Benutzer nach Benutzernamen oder E-Mail-Adresse hinzufügen.
-1. Auswahl aus vorgeschlagenen Treffern für bestehende Benutzer.
+1. Select schlägt für bestehende Benutzer Übereinstimmungen vor.
 
 ### Schritt 4: Erstellen eines Brands-Projekts
 
@@ -107,9 +107,9 @@ Ein Projekt bietet einen Speicherort, an dem Benutzer Marken-Assets speichern k�
 
 Erstellen eines Projekts:
 
-1. Navigieren Sie zur Registerkarte **Datenspeicherung** in Admin Console.
+1. Navigieren Sie zur Registerkarte **Speicher** in Admin Console.
 1. Klicken Sie auf **Projekte**.
-1. Klicken Sie **Projekt erstellen**.
+1. Klicken Sie auf **Projekt erstellen**.
 1. Geben Sie im Popup den Projektnamen ein: **Adobe GenStudio Brands**.
 
    >[!IMPORTANT]
@@ -122,9 +122,9 @@ Erstellen eines Projekts:
 
 Fügen Sie die Benutzergruppe zum Brands-Projekt hinzu, damit sie auf Assets zugreifen und sie verwalten kann.
 
-1. Fügen Sie im **Zum Projekt**) die von Ihnen erstellte Benutzergruppe hinzu.
-1. Wählen Sie **Kann bearbeiten** aus.
-1. Klicken Sie **Einladen**.
+1. Fügen Sie im Popup **Zum Projekt einladen** die von Ihnen erstellte Benutzergruppe hinzu.
+1. Select **Kann** Berechtigungen bearbeiten.
+1. Klicken Sie auf **Einladen**.
 
 ### Ergebnis
 
@@ -144,14 +144,14 @@ So gewähren Sie Zugriff auf die Zugriffsebenen von Marken in Workfront:
 
 {{step-1-to-setup}}
 
-1. Klicken **im linken** auf „Zugriffsebenen“.
-1. Suchen Sie die Zugriffsebene, die Sie bearbeiten möchten, und klicken Sie dann auf das Bearbeitungssymbol ![Bearbeiten-Symbol](assets/edit-icon.png), um sie zu bearbeiten.
+1. Klicken Sie im linken Bedienfeld auf **Zugriffsebenen**.
+1. Suchen Sie die Zugriffsebene, die Sie bearbeiten möchten, und klicken Sie dann auf das Bearbeitungssymbol ![Bearbeitungssymbol](assets/edit-icon.png), um sie zu bearbeiten.
 
    ODER
 
-   Klicken Sie **Neue Zugriffsebene**, um eine neue Zugriffsebene zu erstellen. Weitere Informationen zum Erstellen von Zugriffsebenen finden Sie unter [Erstellen oder Ändern benutzerdefinierter Zugriffsebenen](../../../administration-and-setup/add-users/configure-and-grant-access/create-modify-access-levels.md).
-1. Scrollen Sie nach unten **Zusätzliche Einschränkungen festlegen** und wählen Sie dann **Benutzer dürfen auf Marken zugreifen** aus.
-   ![Einstellung „Zugriff auf Marken zulassen“](assets/access-for-brands.png)
+   Klicken Sie auf **Neue Zugriffsebene**, um eine neue Zugriffsebene zu erstellen. Weitere Informationen zum Erstellen von Zugriffsebenen finden Sie unter [Erstellen oder Ändern benutzerdefinierter Zugriffsebenen](../../../administration-and-setup/add-users/configure-and-grant-access/create-modify-access-levels.md).
+1. Scrollen Sie nach unten zu **Legen Sie zusätzliche Einschränkungen fest** und wählen Sie dann **Benutzern den Zugriff auf Marken erlauben**.
+   ![Einstellung für Zugriff auf Marken zulassen](assets/access-for-brands.png)
 1. Klicken Sie auf **Speichern**.
 
 Nachdem Sie Marken konfiguriert haben, können Sie einen KI-Reviewer erstellen, der Assets im Überprüfungs- und Genehmigungs-Workflow anhand der Markenrichtlinien überprüft. Weitere Informationen finden Sie unter [Konfigurieren von KI-Mitwirkenden](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md).
