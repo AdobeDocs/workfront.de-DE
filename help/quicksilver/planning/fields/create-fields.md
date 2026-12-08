@@ -32,13 +32,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
 source-wordcount: '6327'
 ht-degree: 1%
 ---
 <!--
-Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=de ??
+Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=en ??
 -->
 
 <!--
@@ -305,6 +305,12 @@ Weitere Informationen finden Sie unter [Felder aus Workfront importieren](/help/
     -->
    <!--
     * [Object](#object-field-type)
+    
+    <div class="preview">
+
+    * [Document](#document)
+
+    </div>
     -->
 
    >[!IMPORTANT]
@@ -521,7 +527,7 @@ Zahlenfeldtypen erfassen Informationen in einem Zahlenformat.
 
 1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Felder von Grund auf neu erstellen](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Zahl** aus.
 
-   ![Feldtyp &#x200B;](assets/number-field-type.png)
+   ![Feldtyp ](assets/number-field-type.png)
 1. Fügen Sie in die Registerkarte **Neues Feld** folgende Informationen ein:
 
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Datensatzseite angezeigt wird.
@@ -530,7 +536,7 @@ Zahlenfeldtypen erfassen Informationen in einem Zahlenformat.
    * <span class="preview">**Die Werte dieses Felds für alle Datensätze eindeutig machen**: Aktivieren Sie diese Einstellung, wenn alle Feldwerte für alle Datensätze dieses Typs eindeutig sein sollen. Wenn dieses Feld beispielsweise eine eindeutige Zahlenkennung wie Seriennummer speichert, muss die Nummer für jeden Datensatz eindeutig sein. Wenn das Feld in einen sekundären Datensatzbereich eines globalen Datensatztyps importiert wird, gilt die Feldbeschränkung auch im sekundären Arbeitsbereich. Die Werte sind jedoch nur auf Datensätze beschränkt, die zum selben Arbeitsbereich gehören. Beim Erstellen oder Bearbeiten von Datensätzen werden alle doppelten Werte mit einer Warnung hervorgehoben. Die Warnung gilt für alle Datensätze, unabhängig davon, wie Sie sie erstellen oder bearbeiten (manuell, durch Importieren, mithilfe eines Anfrageformulars oder mithilfe des Workfront MCP-Servers). </span>
 
    * **Genauigkeit**: Die Anzahl der Dezimalstellen, die Sie für das Feld aufzeichnen möchten. Sie können bis zu 6 Dezimalstellen anzeigen.
-   * **Negative Zahlen zulassen**: Wählen Sie diese Option aus, wenn Sie negative Zahlen in diesem Feld zulassen möchten. Diese Option ist standardmäßig deaktiviert.
+   * **Negative Zahlen zulassen**: Verwenden Sie diese Option, wenn Sie negative Zahlen in diesem Feld zulassen möchten. Diese Option ist standardmäßig deaktiviert.
    * **Feldzugriff**: Geben Sie die Berechtigungen an, die andere Benutzer für dieses Feld haben sollen.
 
    >[!NOTE]
@@ -561,7 +567,7 @@ Prozentuale Feldtypen erfassen Informationen in einem Zahlenformat, gefolgt von 
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Datensatzseite angezeigt wird.
    * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
    * **Genauigkeit**: Die Anzahl der Dezimalstellen, die Sie für das Feld aufzeichnen möchten. Sie können bis zu 6 Dezimalstellen anzeigen.
-   * **Negative Zahlen zulassen**: Verwenden Sie diese Option, wenn Sie negative Prozentwerte in diesem Feld zulassen möchten. Diese Option ist standardmäßig deaktiviert.
+   * **Negative Zahlen zulassen**: Wählen Sie diese Option aus, wenn Sie negative Prozentwerte in diesem Feld zulassen möchten. Diese Option ist standardmäßig deaktiviert.
 
      >[!NOTE]
      >
@@ -686,7 +692,7 @@ Weitere Informationen finden Sie unter Übersicht über [Formelfelder](/help/qui
    >
    >* Sie können auf ein Feld verweisen, das bis zu vier Felder (und Objekte) vom aktuellen Datensatztyp entfernt ist. Wenn Sie z. B. ein Formelfeld für eine Aktivitätsdatensatzart (1) erstellen und die Aktivität mit der Kampagnendatensatzart (2) verknüpft ist, die mit einem Workfront-Projekt (3) verbunden ist, können Sie in der Formel, die Sie für die Aktivitätsdatensatzart erstellen, auf das Budgetfeld (4) des Projekts verweisen.
    >
-   >![Beispiel für ein Formelprojekt: Vier Felder für Budget entfernt &#x200B;](assets/formula-example-project-budget-four-fields-removed.png)
+   >![Beispiel für ein Formelprojekt: Vier Felder für Budget entfernt ](assets/formula-example-project-budget-four-fields-removed.png)
    >
 
 1. (Optional) Klicken Sie auf **Maximieren**, um das Feld Formel in einem größeren Bereich zu öffnen.
@@ -716,7 +722,7 @@ Weitere Informationen finden Sie unter Übersicht über [Formelfelder](/help/qui
      >
      >Wenn das Ergebnis der Formel nicht mit dem ausgewählten Format übereinstimmt, wird im Feld an der Stelle, an der es angezeigt wird, eine Fehlermeldung angezeigt.
 
-1. &#x200B;
+1. 
    * Aktualisieren Sie das Feld **Feldzugriff**, um die Berechtigungen anzugeben, die andere Benutzer für dieses Feld haben sollen.
 
 1. Klicken Sie auf **Erstellen**.
@@ -744,7 +750,7 @@ Mit dem Feldtyp Personen können Sie einen Benutzer zu einem Datensatz hinzufüg
 1. Fügen Sie in die Registerkarte **Neues Feld** folgende Informationen ein:
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Datensatzseite angezeigt wird.
    * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
-   * **Mehrere Werte zulassen**: Wählen Sie diese Option aus, wenn Sie Benutzern das Hinzufügen mehrerer Benutzer zu diesem Feld ermöglichen möchten. Diese Option ist standardmäßig deaktiviert.
+   * **Mehrere Werte zulassen**: Select verwendet diese Option, wenn Sie Benutzern das Hinzufügen mehrerer Benutzer zu diesem Feld ermöglichen möchten. Diese Option ist standardmäßig deaktiviert.
 
    >[!NOTE]
    >
@@ -798,14 +804,14 @@ Mit dem Feldtyp Erstellungsdatum können Sie das Datum, an dem der Datensatz ers
 
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Datensatzseite angezeigt wird. <!--this might change and they might prepopulate it with "Created date"-->
    * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
-   * **Datumsformat**: Wählen Sie aus den folgenden Formaten:
+   * **Datumsformat**: Select in den folgenden Formaten:
 
      * **Gebietsschema**: Entspricht dem Gebietsschema Ihres Browsers.
      * **Standard**: 05/16/2023
      * **Lang**: 16. Mai 2023
      * **Europäisch**: 16/05/2023
      * **ISO**: 16.05.2023
-   * **Uhrzeit einschließen**: Wählen Sie diese Option aus, wenn Sie einen Zeitstempel einbeziehen möchten. Diese Option ist standardmäßig deaktiviert. Nach dem Speichern des Felds kann keine Zeit eingeschlossen werden.
+   * **Uhrzeit einbeziehen**: Select verwendet diese Option, wenn Sie einen Zeitstempel einbeziehen möchten. Diese Option ist standardmäßig deaktiviert. Nach dem Speichern des Felds kann keine Zeit eingeschlossen werden.
 
      Wählen Sie aus den folgenden Optionen aus:
 
@@ -847,14 +853,14 @@ Mit dem Feldtyp Datum der letzten Änderung können Sie einem Datensatz das Datu
 
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Datensatzseite angezeigt wird. <!--this might change and they might prepopulate it with "Created date"-->
    * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
-   * **Datumsformat**: Select in den folgenden Formaten:
+   * **Datumsformat**: Wählen Sie aus den folgenden Formaten:
 
      * **Gebietsschema**: Entspricht dem Gebietsschema Ihres Browsers.
      * **Standard**: 05/16/2023
      * **Lang**: 16. Mai 2023
      * **Europäisch**: 16/05/2023
      * **ISO**: 16.05.2023
-   * **Uhrzeit einbeziehen**: Select verwendet diese Option, wenn Sie einen Zeitstempel einbeziehen möchten. Diese Option ist standardmäßig deaktiviert. Nach dem Speichern des Felds kann keine Zeit eingeschlossen werden.
+   * **Uhrzeit einschließen**: Wählen Sie diese Option aus, wenn Sie einen Zeitstempel einbeziehen möchten. Diese Option ist standardmäßig deaktiviert. Nach dem Speichern des Felds kann keine Zeit eingeschlossen werden.
 
      Wählen Sie aus den folgenden Optionen aus:
 
@@ -949,8 +955,31 @@ Der Wert eines Datensatz-ID-Feldes kann nicht manuell geändert werden.
 
    Das neue Feld vom Typ Datensatz-ID wird als Spalte zum Datensatztyp hinzugefügt und seine Werte werden mit einem alphanumerischen Wert vorausgefüllt.
 
+<!--
+<div class="preview">
 
+## Document
 
+You can use the Document field type to store and attach documents to records. 
+
+(************add something about the limits - how many documents, what kind/ format are allowed*************)
+ 
+1. Start creating a field as described in the section [Create fields from scratch](#create-fields-from-scratch) in this article, then select the **Document** field type.
+ 
+(************add screen shot************ )
+
+1. Add the following information in the **New field** tab:
+
+     * **Name**: The name of the field, as it will appear in a table or the record page. 
+     * **Description**: Additional information about the field. The description of a field displays when you hover over the field's column in a table, or when you click the information icon next to the field name in the record's details page.
+     * **Field access**: Indicate the permissions you want other users to have to this field.
+    
+1. Click **Create**.
+
+    The new Record ID-type field is added as a column to the record type and its values are prefilled with an alpha-numeric value. 
+
+</div>
+-->
 <!--
 
 ## Object field type

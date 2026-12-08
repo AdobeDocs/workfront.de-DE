@@ -1,9 +1,9 @@
 ---
-title: Konfigurieren der [!DNL SharePoint]
+title: Integration mit [!DNL SharePoint] konfigurieren
 user-type: administrator
 product-area: system-administration;workfront-integrations;setup
 navigation-topic: administrator-integrations
-description: Sie können [!DNL Workfront] mit [!DNL SharePoint] Online integrieren und Benutzern die Möglichkeit geben, innerhalb von Workfront zu [!DNL SharePoint]-Dokumenten zu navigieren, sie zu verlinken und hinzuzufügen. Die bereitgestellte Funktionalität ist mit der anderer [!DNL Workfront]-Dokumentintegrationen vergleichbar.
+description: Sie können [!DNL Workfront] mit [!DNL SharePoint] Online integrieren und Benutzern die Möglichkeit geben, zu [!DNL SharePoint] Dokumenten in Workfront zu navigieren, sie zu verknüpfen und hinzuzufügen. Die bereitgestellte Funktionalität ist mit der anderer [!DNL Workfront] Dokumentintegrationen vergleichbar.
 author: Becky
 feature: System Setup and Administration, Workfront Integrations and Apps, Digital Content and Documents
 role: Admin
@@ -40,12 +40,12 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: fff5e72b80bf72d3da5648dcce2109c518beb741
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '1811'
+source-wordcount: '1936'
 ht-degree: 2%
 ---
-# [!DNL SharePoint] konfigurieren
+# Integration mit [!DNL SharePoint] konfigurieren
 
 <!--Audited: 12/2023-->
 
@@ -55,21 +55,21 @@ ht-degree: 2%
 
 >[!IMPORTANT]
 >
->Die neue [!DNL SharePoint]-Integration wurde mit der Version 22.3 (Juli 2022) in die Produktion übernommen.
+>Die neue [!DNL SharePoint]-Integration wurde mit Version 22.3 (Juli 2022) für die Produktion freigegeben.
 >
->* Obwohl Ihre Benutzer weiterhin auf Dokumente zugreifen können, die über die alte [!DNL SharePoint]-Integration verknüpft sind, können sie keine Dokumente über diese verknüpfen. Sie müssen die neue [!DNL SharePoint]-Integration verwenden, um Dokumente aus SharePoint zu verknüpfen.
+>* Obwohl Ihre Benutzer weiterhin auf Dokumente zugreifen können, die über die veraltete Integration [!DNL SharePoint] verknüpft sind, können sie keine Dokumente über diese Integration verknüpfen. Sie müssen die neue [!DNL SharePoint]-Integration verwenden, um Dokumente aus SharePoint zu verknüpfen.
 >
 >* Wenn Sie keine ältere SharePoint-Integration konfiguriert haben, können Sie sie nicht hinzufügen. Sie müssen die neue SharePoint-Integration verwenden, um Dokumente mit SharePoint zu verknüpfen.
 >
 >* Die neue SharePoint-Integration muss möglicherweise nicht von einem Administrator konfiguriert werden. Sie kann auch von einzelnen Benutzern eingerichtet werden. Um jedoch einen reibungslosen Übergang zur neuen SharePoint-Integration sicherzustellen, muss ein Workfront-Administrator einige kleine Änderungen an den Einstellungen im Bereich &quot;Workfront-Setup“ vornehmen.
 >
->    Weitere Informationen und Anweisungen finden Sie unter [Konfigurieren der Legacy-SharePoint-Integration für den kontinuierlichen Zugriff auf &#x200B;](#configure-the-legacy-sharepoint-integration-for-continued-access-to-documents) in diesem Artikel.
+>    Informationen und Anweisungen finden Sie unter [Konfigurieren der veralteten SharePoint-Integration für den fortgesetzten Zugriff auf Dokumente](#configure-the-legacy-sharepoint-integration-for-continued-access-to-documents) in diesem Artikel.
 >    
->* Es wird empfohlen, dass Benutzer Dokumente verknüpfen, die derzeit über die alte [!DNL SharePoint]-Integration über die neue Integration verknüpft sind.
+>* Es wird empfohlen, dass Benutzer Dokumente verknüpfen, die derzeit über die veraltete Integration [!DNL SharePoint] über die neue Integration verknüpft sind.
 >    
 >    Anweisungen zum Verknüpfen von Dokumenten finden Sie unter [Verknüpfen von Dokumenten aus externen Anwendungen](../../documents/adding-documents-to-workfront/link-documents-from-external-apps.md).
 
-Sie können [!DNL Workfront] mit [!DNL SharePoint Online] integrieren und Benutzern die Möglichkeit geben, innerhalb von Workfront zu [!DNL SharePoint]-Dokumenten zu navigieren, sie zu verknüpfen und hinzuzufügen. Die bereitgestellte Funktionalität ist mit der anderer [!DNL Workfront]-Integrationen vergleichbar, z. B. [!DNL Google Drive], [!DNL Box] und [!DNL Dropbox].
+Sie können [!DNL Workfront] mit [!DNL SharePoint Online] integrieren und Benutzern die Möglichkeit geben, zu [!DNL SharePoint] Dokumenten in Workfront zu navigieren, sie zu verknüpfen und hinzuzufügen. Die bereitgestellte Funktionalität ist mit der anderer [!DNL Workfront] Integrationen vergleichbar, z. B. [!DNL Google Drive], [!DNL Box] und [!DNL Dropbox].
 
 Diese Integration ist nur mit [!DNL SharePoint Online] kompatibel. On-Premise-Instanzen von [!DNL SharePoint] werden nicht unterstützt.
 
@@ -106,63 +106,82 @@ Sie müssen über alle erforderlichen Zugriffsrechte in [!DNL SharePoint] verfü
 
 ## Verknüpfen von Dokumenten über die neue SharePoint-Integration
 
-Einzelne Benutzer können Dokumente über die neue [!DNL SharePoint]-Integration verknüpfen. Für die Integration ist keine Administratorkonfiguration erforderlich. Stattdessen meldet sich der Benutzer beim Verknüpfen eines Dokuments bei seinem [!DNL Microsoft]-Konto an, wodurch die Integration auf Dokumente zugreifen kann, die im [!DNL SharePoint] des Benutzers verfügbar sind.
+Einzelne Benutzer können Dokumente über die neue [!DNL SharePoint]-Integration verknüpfen. Für die Integration ist keine Administratorkonfiguration erforderlich. Stattdessen meldet sich der Benutzer beim Verknüpfen eines Dokuments bei seinem [!DNL Microsoft]-Konto an, wodurch die Integration auf Dokumente zugreifen kann, die in [!DNL SharePoint] des Benutzers verfügbar sind.
 
-Wenn ein(e) Benutzende(r) zum ersten Mal die [!DNL Workfront] [!DNL SharePoint]-Integration mit seinem/ihrem [!DNL SharePoint] Konto verbindet, erkennt er/sie entweder alle Berechtigungen an, die [!DNL Workfront] bei der Interaktion mit seinem/ihrem [!UICONTROL SharePoint]-Konto verwendet, und stimmt ihnen zu, oder er/sie kann Berechtigungen von seinem/ihrem Microsoft-Administrator(in) anfordern. Mit Leseberechtigungen können [!DNL Workfront] Dateien auf [!DNL SharePoint] anzeigen und darauf zugreifen, und mit Schreibberechtigungen kann der Benutzer Dateien in [!DNL SharePoint] hochladen.
+Wenn ein(e) Benutzende(r) zum ersten Mal die [!DNL Workfront] [!DNL SharePoint]-Integration mit seinem/ihrem [!DNL SharePoint]-Konto verbindet, erkennt er/sie alle Berechtigungen an, die [!DNL Workfront] bei der Interaktion mit seinem/ihrem [!UICONTROL SharePoint]-Konto verwendet, und stimmt ihnen zu, oder kann Berechtigungen von seinem/ihrem Microsoft-Administrator(in) anfordern. Leseberechtigungen ermöglichen es [!DNL Workfront], Dateien auf [!DNL SharePoint] zu sehen und darauf zuzugreifen, und Schreibberechtigungen ermöglichen es dem Benutzer, Dateien in [!DNL SharePoint] hochzuladen.
 
 ![SharePoint-Berechtigungen](assets/sharepoint-permissions.png)
 
-Anweisungen zum Verknüpfen von Dokumenten über die neue [!DNL SharePoint] finden Sie unter [Verknüpfen eines externen Dokuments mit [!DNL Workfront]](../../documents/adding-documents-to-workfront/link-documents-from-external-apps.md#link-an-external-document-to-workfront)
+Anweisungen zum Verknüpfen von Dokumenten über die neue [!DNL SharePoint]-Integration finden Sie unter [Verknüpfen eines externen Dokuments mit [!DNL Workfront]](../../documents/adding-documents-to-workfront/link-documents-from-external-apps.md#link-an-external-document-to-workfront)
 
 >[!NOTE]
 >
 >* Je nach Microsoft-Konfiguration des Unternehmens wird Benutzenden möglicherweise eine Seite „Genehmigung erforderlich“ anstelle einer Seite „Berechtigungen angefordert“ angezeigt. In diesem Fall können die Benutzer diese Seite verwenden, um anzufordern, dass der Microsoft-Administrator des Unternehmens Berechtigungen für die SharePoint-Integration erteilt.
 >
->* Eine [!DNL SharePoint]-Integration kann eine Verbindung zu einer einzelnen [!DNL SharePoint]-Instanz herstellen. Daher kann ein Benutzer eine Integration für eine [!DNL SharePoint] einrichten, aber keine Integration für eine zweite [!DNL SharePoint] einrichten, selbst wenn er über Berechtigungen für und Dokumente auf der zweiten [!DNL SharePoint] verfügt.
+>* Eine [!DNL SharePoint]-Integration kann eine Verbindung zu einer einzelnen [!DNL SharePoint]-Instanz herstellen. Daher kann ein Benutzer eine Integration für eine [!DNL SharePoint] einrichten, aber keine Integration für eine zweite [!DNL SharePoint] einrichten, selbst wenn er über Berechtigungen für und Dokumente für die zweite [!DNL SharePoint] verfügt.
 >
->* Ein Benutzer hat über die [!DNL Workfront] [!DNL SharePoint]-Integration Zugriff auf dieselben Sites, Sammlungen, Ordner, Unterordner und Dateien wie in seinem [!DNL SharePoint].
+>* Ein Benutzer hat über die [!DNL Workfront] [!DNL SharePoint]-Integration Zugriff auf dieselben Sites, Sammlungen, Ordner, Unterordner und Dateien wie in seinem [!DNL SharePoint]-Konto.
 
 ### Dokumente aus SharePoint verknüpfen
 
-Anweisungen zum Verknüpfen von Dokumenten in SharePoint über die neue [!DNL SharePoint] finden Sie unter [Verknüpfen eines externen Dokuments mit [!DNL Workfront]](../../documents/adding-documents-to-workfront/link-documents-from-external-apps.md#link-an-external-document-to-workfront).
+Anweisungen zum Verknüpfen von Dokumenten aus SharePoint über die neue [!DNL SharePoint]-Integration finden Sie unter [Verknüpfen eines externen Dokuments mit [!DNL Workfront]](../../documents/adding-documents-to-workfront/link-documents-from-external-apps.md#link-an-external-document-to-workfront).
 
 ### Senden von Dokumenten an SharePoint
 
 So senden Sie ein Dokument an SharePoint:
 
-1. Klicken Sie auf das **Senden an**-Symbol ![Senden an](assets/send-to-icon.png) und wählen Sie SharePoint (Graph API) aus.
+1. Klicken Sie auf das Symbol **Senden an**![Senden an](assets/send-to-icon.png) und wählen Sie SharePoint (Graph API) aus.
 1. (Optional) Suchen Sie in der Suchleiste nach der Site oder dem Ordner, an die bzw. den Sie das Dokument senden möchten.
-1. Wählen Sie die Site oder den Ordner aus der Liste aus.
+1. Select : Die Site oder der Ordner aus der Liste.
 
-   * Websites sind mit dem Symbol ![Site](assets/site-icon.png) gekennzeichnet.
+   * Websites sind mit dem Symbol ![Website](assets/site-icon.png) gekennzeichnet.
 
-   * Ordner werden mit ![Ordnersymbol](assets/folder-icon.png) gekennzeichnet.
+   * Ordner sind mit dem Symbol ![Ordner](assets/folder-icon.png) gekennzeichnet.
 
    * Dateien sind nicht mit einem Symbol gekennzeichnet.
 
 1. Klicken Sie auf **Speichern**.
 
+## Hinzufügen einer neuen SharePoint-Integration
+
+1. Klicken Sie auf das Symbol **[!UICONTROL Hauptmenü]** ![Hauptmenü](/help/_includes/assets/main-menu-icon-left-nav.png) oben links in Workfront und dann auf das Symbol **[!UICONTROL Setup]** ![Setup](/help/_includes/assets/gear-icon-setup.png).
+1. Select **[!UICONTROL Dokumente]** im linken Navigationsbereich und anschließend **[!UICONTROL [!DNL SharePoint]Integration]** auswählen.
+1. Klicken Sie auf **SharePoint-Integration hinzufügen**.
+
+Das Feld SharePoint-Integration wird geöffnet.
+
+1. Aktualisieren Sie die folgenden Felder:
+
+* **Name**: Geben Sie Ihrer SharePoint-Integration einen Namen.
+* **SharePoint-Hostinstanz**: Fügen Sie eine SharePoint-Hostinstanz ohne Protokoll hinzu. Beispiel: `mycompany.sharepoint.com`.
+* **Azure-Zugriffsdomäne**: Die Domain `*.onmicrosoft.com`, die erstellt wurde, als Sie sich für Ihre Office 365-Site angemeldet haben.
+* Authentifizierung über Websitesammlungen: Websitesammlung, die für die Authentifizierung verwendet wird, für die alle Benutzer Verwaltungsberechtigungen besitzen. Beispiel: `/sites/attaskAuthenticate`.
+* **SharePoint-Client-ID**: SharePoint-Client-ID, die bei der Registrierung von Workfront bei SharePoint empfangen wurde.
+* **SharePoint-Client-Geheimnis**: SharePoint-Client-Geheimnis wurde bei der Registrierung von Workfront bei SharePoint empfangen.
+
+1. Klicken Sie auf **Bestätigen**.
+
 ## Anzeigen und Verwalten der SharePoint-Integration
 
-So zeigen Sie die [!DNL SharePoint] Integrationen Ihres Unternehmens an und verwalten sie:
+So zeigen Sie die [!DNL SharePoint]-Integrationen Ihres Unternehmens an und verwalten sie:
 
-1. Klicken Sie auf **[!UICONTROL Hauptmenü]**-Symbol ![Hauptmenü](/help/_includes/assets/main-menu-icon-left-nav.png) in der linken oberen Ecke von Workfront und klicken Sie dann auf **[!UICONTROL Setup]** ![Setup-Symbol](/help/_includes/assets/gear-icon-setup.png).
-1. Wählen Sie **[!UICONTROL linken Navigationsbereich]** Dokumente“ und dann **[!UICONTROL [!DNL SharePoint]Integration aus]**.
+1. Klicken Sie auf das Symbol **[!UICONTROL Hauptmenü]** ![Hauptmenü](/help/_includes/assets/main-menu-icon-left-nav.png) oben links in Workfront und dann auf das Symbol **[!UICONTROL Setup]** ![Setup](/help/_includes/assets/gear-icon-setup.png).
+1. Select **[!UICONTROL Dokumente]** im linken Navigationsbereich und anschließend **[!UICONTROL [!DNL SharePoint]Integration]** auswählen.
 
    Eine Liste der [!DNL SharePoint] Integrationen Ihres Unternehmens wird angezeigt.
 
 1. (Optional) Um eine [!DNL SharePoint]-Integration zu bearbeiten, aktivieren Sie das Kontrollkästchen daneben und klicken Sie dann auf **[!UICONTROL Bearbeiten]** in der blauen Leiste am unteren Bildschirmrand.
-1. (Optional) Um eine [!DNL SharePoint]-Integration zu deaktivieren, aktivieren Sie das Kontrollkästchen daneben und klicken **[!UICONTROL auf &quot;]**&quot; in der blauen Leiste am unteren Bildschirmrand.
+1. (Optional) Um eine [!DNL SharePoint]-Integration zu deaktivieren, aktivieren Sie das Kontrollkästchen daneben und klicken Sie dann unten auf dem Bildschirm in der blauen Leiste auf **[!UICONTROL Deaktivieren]**.
 
-## Informationen zu Sicherheit, Zugriff und Autorisierung für die [!DNL SharePoint] Integration
+## Informationen zu Sicherheit, Zugriff und Autorisierung für die Integration [!DNL SharePoint]
 
 ### Authentifizierung und Autorisierung
 
-[!DNL Workfront] verwendet OAuth2, um ein Zugriffstoken und ein Aktualisierungstoken abzurufen. Dieses Zugriffstoken wird für die Autorisierung in allen [!DNL SharePoint] Bereichen verwendet.
+[!DNL Workfront] verwendet OAuth2, um ein Zugriffs-Token und ein Aktualisierungs-Token abzurufen. Dieses Zugriffs-Token wird für die Autorisierung mit allen [!DNL SharePoint] Bereichen verwendet.
 
 ### Zugriff und Berechtigungen
 
-Wenn ein(e) Benutzende(r) zum ersten Mal ein Dokument zu [!DNL Workfront] von [!DNL SharePoint] hinzufügt, wird er/sie auf die Seite Angeforderte Berechtigungen weitergeleitet, wo er/sie Berechtigungen für seine/ihre SharePoint-Integration erteilen kann.
+Wenn ein(e) Benutzende(r) [!DNL SharePoint] zum ersten Mal ein Dokument zu [!DNL Workfront] hinzufügt, wird er/sie auf die Seite mit den angeforderten Berechtigungen weitergeleitet, wo er/sie Berechtigungen für seine/ihre SharePoint-Integration erteilen kann.
 
 >[!NOTE]
 >
@@ -172,59 +191,59 @@ Die folgenden Berechtigungen werden angefordert:
 
 | Zugriff | Grund |
 | --- | --- |
-| Vollständiger Zugriff auf Ihre Dateien | Ermöglicht [!DNL Workfront] den Zugriff auf die Dateien eines Benutzers, um Assets zu verknüpfen. Wenn Dokumente von [!DNL Workfront] an [!DNL SharePoint] gesendet werden, benötigt [!DNL Workfront] Zugriff, um das Asset zu erstellen. |
+| Vollständiger Zugriff auf Ihre Dateien | Ermöglicht [!DNL Workfront] den Zugriff auf Dateien eines Benutzers, um Assets zu verknüpfen. Wenn Dokumente von [!DNL Workfront] an [!DNL SharePoint] gesendet werden, erfordert [!DNL Workfront] Zugriff, um das Asset zu erstellen. |
 | Elemente in allen Websitesammlungen lesen | Ermöglicht [!DNL Workfront] das Lesen von Assets, um die Benutzernavigation zu aktivieren. |
 | Bearbeiten oder Löschen von Elementen in allen Websitesammlungen | Ermöglicht [!DNL Workfront] das Erstellen von Assets in Sites und Websitesammlungen. Der Löschvorgang wird nur verwendet, wenn nach erfolglosen Verknüpfungsversuchen eine Bereinigung durchgeführt wird. |
 | Beibehalten des Zugriffs auf Daten, auf die Sie Zugriff erteilt haben | Ermöglicht [!DNL Workfront] das Generieren eines Aktualisierungs-Tokens. |
-| Anmelden und Benutzerprofil lesen | Ermöglicht [!DNL Workfront] die Verwendung des Zugriffstokens für das Handeln des Benutzers über den OAuth2-Anmeldefluss. |
+| Anmelden und Benutzerprofil lesen | Ermöglicht [!DNL Workfront], das Zugriffstoken über den OAuth2-Anmeldefluss im Namen des Benutzers zu handeln. |
 
 * Dieser Zugriff wird vom Benutzer bei der ersten Verwendung der Integration gewährt und kann jederzeit widerrufen werden.
-* Die für diese Integration angeforderten Berechtigungen sind **delegiert** Berechtigungen.
+* Die für diese Integration angeforderten Berechtigungen sind **delegierte** Berechtigungen.
 * [!DNL Workfront] fordert den Mindestzugriff an, der zum Ausführen von Vorgängen in der Integration erforderlich ist.
-* Der Zugriff auf das Anzeigen, Bearbeiten oder Löschen eines mit [!DNL SharePoint] verknüpften [!DNL Adobe Workfront]-Dokuments basiert auf dem Zugriff des Benutzers in [!DNL Workfront]. Allerdings erfordert jedes Navigieren, Herunterladen oder Bearbeiten einer [!DNL SharePoint] Datei oder eines Ordners Zugriff auf [!DNL SharePoint], und der Zugriff auf diese Aktionen wird von [!DNL SharePoint] gesteuert.
-* Benutzer können Miniaturansichten anzeigen und eine Vorschau von Bildern anzeigen, die aus [!DNL SharePoint] bezogen wurden, und können Datei- und Ordnernamen in [!DNL SharePoint] sehen, ohne sich bei [!DNL SharePoint] anzumelden.
+* Der Zugriff zum Anzeigen, Bearbeiten oder Löschen eines [!DNL Adobe Workfront] mit [!DNL SharePoint] verknüpften Dokuments basiert auf dem Zugriff des Benutzers in [!DNL Workfront]. Für das Navigieren, Herunterladen oder Bearbeiten einer Datei oder eines Ordners vom Typ [!DNL SharePoint] ist jedoch der Zugriff auf [!DNL SharePoint] erforderlich, und der Zugriff auf diese Aktionen wird von [!DNL SharePoint] gesteuert.
+* Benutzer können Miniaturansichten und Vorschaubilder aus [!DNL SharePoint] anzeigen und Datei- und Ordnernamen in [!DNL SharePoint] sehen, ohne sich bei [!DNL SharePoint] anzumelden.
 * Das Zugriffstoken eines Benutzers wird nur verwendet, wenn der Benutzer offline ist und ein anderer Benutzer den Inhalt eines Ordners anzeigt, der mit [!DNL Workfront] verknüpft ist. Mit dem Zugriffstoken wird ermittelt, ob Dokumente im Ordner hinzugefügt, entfernt oder bearbeitet wurden.
 
 ### Sicherheit
 
 Die gesamte Kommunikation zwischen [!DNL Workfront] und [!DNL SharePoint] erfolgt über HTTPS, wodurch die Informationen verschlüsselt werden.
 
-[!DNL Workfront] speichert, kopiert oder dupliziert keine Daten aus [!DNL SharePoint]. Die einzige Ausnahme besteht darin, dass [!DNL Workfront] Miniaturansichten aus [!DNL SharePoint] speichert, die in der Listenansicht und in der Vorschau angezeigt werden sollen.
+[!DNL Workfront] speichert, kopiert oder dupliziert keine Daten von [!DNL SharePoint]. Die einzige Ausnahme besteht darin, dass [!DNL Workfront] Miniaturen von [!DNL SharePoint] speichert, die in der Listenansicht und in der Vorschau angezeigt werden sollen.
 
 Wenn ein Asset zuerst in [!DNL Workfront] hochgeladen und dann an [!DNL SharePoint] gesendet wurde, behält [!DNL Workfront] die Daten für die erste Datei bei, da Benutzer eine frühere Version eines [!DNL Workfront]-Dokuments herunterladen können. Wenn ein Dokument in [!DNL SharePoint] erstellt wurde, speichert [!DNL Workfront] diese Dateidaten nicht.
 
-## Konfigurieren der Legacy [!DNL SharePoint]-Integration für den kontinuierlichen Zugriff auf Dokumente
+## Konfigurieren der Legacy-[!DNL SharePoint]-Integration für den kontinuierlichen Zugriff auf Dokumente
 
-Um sicherzustellen, dass Ihre Benutzerinnen und Benutzer weiterhin über die alte [!DNL SharePoint]-Integration Zugriff auf Dokumente haben, die mit Workfront verknüpft sind, müssen Sie den Zugriff auf die alte [!DNL SharePoint]-Integration neu konfigurieren und den SharePoint-Client-Geheim-Code auf dem neuesten Stand halten.
+Um sicherzustellen, dass Ihre Benutzerinnen und Benutzer weiterhin über die alte [!DNL SharePoint]-Integration Zugriff auf mit Workfront verknüpfte Dokumente haben, müssen Sie den Zugriff auf die alte [!DNL SharePoint]-Integration neu konfigurieren und den SharePoint-Client-Geheimnis auf dem neuesten Stand halten.
 
-* [Zugriff auf die Legacy- [!DNL SharePoint]  neu konfigurieren](#reconfigure-access-to-the-legacy-sharepoint-integration)
-* [Konfigurieren des Client-Geheimnisses für den kontinuierlichen Zugriff auf die Legacy- [!DNL SharePoint] &#x200B;](#configure-the-client-secret-for-continued-access-to-the-legacy-sharepoint-integration)
+* [Zugriff auf die Legacy [!DNL SharePoint] -Integration neu konfigurieren](#reconfigure-access-to-the-legacy-sharepoint-integration)
+* [Konfigurieren Sie das Client-Geheimnis für den kontinuierlichen Zugriff auf die Legacy [!DNL SharePoint] integration.](#configure-the-client-secret-for-continued-access-to-the-legacy-sharepoint-integration)
 
-### Zugriff auf die alte [!DNL SharePoint]-Integration neu konfigurieren
+### Zugriff auf die veraltete [!DNL SharePoint]-Integration neu konfigurieren
 
 Durch die Neukonfiguration der Legacy-[!DNL SharePoint]-Integration können Ihre Benutzer auf Dokumente zugreifen, die über die Legacy-[!DNL SharePoint]-Integration verknüpft sind, während gleichzeitig sichergestellt wird, dass Ihre Benutzer keine neuen Dokumente über diese Integration verknüpfen können.
 
 >[!NOTE]
 >
-> * Die alte [!DNL SharePoint]-Integration trägt die Bezeichnung &quot;[!DNL SharePoint]&quot;.
-> * Die neue [!DNL SharePoint]-Integration trägt die Bezeichnung &quot;[!UICONTROL [!DNL SharePoint] (Graph API)].
+> * Die veraltete Integration [!DNL SharePoint] trägt die Bezeichnung &quot;[!DNL SharePoint]&quot;.
+> * Die neue Integration [!DNL SharePoint] trägt die Bezeichnung &quot;[!UICONTROL [!DNL SharePoint] (Graph-API)]&quot;.
 
-1. Klicken Sie auf **[!UICONTROL Hauptmenü]**-Symbol ![Hauptmenü](/help/_includes/assets/main-menu-icon-left-nav.png) in der linken oberen Ecke von Workfront und klicken Sie dann auf **[!UICONTROL Setup]** ![Setup-Symbol](/help/_includes/assets/gear-icon-setup.png).
-1. Wählen Sie **[!UICONTROL linken Navigationsbereich]** Dokumente“ und dann **[!UICONTROL Cloud-Anbieter]** aus.
-1. Stellen Sie sicher, dass die Optionen **[!DNL SharePoint]** und **[!UICONTROL [!DNL SharePoint] (Graph API)]** beide aktiviert sind.
+1. Klicken Sie auf das Symbol **[!UICONTROL Hauptmenü]** ![Hauptmenü](/help/_includes/assets/main-menu-icon-left-nav.png) oben links in Workfront und dann auf das Symbol **[!UICONTROL Setup]** ![Setup](/help/_includes/assets/gear-icon-setup.png).
+1. Select **[!UICONTROL Dokumente]** im linken Navigationsbereich und anschließend **[!UICONTROL Cloud-Anbieter]** auswählen.
+1. Stellen Sie sicher, dass die Optionen **[!DNL SharePoint]** und **[!UICONTROL [!DNL SharePoint](Graph-API)]** aktiviert sind.
 1. Klicken Sie auf **[!UICONTROL Speichern]**.
-1. Wählen Sie **[!UICONTROL linken Navigationsbereich]** Dokumente“ und dann **[!UICONTROL [!DNL SharePoint]Integration aus]**.
-1. Aktivieren Sie das Kontrollkästchen links in der Liste für alle vorhandenen Integrationen und klicken Sie dann auf **[!UICONTROL Deaktivieren]**.
+1. Select **[!UICONTROL Dokumente]** im linken Navigationsbereich und anschließend **[!UICONTROL [!DNL SharePoint]Integration]** auswählen.
+1. Setzen Sie für alle vorhandenen Integrationen das Select-Häkchen links in der Liste und wählen Sie dann **[!UICONTROL Deaktivieren]**.
 
 
 
-### Konfigurieren des Client-Geheimnisses für den kontinuierlichen Zugriff auf die alte [!DNL SharePoint]-Integration
+### Konfigurieren Sie das Client-Geheimnis für den weiteren Zugriff auf die Legacy-[!DNL SharePoint]-Integration.
 
-Ihr [!DNL SharePoint]-Client-Geheimnis läuft einmal im Jahr ab. Um den kontinuierlichen Zugriff auf die Dokumente in Ihrer alten [!DNL SharePoint]-Integration sicherzustellen, müssen Sie das [!DNL SharePoint]-Client-Geheimnis auf dem neuesten Stand halten.
+Ihr [!DNL SharePoint]-Client-Geheimnis läuft einmal im Jahr ab. Um den kontinuierlichen Zugriff auf die Dokumente in Ihrer alten [!DNL SharePoint]-Integration sicherzustellen, müssen Sie ihr [!DNL SharePoint]-Client-Geheimnis auf dem neuesten Stand halten.
 
 >[!IMPORTANT]
 >
-> Da [!DNL SharePoint] Client-Geheimnisse von [!DNL Microsoft] verarbeitet werden, können sich Funktionen und Verfahren des Client-Geheimnisses je nach Aktualisierungen der von [!DNL Microsoft] vorgenommenen [!DNL SharePoint] ändern. In der [!DNL Microsoft] Dokumentation finden Sie immer die neuesten Informationen zu Verfahren und Funktionen in [!DNL SharePoint].
+> Da [!DNL SharePoint] Client-Geheimnisse von [!DNL Microsoft] verarbeitet werden, können sich Funktionen und Verfahren des Client-Geheimnisses je nach Aktualisierungen von [!DNL SharePoint] durch [!DNL Microsoft] ändern. Die neuesten Informationen zu Verfahren und Funktionen in [!DNL SharePoint] finden Sie immer in der Dokumentation zu [!DNL Microsoft].
 
 <!--
 1. Go to the site that your [!DNL SharePoint] integration uses. This may be a site that you created when setting up the integrations, or it may be your organization's root site.
@@ -232,13 +251,13 @@ Ihr [!DNL SharePoint]-Client-Geheimnis läuft einmal im Jahr ab. Um den kontinui
 1. Add `/_layouts/15/appregnew.aspx` to the end of the URL in the search bar at the top of your browser window.
 -->
 
-1. Generieren Sie ein neues Client-Geheimnis, wie unter [Ersetzen eines ablaufenden Client-Geheimnisses in einem Add [!DNL SharePoint] In“ &#x200B;](https://docs.microsoft.com/en-us/sharepoint/dev/sp-add-ins/replace-an-expiring-client-secret-in-a-sharepoint-add-in#generate-a-new-secret).
+1. Generieren Sie ein neues Client-Geheimnis, wie unter [Ersetzen eines ablaufenden Client-Geheimnisses in einem [!DNL SharePoint] Add-in](https://docs.microsoft.com/en-us/sharepoint/dev/sp-add-ins/replace-an-expiring-client-secret-in-a-sharepoint-add-in#generate-a-new-secret) beschrieben.
 1. Kopieren Sie dieses Client-Geheimnis an einen sicheren Speicherort.
 1. Melden Sie sich bei [!DNL Workfront] als Administrator an.
-1. Klicken Sie in Workfront oben links auf **[!UICONTROL Hauptmenü]**-Symbol ![Hauptmenü](/help/_includes/assets/main-menu-icon-left-nav.png) und dann auf **[!UICONTROL Setup]** ![Setup-Symbol](/help/_includes/assets/gear-icon-setup.png).
-1. Klicken Sie im linken Bedienfeld auf **[!UICONTROL Dokumente]** > **[!UICONTROL [!DNL SharePoint]-Integration]**.
-1. Klicken Sie auf die [!DNL SharePoint] Integration, die Sie aktualisieren möchten, und dann auf **[!UICONTROL Bearbeiten]**.
-1. Suchen Sie im Bearbeitungsfenster den **Verbindungsinformationen** und geben Sie dann das neue Client-Geheimnis in das Feld **[!UICONTROL SharePoint-Client-Geheimnis]** ein.
+1. Klicken Sie in Workfront links oben auf das Symbol **[!UICONTROL Hauptmenü]** ![Hauptmenü](/help/_includes/assets/main-menu-icon-left-nav.png) und dann auf das Symbol **[!UICONTROL Setup]** ![Setup](/help/_includes/assets/gear-icon-setup.png).
+1. Klicken Sie im linken Bedienfeld auf **[!UICONTROL Dokumente]** > **[!UICONTROL [!DNL SharePoint]Integration]**.
+1. Klicken Sie auf die [!DNL SharePoint]-Integration, die Sie aktualisieren möchten, und dann auf **[!UICONTROL Bearbeiten]**.
+1. Suchen Sie im Bearbeitungsfenster den Abschnitt **Verbindungsinformationen** und geben Sie dann das neue Client-Geheimnis in das Feld **[!UICONTROL SharePoint-Client-Geheimnis]** ein.
 1. Klicken Sie auf **[!UICONTROL Speichern]**.
 
 <!--
@@ -454,17 +473,17 @@ For instructions, see [Link an external document to [!DNL Workfront]](../../docu
 
 ## Fehlerbehebung
 
-* [Problem: Bei der Verwendung der Integration tritt bei  [!DNL SharePoint]  Benutzern ein authentifizierungsbasierter Fehler auf](#problem-users-experience-authentication-based-errors-when-using-the-sharepoint-integration)
-* [Problem: Beim Versuch, Dateien  [!DNL SharePoint]  durchsuchen [!DNL Workfront] werden keine oder alle meine Websitesammlungen angezeigt.](#problem-when-attempting-to-browse-sharepoint-files-in-workfront-i-do-not-see-any-or-all-of-my-site-collections)
-* [Problem: Ich kann auf zuvor verknüpfte Ordner und Dokumente in nicht zugreifen [!DNL SharePoint].](#problem-i-cannot-access-previously-linked-folders-and-documents-in-sharepoint)
+* [Problem: Bei der Verwendung der [!DNL SharePoint] Integration treten authentifizierungsbasierte Fehler auf.](#problem-users-experience-authentication-based-errors-when-using-the-sharepoint-integration)
+* [Problem: Beim Versuch, [!DNL SharePoint] Dateien in [!DNL Workfront] zu durchsuchen, werden keine oder alle meine Websitesammlungen angezeigt.](#problem-when-attempting-to-browse-sharepoint-files-in-workfront-i-do-not-see-any-or-all-of-my-site-collections)
+* [Problem: Ich kann auf zuvor verknüpfte Ordner und Dokumente in  [!DNL SharePoint] nicht zugreifen.](#problem-i-cannot-access-previously-linked-folders-and-documents-in-sharepoint)
 
-### Problem: Bei Verwendung der [!DNL SharePoint]-Integration treten authentifizierungsbasierte Fehler auf. {#problem-users-experience-authentication-based-errors-when-using-the-sharepoint-integration}
+### Problem: Bei der Verwendung der [!DNL SharePoint]-Integration treten authentifizierungsbasierte Fehler auf. {#problem-users-experience-authentication-based-errors-when-using-the-sharepoint-integration}
 
 Lösungen:
 
-Benutzer müssen über die entsprechenden Berechtigungen für die [!DNL SharePoint]-Site verfügen.
+Benutzer müssen über geeignete Berechtigungen für die Website [!DNL SharePoint] verfügen.
 
-Benutzer mit [!UICONTROL Vollzugriff] verfügen über alle erforderlichen Berechtigungen für Ihre [!DNL SharePoint]. Wenn Sie den Benutzern keinen Vollzugriff gewähren möchten, müssen Sie die folgenden Berechtigungen gewähren:
+Benutzer mit [!UICONTROL Vollzugriff] verfügen über alle erforderlichen Berechtigungen für Ihre [!DNL SharePoint]-Integration. Wenn Sie den Benutzern keinen Vollzugriff gewähren möchten, müssen Sie die folgenden Berechtigungen gewähren:
 
 <table style="table-layout:auto"> 
  <col> 
@@ -483,7 +502,7 @@ Benutzer mit [!UICONTROL Vollzugriff] verfügen über alle erforderlichen Berech
    <td> <p>Kann Listenelemente und Dokumente anzeigen, hinzufügen, aktualisieren und löschen</p> </td> 
   </tr> 
   <tr> 
-   <td role="rowheader"> <p>[!UICONTROL Nur-Ansicht]</p> </td> 
+   <td role="rowheader"> <p>[!Nur UICONTROL-Ansicht]</p> </td> 
    <td> <p>Kann Seiten, Listenelemente und Dokumente anzeigen (Dokumenttypen mit Server-seitigen Datei-Handlern können im Browser angezeigt, aber nicht heruntergeladen werden)</p> </td> 
   </tr> 
  </tbody> 
@@ -543,11 +562,11 @@ Um eine Websitesammlung in [!DNL Workfront] anzuzeigen, müssen die folgenden Be
 
 Lösung:
 
-Wenn sich der Benutzer, der einen [!DNL SharePoint] Ordner verknüpft hat, nicht mehr authentifizieren kann, kann [!DNL Workfront] nicht mehr auf den Inhalt des Ordners zugreifen. Dies kann beispielsweise vorkommen, wenn der Benutzer, der den Ordner ursprünglich verknüpft hat, das Unternehmen verlässt.
+Wenn sich der Benutzer, der einen [!DNL SharePoint]-Ordner verknüpft hat, nicht mehr authentifizieren kann, kann [!DNL Workfront] nicht mehr auf den Inhalt des Ordners zugreifen. Dies kann beispielsweise vorkommen, wenn der Benutzer, der den Ordner ursprünglich verknüpft hat, das Unternehmen verlässt.
 
 Um den kontinuierlichen Zugriff sicherzustellen, muss ein Benutzer mit Zugriff auf den Ordner den Ordner erneut verknüpfen.
 
-Informationen zum Verknüpfen von Ordnern von externen Anbietern finden Sie unter [Verknüpfen von Dokumenten aus externen Anwendungen](../../documents/adding-documents-to-workfront/link-documents-from-external-apps.md).
+Informationen zum Verknüpfen von Ordnern von externen Anbietern finden Sie unter [Verknüpfen von Dokumenten aus externen Programmen](../../documents/adding-documents-to-workfront/link-documents-from-external-apps.md).
 
 <!--
 

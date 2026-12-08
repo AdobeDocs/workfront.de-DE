@@ -26,21 +26,20 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a0ba955b089480c01b187e39ed5a8a8226b23ea7
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: 2462
+source-wordcount: '2393'
 ht-degree: 1%
-
 ---
-
 # Erstellen und Bearbeiten von Plänen in der [!DNL Scenario Planner]
 
-<span class="preview">Die Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Sie ist nur in der Vorschau -Umgebung für alle Kunden verfügbar. Nach der Veröffentlichung in der Vorschau sind dieselben Funktionen auch monatlich in der Produktionsumgebung für Kunden verfügbar, die schnelle Versionen aktiviert haben. </span>
+<!--
+<span class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">Informationen zu Schnellversionen finden Sie unter [Aktivieren oder Deaktivieren von Schnellversionen für Ihre Organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+-->
 
-
-Sie können Pläne im Rahmen der Verwendung der [!DNL Workfront Scenario Planner] erstellen, wenn Sie die übergeordnete Strategie Ihres Unternehmens priorisieren. Weitere Informationen zu Plänen finden Sie unter [Pläne - Übersicht im [!DNL Scenario Planner]](../scenario-planner/plans-overview.md).
+Sie können Pläne im Rahmen der Verwendung von [!DNL Workfront Scenario Planner] erstellen, wenn Sie die übergeordnete Strategie Ihres Unternehmens priorisieren. Weitere Informationen zu Plänen finden Sie in der Übersicht über [Pläne in der  [!DNL Scenario Planner]](../scenario-planner/plans-overview.md).
 
 <!--
 <div data-mc-conditions="QuicksilverOrClassic.Draft mode">
@@ -82,9 +81,9 @@ Sie können Pläne im Rahmen der Verwendung der [!DNL Workfront Scenario Planner
  </tbody> 
 </table>
 
-Weitere Informationen zum Zugriff auf den Szenario-Planer finden Sie unter [Zugriff für die Verwendung des erforderlich [!DNL Scenario Planner]](../scenario-planner/access-needed-to-use-sp.md).
+Weitere Informationen zum Zugriff auf den Szenario-Planer finden Sie unter [Zugriff erforderlich für die Verwendung von  [!DNL Scenario Planner]](../scenario-planner/access-needed-to-use-sp.md).
 
-Informationen zu den Zugriffsanforderungen für Workfront finden Sie unter [Zugriffsanforderungen für Workfront-Dokumentation](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
+Informationen zu den Zugriffsanforderungen für Workfront finden Sie in der Dokumentation [Zugriffsanforderungen für Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
 
 +++
 
@@ -137,17 +136,17 @@ Sie können einen Plan von Grund auf neu erstellen oder einen vorhandenen Plan b
 
 Dieser Artikel beschreibt, wie Sie einen Plan von Grund auf neu erstellen oder einen vorhandenen Plan bearbeiten können.
 
-Alle Überlegungen zu Plänen, einschließlich der für einen Plan verfügbaren Informationen, finden Sie unter [Übersicht über Pläne in der [!DNL Scenario Planner]](../scenario-planner/plans-overview.md).
+Alle Überlegungen zu Plänen, einschließlich der für einen Plan verfügbaren Informationen, finden Sie in der Übersicht zu [Plänen in der  [!DNL Scenario Planner]](../scenario-planner/plans-overview.md).
 
-Informationen zum Löschen von Plänen finden Sie unter [Löschen von Plänen in der [!DNL Scenario Planner]](../scenario-planner/delete-plans.md).
+Informationen zum Löschen von Plänen finden Sie unter [Pläne löschen in der  [!DNL Scenario Planner]](../scenario-planner/delete-plans.md).
 
 So erstellen oder bearbeiten Sie einen Plan:
 
 {{step1-to-scenario-planner}}
 
-Eine Liste der vorhandenen Pläne, die Sie erstellt haben, wird im [!DNL Workfront Scenario Planner] angezeigt.
+Eine Liste der vorhandenen Pläne, die Sie erstellt haben, wird in der [!DNL Workfront Scenario Planner] angezeigt.
 
-1. (Optional) Klicken Sie auf **[!UICONTROL Filter]**-Symbol ![Filtersymbol](assets/filter-icon-34x37.png) oder <span class="preview">oder auf das **Tabelle**-Symbol ![Tabellensymbol](assets/table-icon.png)</span> oben in der Liste und wählen Sie aus den folgenden Optionen aus:
+1. (Optional) Wählen Sie aus dem Dropdown-Menü **Tabelle**-Symbol ![Tabellensymbol](assets/table-icon.png) eine der folgenden Optionen aus:
 
    | Filter | Beschreibung |
    |---|---|
@@ -155,15 +154,15 @@ Eine Liste der vorhandenen Pläne, die Sie erstellt haben, wird im [!DNL Workfro
    | [!UICONTROL Meine Pläne] | Zeigt von Ihnen erstellte Pläne an. |
    | [!UICONTROL Für mich freigegeben] | Zeigt für Sie freigegebene Pläne an. |
 
-   ![Dropdown-Optionen für Pläne und Filter](assets/plans-filters-dropdown-options-scenario-planer.png)
+   ![Dropdown-Optionen für Planfilter](assets/plans-filters-dropdown-options-scenario-planer.png)
 
-1. (Optional) Klicken Sie auf das Symbol **[!UICONTROL Suche]** ![Suchsymbol](assets/search-icon.png), um ein Keyword einzugeben und schnell einen Plan in der Liste zu finden.
+1. (Optional) Klicken Sie auf das Symbol **[!UICONTROL Suchen]** ![Suchsymbol](assets/search-icon.png), um einen Suchbegriff einzugeben und schnell einen Plan in der Liste zu finden.
 
 1. Klicken Sie auf den Namen eines vorhandenen Plans, um ihn zu bearbeiten, und fahren Sie mit Schritt 7 fort.<!--is the step still accurate)-->
 
    ODER
 
-   Klicken Sie **[!UICONTROL Neuer Plan]**, um einen Plan zu erstellen und mit Schritt 5 fortzufahren. <!--is the step still accurate-->
+   Klicken Sie auf **[!UICONTROL Neuer Plan]**, um einen Plan zu erstellen und mit Schritt 5 fortzufahren. <!--is the step still accurate-->
 
    Das Feld [!UICONTROL **Neuer Plan**] wird angezeigt.
 
@@ -184,11 +183,11 @@ Eine Liste der vorhandenen Pläne, die Sie erstellt haben, wird im [!DNL Workfro
      </tr> 
      <tr data-mc-conditions=""> 
       <td role="rowheader"><span>FTE ([!UICONTROL Vollzeitäquivalent]) oder [!UICONTROL Stunden]</span> </td> 
-      <td> <p><span>Wählen Sie eine der folgenden Optionen aus, um anzugeben, wie Sie die Aufgabengebiet-Informationen für diesen Plan schätzen möchten:</span> </p> 
+      <td> <p><span>Select bietet eine der folgenden Optionen, um anzugeben, wie Sie die Aufgabengebiet-Informationen für diesen Plan schätzen möchten:</span> </p> 
        <ul> 
-      <li> <p><span><strong>FTE</strong>. Dies ist der </span> </p> 
+      <li> <p><span><strong>FTE</strong>. Dies ist der Standardwert </span> </p> 
       <p><b>WICHTIG</b></p>  
-      <p>Für alle Berechnungen in der [!DNL Scenario Planner] verwendet [!DNL Workfront] den folgenden Wert: 1 FTE = 8 Stunden. </p> </li> 
+      <p>Für alle Berechnungen in [!DNL Scenario Planner] verwendet [!DNL Workfront] den folgenden Wert: 1 FTE = 8 Stunden. </p> </li> 
       <li> <p><strong>[!UICONTROL Hours]</strong> </p> </li> 
        </ul> <p><b>WICHTIG</b></p>
 
@@ -196,7 +195,7 @@ Eine Liste der vorhandenen Pläne, die Sie erstellt haben, wird im [!DNL Workfro
    </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Startdatum]</td> 
-      <td> <p>Wählen Sie den Monat und das Jahr aus, in dem der Plan beginnen soll. In diesem Feld können Sie nur Monate auswählen. [!DNL Workfront] wird davon ausgegangen, dass das Startdatum des Plans der erste Tag des ausgewählten Monats und das Enddatum der letzte Tag des Monatsendes in seiner Dauer ist. </p> </td> 
+      <td> <p>Select : Der Monat und das Jahr, in dem der Plan beginnen soll. In diesem Feld können Sie nur Monate auswählen. [!DNL Workfront] geht davon aus, dass das Startdatum des Plans der erste Tag des ausgewählten Monats ist und das Enddatum der letzte Tag des Monatsendes in seiner Dauer ist. </p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Dauer]</td> 
@@ -214,28 +213,28 @@ Eine Liste der vorhandenen Pläne, die Sie erstellt haben, wird im [!DNL Workfro
 
 1. (Bedingt) Klicken Sie auf **[!UICONTROL Weiter]**.
 
-   Die Zeitleiste des Plans wird als &quot;**[!UICONTROL Szenario“]**.
+   Die Zeitleiste des Plans wird als **[!UICONTROL Anfängliches Szenario]** angezeigt.
 
-   Weitere Informationen zum Erstellen zusätzlicher Szenarien finden Sie unter [Erstellen und Vergleichen von Planszenarien in der [!DNL Scenario Planner]](../scenario-planner/create-and-compare-scenarios-for-a-plan.md).
+   Informationen zum Erstellen zusätzlicher Szenarien finden Sie unter [Erstellen und Vergleichen von Planszenarien in der  [!DNL Scenario Planner]](../scenario-planner/create-and-compare-scenarios-for-a-plan.md).
 
 1. (Optional) Wählen Sie aus dem Dropdown-Menü Zeitleiste eine der Optionen in der folgenden Tabelle aus, um die Ansicht der Zeitleiste des Plans zu ändern.
 
-   ![Monat Dropdown](assets/month-dropdown-with-all-options.png)
+   ![Monat-Dropdown](assets/month-dropdown-with-all-options.png)
 
    | Dropdown-Menüoption | Beschreibung |
    |---|---|
    | [!UICONTROL Month] | Zeigt die Zeitleiste nach Monat an. Dies ist die Standard- und einzige Option für einen Ein-Jahres-Plan. |
-   | [!UICONTROL Quartal] | Zeigt die Zeitleiste nach Quartal an. Diese Option ist nur verfügbar, wenn [!UICONTROL Laufzeit] des Plans 3 oder 5 Jahre beträgt. Dies ist die Standardoption für einen 3-Jahres-Plan. |
-   | [!UICONTROL Year] | Zeigt die Zeitleiste nach Jahr an. Diese Option ist nur verfügbar, wenn [!UICONTROL Laufzeit] des Plans 5 Jahre beträgt. Dies ist die Standardoption für einen 5-Jahres-Plan. |
+   | [!UICONTROL Quartal] | Zeigt die Zeitleiste nach Quartal an. Diese Option ist nur verfügbar, wenn die [!UICONTROL Laufzeit] des Plans 3 oder 5 Jahre beträgt. Dies ist die Standardoption für einen 3-Jahres-Plan. |
+   | [!UICONTROL Year] | Zeigt die Zeitleiste nach Jahr an. Diese Option ist nur verfügbar, wenn die [!UICONTROL Laufzeit] des Plans 5 Jahre beträgt. Dies ist die Standardoption für einen 5-Jahres-Plan. |
 
 1. (Optional) Scrollen Sie von links nach rechts, um die gesamte Laufzeit des Plans anzuzeigen.
-1. (Optional) Klicken Sie auf die **[!UICONTROL Heute]**, um zum aktuellen Tag zurückzukehren.
+1. (Optional) Klicken Sie auf die Indikatorzeile **[!UICONTROL Heute]**, um zum aktuellen Tag zurückzukehren.
 
-   ![Indikator „Heute](assets/today-indicator-350x160.png)
+   ![Indikator „Heute“](assets/today-indicator-350x160.png)
 
-1. Klicken Sie auf **[!UICONTROL Feld „Aufgabengebiete]** in der Kopfzeile des Plans, um Aufgabengebiete hinzuzufügen, die für die Ausführung des Plans verfügbar sein werden.
+1. Klicken Sie auf das Feld **[!UICONTROL Aufgabengebiete]** in der Kopfzeile des Plans, um Aufgabengebiete hinzuzufügen, die für die Ausführung des Plans verfügbar sein werden.
 
-   Die Details des Felds [!UICONTROL Aufgabengebiete] werden angezeigt.
+   Die Details des Feldes [!UICONTROL Aufgabengebiete] werden angezeigt.
 
    >[!TIP]
    >
@@ -243,7 +242,7 @@ Eine Liste der vorhandenen Pläne, die Sie erstellt haben, wird im [!DNL Workfro
 
    ![Personen zum Plan hinzufügen](assets/adding-people-to-plan-350x206.png)
 
-1. Klicken Sie auf **[!UICONTROL Feld „Aufgabengebiet eingeben]** und wählen Sie eine Funktion aus der Liste aus oder geben Sie den Namen eines aktiven Aufgabengebiets ein.
+1. Klicken Sie auf das Feld **[!UICONTROL Aufgabengebiet eingeben]** und wählen Sie eine Funktion aus der Liste aus oder geben Sie den Namen eines aktiven Aufgabengebiets ein.
 
    Wenn Sie auf dieses Feld klicken, werden alle aktiven Aufgabengebiete im System aufgelistet.
 
@@ -257,19 +256,19 @@ Eine Liste der vorhandenen Pläne, die Sie erstellt haben, wird im [!DNL Workfro
     <tbody> 
      <tr> 
       <td role="rowheader"> <p role="rowheader">[!UICONTROL Max. verfügbar] (für FTE) </p> <p role="rowheader">oder </p> <p role="rowheader"><span>[!UICONTROL Insgesamt verfügbar] (für Stunden)</span> </p> </td> 
-      <td> <p><span>Geben Sie abhängig davon, ob Sie Stunden oder VZÄ für Ihren Plan </span> haben, die Anzahl der Aufgabengebiets-VZÄ (<span> Stunden) </span>, die für die Ausführung der Arbeit am Plan in den folgenden Feldern verfügbar sind: </p> 
+      <td> <p><span>Geben Sie abhängig davon, ob Sie Stunden oder VZÄ für Ihren Plan verwendet haben,</span> die Anzahl der Aufgabengebiets-VZÄ <span> oder Stunden</span> ein, die für die Ausführung von Arbeiten am Plan in den folgenden Feldern verfügbar sind: </p> 
        <ul> 
-        <li> <p style="font-weight: normal;"><strong>[!UICONTROL Insgesamt verfügbar]</strong> (für Stunden): Geben Sie die Gesamtanzahl der Stunden für alle Monate während der Dauer des Szenarios an. Standardmäßig teilt [!DNL Workfront] die verfügbare Gesamtzahl gleichmäßig auf alle Monate in der Dauer des Szenarios auf. </p> <p class="example" data-mc-autonum="<b>Example: </b>"><span class="autonumber"><span><b>Beispiel: </b></span></span>Wenn Sie für eine Designer 1200 Stunden eingeben, bedeutet dies, dass die Designer für jeden Monat während der Laufzeit des Plans für 100 Stunden verfügbar ist, wenn die Laufzeit des Plans [!UICONTROL Duration] 1 Jahr beträgt. </p> </li> 
-        <li> <p><b>[!UICONTROL Max. verfügbar]</b> (für VZÄ): Geben Sie die Anzahl der VZÄ an, die das Aufgabengebiet für jeden Monat während der Laufzeit des Plans verfügbar ist. Standardmäßig weist <strong>Workfront</strong> die Zahl [!UICONTROL Max Available] jedem Monat während der Laufzeit des Szenarios zu.</p> <p class="example" data-mc-autonum="<b>Example: </b>"><span class="autonumber"><span><b>Beispiel: </b></span></span>Wenn Sie 1 VZÄ für einen Berater eingeben, bedeutet dies, dass der Berater für 1 VZÄ pro Monat während der Laufzeit des Plans zur Verfügung steht. </p> <p>Sie können eine Zahl eingeben, die kleiner als 1 FTE ist. </p> <p class="example" data-mc-autonum="<b>Example: </b>"><span class="autonumber"><span><b>Beispiel: </b></span></span>Ein Berater-Aufgabengebiet von 0,5 würde bedeuten, dass ein Berater die Hälfte seines FTE (in der Regel 4 Stunden, wobei 8 Stunden 1 FTE sind) für die Arbeit an diesem Plan aufwenden würde. Für alle Berechnungen im Szenario-Planer verwendet Workfront den folgenden Wert: 1 FTE = 8 Stunden. </p> </li> 
+        <li> <p style="font-weight: normal;"><strong>[!UICONTROL Insgesamt verfügbar]</strong> (für Stunden): Geben Sie die Gesamtanzahl der Stunden für alle Monate während der Dauer des Szenarios an. Standardmäßig teilt [!DNL Workfront] die insgesamt verfügbare Zahl gleichmäßig auf alle Monate in der Dauer des Szenarios auf. </p> <p class="example" data-mc-autonum="<b>Example: </b>"><span class="autonumber"><span><b>Beispiel: </b></span></span>Wenn Sie für eine Designer 1200 Stunden eingeben, bedeutet dies, dass die Designer während der Laufzeit des Plans für jeden Monat 100 Stunden verfügbar ist, wenn die Laufzeit des Plans [!UICONTROL Duration] 1 Jahr beträgt. </p> </li> 
+        <li> <p><b>[!UICONTROL Max. verfügbar]</b> (für VZÄ): Geben Sie die Anzahl der VZÄ an, die das Aufgabengebiet während der Laufzeit des Plans für jeden Monat verfügbar ist. Standardmäßig weist <strong>Workfront</strong> die Zahl [!UICONTROL Max Available] jedem Monat während der Laufzeit des Szenarios zu.</p> <p class="example" data-mc-autonum="<b>Example: </b>"><span class="autonumber"><span><b>Beispiel: </b></span></span>Wenn Sie 1 VZÄ für einen Berater eingeben, bedeutet dies, dass der Berater während der Laufzeit des Plans für 1 VZÄ pro Monat verfügbar ist. </p> <p>Sie können eine Zahl eingeben, die kleiner als 1 FTE ist. </p> <p class="example" data-mc-autonum="<b>Example: </b>"><span class="autonumber"><span><b>Beispiel: </b></span></span>Ein Aufgabengebiet als Berater vom Typ „0,5“ würde bedeuten, dass ein Berater die Hälfte seines FTE (in der Regel 4 Stunden, wobei 8 Stunden 1 FTE sind) für die Bearbeitung dieses Plans aufwenden würde. Für alle Berechnungen im Szenario-Planer verwendet Workfront den folgenden Wert: 1 FTE = 8 Stunden. </p> </li> 
        </ul> </td> 
      </tr> 
      <tr> 
       <td role="rowheader"> <p role="rowheader">[!UICONTROL Max. erforderlich] (für FTE)</p> <p role="rowheader">oder </p> <p role="rowheader"><span>[!UICONTROL Insgesamt erforderlich] (für Stunden)</span> </p> </td> 
-      <td> <p><span>Je nachdem, ob Sie Stunden oder VZÄ für Ihren Plan verwendet haben, überprüfen </span> die Anzahl der VZÄ für Aufgabengebiete <span>oder Stunden</span> die erforderlich sind, um die Initiativen im Szenario abzuschließen. Überprüfen Sie die folgenden Felder:</p> 
+      <td> <p><span>Je nachdem, ob Sie Stunden oder VZÄ für Ihren Plan verwendet haben,</span> die Anzahl der VZÄ für Aufgabengebiete <span> oder Stunden</span> überprüfen, die erforderlich sind, um die Initiativen im Szenario abzuschließen. Überprüfen Sie die folgenden Felder:</p> 
        <ul> 
         <li> <p><strong>[!UICONTROL Gesamt erforderlich]</strong> (für Stunden): Die Gesamtzahl der für alle Monate während der Laufzeit des Plans erforderlichen Stunden.</p> </li> 
         <li> <p><strong>[!UICONTROL Max. erforderlich]</strong> (für VZÄ): Die maximale Anzahl von VZÄ, die für einen der Monate während der Laufzeit des Plans erforderlich sind. </p> </li> 
-       </ul> <p>Tipp: Die <span>maximale</span> Anzahl der VZÄ <span>oder die Gesamtanzahl der Stunden</span> die für dieses Aufgabengebiet erforderlich sind, wird angezeigt, nachdem Sie mit dem Hinzufügen von Initiativen begonnen haben. Informationen zum Hinzufügen von Initiativen zu einem Plan finden Sie unter <a href="../scenario-planner/create-and-edit-initiatives.md" class="MCXref xref">Erstellen und Bearbeiten von Initiativen im [!DNL Scenario Planner]</a>.</p> </td> 
+       </ul> <p>Tipp: Nachdem Sie mit dem Hinzufügen von Initiativen begonnen haben, wird die <span>maximale</span> Anzahl von VZÄ <span> oder die Gesamtzahl der Stunden</span> angezeigt, die für dieses Aufgabengebiet erforderlich sind. Informationen zum Hinzufügen von Initiativen zu einem Plan finden Sie unter <a href="../scenario-planner/create-and-edit-initiatives.md" class="MCXref xref">Erstellen und Bearbeiten von Initiativen in der [!DNL Scenario Planner]</a>.</p> </td> 
      </tr>
      <!--
       <tr data-mc-conditions="QuicksilverOrClassic.Draft mode"> 
@@ -288,14 +287,14 @@ Eine Liste der vorhandenen Pläne, die Sie erstellt haben, wird im [!DNL Workfro
     </tbody> 
    </table>
 
-1. (Optional) Bewegen Sie den Mauszeiger über den Namen eines Aufgabengebiets oder klicken Sie auf die Registerkarte, nachdem Sie die Rolleninformationen aktualisiert haben, und klicken Sie dann auf das **[!UICONTROL Papierkorbsymbol]** ![Löschsymbol](assets/delete.png), um es aus dem Plan zu entfernen.
-1. Klicken Sie **[!UICONTROL Aufgabengebiet-Verteilung]**.
+1. (Optional) Bewegen Sie den Mauszeiger über den Namen eines Aufgabengebiets oder klicken Sie auf die Registerkarte, nachdem Sie die Rolleninformationen aktualisiert haben, und klicken Sie dann auf das **[!UICONTROL Papierkorbsymbol]** ![Symbol zum Löschen](assets/delete.png), um es aus dem Plan zu entfernen.
+1. Klicken Sie auf **[!UICONTROL Aufgabengebietsverteilung]**.
 
    Das Bedienfeld „Verteilung des Aufgabengebiets“ wird für alle Monate während der Laufzeit des Szenarios angezeigt.
 
    ![Monatliche Verteilung des Aufgabengebiets](assets/job-role-monthly-distribution-box-fte-350x144.png)
 
-1. Geben Sie den Namen eines Aufgabengebiets ein, um es dem Plan hinzuzufügen, im Feld **[!UICONTROL Beginnen Sie mit der Eingabe des Aufgabengebiets]** und klicken Sie dann auf die Eingabetaste , wenn es in der Liste angezeigt wird. Dadurch wird das Aufgabengebiet zur Spalte [!UICONTROL Aufgabengebiet] hinzugefügt.
+1. Geben Sie den Namen eines Aufgabengebiets ein, um es dem Plan hinzuzufügen, im Feld **[!UICONTROL Aufgabengebiet eingeben]**. Klicken Sie dann auf die Eingabetaste, wenn es in der Liste angezeigt wird. Dadurch wird das Aufgabengebiet zur Spalte [!UICONTROL Aufgabengebiete] hinzugefügt.
 1. Aktualisieren oder überprüfen Sie die folgenden Informationen für jeden Monat des Szenarios:
 
    <table style="table-layout:auto"> 
@@ -312,7 +311,7 @@ Eine Liste der vorhandenen Pläne, die Sie erstellt haben, wird im [!DNL Workfro
         <p>oder</p> 
         <p>[!UICONTROL Available] (total &lt;number of hours&gt;) </p> 
        </div> </td> 
-      <td> <p><span>Je nachdem, ob Sie Stunden oder VZÄ für Ihren Plan verwenden, überprüfen oder aktualisieren </span>, die monatliche Anzahl der für das Szenario verfügbaren VZÄ für Aufgabengebiete <span>oder </span>) in den folgenden Feldern:</p> 
+      <td> <p><span>Je nachdem, ob Sie Stunden oder VZÄ für Ihren Plan verwendet haben, überprüfen oder aktualisieren</span> Sie die monatliche Anzahl der für das Szenario verfügbaren Aufgabengebiets-VZÄ <span> oder Stunden</span> in den folgenden Feldern:</p> 
        <ul> 
         <li> <p><strong>[!UICONTROL Available] (max &lt;number of FTEs&gt;)</strong>: Die Zahl in Klammern zeigt die maximale Anzahl der für einen der Monate für das Szenario verfügbaren Rollen an. Überprüfen oder aktualisieren Sie die Anzahl der VZÄ für jeden Monat des Szenarios. Durch eine Änderung der monatlichen Zuordnung kann sich die Anzahl der VZÄ in Klammern ändern. </p> </li> 
         <li> <p><span><strong>[!UICONTROL Available] (total &lt;number of hours&gt;)</strong>: Die Zahl in Klammern zeigt die Gesamtzahl der verfügbaren Stunden für alle Monate im Szenario an. Überprüfen oder aktualisieren Sie die Anzahl der Stunden für jeden Monat des Szenarios. Durch die Änderung der monatlichen Zuordnung wird die Anzahl der Stunden in Klammern aktualisiert.</span> </p> </li> 
@@ -324,23 +323,23 @@ Eine Liste der vorhandenen Pläne, die Sie erstellt haben, wird im [!DNL Workfro
         <p role="rowheader">oder</p> 
         <p role="rowheader">[!UICONTROL Erforderlich] (insgesamt &lt;number&gt;)</p> 
        </div> </td> 
-      <td> <p><span>Je nachdem, ob Sie für Ihren Plan Stunden oder VZÄ verwendet haben, </span> Sie die monatliche Anzahl der für das Szenario erforderlichen Aufgabengebiets-VZÄ oder Stunden in den folgenden Feldern: </p> 
+      <td> <p><span>Je nachdem, ob Sie für Ihren Plan Stunden oder VZÄ verwendet haben,</span> überprüfen Sie die monatliche Anzahl der für das Szenario erforderlichen VZÄ für Aufgabengebiete oder Stunden in den folgenden Feldern: </p> 
        <ul> 
         <li> <p><strong>[!UICONTROL Erforderlich] (Max. &lt;Anzahl VZÄ&gt;)</strong>: Die Zahl in Klammern zeigt die maximale Anzahl von Rollen an, die für einen der Monate für das Szenario erforderlich sind. </p> </li> 
-        <li> <p><span><strong>[!UICONTROL Erforderlich] (Gesamtstundenzahl&gt;)</strong>: Die Zahl in Klammern gibt die Gesamtstundenzahl an, die für alle Monate im Szenario erforderlich ist.</span> </p> </li> 
-       </ul> <p>Tipp: Sie können die erforderliche Anzahl von VZÄ (<span> Stunden) </span> Aufgabengebiet nicht ändern. Diese Zahl wird für das Szenario ausgefüllt, nachdem Sie mit dem Hinzufügen von Initiativen und deren Aufgabengebiet-Anforderungen begonnen haben. </p> </td> 
+        <li> <p><span><strong>[!UICONTROL Erforderlich] (Summe &lt;Anzahl der Stunden&gt;)</strong>: Die Zahl in Klammern zeigt die Gesamtzahl der Stunden an, die für alle Monate im Szenario erforderlich sind.</span> </p> </li> 
+       </ul> <p>Tipp: Sie können die erforderliche Anzahl von VZÄ <span> oder Stunden</span> für das Aufgabengebiet nicht ändern. Diese Zahl wird für das Szenario ausgefüllt, nachdem Sie mit dem Hinzufügen von Initiativen und deren Aufgabengebiet-Anforderungen begonnen haben. </p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Unterschied]</td> 
       <td> 
        <div> 
-        <p>Die monatliche Differenz zwischen den erforderlichen und den verfügbaren Aufgabengebieten für das Szenario. [!DNL Workfront] berechnet die Differenz für jedes Aufgabengebiet für jeden Monat anhand der folgenden Formel:</p> 
+        <p>Die monatliche Differenz zwischen den erforderlichen und den verfügbaren Aufgabengebieten für das Szenario. [!DNL Workfront] berechnet den Unterschied für jedes Aufgabengebiet für jeden Monat mithilfe der folgenden Formel:</p> 
         <p><code>Monthly role difference = Monthly required roles - Monthly available roles</code> (in VZÄ oder Stunden) </p> 
         <p>Tipp: Wenn die Differenz eine negative Zahl anzeigt, sind für das Szenario mehr Aufgabengebiete erforderlich, als im Plan verfügbar sind. Ihre Ressourcen sind überlastet. </p> 
        </div> </td> 
      </tr> 
      <tr> 
-      <td role="rowheader">[!UICONTROL -Auslastung] %</td> 
+      <td role="rowheader">[!UICONTROL-Auslastung] %</td> 
       <td> 
        <div> 
         <p>Der Prozentsatz der Nutzung zeigt an, wie viele der verfügbaren Aufgabengebiete tatsächlich für die Initiativen im Szenario verwendet (oder erforderlich) werden. </p> 
@@ -348,8 +347,8 @@ Eine Liste der vorhandenen Pläne, die Sie erstellt haben, wird im [!DNL Workfro
         <p><code>Monthly role utilization % = Monthly required roles / Monthly available roles * 100</code> </p> 
         <p>Der Auslastungsprozentsatz kann je nach Zuordnung der Ressourcen in den folgenden Farben angezeigt werden:</p> 
         <ul> 
-         <li> <p><b>Grün</b>: Die verfügbare und erforderliche Anzahl von Aufgabengebieten stimmen überein. Die Ressourcen sind vollständig zugewiesen und der Auslastungsprozentsatz liegt bei 100 %. </p> </li> 
-         <li> <p><b>Rot</b>: Es gibt mehr erforderliche Aufgabengebiete, als im Plan verfügbar sind. Die Ressourcen sind überlastet und der Auslastungsprozentsatz liegt über 100 %.</p> </li> 
+         <li> <p><b>Grün</b>: Die verfügbaren und erforderlichen Zahlen von Aufgabengebieten stimmen überein. Die Ressourcen sind vollständig zugewiesen und der Auslastungsprozentsatz liegt bei 100 %. </p> </li> 
+         <li> <p><b>Rot</b>: Es sind mehr erforderliche Aufgabengebiete vorhanden, als für den Plan verfügbar sind. Die Ressourcen sind überlastet und der Auslastungsprozentsatz liegt über 100 %.</p> </li> 
          <li> <p><b>Blau</b>: Es sind mehr Aufgabengebiete verfügbar als erforderlich. Die Ressourcen sind nicht ausgelastet, und der Auslastungsprozentsatz liegt unter 100 %. </p> </li> 
         </ul> 
        </div> <p> <img src="assets/utilization-percent-colors-sp-350x61.png" style="width: 350;height: 61;"> </p> </td> 
@@ -361,9 +360,9 @@ Eine Liste der vorhandenen Pläne, die Sie erstellt haben, wird im [!DNL Workfro
 
    ODER
 
-   Klicken Sie **[!UICONTROL Abbrechen]**, um die Aufgabengebiet-Verteilerliste zu schließen und zum Szenario zurückzukehren.
+   Klicken Sie auf **[!UICONTROL Abbrechen]**, um die Aufgabengebiet-Verteilerliste zu schließen und zum Szenario zurückzukehren.
 
-1. Klicken Sie auf **[!UICONTROL Finanzen]** in der Kopfzeile des Plans, um das Budget für diesen Plan hinzuzufügen.
+1. Klicken Sie auf das Feld **[!UICONTROL Finanzen]** in der Kopfzeile des Plans, um das Budget für diesen Plan hinzuzufügen.
 
    Die Details des Feldes [!UICONTROL Finanzen] werden angezeigt.
 
@@ -377,19 +376,19 @@ Eine Liste der vorhandenen Pläne, die Sie erstellt haben, wird im [!DNL Workfro
    >
    >Wenn Ihr Plan mehrere Jahre umfasst, müssen Sie für jedes Jahr einen Budgetbetrag angeben.
 
-1. Drücken Sie die Eingabetaste, um das jährliche Budget zu speichern, und dann [!UICONTROL Tab], um zum folgenden Jahr zu wechseln.
+1. Drücken Sie die Eingabetaste, um das jährliche Budget zu speichern, und dann die [!UICONTROL Tabulatortaste], um zum folgenden Jahr zu wechseln.
 
    Das jährliche Budget wird automatisch zu gleichen Teilen auf jeden Monat des ausgewählten Jahres verteilt.
 
-1. Klicken Sie **[!UICONTROL Erweitert]**, um die monatliche Budgetverteilung anzuzeigen. Die Jahres- und Monatsbudgets sind stets gerundete Zahlen. Wenn der Budgetbetrag aufgrund von Dezimalstellen nicht gleichmäßig auf alle Monate innerhalb eines Jahres verteilt werden kann, wird unter der jährlichen Budgetverteilung ein Indikator **[!UICONTROL Verbleibend]** angezeigt.
+1. Klicken Sie auf **[!UICONTROL Erweitert]**, um die monatliche Budgetverteilung anzuzeigen. Die Jahres- und Monatsbudgets sind stets gerundete Zahlen. Wenn der Budgetbetrag aufgrund von Dezimalstellen nicht gleichmäßig auf alle Monate innerhalb eines Jahres verteilt werden kann, wird unter der jährlichen Budgetverteilung ein **[!UICONTROL Restindikator]** angezeigt.
 
    ![Erweiterte und verbleibende Links](assets/adanced-and-remaining-links-on-plan-budget-350x507.png)
 
 1. Passen Sie die monatlichen Budgets manuell an, um die Überschreitungen zu vermeiden.
 
-   Wenn die Summe aller monatlichen Budgetbeträge größer ist als das Jahresbudget, wird unter der jährlichen Budgetverteilung ein Warnindikator **[!UICONTROL Überschreitung]** angezeigt. Passen Sie die monatlichen Budgetbeträge manuell an, bis sie dem verfügbaren Budget für den Plan entsprechen oder darunter liegen.
+   Wenn die Summe aller monatlichen Budgetbeträge größer ist als das jährliche Budget, wird unter der jährlichen Budgetverteilung ein Warnindikator von **[!UICONTROL Überschreiten]** angezeigt. Passen Sie die monatlichen Budgetbeträge manuell an, bis sie dem verfügbaren Budget für den Plan entsprechen oder darunter liegen.
 
-   ![Budgetwarnung wird überschritten](assets/exceeding-budget-warning-on-plan-350x483.png)
+   ![Warnung wegen Überschreitung des Budgets](assets/exceeding-budget-warning-on-plan-350x483.png)
 
 1. Deaktivieren Sie die Einstellung **[!UICONTROL Personalkosten einbeziehen]**, um Kosten im Zusammenhang mit Aufgabengebieten von der Anrechnung auf die Gesamtkosten des Plans auszuschließen. Fixkosten werden immer auf die Gesamtkosten des Plans angerechnet. Diese Einstellung ist standardmäßig aktiviert und wirkt sich auf alle Szenarien im Plan aus.
 1. Klicken Sie auf eine beliebige Stelle außerhalb des Felds [!UICONTROL Finanzen], um es zu schließen. Die eingegebenen Informationen werden automatisch gespeichert.
@@ -402,13 +401,13 @@ Eine Liste der vorhandenen Pläne, die Sie erstellt haben, wird im [!DNL Workfro
    <p data-mc-conditions="QuicksilverOrClassic.Draft mode">(NOTE: Should this include information on how to create scenarios - see also information about scenarios in Manage Plans?)</p>
    -->
 
-   Informationen zum Hinzufügen von Initiativen finden Sie im Artikel [Erstellen und Bearbeiten von Initiativen in der [!DNL Scenario Planner]](../scenario-planner/create-and-edit-initiatives.md).
+   Informationen zum Hinzufügen von Initiativen finden Sie im Artikel [Erstellen und Bearbeiten von Initiativen in der  [!DNL Scenario Planner]](../scenario-planner/create-and-edit-initiatives.md).
 
-1. (Optional) Erstellen Sie eine Kopie des vorhandenen Szenarios, um ein Szenario desselben Plans zu erstellen. Weitere Informationen zum Erstellen und Verwenden mehrerer Szenarien finden Sie unter [Erstellen und Vergleichen von Planszenarien in der [!DNL Scenario Planner]](../scenario-planner/create-and-compare-scenarios-for-a-plan.md).
-1. Klicken Sie **[!UICONTROL Plan speichern]**.
+1. (Optional) Erstellen Sie eine Kopie des vorhandenen Szenarios, um ein Szenario desselben Plans zu erstellen. Weitere Informationen zum Erstellen und Verarbeiten mehrerer Szenarien finden Sie unter [Erstellen und Vergleichen von Planszenarien in der  [!DNL Scenario Planner]](../scenario-planner/create-and-compare-scenarios-for-a-plan.md).
+1. Klicken Sie auf **[!UICONTROL Plan speichern]**.
 
    Ihr Plan wird erstellt oder aktualisiert.
 
-1. (Optional) Klicken Sie auf **[!UICONTROL Favoritensymbol]** ![Favoritensymbol](assets/favorites-icon-small.png) rechts neben dem Plannamen, um den Plan zu Ihrer Favoritenliste hinzuzufügen.
+1. (Optional) Klicken Sie auf das Symbol **[!UICONTROL Favoriten]** ![Favoriten-Symbol](assets/favorites-icon-small.png) rechts neben dem Plannamen, um den Plan zu Ihrer Favoritenliste hinzuzufügen.
 
-1. (Optional) Kopieren Sie die URL des Plans und senden Sie sie an jeden anderen Benutzer, der sie möglicherweise überprüfen oder aktualisieren muss. Sie müssen mindestens [!UICONTROL Ansicht] Zugriff auf ihrer Zugriffsebene haben, um den Plan anzeigen zu können. Sie müssen über [!UICONTROL Bearbeiten]-Zugriff verfügen, um sie zu bearbeiten. Wenn sie Finanzinformationen zum Plan, wie Budgets, Kosten und Informationen zu den Aufgabengebieten, überprüfen müssen, müssen sie auch in ihrer Zugriffsebene Zugriff auf [!UICONTROL Finanzdaten] haben. Weitere Informationen über den Zugriff, der für den [!DNL Scenario Planner] erforderlich ist, finden Sie unter [Zugriff erforderlich für die Verwendung des  [!DNL Scenario Planner]](../scenario-planner/access-needed-to-use-sp.md).
+1. (Optional) Kopieren Sie die URL des Plans und senden Sie sie an jeden anderen Benutzer, der sie möglicherweise überprüfen oder aktualisieren muss. Sie müssen mindestens [!UICONTROL Ansichts]-Zugriff auf ihrer Zugriffsebene haben, um den Plan anzeigen zu können. Sie müssen über [!UICONTROL Bearbeitungszugriff] verfügen, um sie bearbeiten zu können. Wenn er Finanzinformationen zum Plan, wie Budgets, Kosten und Informationen zu den Vorgangsrollensätzen, überprüfen muss, muss er auch Zugriff auf [!UICONTROL Finanzdaten] in seiner Zugriffsebene haben. Informationen zum Zugriff, der für [!DNL Scenario Planner] benötigt wird, finden Sie unter [Zugriff, der für die Verwendung von  [!DNL Scenario Planner]](../scenario-planner/access-needed-to-use-sp.md) erforderlich ist.

@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 00c44bda4c719c94bd974cca133a0d8faf47612a
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '483'
+source-wordcount: '514'
 ht-degree: 9%
 ---
 # Erstellen von Themengruppen
@@ -97,8 +97,10 @@ Erstellen einer Themengruppe:
 1. Wechseln Sie zu dem Projekt, das Sie als Warteschlange für Hilfeanfragen veröffentlicht haben.\
    Weitere Informationen zum Veröffentlichen eines Projekts als Warteschlange für Hilfeanfragen finden Sie unter [Erstellen einer Anfragewarteschlange](../../../manage-work/requests/create-and-manage-request-queues/create-request-queue.md).
 
-1. Klicken Sie **linken Bereich** Themengruppen“.
-1. Klicken Sie **Neue Themengruppe**.
+1. Klicken Sie im linken Bedienfeld auf **Themengruppen**.
+1. Klicken Sie auf **Neue Themengruppe**.
+
+   Das Feld **Neue Themengruppe** wird geöffnet.
 
    <!--   ![New topic group box](assets/new-topic-group-box-nwe-350x306.png) -->
 
@@ -106,10 +108,15 @@ Erstellen einer Themengruppe:
 
    * **Name**: Der Name ist für Benutzer sichtbar, die Anfragen an diese Anfrage-Warteschlange senden.
    * **Beschreibung**: Die Beschreibung wird angezeigt, wenn Benutzende die Themengruppe auswählen, um eine neue Anfrage zu senden.
-   * **Zu Themengruppe hinzufügen**: Sie können die neue Themengruppe zu einer vorhandenen Themengruppe hinzufügen oder sie direkt zum Projekt hinzufügen, das als Warteschlange für Hilfeanfragen veröffentlicht wurde.
+   * **Zur Themengruppe hinzufügen**: Sie können die neue Themengruppe zu einer vorhandenen Themengruppe hinzufügen oder sie direkt zum Projekt hinzufügen, das als Warteschlange für Hilfeanfragen veröffentlicht wurde.
 
 1. Klicken Sie auf **Speichern**.\
    Dadurch wird eine neue Themengruppe in Ihrer Anfragewarteschlange erstellt. Sie können jetzt zusätzliche Kategorien aus dem ersten Dropdown-Menü unter einer Anfrage-Warteschlange auswählen.\
    Weitere Informationen zum Senden von Anfragen finden Sie unter [Erstellen und Senden von Adobe Workfront-Anfragen](../../../manage-work/requests/create-requests/create-submit-requests.md).
 
-1. Um eine vorhandene Themengruppe zu bearbeiten, aktivieren Sie das Kontrollkästchen neben der Themengruppe in der Themengruppenliste, klicken Sie auf **Bearbeiten** in der Aktionsleiste am unteren Bildschirmrand und bearbeiten Sie dann die Details in dem sich öffnenden Fenster. Klicken Sie **Speichern**, um die Änderungen zu speichern.
+1. Um eine vorhandene Themengruppe zu bearbeiten, aktivieren Sie das Kontrollkästchen neben der Themengruppe in der Themengruppenliste, klicken Sie in der Aktionsleiste am unteren Bildschirmrand auf **Bearbeiten** und bearbeiten Sie dann die Details in dem sich öffnenden Fenster. Klicken Sie auf **Speichern**, um die Änderungen zu speichern.
+
+1. (Optional) Klicken Sie oben rechts in einer Themengruppenliste auf **Exportieren**, um die Liste in die folgenden Dateitypen zu exportieren:
+
+   * CSV
+   * XLSX

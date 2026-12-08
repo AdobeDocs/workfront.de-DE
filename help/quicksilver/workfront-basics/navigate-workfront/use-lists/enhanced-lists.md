@@ -25,9 +25,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '4290'
+source-wordcount: '4276'
 ht-degree: 1%
 ---
 # Verwenden von erweiterten Listen
@@ -99,8 +99,9 @@ Im Folgenden finden Sie einige Typen von Workfront-Objektlisten, die das erweite
 | Pinnwand-Administratoransicht | Pinnwände > Admin-Ansicht |
 | Dokumente zum Adobe Cloud-Speicher | Projekt, Aufgabe, Problem, Portfolio, Programm, Vorlage, Vorlagenaufgabe > Dokumente |
 | Listen von Szenarioplänen <!--and initiatives--> | Hauptmenü > Szenarien |
-| Listen mit Zielen und Fortschrittsindikatoren | <ul><li>Hauptmenü > Ziele</li><li>Hauptmenü > Ziele > Fortschrittsanzeigen</li></ul> |
+
 <!--
+| Lists of goals and progress indicators | <ul><li>Main Menu > Goals</li><li>Main Menu > Goals > Progress Indicators</li></ul> |
 | <span class="preview">List of iterations</span> | <span class="preview">Team > Iterations</span> |
 | <span class="preview">List of risks on a project</span> | <span class="preview">Project > Risks</span> |
 | <span class="preview">List of schedules</span> | <span class="preview">Setup > Schedules</span> |
@@ -249,7 +250,7 @@ Einige Spalten ermöglichen es Ihnen, einen benutzerdefinierten Namen für den S
 
 1. Bewegen Sie den Mauszeiger über die Spalte, klicken Sie dann auf den Abwärtspfeil und wählen Sie **Umbenennen**.
 
-   ![Select-Umbenennung in Spalte](assets/glist-rename-or-sort-column.png)
+   ![Wählen Sie „Umbenennen“ für Spalte](assets/glist-rename-or-sort-column.png)
 
 1. Geben Sie im Dialogfeld **Umbenennen** den Namen für die Spalte in das Feld **Benutzerdefinierte Beschriftung** ein und klicken Sie auf **Speichern**.
 
@@ -549,8 +550,8 @@ Filter helfen Ihnen, die Menge an Informationen zu reduzieren, die Sie in der Li
 
 1. Klicken Sie über der Liste auf **Filter**.
 1. Klicken Sie im Feld Filter auf **Bedingung hinzufügen**.
-1. Select : Ein Feld zum Filtern nach.
-1. Select ist ein Filtermodifikator, z. B. „Ist ein Element von“, „Ist kein Element von“, „Ist vor“ oder „Ist nach“. Die Modifikatoroptionen unterscheiden sich je nach dem Typ des Felds, nach dem Sie filtern.
+1. Wählen Sie ein Feld aus, nach dem gefiltert werden soll.
+1. Wählen Sie einen Filtermodifikator aus, z. B. „Ist beliebig von“, „Ist keiner von“, „Ist vor“ oder „Ist nach“. Die Modifikatoroptionen unterscheiden sich je nach dem Typ des Felds, nach dem Sie filtern.
 
    <!--
 
@@ -571,7 +572,7 @@ Filter helfen Ihnen, die Menge an Informationen zu reduzieren, die Sie in der Li
 
    -->
 
-1. Wählen Sie die Feldwerte aus. Je nach Feldtyp, nach dem Sie filtern, werden Sie möglicherweise aufgefordert, das Element aus einer Liste auszuwählen, danach zu suchen oder einen Kalender zu verwenden, um einen Datumsbereich auszuwählen.
+1. Select : Der oder die Feldwerte. Je nach Feldtyp, nach dem Sie filtern, werden Sie möglicherweise aufgefordert, das Element aus einer Liste auszuwählen, danach zu suchen oder einen Kalender zu verwenden, um einen Datumsbereich auszuwählen.
 
    ![In erweiterten Listen filtern](assets/glist-filter-with-options.png)
 
@@ -612,9 +613,9 @@ Durch Gruppierungen werden die Objekte auf der Liste anhand bestimmter Kriterien
 Workfront bietet eine begrenzte Anzahl vordefinierter Gruppierungen, die Sie nicht ändern können.
 
 1. Klicken Sie über der Liste auf **Gruppierung**.
-1. Gruppierung auswählen, um die Liste zu organisieren.
+1. Gruppierung in Select zum Organisieren der Liste.
 
-   ![Gruppierung auswählen](assets/glist-grouping-choose-a-group-by.png)
+   ![Gruppierung in Select A](assets/glist-grouping-choose-a-group-by.png)
 
 1. Klicken Sie auf **Alle reduzieren**, um die Liste mit allen reduzierten Gruppierungen anzuzeigen. Die Standardoption besteht darin, die Liste mit allen erweiterten Gruppierungen anzuzeigen.<!--Delete this line at January release-->
 1. Wenn die Gruppierung angewendet wird, können Sie die Gruppierungsoptionen erneut öffnen, um alle Gruppierungen gleichzeitig ein- oder auszublenden, die Gruppierung in ein anderes Feld zu ändern oder alle Gruppierungen zu löschen.
