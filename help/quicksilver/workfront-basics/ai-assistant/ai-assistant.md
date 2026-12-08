@@ -15,16 +15,16 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: a05d8d51a3a2595d0c2a75aa9f992e4f14b091fe
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '97'
-ht-degree: 48%
+source-wordcount: '113'
+ht-degree: 46%
 ---
 # KI-Assistent: Artikelverzeichnis
 
 >[!IMPORTANT]
 >
->Ab September 2026 wechselt der KI-Assistent zu CX Enterprise Coworker, einer Gesprächsoberfläche zur Erledigung von Aufgaben. Informationen zu Coworker finden Sie unter [Übersicht über CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+>Ab September 2026 wechselt der KI-Assistent zu CX Enterprise Coworker, einer Gesprächsoberfläche zur Erledigung von Aufgaben. Der KI-Assistent ist nach dem 15. April 2027 nicht mehr verfügbar. Informationen zu Coworker finden Sie unter [Übersicht über CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
 
 Dieser Abschnitt enthält die folgenden Artikel:
 
@@ -34,5 +34,6 @@ Dieser Abschnitt enthält die folgenden Artikel:
 * [Best Practices für Prompts im KI-Assistenten](/help/quicksilver/workfront-basics/ai-assistant/ai-prompts-best-practices.md)
 * [Verwenden des KI-Assistenten für die Arbeit mit Projekten, Aufgaben und Problemen](/help/quicksilver/workfront-basics/ai-assistant/work-with-pti-through-ai-assisant.md)
 * [Aktivieren oder Deaktivieren des KI-Assistenten](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md)
+* [Unterzeichnen der Adobe GenAI-Vereinbarung](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)
 * [Automatisches Ausfüllen einer Anfrage mit KI](/help/quicksilver/workfront-basics/ai-assistant/autofill-request-with-ai.md)
 * [Überblick über den Projektzustand](/help/quicksilver/workfront-basics/ai-assistant/project-health-overview.md)

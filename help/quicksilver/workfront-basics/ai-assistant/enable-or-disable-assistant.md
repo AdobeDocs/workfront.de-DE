@@ -22,16 +22,16 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a05d8d51a3a2595d0c2a75aa9f992e4f14b091fe
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '357'
+source-wordcount: '356'
 ht-degree: 12%
 ---
 # Aktivieren oder Deaktivieren des KI-Assistenten
 
 >[!IMPORTANT]
 >
->Ab September 2026 wechselt der KI-Assistent zu CX Enterprise Coworker, einer Gesprächsoberfläche zur Erledigung von Aufgaben. Informationen zu Coworker finden Sie unter [Übersicht über CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+>Ab September 2026 wechselt der KI-Assistent zu CX Enterprise Coworker, einer Gesprächsoberfläche zur Erledigung von Aufgaben. Der KI-Assistent ist nach dem 15. April 2027 nicht mehr verfügbar. Informationen zu Coworker finden Sie unter [Übersicht über CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
 
 Als Workfront-Administrator können Sie steuern, für welche Benutzenden in Ihrem Unternehmen der KI-Assistent aktiviert ist. Dies wird über Zugriffsebenen verwaltet.
 
@@ -71,14 +71,14 @@ So aktivieren Sie den KI-Assistenten für Ihr Unternehmen:
 
 {{step-1-to-setup}}
 
-1. Wählen Sie **linken Navigationsbereich** System“ und dann **Voreinstellungen** aus.
-1. Scrollen Sie nach unten zum Abschnitt **KI-Voreinstellungen** .
+1. Select **System** im linken Navigationsbereich und anschließend **Voreinstellungen** auswählen.
+1. Scrollen Sie nach unten zum Abschnitt **KI-Voreinstellungen**.
 1. Schalten Sie den Umschalter **KI aktivieren** ein.
 
 >[!IMPORTANT]
 >
 >Sie müssen über eine unterzeichnete Gen-KI-Vereinbarung mit Adobe verfügen, bevor Sie den KI-Assistenten verwenden können.
->Weitere Informationen zum Gen-AI-Abkommen finden Sie unter [Unterzeichnung des Adobe-Gen-AI](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement)Abkommens im Artikel KI-Assistent in Workfront.
+>Weitere Informationen zum Gen-AI-Vertrag finden Sie unter [Adobe-Gen-AI-Vertrag unterzeichnen](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
 
 ## Aktivieren oder Deaktivieren des KI-Assistenten für eine Zugriffsebene
 
@@ -86,8 +86,8 @@ So aktivieren Sie den KI-Assistenten für eine bestimmte Zugriffsebene:
 
 {{step-1-to-setup}}
 
-1. Wählen **Zugriffsebenen** in der linken Navigationsleiste aus.
-1. Wählen Sie die gewünschte Zugriffsebene aus und klicken Sie dann auf das Symbol **Bearbeiten** ![Bearbeiten](assets/edit-icon.png) oberhalb der Liste.
+1. Select **Zugriffsebenen** im linken Navigationsbereich.
+1. Select die gewünschte Zugriffsebene an und klicken dann auf das Symbol **Bearbeiten** ![Bearbeiten](assets/edit-icon.png) über der Liste.
 1. Deaktivieren Sie im Bereich **Zusätzliche Einschränkungen festlegen…** des Kontrollkästchens **Zugriffsebene bearbeiten** das Kontrollkästchen **Workfront-KI-Assistenten deaktivieren**.
 1. Klicken Sie auf **Speichern**.
 1. Wiederholen Sie die Schritte 3-5 für jede Zugriffsebene, für die Sie den KI-Assistenten aktivieren möchten.

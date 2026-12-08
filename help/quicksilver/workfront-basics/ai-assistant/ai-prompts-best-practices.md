@@ -15,22 +15,22 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: a05d8d51a3a2595d0c2a75aa9f992e4f14b091fe
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '775'
+source-wordcount: '785'
 ht-degree: 5%
 ---
 # Eingabeaufforderungen und Best Practices des KI-Assistenten
 
 >[!IMPORTANT]
 >
->Ab September 2026 wechselt der KI-Assistent zu CX Enterprise Coworker, einer Gesprächsoberfläche zur Erledigung von Aufgaben. Informationen zu Coworker finden Sie unter [Übersicht über CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+>Ab September 2026 wechselt der KI-Assistent zu CX Enterprise Coworker, einer Gesprächsoberfläche zur Erledigung von Aufgaben. Der KI-Assistent ist nach dem 15. April 2027 nicht mehr verfügbar. Informationen zu Coworker finden Sie unter [Übersicht über CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
 
 Der KI-Assistent von Workfront ist ein leistungsstarkes Tool, mit dem Sie Ihre Arbeit effektiver erledigen können, indem Sie nützliche Informationen zu Ihren Kontodaten und bestimmten Objekttypen bereitstellen.
 
 In diesem Artikel erfahren Sie mehr über die aktuellen Best Practices für den KI-Assistenten, einschließlich der Möglichkeit, klare Eingabeaufforderungen zu schreiben, welche Objekttypen Sie nach Informationen fragen können und wie Sie bei Bedarf auf zusätzliche Ressourcen zugreifen können, um Informationen zu überprüfen.
 
-Weitere Informationen zum KI-Assistenten finden Sie unter [KI-Assistent - Übersicht](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
+Weitere Informationen zum KI-Assistenten finden Sie unter [Übersicht über den KI-Assistenten](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
 
 >[!NOTE]
 >
@@ -60,9 +60,9 @@ Der KI-Assistent kann Daten für die folgenden Objekttypen bereitstellen:
 
 Um auf die nützlichsten Informationen aus dem KI-Assistenten zuzugreifen, ist es wichtig, Eingabeaufforderungen zu erstellen, die Ihnen die gewünschte Antwort geben. Die folgende Liste enthält Prinzipien, die Ihnen dabei helfen, die richtigen Eingabeaufforderungen am besten zu formulieren:
 
-* **Verwenden Sie eine klare und spezifische Sprache**: Das Vermeiden vager und allgemeiner Eingabeaufforderungen wird dem KI-Assistenten helfen, die Daten zu erhalten, die Sie erhalten möchten.
-* **Zeitrahmen einschließen**: Wenn Sie dem KI-Assistenten bestimmte Zeitrahmen für ein Objekt zuweisen, können Sie die zu verarbeitenden Daten eingrenzen und zielgerichtetere Informationen in der Antwort erhalten.
-* **Fragen Sie nur nach einer Sache auf einmal**: Wenn mehrere, nicht verwandte Anfragen in einer einzigen Eingabeaufforderung enthalten sind, kann der KI-Assistent nicht die richtigen Informationen bereitstellen.
+* **Klare und spezifische Sprache verwenden**: Das Vermeiden vager und allgemeiner Eingabeaufforderungen hilft dem KI-Assistenten, die Daten zu erhalten, die Sie erhalten möchten.
+* **Zeitrahmen einschließen**: Wenn Sie dem KI-Assistenten bestimmte Zeitrahmen für ein Objekt zuweisen, können Sie die zu verarbeitenden Daten eingrenzen und erhalten zielgerichtetere Informationen in seiner Antwort.
+* **Nur eine Sache gleichzeitig anfragen**: Wenn mehrere, nicht verwandte Anfragen in einer einzigen Eingabeaufforderung enthalten sind, kann der KI-Assistent nicht die richtigen Informationen bereitstellen.
 
 Informationen zu empfohlenen Eingabeaufforderungen finden Sie im folgenden Abschnitt in diesem Artikel: [Eingabeaufforderungsbeispiele](#prompt-examples).
 
@@ -71,9 +71,9 @@ Informationen zu empfohlenen Eingabeaufforderungen finden Sie im folgenden Absch
 
 In dieser Phase der Entwicklung des KI-Assistenten wird empfohlen, die bereitgestellten Informationen zu überprüfen, wenn Sie nach Informationen zu Workfront-Prozessen gefragt werden. Klicken Sie dazu auf den Link des Artikels im Abschnitt Quellen in der Eingabeaufforderung.
 
-![Abschnitt Quellen](assets/sources-section.png)
+![Abschnitt „Quellen“](assets/sources-section.png)
 
-Weitere Informationen zu Eingabeaufforderungen für Workfront-Prozesse finden Sie unter [Eingabeaufforderungen zu Workfront-Aktionen](#prompts-to-learn-about-workfront-actions) in diesem Artikel.
+Weitere Informationen zu Eingabeaufforderungen für Workfront-Prozesse finden Sie unter [Eingabeaufforderungen für weitere Informationen zu Workfront-Aktionen](#prompts-to-learn-about-workfront-actions) in diesem Artikel.
 
 
 ## Beispiele für Prompts
@@ -89,12 +89,12 @@ Die folgenden Tabellen enthalten Beispiele für Eingabeaufforderungen, mit denen
     </tr>
         <tr>
         <td>Projekte</td>
-        <td><em>Welches Fälligkeitsdatum hat [PROJEKTNAME]?</em>
+        <td><em>Welches Fälligkeitsdatum gilt für [PROJEKTNAME]?</em>
         </td>
     </tr>
     <tr>
         <td>Projekte</td>
-        <td><em>Wie ist der Status von [PROJECT NAME]?</em>
+        <td><em>Was ist der Status von [PROJEKTNAME]?</em>
         </td>
     </tr>
     <tr>

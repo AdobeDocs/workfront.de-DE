@@ -10,16 +10,16 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 58aec1c9c7dc45c5ecb6ad5d070a4e34b29c458c
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '311'
+source-wordcount: '287'
 ht-degree: 0%
 ---
 # Überblick über CX Enterprise Coworker in Workfront
 
 >[!IMPORTANT]
 >
->CX Enterprise Coworker ist derzeit nicht für Organisationen im Gesundheits- und Finanzwesen oder in einigen anderen Branchen mit sensiblen Daten verfügbar. KI-Assistent steht diesen Organisationen zur Verfügung. Weitere Informationen finden Sie unter [Übersicht über den KI-Assistenten](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
+>Der KI-Assistent ist nach dem 15. April 2027 nicht mehr verfügbar.
 
 Der CX Enterprise Coworker-Chat ist eine Dialogschnittstelle für die Erledigung von Aufgaben und jetzt in Workfront integriert. Sie beschreiben ein Ziel in verständlicher Sprache, und ein Mitarbeiter plant die Arbeit, führt sie in Workfront oder in Ihrem Adobe und den verbundenen Systemen aus, validiert die Ergebnisse und bringt die fertige Arbeit zur Genehmigung an Sie zurück&#x200B;
 
@@ -29,11 +29,11 @@ Die Mitarbeiter respektieren die bestehenden Zugriffssteuerungen auf Workfront-E
 
 Coworker ist Teil des Adobe-Ökosystems und ist nicht nur auf Workfront beschränkt.
 
-Weitere Informationen zu Coworker und seinen Funktionen finden Sie unter [Übersicht über den Adobe CX Enterprise Coworker-Chat](https://experienceleague.adobe.com/de/docs/coworker/content/chat/overview).
+Weitere Informationen zu Coworker und seinen Funktionen finden Sie unter [Übersicht über den Adobe CX Enterprise Coworker-Chat](https://experienceleague.adobe.com/en/docs/coworker/content/chat/overview).
 
 Informationen zur Verwendung von Coworker in Workfront finden Sie unter [Verwenden von CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/use-coworker-in-workfront.md).
 
-Für verfügbare Kenntnisse in „Mitarbeiter“ in Workfront siehe [Workfront-Kenntnisse in CX Enterprise Coworker](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md).
+Informationen zu den in „Mitarbeiter“ in Workfront verfügbaren Kenntnissen finden Sie unter [Workfront-Kenntnisse in CX Enterprise Coworker](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md).
 
 Informationen zu Eingabeaufforderungen für einen Kollegen in Workfront finden Sie in den Eingabeaufforderungen im Artikel [Verwenden des Adobe Workfront MCP-Servers](/help/quicksilver/workfront-basics/workfront-mcp-server/use-workfront-mcp-server.md).
 

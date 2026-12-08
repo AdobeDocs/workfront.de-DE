@@ -20,16 +20,16 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a05d8d51a3a2595d0c2a75aa9f992e4f14b091fe
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '206'
-ht-degree: 27%
+source-wordcount: '216'
+ht-degree: 25%
 ---
 # Verwenden des KI-Assistenten für die Arbeit mit Projekten, Aufgaben und Problemen
 
 >[!IMPORTANT]
 >
->Ab September 2026 wechselt der KI-Assistent zu CX Enterprise Coworker, einer Gesprächsoberfläche zur Erledigung von Aufgaben. Informationen zu Coworker finden Sie unter [Übersicht über CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+>Ab September 2026 wechselt der KI-Assistent zu CX Enterprise Coworker, einer Gesprächsoberfläche zur Erledigung von Aufgaben. Der KI-Assistent ist nach dem 15. April 2027 nicht mehr verfügbar. Informationen zu Coworker finden Sie unter [Übersicht über CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
 
 Der KI-Assistent kann Ihnen dabei helfen, Projekte, Aufgaben und Probleme in Workfront zu finden.
 
@@ -58,17 +58,17 @@ Weitere Details zu den Informationen in dieser Tabelle finden Sie unter [Zugriff
 
 ## Arbeitselemente suchen
 
-1. Klicken Sie auf **KI** Assistent![&#x200B; Symbol KI-Assistent](assets/ai-assistant-icon.png) in der oberen rechten Ecke des Bildschirms.
+1. Klicken Sie auf das Symbol **KI-Assistent** ![Symbol für KI-Assistent](assets/ai-assistant-icon.png) in der oberen rechten Ecke des Bildschirms.
 1. Geben Sie eine Eingabeaufforderung ein, wie etwa:
 
-   * *Diese Woche fällige Aufgaben suchen*
-   * *Welche Probleme gibt es im Projekt „Frühjahrskampagne“*
-   * *Projekte im aktuellen Status suchen*
+   * *Meine Aufgaben für diese Woche suchen*
+   * *Welche Probleme gibt es im Projekt „Frühlingskampagne“*?
+   * *Projekte mit aktuellem Status suchen*
 
    >[!NOTE]
    >
    > Der KI-Assistent benötigt einige Minuten, um die Informationen zu finden, je nachdem, wie groß oder komplex die Eingabeaufforderung ist und wie viele Datensätze er durchsuchen muss.
-1. Zeigen Sie die Antwort im Bedienfeld **KI-Assistent** an.
+1. Die Antwort im Bedienfeld **KI-Assistent** anzeigen.
 1. (Optional) Um zum Arbeitselement zu wechseln, klicken Sie auf den Link im Bedienfeld **KI-Assistent**.
 
 

@@ -10,22 +10,22 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 58aec1c9c7dc45c5ecb6ad5d070a4e34b29c458c
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '486'
+source-wordcount: '462'
 ht-degree: 3%
 ---
 # Workfront-Kenntnisse in CX Enterprise Coworker
 
 >[!IMPORTANT]
 >
->CX Enterprise Coworker ist derzeit nicht für Organisationen im Gesundheits- und Finanzwesen oder in einigen anderen Branchen mit sensiblen Daten verfügbar. KI-Assistent steht diesen Organisationen zur Verfügung. Weitere Informationen finden Sie unter [Übersicht über den KI-Assistenten](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
+>Der KI-Assistent ist nach dem 15. April 2027 nicht mehr verfügbar.
 
 In diesem Artikel werden die Kenntnisse aufgelistet, die CX Enterprise Coworker derzeit in Workfront zur Verfügung stehen.
 
-Die von diesen Fähigkeiten abgedeckten Fähigkeiten sind in der -Kolleg*in über die Konversationsoberfläche verfügbar und Sie müssen diese Fähigkeiten nicht direkt aufrufen. Wenn Sie die Kenntnisse jedoch direkt aufrufen möchten, können Sie dies im Bedienfeld „Mitarbeiter“ tun, indem Sie einen Schrägstrich `/` und den Namen der Kenntnisse eingeben.
+Die von diesen Fähigkeiten abgedeckten Fähigkeiten sind in der -Kolleg*in über die Konversationsoberfläche verfügbar und Sie müssen diese Fähigkeiten nicht direkt aufrufen. Wenn Sie die Kenntnisse jedoch direkt aufrufen möchten, können Sie dies im Bedienfeld „Mitarbeiter“ tun, indem Sie einen Schrägstrich `/` eingeben und den Namen der Kenntnisse eingeben.
 
-Informationen zu Eingabeaufforderungen finden Sie beispielsweise im Artikel [Verwenden des Adobe Workfront MCP-Servers](/help/quicksilver/workfront-basics/workfront-mcp-server/use-workfront-mcp-server.md).
+Eingabeaufforderungen finden Sie beispielsweise im Artikel [Verwenden des Adobe Workfront MCP-Servers](/help/quicksilver/workfront-basics/workfront-mcp-server/use-workfront-mcp-server.md).
 
 ## Workfront - Planungskompetenzen
 

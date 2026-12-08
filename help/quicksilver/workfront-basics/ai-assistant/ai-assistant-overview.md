@@ -25,16 +25,16 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3da69fe6ab5bdb843e17bd5ae2ffa985bf2b5cc4
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '872'
-ht-degree: 93%
+source-wordcount: '694'
+ht-degree: 88%
 ---
 # KI-Assistent in Workfront
 
 >[!IMPORTANT]
 >
->Ab September 2026 wechselt der KI-Assistent zu CX Enterprise Coworker, einer Gesprächsoberfläche zur Erledigung von Aufgaben. Informationen zu Coworker finden Sie unter [Übersicht über CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+>Ab September 2026 wechselt der KI-Assistent zu CX Enterprise Coworker, einer Gesprächsoberfläche zur Erledigung von Aufgaben. Der KI-Assistent ist nach dem 15. April 2027 nicht mehr verfügbar. Informationen zu Coworker finden Sie unter [Übersicht über CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
 
 Der KI-Assistent von Workfront hilft Ihnen bei der Durchführung Ihrer Arbeit, indem er In-App-Informationen und -Vorschläge in einer Unterhaltung in natürlicher Sprache bereitstellt. Der KI-Assistent kann Ihnen ein reibungsloseres Arbeitserlebnis bieten, indem er Folgendes für Sie übernimmt
 
@@ -52,7 +52,7 @@ Der KI-Assistent von Workfront hilft Ihnen bei der Durchführung Ihrer Arbeit, i
  <tbody> 
   <tr> 
    <td role="rowheader">Adobe Workfront-Paket</td> 
-   <td> <p>Auswählen oder höher </p> </td> 
+   <td> <p>Select oder höher </p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">Adobe Workfront-Lizenz</td> 
@@ -72,7 +72,7 @@ Damit der KI-Assistent für Ihre Organisation aktiviert werden kann, müssen **a
 * Ihre Organisation muss über ein Workfront-Abo des Typs Select, Prime oder Ultimate verfügen.
 * Bei Adobe muss eine unterzeichnete Adobe GenAI-Vereinbarung hinterlegt sein
 
-  Weitere Informationen zur Unterzeichnung der Vereinbarung finden Sie unter [Unterzeichnen der Adobe GenAI-Vereinbarung](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement) in diesem Artikel.
+  Weitere Informationen zum Unterzeichnen des Vertrags finden Sie unter [Unterschreiben des Adobe Gen AI-Vertrags](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
 
 ## Überlegungen zum KI-Assistenten
 
@@ -144,24 +144,7 @@ Der KI-Assistent kann Daten abfragen, die den folgenden Objekttypen zugeordnet s
 
 Wenn Ihre Organisation nicht über eine hinterlegte unterzeichnete Adobe GenAI-Vereinbarung verfügt, kann der KI-Assistent für Ihre Organisation nicht aktiviert werden.
 
-Wenn ein Benutzer bzw. eine Benutzerin versucht, den KI-Assistenten zu verwenden, obwohl die Adobe GenAI-Vereinbarung nicht unterzeichnet wurde, wird eine Meldung angezeigt:
-
-* Benutzende: Benutzende werden darüber informiert, dass der KI-Assistent für ihre Organisation nicht aktiviert wurde und sie sich an ihren bzw. ihre Workfront-Admin wenden können, um ihn für ihre Organisation anzufordern.
-* Admins: Admins werden darüber informiert, dass keine unterzeichnete Adobe GenAI-Vereinbarung vorliegt, und können verlangen, dass eine Kopie der Vereinbarung zur Unterzeichnung gesendet wird.
-
-So fordern Sie die Adobe GenAI-Vereinbarung an:
-
-1. Klicken Sie als Workfront-Admin auf das Symbol „KI-Assistent“ (![Symbol „KI-Assistent“](/help/quicksilver/workfront-basics/ai-assistant/assets/ai-assistant-icon.png)).
-1. Beginnen Sie mit der Eingabe im Panel des KI-Assistenten.
-1. Wenn die Meldung zur Adobe GenAI-Vereinbarung angezeigt wird, klicken Sie auf **Vereinbarung prüfen**.
-1. Geben Sie den Namen und die E-Mail-Adresse der Person in Ihrer Organisation ein, die die Adobe GenAI-Vereinbarung unterzeichnen wird.
-
-   Die Vereinbarung wird dieser Person zur Unterzeichnung übermittelt. Nachdem die Vereinbarung unterzeichnet und zurückgegeben wurde, wird sie von Adobe überprüft. Danach wird der KI-Assistent für Ihre Organisation aktiviert.
-
-   >[!NOTE]
-   >
-   >* Warten Sie nach der Unterzeichnung und Rückgabe der Vereinbarung 1–3 Werktage, damit Adobe den KI-Assistenten überprüfen und aktivieren kann.
-   >* Wenn nach der Aktivierung keine KI-Assistentenoptionen in der Instanz Ihres Unternehmens verfügbar sind, wenden Sie sich an den Kunden-Support von Workfront.
+Informationen zur Meldung, die Benutzern und Administratoren angezeigt wird, und zum Anfordern der Vereinbarung finden Sie unter [Adobe Gen AI-Vereinbarung unterzeichnen](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
 
 ## Tipps zum Erstellen von Prompts im KI-Assistenten
 

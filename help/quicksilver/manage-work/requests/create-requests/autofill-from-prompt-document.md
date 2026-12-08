@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3da69fe6ab5bdb843e17bd5ae2ffa985bf2b5cc4
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '1764'
+source-wordcount: '1758'
 ht-degree: 6%
 ---
 # Verwenden der KI-gestützten Formularausfüllung zum Ausfüllen einer Anfrage mithilfe von Prompts oder Dokumenten
@@ -82,12 +82,12 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
 ## Voraussetzungen
 
-Um das Ausfüllen eines Formulars mit KI mithilfe einer Eingabeaufforderung oder eines Dokuments zu ermöglichen, müssen **alle** der folgenden Bedingungen erfüllt sein:
+Um ein von KI gesteuertes Ausfüllen von Formularen zum Ausfüllen einer Anfrage mithilfe einer Eingabeaufforderung oder eines Dokuments zu verwenden, müssen **alle** der folgenden Bedingungen erfüllt sein:
 
 * Ihr Unternehmen muss über ein Select-, Prime- oder Ultimate Workfront- oder Workflow-Paket verfügen
 * Bei Adobe muss eine unterzeichnete Adobe GenAI-Vereinbarung hinterlegt sein
 
-  Weitere Informationen zum Unterzeichnen des Vertrags finden Sie unter [Unterschreiben des Adobe Gen AI-](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement)) im Artikel KI-Assistent - Übersicht.
+  Weitere Informationen zum Unterzeichnen des Vertrags finden Sie unter [Unterschreiben des Adobe Gen AI-Vertrags](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
 * Der KI-Assistent muss in den Systemeinstellungen Ihrer Organisation aktiviert sein. Dieser wird von Ihrem Workfront-Administrator verwaltet.
 
   Weitere Informationen zum Aktivieren des KI-Assistenten in den Systemeinstellungen finden Sie unter [Aktivieren oder Deaktivieren des KI-Assistenten](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md).
@@ -111,7 +111,7 @@ Beachten Sie bei der Verwendung von Formularausfüllen auf Basis von KI Folgende
 >
 >Das Ausfüllen von Formularen mit künstlicher Intelligenz ist auf Organisationsebene aktiviert und kann für bestimmte Benutzer oder Zugriffsebenen nicht aktiviert oder deaktiviert werden.
 
-Weitere Informationen finden Sie [Konfigurieren von Systemvoreinstellungen](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
+Weitere Informationen finden Sie unter [Systemeinstellungen konfigurieren](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
 
 <!--
 
@@ -131,7 +131,7 @@ Das Ausfüllen eines KI-Formulars kann Feldwerte basierend auf Text wie E-Mails 
 
 Wenn die E-Mail beispielsweise „Dies ist am 1. Juni fällig“ enthält und das Anfrageformular ein Feld für das Fälligkeitsdatum hat, würde das Ausfüllen des KI-Formulars für diesen Feldwert den 1. Juni vorschlagen.
 
-Beim Ausfüllen eines Formulars prüft Workfront auch frühere Anfragen auf ähnliche Kontexte. Wenn in der Eingabeaufforderung beispielsweise erwähnt wird, dass die Anfrage für einen bestimmten Client gilt, kann Workfront die Rechnungsadresse für diesen Client basierend auf vorherigen Anfragen automatisch suchen und eingeben.
+Beim Ausfüllen eines Formulars prüft Workfront auch frühere Anfragen auf ähnliche Kontexte. Wenn in der Eingabeaufforderung beispielsweise erwähnt wird, dass die Anfrage für einen bestimmten Client gilt, kann Workfront die Rechnungsadresse für diesen Client basierend auf früheren Anfragen automatisch suchen und eingeben.
 
 Sie können Text einfügen, der auf das gesamte Formular oder auf einen einzelnen Abschnitt des Formulars angewendet wird.
 
@@ -141,28 +141,28 @@ So verwenden Sie Vorschläge basierend auf einer eingefügten Textaufforderung:
 
    Anweisungen finden Sie unter [Erstellen und Senden von Anfragen](/help/quicksilver/manage-work/requests/create-requests/create-submit-requests.md).
 
-1. Um die Textaufforderung auf das gesamte Formular anzuwenden, klicken Sie auf das KI-Symbol ![AI-Symbol](assets/request-prompt-icon.png) unter dem Formularnamen.
+1. Um die Textaufforderung auf das gesamte Formular anzuwenden, klicken Sie auf das KI-Symbol ![KI-Symbol](assets/request-prompt-icon.png) unter dem Formularnamen.
 
    ODER
 
-   Um die Textaufforderung auf einen einzelnen Abschnitt anzuwenden, klicken Sie auf das KI![Symbol „KI](assets/request-prompt-icon.png)Symbol neben dem Abschnittsnamen.
+   Um die Textaufforderung auf einen einzelnen Abschnitt anzuwenden, klicken Sie auf das KI-Symbol ![KI-Symbol](assets/request-prompt-icon.png) neben dem Abschnittsnamen.
 
 1. Fügen Sie den Text in das Eingabeaufforderungsfeld ein.
-1. Klicken Sie **Formular ausfüllen**.
+1. Klicken Sie auf **Formular ausfüllen**.
 
    Workfront generiert Vorschläge für das Formular.
-1. Wählen Sie für jeden Feldvorschlag **Feld** Akzeptieren“ oder **Ablehnen** aus.
+1. Wählen Sie für jeden Feldvorschlag **Akzeptieren** oder **Ablehnen** für dieses Feld aus.
 
    ![Vorschlag annehmen oder ablehnen](assets/accept-reject-suggestion.png)
 
    ODER
 
-   Wählen **oben auf der Seite** Alle akzeptieren **oder (Alle**) aus, um alle Vorschläge zu akzeptieren oder abzulehnen.
+   Select **Alle annehmen** oder **Alle ablehnen** oben auf der Seite, um alle Vorschläge anzunehmen oder abzulehnen.
 
    >[!NOTE]
    >
    >Alle nicht überprüften Vorschläge werden automatisch akzeptiert, wenn Sie die Anfrage senden.
-1. Klicken Sie **Senden** um die Anfrage zu senden.
+1. Klicken Sie auf **Senden**, um die Anfrage zu senden.
 
 ### Beispiele für Textaufforderungen
 
@@ -180,7 +180,7 @@ Erstellen Sie eine ähnliche Kampagnenanfrage wie bei der Einführung im 2. Quar
 
 >[!BEGINSHADEBOX]
 
-Verwenden Sie das gleiche Setup, das wir beim Projektstart (Projektname) im letzten Frühjahr hatten. Ich möchte eine digitale Werbekampagne mit demselben Executive-Publikum durchführen, aber mit aktualisierten Daten für dieses Quartal.
+Verwenden Sie das gleiche Setup, das wir beim Projektstart (Projektname) im letzten Frühjahr hatten. Ich möchte eine digitale Werbekampagne mit demselben Executive-Publikum, aber aktualisierten Daten für dieses Quartal durchführen.
 
 >[!ENDSHADEBOX]
 
@@ -221,7 +221,7 @@ Wir planen eine Kampagne, die der Holiday Social Ads ähnelt, die wir letztes Ja
 
 Das Ausfüllen von Formularen mit KI kann eine Anfrage mithilfe von Eingabeaufforderungen ausfüllen oder Feldwerte basierend auf einem hochgeladenen Dokument vorschlagen.
 
-Diese Art von Vorschlag überprüft auch frühere Anfragen nach ähnlichen Kontexten. Wenn in der Eingabeaufforderung beispielsweise erwähnt wird, dass die Anfrage für einen bestimmten Client gilt, kann Workfront die Rechnungsadresse für diesen Client basierend auf vorherigen Anfragen automatisch suchen und eingeben.
+Diese Art von Vorschlag überprüft auch frühere Anfragen nach ähnlichen Kontexten. Wenn in der Eingabeaufforderung beispielsweise erwähnt wird, dass die Anfrage für einen bestimmten Client gilt, kann Workfront die Rechnungsadresse für diesen Client basierend auf früheren Anfragen automatisch suchen und eingeben.
 
 ### Leitplanken beim Hochladen von Dokumenten
 
@@ -284,8 +284,8 @@ Workfront-Feldtypen beeinflussen, ob ein bestimmtes Feld automatisch ausgefüllt
 
 <table>
 <tr>
-<td><b>Unterstützte </b><br> Formularausfüllung mit KI kann ausfüllen</td>
-<td><b>Nicht unterstützt</b> <br>Formularausfüllen mit KI wird nicht ausgefüllt</td>
+<td><b>Unterstützte </b><br> Formulare ausfüllen, die von KI unterstützt werden, können ausfüllen</td>
+<td><b>Nicht unterstützter</b> <br>Formularausfüllen mit KI wird nicht ausgefüllt</td>
 </tr>
 <tr>
 <td>
@@ -295,7 +295,7 @@ Workfront-Feldtypen beeinflussen, ob ein bestimmtes Feld automatisch ausgefüllt
 <li>Datumsfeld</li>
 <li>Kontrollkästchen</li>
 <li>Optionsfelder</li>
-<li>Dropdown-Listen für Einzel- und Mehrfachauswahl</li>
+<li>Dropdown-Listen für einzelne und mehrere Select</li>
 <li>Externer Lookup</li>
 <li>Interne Suche</li>
 <li>Referenz</li>
@@ -325,32 +325,32 @@ Sie können ein Dokument hochladen, das auf das gesamte Formular oder auf einen 
 
    Anweisungen finden Sie unter [Erstellen und Senden von Anfragen](/help/quicksilver/manage-work/requests/create-requests/create-submit-requests.md).
 
-1. Um das Dokument auf das gesamte Formular anzuwenden, klicken Sie auf das KI![Symbol „KI](assets/request-prompt-icon.png) unter dem Formularnamen.
+1. Um das Dokument auf das gesamte Formular anzuwenden, klicken Sie auf das KI-Symbol ![KI-Symbol](assets/request-prompt-icon.png) unter dem Formularnamen.
 
    ODER
 
-   Um das Dokument auf einen einzelnen Abschnitt anzuwenden, klicken Sie auf das KI![Symbol „KI](assets/request-prompt-icon.png)Symbol neben dem Abschnittsnamen.
+   Um das Dokument auf einen einzelnen Abschnitt anzuwenden, klicken Sie auf das KI-Symbol ![KI-Symbol](assets/request-prompt-icon.png) neben dem Abschnittsnamen.
 
-1. Klicken Sie **Dateien hochladen** und wählen Sie dann die Datei aus Ihrem Datei-Manager aus.
+1. Klicken Sie auf **Dateien hochladen** und wählen Sie dann die Datei aus Ihrem Datei-Manager aus.
 
    ODER
 
-   Ziehen Sie das Dokument aus Ihrem Datei-Manager in das Feld **Dateien hochladen, um das Anfrageformular automatisch**.
-1. Klicken Sie **Formular ausfüllen** oder **Abschnitt ausfüllen**.
+   Ziehen Sie das Dokument aus Ihrem Datei-Manager in das Feld **Dateien hochladen, um das Anfrageformular automatisch auszufüllen**.
+1. Klicken Sie auf **Formular ausfüllen** oder auf **Abschnitt ausfüllen**.
 
    Workfront generiert Vorschläge für das Formular.
-1. Wählen Sie für jeden Feldvorschlag **Feld** Akzeptieren“ oder **Ablehnen** aus.
+1. Wählen Sie für jeden Feldvorschlag **Akzeptieren** oder **Ablehnen** für dieses Feld aus.
 
    ![Vorschlag annehmen oder ablehnen](assets/accept-reject-suggestion.png)
 
    ODER
 
-   Wählen **oben auf der Seite** Alle akzeptieren **oder (Alle**) aus, um alle Vorschläge zu akzeptieren oder abzulehnen.
+   Select **Alle annehmen** oder **Alle ablehnen** oben auf der Seite, um alle Vorschläge anzunehmen oder abzulehnen.
 
    >[!NOTE]
    >
    >Alle nicht überprüften Vorschläge werden automatisch akzeptiert, wenn Sie die Anfrage senden.
-1. Klicken Sie **Senden** um die Anfrage zu senden.
+1. Klicken Sie auf **Senden**, um die Anfrage zu senden.
 
 ### Link zu einem anderen Objekt hinzufügen, um eine Anfrage automatisch auszufüllen
 
@@ -364,36 +364,36 @@ Sie können zu Ihrer Eingabeaufforderung einen Link zu einem vorhandenen Projekt
 
    Anweisungen finden Sie unter [Erstellen und Senden von Anfragen](/help/quicksilver/manage-work/requests/create-requests/create-submit-requests.md).
 
-1. Um Informationen aus einem verknüpften Objekt auf das gesamte Formular anzuwenden, klicken Sie unter dem Formularnamen auf **AI** Symbol ![AI](assets/request-prompt-icon.png)Symbol .
+1. Um Informationen aus einem verknüpften Objekt auf das gesamte Formular anzuwenden, klicken Sie auf das **AI-Symbol** ![AI-Symbol](assets/request-prompt-icon.png) unter dem Formularnamen.
 
    ODER
 
-   Um die Informationen aus dem verknüpften Objekt auf einen einzelnen Abschnitt anzuwenden, klicken Sie auf das Symbol **AI** ![AI](assets/request-prompt-icon.png) neben dem Abschnittsnamen.
+   Um die Informationen aus dem verknüpften Objekt auf einen einzelnen Abschnitt anzuwenden, klicken Sie auf das **AI-Symbol** ![AI-Symbol](assets/request-prompt-icon.png) neben dem Abschnittsnamen.
 
 1. Beginnen Sie mit dem Hinzufügen Ihrer Eingabeaufforderung und fügen Sie dann den Link, den Sie aus dem Projekt, der Aufgabe oder dem Problem kopiert haben, in das Eingabeaufforderungsfenster ein.
 1. (Bedingt) Klicken Sie auf **Auf Formular anwenden** oder **Auf Abschnitt anwenden**.
-1. Klicken Sie **Formular ausfüllen** oder **Abschnitt ausfüllen**.
+1. Klicken Sie auf **Formular ausfüllen** oder auf **Abschnitt ausfüllen**.
 
    Workfront generiert Vorschläge für das Formular.
-1. Klicken Sie für jeden Feldvorschlag auf die Symbole **Vorschlag akzeptieren** oder **Vorschlag ablehnen** für dieses Feld.
+1. Klicken Sie für jeden Feldvorschlag auf die Symbole **Vorschlag annehmen** oder **Vorschlag ablehnen** für dieses Feld.
 
    ![Vorschlag annehmen oder ablehnen](assets/accept-reject-suggestion.png)
 
    ODER
 
-   Wählen **oben auf der Seite** Alle akzeptieren **oder (Alle**) aus, um alle Vorschläge zu akzeptieren oder abzulehnen.
+   Select **Alle annehmen** oder **Alle ablehnen** oben auf der Seite, um alle Vorschläge anzunehmen oder abzulehnen.
 
    >[!NOTE]
    >
    >Alle nicht überprüften Vorschläge werden automatisch akzeptiert, wenn Sie die Anfrage senden.
-1. Klicken Sie **Senden** um die Anfrage zu senden.
+1. Klicken Sie auf **Senden**, um die Anfrage zu senden.
 
 ## Fehlerbehebung
 
 Wenn Sie nicht die erwarteten Vorschläge erhalten, kann dies auf eine der folgenden Ursachen zurückzuführen sein:
 
 * Sie müssen mindestens einen Monat an Anfragedaten im System haben, bevor es Feldwerte aus früheren Anfragen vorschlagen kann.
-* Sie haben möglicherweise die Leitplanken für den Dokument-Upload nicht befolgt, wenn Sie ein Dokument hochladen, aus dem Sie Vorschläge abrufen möchten. Weitere Informationen finden Sie unter [Leitplanken beim Hochladen von Dokumenten](#document-upload-guardrails) in diesem Artikel.
+* Sie haben möglicherweise die Leitplanken für den Dokument-Upload nicht befolgt, wenn Sie ein Dokument hochladen, aus dem Sie Vorschläge abrufen möchten. Weitere Informationen finden Sie unter [Leitplanken für Dokument-Uploads](#document-upload-guardrails) in diesem Artikel.
 * Mit KI-Formularausfüllen kann ein externer Wert für ein Suchfeld ausgefüllt werden. Wenn das externe Suchfeld jedoch eine Abhängigkeit von einem Formelfeld aufweist, kann die KI die Feldoptionen nicht genau abrufen und füllt diesen Feldwert nicht aus.
 
 

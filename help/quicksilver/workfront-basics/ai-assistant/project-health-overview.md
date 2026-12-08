@@ -22,16 +22,16 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3da69fe6ab5bdb843e17bd5ae2ffa985bf2b5cc4
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '2092'
+source-wordcount: '2102'
 ht-degree: 4%
 ---
 # Überblick über den Projektzustand
 
 >[!IMPORTANT]
 >
->* Ab September 2026 wechselt der KI-Assistent zu CX Enterprise Coworker, einer Gesprächsoberfläche zur Erledigung von Aufgaben. Informationen zu Coworker finden Sie unter [Übersicht über CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+>* Ab September 2026 wechselt der KI-Assistent zu CX Enterprise Coworker, einer Gesprächsoberfläche zur Erledigung von Aufgaben. Der KI-Assistent ist nach dem 15. April 2027 nicht mehr verfügbar. Informationen zu Coworker finden Sie unter [Übersicht über CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
 >* Die Funktion Projektdiagnose ist derzeit nur für Benutzer verfügbar, die an der Beta-Phase teilnehmen.
 
 Die Funktion „Projektdiagnose“ von Adobe Workfront nutzt die Leistungsfähigkeit des KI-Assistenten, um Ihnen sofort eine Bewertung zu geben, wie Ihre Projekte funktionieren, welche Bereiche Ihre Aufmerksamkeit erfordern und wie Probleme vermieden werden können, die Sie Zeit und Geld kosten können.
@@ -42,7 +42,7 @@ Der KI-Assistent kann eine Bewertung des Projektzustands für die folgenden Obje
 * Ein einzelnes Programm
 * Mehrere Projekte
 
-Weitere Informationen zum KI-Assistenten finden Sie unter [KI-Assistent - Übersicht](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
+Weitere Informationen zum KI-Assistenten finden Sie unter [Übersicht über den KI-Assistenten](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
 
 +++ Erweitern, um die Zugriffsanforderungen für die in diesem Artikel beschriebene Funktionalität anzuzeigen.
 
@@ -55,8 +55,8 @@ Weitere Informationen zum KI-Assistenten finden Sie unter [KI-Assistent - Übers
 <tr> 
    <td role="rowheader"><p>Adobe Workfront-Paket</p></td> 
    <td> 
-<p>Auswählen oder höher </p> 
-<p>Workflow auswählen oder höher</p>
+<p>Select oder höher </p> 
+<p>Workflow-Select oder höher</p>
    </td> 
 <tr> 
  <tr> 
@@ -93,15 +93,15 @@ Für Ihre Organisation muss der KI-Assistent aktiviert sein, damit sie die Proje
 
 Um den KI-Assistenten und die Projektdiagnose für Ihre Organisation zu aktivieren, müssen alle folgenden Bedingungen erfüllt sein:
 
-* Ihr Unternehmen muss über ein Workfront- oder Workflow-, Prime- oder Ultimate-Paket verfügen.
+* Ihr Unternehmen muss über ein Workfront- oder Workflow-Select-, Prime- oder Ultimate-Paket verfügen.
 * Das einheitliche Adobe-Erlebnis muss aktiviert sein.
 * Adobe muss eine unterzeichnete Adobe Gen AI-Vereinbarung in der Datei haben.
 * Der Workfront-Administrator muss den KI-Assistenten für Benutzende in Ihrer Organisation aktivieren. Der KI-Assistent wird über Zugriffsebenen aktiviert.
 * Die Optionen KI aktivieren und Projektstatus aktivieren müssen im Abschnitt KI-Voreinstellungen des Bereichs Systemeinstellungen unter Setup ausgewählt werden.
 
-  ![Abschnitt KI-Voreinstellungen](assets/ai-preferences.png)
+  Abschnitt mit ![KI-Voreinstellungen](assets/ai-preferences.png)
 
-Weitere Informationen finden Sie unter [Übersicht über den KI](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md)Assistenten und [Systemeinstellungen konfigurieren](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
+Weitere Informationen finden Sie unter Übersicht über den [KI-Assistenten](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md) und [Systemeinstellungen konfigurieren](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
 
 ## Berechnen der Projektintegrität
 
@@ -111,7 +111,7 @@ Der KI-Assistent bietet Ihnen eine schnelle Bewertung der Gesamtbedingung eines 
 * Gefährdet
 * In Schwierigkeiten
 
-Dieser Status wird mithilfe von Projektkomponenten wie Projektfortschritt, unterschätzte Arbeit usw. berechnet. Eine vollständige Liste der Komponenten, die zur Messung des Projektzustands verwendet werden, finden Sie im Abschnitt [Liste der Projekt- und &#x200B;](#project-and-program-states-list)).
+Dieser Status wird mithilfe von Projektkomponenten wie Projektfortschritt, unterschätzte Arbeit usw. berechnet. Eine vollständige Liste der Komponenten, die zur Messung des Projektzustands verwendet werden, finden Sie im Abschnitt [Liste der Projekt- und Programmstatus](#project-and-program-states-list).
 
 Jeder Projektkomponente wird eine numerische Risikobewertung zugewiesen, die von (0-100) ausgeht und dann gemittelt wird, um den Gesamtzustand des Projekts zu erstellen:
 
@@ -248,7 +248,7 @@ Sie können mehrere Projektzustandskonfigurationen in Ihrem System haben.
 
 {{step-1-to-setup}}
 
-1. Klicken Sie **linken Bedienfeld auf** Projektvoreinstellungen“ und wählen Sie dann **Projektzustand**.
+1. Klicken Sie im linken Bedienfeld auf **Projektvoreinstellungen** und wählen Sie dann **Projektdiagnose**.
 
 1. Klicken Sie oben rechts auf der Seite auf **Neue Konfiguration**.
 
@@ -256,10 +256,10 @@ Sie können mehrere Projektzustandskonfigurationen in Ihrem System haben.
 
 1. (Optional) Klicken Sie in den Titel **Nicht benannte Konfiguration**, um die Konfiguration umzubenennen.
 
-1. Deaktivieren Sie im **Welche Faktoren möchten Sie in den Projektzustand aufnehmen** die Auswahl aller Faktoren, die Sie bei der Bestimmung der Projektzustandskriterien nicht berücksichtigen möchten:
-   * **Scope creep**: Wie sehr sich der Projektumfang seit dem Start erweitert hat.
+1. Deaktivieren Sie im Abschnitt **Welche Faktoren möchten Sie in die Projektintegrität einbeziehen**, alle Faktoren, die Sie nicht in die Bestimmung Ihrer Projektintegritätskriterien einbeziehen möchten:
+   * **Zeitüberschreitung des Projektumfangs**: Wie sehr sich der Projektumfang seit dem Start erweitert hat.
 
-   * **Erforderliche Felder**: Wenn erforderliche Felder fehlen (z. B. Projektbeschreibung). Diese Pflichtfelder bestimmen die Vollständigkeit des Projekts und werden in den **Welche Felder möchten Sie auf Vollständigkeit überprüfen?** Konfigurationsabschnitt unten.
+   * **Erforderliche Felder**: Wenn erforderliche Felder fehlen (z. B. Projektbeschreibung). Diese erforderlichen Felder bestimmen die Vollständigkeit des Projekts und sind in den **Feldern angegeben, deren Vollständigkeit Sie überprüfen möchten?** Konfigurationsabschnitt unten.
 
 
    * **Zeitplanänderungen**: Wie viele Zeitplanänderungen sind seit dem Start des Projekts aufgetreten.
@@ -272,17 +272,17 @@ Sie können mehrere Projektzustandskonfigurationen in Ihrem System haben.
 
    * **Kosten**: Wenn das Projekt derzeit das Budget überschreitet.
 
-1. Im **Wann beginnt Ihr Projekt offiziell?** Wählen Sie aus der Dropdown-Liste das Ereignis aus, das den Beginn Ihres Projekts signalisiert.
+1. In der **Wann beginnt Ihr Projekt offiziell?** Wählen Sie aus der Dropdown-Liste das Ereignis aus, das den Beginn Ihres Projekts signalisiert.
 
-1. In der **Wie schätzen Sie den Arbeitsaufwand für ein Projekt ab?** auswählen, welcher Projektfaktor mit zunehmendem Projektumfang zunimmt.
+1. In der **Wie schätzen Sie den Arbeitsaufwand für ein Projekt ein?** auswählen, welcher Projektfaktor mit zunehmendem Projektumfang zunimmt.
 
 1. In der **Welche Felder möchten Sie auf erforderliche Felder überprüfen?** ein oder mehrere Felder auswählen, die einen Wert für das Projekt enthalten müssen.
 
-   ![Für die Projektintegrität erforderliche Felder](assets/project-completeness-fields.png)
+   ![Für das Projekt erforderliche Felder für den Projektzustand](assets/project-completeness-fields.png)
 
-1. Klicken Sie **Hinzufügen**, um mehr native oder benutzerdefinierte Projekt- oder Aufgabenfelder zu erstellen.
+1. Klicken Sie auf **Hinzufügen**, um mehr native oder benutzerdefinierte Projekt- oder Aufgabenfelder hinzuzufügen.
 
-1. Klicken **oben** auf „Speichern“.
+1. Klicken Sie oben rechts auf **Speichern**.
 
 ## Anwenden von Projektzustandskonfigurationen
 
@@ -290,17 +290,17 @@ Nachdem der Workfront-Administrator eine Projektzustandskonfiguration erstellt h
 
 {{step1-to-projects}}
 
-1. Wählen Sie auf **Seite** ein Projekt aus.
+1. Wählen Sie auf der Seite **Projekte** ein Projekt aus.
 
-1. Klicken Sie auf das **Mehr**-Symbol ![Mehr](assets/more-icon.png) rechts neben dem Projektnamen und wählen Sie dann **Bearbeiten**. Das **Projekt bearbeiten** wird geöffnet.
+1. Klicken Sie auf das Symbol **Mehr** ![Mehr Symbol](assets/more-icon.png) rechts neben dem Projektnamen und wählen Sie dann **Bearbeiten** aus. Das Feld **Projekt bearbeiten** wird geöffnet.
 
 1. Klicken Sie im linken Bedienfeld auf **Projekteinstellungen**.
 
-1. Wählen Sie **Feld** Projektzustandskonfiguration“ die Konfiguration aus, die Sie auf dieses Projekt anwenden möchten.
+1. Wählen Sie im Feld **Konfiguration der Projektkonsistenz** die Konfiguration aus, die Sie auf dieses Projekt anwenden möchten.
 
-   ![Feld für die Konfiguration des Projektzustands](assets/project-health-configurations.png)
+   ![Konfigurationsfeld für die Projektintegrität](assets/project-health-configurations.png)
 
-1. Klicken **unten** der Seite auf „Speichern“.
+1. Klicken Sie unten links auf der Seite auf **Speichern**.
 
 ## Erstellen einer Projektzustandsbewertung für ein Projekt oder Programm
 
@@ -315,30 +315,30 @@ Sie können vom KI-Assistenten aus in den folgenden Bereichen eine Bewertung des
 >* Sie benötigen für das Projekt oder Programm Ansichtsberechtigungen, um eine Bewertung zu generieren.
 >* Eine Bewertung des Projektzustands kann erst für ein Projekt generiert werden, nachdem das Projekt gestartet wurde. In den Projektvoreinstellungen können Sie konfigurieren, welche Ereignis-Trigger ein Projekt starten sollen
 
-Weitere Informationen finden Sie im [Verwalten von Projektzustandskonfigurationen](#manage-project-health-configurations) in diesem Artikel.
+Weitere Informationen finden Sie im Abschnitt [Verwalten von Projektgesundheitskonfigurationen](#manage-project-health-configurations) in diesem Artikel.
 
 So generieren Sie eine Bewertung des Projektzustands für ein Projekt oder Programm:
 
 1. Navigieren Sie zu dem Projekt oder Programm, für das Sie eine Bewertung des Projektzustands generieren möchten.
 
-1. Klicken Sie auf der Seite mit den Projekt-/Programmdetails **das Symbol** KI![Assistent-Symbol](assets/ai-assistant-icon.png) in der oberen rechten Ecke des Bildschirms. KI-Assistent wird geöffnet.
+1. Klicken Sie auf der Seite mit den Projekt-/Programmdetails in der oberen rechten Ecke des Bildschirms auf das Symbol **KI-Assistent** ![KI-Assistent](assets/ai-assistant-icon.png). KI-Assistent wird geöffnet.
 
-1. Geben Sie im Feld **Fragen zu Workfront** Folgendes ein: *Wie sieht der Zustand dieses Projekts aus?*
+1. Geben Sie Folgendes in das Feld **Zu Workfront fragen** ein: *Wie sieht der Zustand dieses Projekts aus?*
 
    ODER
 
-   Geben Sie im Feld **Fragen zu Workfront** Folgendes ein: *Wie sieht der Zustand dieses Programms aus?*
+   Geben Sie Folgendes in das Feld **Zu Workfront fragen** ein: *Wie sieht der Zustand dieses Programms aus?*
 
    >[!NOTE]
    >
-   >Wenn Sie über eine andere Seite in Workfront auf den KI-Assistenten zugreifen, können Sie Folgendes eingeben *Was ist der Zustand des Projekts [PROJEKTNAME]?* oder *Was ist der Zustand des Programms [PROGRAMMNAME]?* <br>
+   >Wenn Sie über eine andere Seite in Workfront auf den KI-Assistenten zugreifen, können Sie *Zustand des Projekts [PROJEKTNAME]?* eingeben oder *Wie sieht der Zustand des Programms [PROGRAMMNAME] aus?* <br>
    >Eine vollständige Liste der aktuellen Eingabeaufforderungen finden Sie im Abschnitt [Liste der Eingabeaufforderungen des KI-Assistenten](#ai-assistant-prompts-list) in diesem Artikel.
 
-1. Klicken Sie auf das **Senden**-Symbol ![Senden-Symbol](assets/send-icon.png). Die Projektdiagnose generiert und wird im Bedienfeld angezeigt. Oben bei jeder Bewertung des Projektzustands wird ein Badge angezeigt, das den aktuellen Zustand des Projekts wiedergibt.
+1. Klicken Sie auf das Symbol **Senden** ![Symbol senden](assets/send-icon.png). Die Projektdiagnose generiert und wird im Bedienfeld angezeigt. Oben bei jeder Bewertung des Projektzustands wird ein Badge angezeigt, das den aktuellen Zustand des Projekts wiedergibt.
 
    ![Bewertung des Projektzustands](assets/health-assessment.png)
 
-   Wenn Sie eine Bewertung für ein Programm erstellen, werden mehrere Abzeichen aufgelistet, die den Zustand jedes Projekts im Programm anzeigen. Weitere Informationen zu den Badge-Kennzeichnungen finden Sie im Abschnitt [Liste der Projekt- und &#x200B;](#project-and-program-states-list)) in diesem Artikel.
+   Wenn Sie eine Bewertung für ein Programm erstellen, werden mehrere Abzeichen aufgelistet, die den Zustand jedes Projekts im Programm anzeigen. Weitere Informationen zu den Badge-Kennzeichnungen finden Sie im Abschnitt [Liste der Projekt- und Programmstatus](#project-and-program-states-list) in diesem Artikel.
 
 1. (Optional) Klicken Sie auf einen der Bewertungspunkte, um dessen Details zu erweitern.
 
@@ -346,21 +346,21 @@ So generieren Sie eine Bewertung des Projektzustands für ein Projekt oder Progr
 
    ![Erweiterte Details](assets/expanded-details.png)
 
-1. Klicken Sie nach Überprüfung der Projektzustandsdetails auf das **Schließen**-Symbol ![Schließen-](assets/close-icon.png)) in der oberen rechten Ecke des KI-Assistenten.
+1. Klicken Sie nach der Überprüfung der Projektzustandsdetails auf das **Schließen**-Symbol ![Schließen-Symbol](assets/close-icon.png) in der oberen rechten Ecke des KI-Assistenten.
 
 ## Erstellen einer Projektdiagnose für mehrere Projekte
 
 Sie können eine kombinierte Bewertung des Projektzustands für alle Projekte generieren, für die Sie derzeit über Anzeigeberechtigungen oder höher verfügen.
 
-Ein Projekt wird nur dann in die kombinierte Bewertung des Projektzustands einbezogen, wenn es gestartet wurde. Sie können konfigurieren, welche Ereignis-Trigger ein Projekt in den Projekteinstellungen starten sollen. Weitere Informationen finden Sie im Abschnitt [Verwalten von Projektzustandskonfigurationen](#manage-project-health-configurations) in diesem Artikel.
+Ein Projekt wird nur dann in die kombinierte Bewertung des Projektzustands einbezogen, wenn es gestartet wurde. Sie können konfigurieren, welche Ereignis-Trigger ein Projekt in den Projekteinstellungen starten sollen. Weitere Informationen finden Sie im Abschnitt [Verwalten von Projektgesundheitskonfigurationen](#manage-project-health-configurations) in diesem Artikel.
 
-1. Klicken Sie auf **KI** Assistent![&#x200B; Symbol KI-Assistent](assets/ai-assistant-icon.png) in der rechten oberen Ecke des Bildschirms. KI-Assistent wird geöffnet.
+1. Klicken Sie auf das Symbol **KI-Assistent** ![Symbol für KI-Assistent](assets/ai-assistant-icon.png) in der oberen rechten Ecke des Bildschirms. KI-Assistent wird geöffnet.
 
-1. Geben Sie Folgendes in das Feld **Fragen zu Workfront** ein: *Wie sieht der Zustand meiner Projekte aus?*
+1. Geben Sie Folgendes in das Feld **Zu Workfront fragen** ein: *Wie sieht der Zustand meiner Projekte aus?*
 
    Eine vollständige Liste der aktuellen Eingabeaufforderungen finden Sie im folgenden Abschnitt in diesem Artikel: [Liste der Eingabeaufforderungen des KI-Assistenten](#ai-assistant-prompts-list).
 
-1. Klicken Sie auf das **Senden**-Symbol ![Senden-Symbol](assets/send-icon.png). Die Bewertung des Projektstatus wird generiert und im Bedienfeld angezeigt.
+1. Klicken Sie auf das Symbol **Senden** ![Symbol senden](assets/send-icon.png). Die Bewertung des Projektstatus wird generiert und im Bedienfeld angezeigt.
 
    ![Bewertung mehrerer Projekte](assets/multiple-projects-assessment.png)
 
