@@ -5,7 +5,7 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 09f33910db3807bcee5701199224fcd96be6ed71
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '2796'
 ht-degree: 8%
@@ -716,7 +716,7 @@ Ab September 2026 wechselt der KI-Assistent zu CX Enterprise Coworker, einer Ges
 
 Wenn Sie derzeit den KI-Assistenten verwenden, um Arbeiten zusammenzufassen, Informationen zu finden oder Hilfe zu erhalten, planen Sie, stattdessen vor diesem Datum einen Kollegen zu verwenden.
 
-Informationen zu Coworker finden Sie unter [Übersicht über CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+Informationen zu Coworker finden Sie unter [Übersicht über CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 
 ### Ideenraum für Workfront Planning jetzt in Open Beta verfügbar
 

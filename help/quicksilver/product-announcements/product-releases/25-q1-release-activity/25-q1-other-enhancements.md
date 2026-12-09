@@ -23,7 +23,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '416'
 ht-degree: 10%
@@ -32,7 +32,7 @@ ht-degree: 10%
 
 Auf dieser Seite werden die Verbesserungen beschrieben, die mit der Version vom ersten Quartal 2025 in der Vorschau-Umgebung vorgenommen wurden. Diese Verbesserungen werden wie angegeben in der Produktionsumgebung verfügbar gemacht.
 
-Eine Liste aller zu diesem Zeitpunkt im ersten Quartal 2025 verfügbaren Änderungen finden Sie unter [Versionsübersicht 1. Quartal 2025](/help/quicksilver/product-announcements/product-releases/25-q1-release-activity/25-q1-release-overview.md).
+Eine Liste aller Änderungen, die zu diesem Zeitpunkt im ersten Quartal 2025-Versionszyklus verfügbar sind, finden Sie unter [Versionsübersicht 1. Quartal 2025](/help/quicksilver/product-announcements/product-releases/25-q1-release-activity/25-q1-release-overview.md).
 
 ## Aktualisierung zur Verwaltung von verschobenen oder gelöschten Assets in verknüpften Ordnern
 
@@ -64,6 +64,6 @@ Informationen zum Hinzufügen eines Abschnitts zu einem benutzerdefinierten Form
 Um die Verwaltung Ihrer Arbeitselemente in Workfront zu vereinfachen, haben wir den KI-Assistenten für die Arbeit mit Projekten, Aufgaben und Problemen aktualisiert. Jetzt kann der KI-Assistent Projekte, Aufgaben und Probleme basierend auf von Ihnen angegebenen Kriterien suchen, z. B. „Suchen nach meinen Aufgaben, die in dieser Woche fällig sind“.
 Zuvor war der KI-Assistent nicht in der Lage, direkt mit Projekten, Aufgaben und Problemen zu arbeiten.
 
-Ihr Workfront-Administrator kann den KI-Assistenten für Ihr Unternehmen aktivieren oder deaktivieren. Der KI-Assistent ist für Instanzen mit Select-, Prime- und Ultimate-Plänen verfügbar.
+Ihr Workfront-Administrator kann den KI-Assistenten für Ihr Unternehmen aktivieren oder deaktivieren. Der KI-Assistent ist für Instanzen mit Plänen für Select, Prime und Ultimate verfügbar.
 
-Weitere Informationen finden Sie unter [Verwenden des KI-Assistenten für die Arbeit mit Projekten, Aufgaben und Problemen](/help/quicksilver/workfront-basics/ai-assistant/work-with-pti-through-ai-assisant.md).
+Weitere Informationen finden Sie unter [Verwenden des KI-Assistenten für die Arbeit mit Projekten, Aufgaben und Problemen](/help/quicksilver/ai-in-workfront/ai-assistant/work-with-pti-through-ai-assisant.md).

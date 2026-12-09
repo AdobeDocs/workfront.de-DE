@@ -19,7 +19,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 8a97de33f637a5367cfdfbe5eb1cbd5512021856
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '268'
 ht-degree: 2%
@@ -40,20 +40,20 @@ Die folgenden Funktionen sind derzeit in der Beta-Version verfügbar:
 
 * Projektzustand
 
-  Weitere Informationen finden Sie unter [Projektdiagnose - Übersicht](/help/quicksilver/workfront-basics/ai-assistant/project-health-overview.md).
+  Weitere Informationen finden Sie unter [Übersicht über die Projektintegrität](/help/quicksilver/ai-in-workfront/ai-assistant/project-health-overview.md).
 
 * Der Workfront Content Reviewer
 
   * Bildrichtlinien befinden sich derzeit in der Beta-Phase. Der Content Reviewer verwendet die Markenrichtlinien, die Sie in Workfront eingerichtet haben, um Inhalte zu überprüfen und den Erstellern von Inhalten während des Prüfungs- und Genehmigungsprozesses Feedback zu geben.
   * Richtlinien für Markenvoreinstellungen können zur allgemeinen Verfügbarkeit abgerufen werden.
 
-  Weitere Informationen finden Sie [Erste Schritte mit dem Workfront Content Reviewer](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/wf-ai-reviewer.md).
+  Weitere Informationen finden Sie unter [Erste Schritte mit dem Workfront Content Reviewer](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/wf-ai-reviewer.md).
 
 * Adobe Workfront Planning Designer
 
   Verwenden Sie den Adobe Planning Designer powered by AI, um Ihre Arbeitsbereiche und Datenstrukturen einfach zu konfigurieren. Die Planning Designer unterstützt alle Funktionen, von der Erstellung und Konfiguration von Arbeitsbereichen über die Definition von Feldern und Formeln bis hin zur Verwaltung von Datensätzen, der Überprüfung des Änderungsverlaufs und der Erstellung benutzerdefinierter Ansichten.
 
-  Weitere Informationen finden Sie [Erste Schritte mit der Adobe Workfront Planning Designer](/help/quicksilver/planning/general/planning-ai-designer.md).
+  Weitere Informationen finden Sie unter [Erste Schritte mit der Adobe Workfront Planning Designer](/help/quicksilver/planning/general/planning-ai-designer.md).
 
 * Ideenraum für Adobe Workfront Planning
 

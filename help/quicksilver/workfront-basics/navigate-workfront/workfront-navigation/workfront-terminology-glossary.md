@@ -62,9 +62,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
 workflow-type: tm+mt
-source-wordcount: '22039'
+source-wordcount: '22041'
 ht-degree: 97%
 ---
 # Glossar der Terminologie von [!DNL Adobe Workfront]
@@ -985,7 +985,7 @@ In der folgenden Tabelle finden Sie eine Liste häufig verwendeter Begriffe in A
    <p> Es ist wichtig, das Feld so zu verwenden, wie es in der Datenbank angezeigt wird, wenn Sie einen Textmodusbericht verfassen und eine Ansicht, einen Filter oder eine Gruppierung oder ein berechnetes Feld erstellen.</p>
    <p>Weitere Informationen finden Sie unter <a href="../../../wf-api/general/api-explorer.md">API-Explorer</a> und <a href="../../../reports-and-dashboards/reports/text-mode/understand-text-mode.md">Überblick über den Textmodus</a>.</p>  
    <p>Standardmäßig enthält Workfront eine Reihe von Feldern, die sowohl Objekte als auch deren Informationen definieren. Sie können auch benutzerdefinierte Felder zum Definieren von Objekten erstellen, jedoch keine benutzerdefinierten Objekte.</p> 
-   <p>In Workfront-Planung können Sie benutzerdefinierte Felder für alle Eintragstypen erstellen. Workfront-Eintragstypen verfügen nur über eine sehr begrenzte Anzahl von Feldern. Sie müssen alle Felder von Grund auf neu erstellen und Eintragstypen zuordnen. Weitere Informationen finden Sie unter <a href="/help/quicksilver/planning/fields/fields-overview.md">Überblick über Felder</a>. </p> <p>Workfront-Planung benötigt eine zusätzliche Lizenz. </p>   
+   <p>In Workfront-Planung können Sie benutzerdefinierte Felder für alle Eintragstypen erstellen. Workfront-Eintragstypen verfügen nur über eine sehr begrenzte Anzahl von Feldern. Sie müssen alle Felder von Grund auf neu erstellen und Eintragstypen zuordnen. Weitere Informationen finden Sie unter <a href="/help/quicksilver/planning/fields/fields-overview.md">Übersicht über Workfront-Planungsfelder</a>. </p> <p>Workfront-Planung benötigt eine zusätzliche Lizenz. </p>   
   </tr>
   <tr data-mc-conditions="SnippetConitions_MaturityModel.Ad hoc"> 
    <td>[!UICONTROL Filter]</td> 

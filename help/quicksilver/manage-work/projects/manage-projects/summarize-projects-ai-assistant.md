@@ -21,7 +21,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '357'
 ht-degree: 13%
@@ -36,7 +36,7 @@ Sie können die Schaltfläche Projektzusammenfassung verwenden, um eine Zusammen
 >
 >Die Zusammenfassungsfunktion des KI-Assistenten unterscheidet sich vom Bedienfeld Zusammenfassung .
 >
->Informationen zum Bedienfeld Zusammenfassung in Workfront finden Sie unter [Übersicht](/help/quicksilver/workfront-basics/the-new-workfront-experience/summary-overview.md).
+>Informationen zum Bedienfeld „Zusammenfassung“ in Workfront finden Sie unter [Übersicht](/help/quicksilver/workfront-basics/the-new-workfront-experience/summary-overview.md).
 
 ## Zugriffsanforderungen
 
@@ -70,17 +70,17 @@ Weitere Details zu den Informationen in dieser Tabelle finden Sie unter [Zugriff
 
 * Ihr Workfront-Administrator muss den KI-Assistenten für Ihr Unternehmen aktiviert haben.
 
-  Weitere Informationen finden Sie unter [Voraussetzungen für den KI-](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant)) im Artikel KI-Assistent - Übersicht.
+  Weitere Informationen finden Sie unter [Voraussetzungen für den KI-Assistenten](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant) im Artikel KI-Assistent - Übersicht.
 * Ihr Workfront-Administrator muss den KI-Assistenten für Ihre Zugriffsebene aktiviert haben.
 
-  Weitere Informationen finden Sie unter [Aktivieren oder Deaktivieren des KI-Assistenten](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md).
+  Weitere Informationen finden Sie unter [Aktivieren oder Deaktivieren des KI-Assistenten](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md).
 
 
 
 ## Zusammenfassen mithilfe der Schaltfläche Projektzusammenfassung
 
 1. Navigieren Sie zum Aktualisierungsverlauf, den Sie zusammenfassen möchten.
-1. Klicken Sie auf die **Projektzusammenfassung**.
+1. Klicken Sie auf die Schaltfläche **Projektzusammenfassung**.
 
    Der KI-Assistent wird mit einer Eingabeaufforderung geöffnet, in der das Projekt zusammengefasst wird.
 
@@ -94,7 +94,7 @@ Weitere Details zu den Informationen in dieser Tabelle finden Sie unter [Zugriff
 So zeigen Sie eine Zusammenfassung eines Objekts an:
 
 1. Navigieren Sie zu dem Objekt, für das Sie eine Zusammenfassung anzeigen möchten.
-1. Klicken Sie auf **KI** Assistent![&#x200B; Symbol KI-Assistent](assets/ai-assistant-icon.png) in der oberen rechten Ecke des Bildschirms.
+1. Klicken Sie auf das Symbol **KI-Assistent** ![Symbol für KI-Assistent](assets/ai-assistant-icon.png) in der oberen rechten Ecke des Bildschirms.
 1. Geben Sie im Bedienfeld KI-Assistent eine Eingabeaufforderung ein, z. B.:
 
    * Eine Zusammenfassung in drei Sätzen geben

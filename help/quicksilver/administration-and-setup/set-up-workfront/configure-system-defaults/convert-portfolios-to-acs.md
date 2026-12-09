@@ -16,16 +16,16 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 473ca817dc86415a268b95428abe20f34539c8c9
 workflow-type: tm+mt
-source-wordcount: '358'
+source-wordcount: '357'
 ht-degree: 9%
 ---
 # Alte Portfolios in Adobe Cloud-Speicher konvertieren
 
 Als Workfront-Administrator können Sie bestehende Workfront-Speicherportfolios über den Bereich „Speichereinstellungen“ in den Systemeinstellungen in Adobe-Cloud-Speicher umwandeln. Nachdem ein Portfolio konvertiert wurde, verhält es sich wie jedes andere Adobe-Cloud-Speicherportfolio.
 
-Weitere Informationen dazu, wie sich konvertierte Portfolios verhalten und wie sich ihre untergeordneten Objekte auswirken, finden Sie unter [Objektportabilität](/help/quicksilver/review-and-approve-work/workfront-storage.md#object-portability) in [Wechseln zu Workfront im Adobe Cloud-Speicher](/help/quicksilver/review-and-approve-work/workfront-storage.md).
+Weitere Informationen dazu, wie sich konvertierte Portfolios verhalten und wie sich ihre untergeordneten Objekte auswirken, finden Sie unter [Objektportabilität](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) in [Unterschiede im Adobe Cloud-Speicher](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 ## Zugriffsanforderungen
 
@@ -72,11 +72,11 @@ So konvertieren Sie ein oder mehrere alte Workfront-Speicherportfolios in Adobe 
 
 {{step-1-to-setup}}
 
-1. Wählen Sie **linken Navigationsbereich** System“ und dann **Voreinstellungen** aus.
+1. Select **System** im linken Navigationsbereich und anschließend **Voreinstellungen** auswählen.
 
 1. Scrollen Sie nach unten zum Abschnitt **Speichereinstellungen**.
 
-1. Wählen **im Feld Portfolios auswählen, die in Adobe Cloud-Speicher** werden sollen ein oder mehrere Legacy-Workfront-Speicherportfolios aus.
+1. Wählen Sie im Feld **Select-Portfolios, die in Adobe Cloud-Speicher konvertiert werden sollen** ein oder mehrere Legacy-Workfront-Speicherportfolios aus.
 
 1. Klicken Sie auf **Speichern**.
 
@@ -88,6 +88,6 @@ So konvertieren Sie ein oder mehrere alte Workfront-Speicherportfolios in Adobe 
    * Untergeordnete Projekte, die älteren Workfront-Speicher verwenden, bleiben auf dem alten Speicher.
    * Untergeordnete Programme verbleiben im alten Speicher.
 
-1. Klicken Sie **Bestätigung** Konvertieren).
+1. Klicken Sie zur Bestätigung auf **Konvertieren**.
 
    Die ausgewählten Portfolios werden in Adobe Cloud-Speicher konvertiert.

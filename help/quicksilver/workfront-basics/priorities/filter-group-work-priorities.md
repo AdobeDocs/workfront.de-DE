@@ -24,7 +24,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '663'
 ht-degree: 11%
@@ -79,8 +79,8 @@ Sie können die Ihnen zugewiesenen Aufgaben und Probleme filtern.
 
 {{step1-to-priorities}}
 
-1. Klicken **oben links** der Arbeitsliste auf „Filter“.
-1. Wählen Sie im **Standardfilter** einen oder mehrere Filter aus, um Ihre Arbeitselemente einzugrenzen.
+1. Klicken Sie oben links in der Arbeitsliste auf **Filter**.
+1. Wählen Sie im Abschnitt **Standardfilter** einen oder mehrere Filter aus, um Ihre Arbeitselemente einzugrenzen.
    ![Filter](assets/filter-060226.png)
 
    +++Erweitern um detaillierte Informationen zu den verfügbaren Filtern
@@ -152,17 +152,17 @@ Verwenden Sie natürliche Sprache, um Arbeit schnell zu filtern.
 
 >[!NOTE]
 >
->Diese Funktion ist nur für Kunden im Unified Adobe-Erlebnis mit dem KI-Assistenten verfügbar. Weitere Informationen zum KI-Assistenten finden Sie unter [KI-Assistent - Übersicht](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
+>Diese Funktion ist nur für Kunden im Unified Adobe-Erlebnis mit dem KI-Assistenten verfügbar. Weitere Informationen zum KI-Assistenten finden Sie unter [Übersicht über den KI-Assistenten](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md).
 
 {{step1-to-priorities}}
 
-1. Klicken **oben links** der Arbeitsliste auf „Filter“.
-1. Klicken Sie **Smart-Filter**.
+1. Klicken Sie oben links in der Arbeitsliste auf **Filter**.
+1. Klicken Sie auf **Intelligente Filter**.
 1. Geben Sie ein, wie Sie Ihre Arbeit filtern möchten.
 
    Sie können z. B. Folgendes eingeben:
 
-   * *Anzeige verspäteter Aufgaben*
+   * *Verspätete Aufgaben anzeigen*
    * *Meine obersten Prioritäten anzeigen*
    * *Heute fällige Arbeiten anzeigen*
 
@@ -170,8 +170,8 @@ Verwenden Sie natürliche Sprache, um Arbeit schnell zu filtern.
 
 {{step1-to-priorities}}
 
-1. Klicken **oben links** der Arbeitsliste auf „Gruppierung“.
-1. Gruppierung auswählen, um die Arbeitsliste zu organisieren.
+1. Klicken Sie oben links in der Arbeitsliste auf **Gruppierung**.
+1. Gruppierung in Select zum Organisieren der Arbeitsliste.
 
 ![Gruppen](assets/groupings-060226.png)
 
@@ -190,9 +190,9 @@ Verwenden Sie natürliche Sprache, um Arbeit schnell zu filtern.
 
 Sie können einzelne Arbeitselemente beim Gruppieren nach „Meine Priorität“ oder „Status“ per Drag-and-Drop zwischen Kategorien ziehen.
 
-1. Gruppieren Sie Ihre Arbeit nach **Status** oder **Mein Fokus**.
+1. Arbeit gruppieren nach **Status** oder **Mein Fokus**.
 2. Bewegen Sie den Mauszeiger über das Arbeitselement, um auf das Symbol **Ziehen** zu klicken und es in die gewünschte Kategorie zu verschieben.
-   ![Symbol ziehen](assets/drag-and-drop.png)
+   ![Symbol zum Ziehen](assets/drag-and-drop.png)
 
 ## Arbeit sortieren
 
@@ -200,16 +200,16 @@ Sie können einzelne Arbeitselemente beim Gruppieren nach „Meine Priorität“
 
 Um Ihre Arbeit innerhalb einer Gruppierung zu sortieren, öffnen Sie **Gruppierung** und wählen Sie aus, ob Sie in auf- oder absteigender Reihenfolge sortieren möchten.
 
-![Sortieren in Gruppierungen](assets/sort-in-groups.png)
+![In Gruppierungen sortieren](assets/sort-in-groups.png)
 
 ### Sortierungsspalten
 
 Um einzelne Spalten zu sortieren, gehen Sie zur Spalte und klicken Sie auf den Abwärtspfeil.
 
-![Pfeil nach unten in der Spalte](assets/sort-columns.png)
+![Abwärtspfeil in Spalte](assets/sort-columns.png)
 
 ### Alle Gruppenabschnitte erweitern oder reduzieren
 
-Um alle Gruppenabschnitte zu erweitern oder zu reduzieren, öffnen Sie **Gruppe** und klicken Sie auf **Alle erweitern** wenn die Gruppierungen reduziert sind, oder **Alle reduzieren** wenn die Gruppierungen erweitert sind.
+Um alle Gruppenabschnitte zu erweitern oder zu reduzieren, öffnen Sie **Gruppe** und klicken Sie auf **Alle erweitern**, wenn die Gruppierungen reduziert sind, oder auf **Alle reduzieren**, wenn die Gruppierungen erweitert sind.
 
 ![Gruppen erweitern oder reduzieren](assets/expand-collapse-groups.png)

@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 27060a08f07aea5fb0d5ac18b8f903ad407510e6
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1464'
 ht-degree: 3%
@@ -68,9 +68,9 @@ Im Abschnitt Aktualisierungen eines Objekts werden Kommentare angezeigt, die Ben
 
 ## Überblick über den Abschnitt „Aktualisierungen“
 
-Im Abschnitt Aktualisierungen eines Objekts werden Systemaktualisierungen und bis zu 200 der letzten Aktualisierungen angezeigt, die von Benutzenden in den letzten 90 Tagen vorgenommen wurden.
+Im Abschnitt Aktualisierungen eines Objekts werden Systemaktualisierungen und bis zu 200 der neuesten Aktualisierungen angezeigt, die von Benutzenden in den letzten 90 Tagen vorgenommen wurden.
 
-![Abschnitt „Aktualisierungen“](assets/updates-tab-with-unified-experience-for-issues-all-tab.png)
+![Abschnitt wird aktualisiert](assets/updates-tab-with-unified-experience-for-issues-all-tab.png)
 
 <!--Info for April 11: Add the following right under the screen shot above:-->
 
@@ -138,7 +138,7 @@ Depending on what objects you access the commenting experience for, you might fi
 
 ### Überblick über die Registerkarten des Abschnitts „Aktualisierungen“
 
-![Abschnitt „Aktualisierungen“](assets/updates-tab-after-unified-experience-for-tasks-all-tab.png)
+![Abschnitt wird aktualisiert](assets/updates-tab-after-unified-experience-for-tasks-all-tab.png)
 
 Der Abschnitt Aktualisierungen zeigt Informationen auf den folgenden Registerkarten an:
 
@@ -146,7 +146,7 @@ Der Abschnitt Aktualisierungen zeigt Informationen auf den folgenden Registerkar
 
   <div class="preview">
 
-  * **Angeheftete Threads**: Kommentare der obersten Ebene, die angeheftet sind, werden auf der Registerkarte „Kommentare“ im Abschnitt „Angeheftete Threads“ angezeigt.
+  * **Angeheftete Threads**: Kommentare der obersten Ebene, die angeheftet sind, werden auf der Registerkarte „Kommentare“ unter dem Abschnitt „Angeheftete Threads“ angezeigt.
 
     Threads können nur auf der Registerkarte Kommentare von Objekten angeheftet werden, die einen Abschnitt Aktualisierungen aufweisen. Threads können nicht in anderen Bereichen von Workfront angeheftet werden, z. B. auf Pinnwänden oder der Startseite.
 
@@ -154,10 +154,10 @@ Der Abschnitt Aktualisierungen zeigt Informationen auf den folgenden Registerkar
 
   Informationen zum Aktualisieren von Objekten finden Sie unter [Arbeit aktualisieren](../updating-work-items-and-viewing-updates/update-work.md).
 
-  <span class="preview">Die Registerkarte **Kommentare** enthält einen Filter, mit dem aufgelöste Kommentare ausgeblendet oder angezeigt werden. Weitere Informationen finden Sie unter [Arbeit aktualisieren](/help/quicksilver/workfront-basics/updating-work-items-and-viewing-updates/update-work.md). </span>
+  <span class="preview">Die Registerkarte **Kommentare** enthält einen Filter, der aufgelöste Kommentare ausblendet oder anzeigt. Weitere Informationen finden Sie unter [Arbeit aktualisieren](/help/quicksilver/workfront-basics/updating-work-items-and-viewing-updates/update-work.md). </span>
 
-* **Systemaktivität**: Zeigt Systemaktualisierungen an, bei denen es sich um Informationsmeldungen handelt, die von Workfront erstellt werden, um bestimmte Ereignisse auf einem Objekt aufzuzeichnen. Beispielsweise werden Änderungen am Status, Namen oder benutzerdefinierten Feldern bei Systemaktualisierungen erfasst. Ihr Workfront- oder Gruppenadministrator kann Systemaktualisierungen für Ihre Objekte aktivieren. Alle Antworten, die im Rahmen der bisherigen Kommentar-Funktion auf Systemaktivitätsdatensätze geantwortet wurden, werden auf der Registerkarte Systemaktivität schreibgeschützt angezeigt. Weitere Informationen finden Sie [Konfigurieren von Systemaktualisierungen](../../administration-and-setup/set-up-workfront/system-tracked-update-feeds/configure-system-updates.md).
-* **Alle (schreibgeschützt)** Zeigt sowohl Benutzerkommentare als auch Systemaktivitätskommentare an einer Stelle an. Dies ist eine schreibgeschützte Registerkarte. Sie können in vorhandenen Kommentaren auf der Registerkarte Alle nicht auf Kommentare antworten oder andere Benutzer taggen. Um auf einen bestimmten Kommentar zu antworten, verwenden Sie den Link von der Registerkarte Alle zur Registerkarte Kommentare . Informationen zum Aktualisieren von Objekten finden Sie unter [Arbeit aktualisieren](../updating-work-items-and-viewing-updates/update-work.md).
+* **Systemaktivität**: Zeigt Systemaktualisierungen an, bei denen es sich um Informationsmeldungen handelt, die von Workfront erstellt werden, um bestimmte Ereignisse auf einem Objekt aufzuzeichnen. Beispielsweise werden Änderungen am Status, Namen oder benutzerdefinierten Feldern bei Systemaktualisierungen erfasst. Ihr Workfront- oder Gruppenadministrator kann Systemaktualisierungen für Ihre Objekte aktivieren. Alle Antworten, die im Rahmen der bisherigen Kommentar-Funktion auf Systemaktivitätsdatensätze geantwortet wurden, werden auf der Registerkarte Systemaktivität schreibgeschützt angezeigt. Weitere Informationen finden Sie unter [Systemaktualisierungen konfigurieren](../../administration-and-setup/set-up-workfront/system-tracked-update-feeds/configure-system-updates.md).
+* **Alle (schreibgeschützt)**: Zeigt sowohl Benutzerkommentare als auch Systemaktivitätskommentare an einer Stelle an. Dies ist eine schreibgeschützte Registerkarte. Sie können in vorhandenen Kommentaren auf der Registerkarte Alle nicht auf Kommentare antworten oder andere Benutzer taggen. Um auf einen bestimmten Kommentar zu antworten, verwenden Sie den Link von der Registerkarte Alle zur Registerkarte Kommentare . Informationen zum Aktualisieren von Objekten finden Sie unter [Arbeit aktualisieren](../updating-work-items-and-viewing-updates/update-work.md).
 
   >[!NOTE]
   >
@@ -166,9 +166,9 @@ Der Abschnitt Aktualisierungen zeigt Informationen auf den folgenden Registerkar
 
   >[!NOTE]
   >
-  >Sie müssen die KI-Assistentenvereinbarung unterzeichnen oder die Voreinstellungen für Mitarbeiter und MCP in Ihrem Setup-Bereich aktivieren, um die Registerkarte **Kommentare zusammenfassen** verwenden zu können. Ihr Unternehmen verfügt möglicherweise entweder über den KI-Assistenten oder die CX Enterprise Coworker für Workfront.
+  >Sie müssen die KI-Assistentenvereinbarung unterzeichnen oder die Voreinstellungen für Kollegen und MCP in Ihrem Setup-Bereich aktivieren, um die Registerkarte **Kommentare zusammenfassen** verwenden zu können. Ihr Unternehmen verfügt möglicherweise entweder über den KI-Assistenten oder die CX Enterprise Coworker für Workfront.
   >
-  >Weitere Informationen finden Sie unter [KI-Assistent in Workfront](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md) und [Überblick über CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-in-workfront.md).
+  >Weitere Informationen finden Sie unter [KI-Assistent in Workfront](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md) und [Überblick über CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-in-workfront.md).
 
 
 ### Ähnlichkeiten und Unterschiede zwischen den Aktualisierungsbereichen verschiedener Objekte
@@ -196,7 +196,7 @@ Es gibt Unterschiede zwischen der Anzeige von Kommentaren und Aktualisierungen f
   * Wiederholungen
   * Ad-hoc-Karten im Bereich Pinnwände
 
-    Weitere Informationen zu Aktualisierungen auf Karten finden Sie unter [Hinzufügen einer Ad-hoc-Karte zu einer Pinnwand](/help/quicksilver/agile/get-started-with-boards/add-card-to-board.md).
+    Weitere Informationen zu Aktualisierungen bei Karten finden Sie unter [Hinzufügen einer Ad-hoc-Karte zu einer Pinnwand](/help/quicksilver/agile/get-started-with-boards/add-card-to-board.md).
 
 * Die folgenden Objekte haben eine Registerkarte Systemaktivität und keine Registerkarte Alle :
 
@@ -208,7 +208,7 @@ Es gibt Unterschiede zwischen der Anzeige von Kommentaren und Aktualisierungen f
 
   * Datensätze in Workfront Planning
 
-    Weitere Informationen finden Sie unter [Übersicht über den Verlauf](/help/quicksilver/planning/records/history-section-overview.md).
+    Weitere Informationen finden Sie im Abschnitt [Versionsgeschichte - Übersicht](/help/quicksilver/planning/records/history-section-overview.md).
 
 * Die folgenden Objekte verfügen nicht über eine Registerkarte „Alle“, und das Erlebnis auf der Registerkarte „Kommentare“ entspricht dem der meisten Objekte:
 
@@ -249,8 +249,8 @@ Die folgende Tabelle zeigt die Objekte, deren Kommentare auch auf ihren höherra
  <col> 
  <thead> 
   <tr> 
-   <th><strong>Objekt, an dem die ursprüngliche Aktualisierung hinzugefügt wurde</strong> </th> 
-   <th> <p><strong>Objekte mit höherem Rang, bei denen auch die ursprüngliche Aktualisierung angezeigt wird</strong> </p> </th> 
+   <th><strong>Objekt, dem die ursprüngliche Aktualisierung hinzugefügt wurde</strong> </th> 
+   <th> <p><strong>Objekte mit höherem Rang, bei denen die ursprüngliche Aktualisierung ebenfalls angezeigt wird</strong> </p> </th> 
   </tr> 
  </thead> 
  <tbody> 
@@ -389,4 +389,4 @@ Der Bericht zeigt Folgendes an:
 * Wenn sich die Priorität während eines Projekts ändert
 * Wenn der Eigentümer eines Projekts geändert wurde
 
-Weitere Informationen finden Sie unter [Bericht im Bereich Aktualisierungen mit einem Journaleintragsbericht](../../reports-and-dashboards/reports/creating-and-managing-reports/create-journal-entry-report.md).
+Weitere Informationen finden Sie unter [Bericht über Aktualisierungen mit einem Tagebucheintragsbericht](../../reports-and-dashboards/reports/creating-and-managing-reports/create-journal-entry-report.md).

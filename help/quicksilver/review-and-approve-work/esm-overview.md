@@ -29,10 +29,10 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: f23589e5184ea27347a18084984c6c31939e4090
+source-git-commit: 0b888ca2331d2564924477e02226e08d3ec6ceb0
 workflow-type: tm+mt
-source-wordcount: '1147'
-ht-degree: 0%
+source-wordcount: '1236'
+ht-degree: 3%
 ---
 # Übersicht über den Adobe Cloud-Speicher
 
@@ -42,23 +42,23 @@ Diese Speicheroption ermöglicht auch Asset-Management-Integrationen mit anderen
 
 ## Wichtigste Funktionen
 
-* **Unified Storage Layer**: Der Adobe-Cloud-Speicher fungiert als gemeinsames Speicher-Backend für Workfront, Frame.io, Document Cloud und Creative Cloud. Dies ermöglicht eine nahtlose Zusammenarbeit und Asset-Management über diese Plattformen hinweg.
+* **Unified Storage Layer**: Der Adobe-Cloud-Speicher fungiert als gemeinsam genutztes Speicher-Backend für Workfront, Frame.io, Document Cloud und Creative Cloud. Dies ermöglicht eine nahtlose Zusammenarbeit und Asset-Management über diese Plattformen hinweg.
 
-* **Aktivierung von Content supply chain**: Der Adobe-Cloud-Speicher ist eine grundlegende Komponente für Adobes Content-Supply chain-Vision. Sie ermöglicht es Teams, laufende Assets zu verwalten, ohne dass sie in verschiedenen Adobe-Anwendungen manuell heruntergeladen oder neu hochgeladen werden müssen.
+* **Aktivierung der supply chain für Inhalte**: Der Adobe-Cloud-Speicher ist eine grundlegende Komponente für die Content-Supply chain-Vision von Adobe und ermöglicht es Teams, laufende Assets zu verwalten, ohne dass sie in verschiedenen Adobe-Anwendungen manuell heruntergeladen oder erneut hochgeladen werden müssen.
 
-* **Zentralisierte Berechtigungen und Zugriff**: Der Adobe Cloud-Speicher unterstützt Zugriffssteuerungen auf Unternehmensebene und integriert diese in Adobe IMS (Identity Management-System), um sichere und skalierbare Benutzerberechtigungen zu erhalten.
+* **Zentralisierte Berechtigungen und Zugriffsrechte**: Der Adobe Cloud-Speicher unterstützt Zugriffssteuerungen auf Unternehmensebene und integriert diese in Adobe IMS (Identity Management-System), um sichere und skalierbare Benutzerberechtigungen zu erhalten.
 
-* **End-to-End-Asset-Sichtbarkeit**: Assets, das im Adobe-Cloud-Speicher gespeichert ist, kann direkt in Workfront-, Frame.io- und Creative Cloud-Apps angezeigt und verwaltet werden, um konsistente Metadaten, Versionierung und Audit-Trails bereitzustellen.
+* **End-to-End-Asset-Sichtbarkeit**: Im Adobe-Cloud-Speicher gespeicherte Assets können direkt in Workfront-, Frame.io- und Creative Cloud-Apps angezeigt und verwaltet werden, um konsistente Metadaten, Versionierung und Audit-Trails bereitzustellen.
 
 * **Integration mit Prüfungs- und Genehmigungs-Workflows**: Der Adobe-Cloud-Speicher ermöglicht kreative Prüfungs- und Genehmigungs-Workflows, da er als Datenquelle für alle Assets dient und sicherstellt, dass Feedback und Genehmigungen zentral verfolgt werden.
 
-* **Skalierbarer Speicher und Kontingent-Management**: Der Adobe Cloud-Speicher bietet skalierbare Speicheroptionen und ein einheitliches Kontingent-Tracking für alle Adobe-Produkte.
+* **Skalierbare Speicher- und Kontingentverwaltung**: Der Adobe-Cloud-Speicher bietet skalierbare Speicheroptionen und eine einheitliche Kontingentverfolgung für alle Adobe-Produkte.
 
 ## Integration mit Prüfungs- und Genehmigungs-Workflows
 
 Die Integration von Workfront und Frame.io nutzt Adobe Cloud-Speicher, um eine einheitliche Prüfung und Genehmigung zu ermöglichen. Diese Integration ermöglicht es Projektkoordinatoren, Projekte zu verwalten und die Arbeit in Workfront zu planen, während Kreative, Marketing-Experten und Stakeholder Assets in Frame.io überprüfen und genehmigen können. Dadurch wird sichergestellt, dass alle Stakeholder Zugriff auf die neuesten Versionen von Assets haben und das Feedback an einem Ort zentralisiert wird.
 
-Weitere Informationen zur Integration von Workfront und Frame.io finden Sie unter [Einheitliche Überprüfung und Genehmigung - Übersicht](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/document-approvals-overview.md).
+Weitere Informationen zur Integration von Workfront und Frame.io finden Sie unter [Übersicht über die einheitliche Überprüfung und Genehmigung](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/document-approvals-overview.md).
 
 ## Unterschiede zwischen Adobe Cloud-Speicher und Legacy Workfront-Speicher
 
@@ -77,7 +77,7 @@ Sobald Sie die Adobe-Cloud-Datenspeicherung in Ihrer Umgebung aktiviert haben, k
 
 Der neue Dokumentbereich ist ein einheitlicher Dokumentbereich, der für die Adobe-Cloud-Datenspeicherung neu gestaltet wurde.
 
-Diese aktualisierte Benutzeroberfläche vereinfacht die Navigation, verbessert die Klarheit und erleichtert es Teams, Überprüfungen und Genehmigungen in einer einheitlichen Umgebung zu verwalten. Weitere Informationen finden Sie unter [Übersicht über den Dokumentbereich](/help/quicksilver/documents/managing-documents/documents-area.md).
+Diese aktualisierte Benutzeroberfläche vereinfacht die Navigation, verbessert die Klarheit und erleichtert es Teams, Überprüfungen und Genehmigungen in einer einheitlichen Umgebung zu verwalten. Weitere Informationen finden Sie im Abschnitt Übersicht über den Bereich [Dokumente](/help/quicksilver/documents/managing-documents/documents-area.md).
 
 #### Neues Dokumentberechtigungsmodell
 
@@ -111,7 +111,24 @@ Workfront-Objekte umfassen Portfolios, Programme, Projekte, Vorlagen, Aufgaben u
 
 ### Verschieben, Kopieren und Konvertieren von Objekten
 
-In den meisten Szenarien können Sie Workfront-Objekte wie Speichermodelle zwischen verschiedenen Modellen verschieben, kopieren und konvertieren. Sie können beispielsweise eine Aufgabe von einem Adobe-Cloud-Speicherprojekt in ein anderes Adobe-Cloud-Speicherprojekt verschieben.
+Sie können Objekte mit einigen Einschränkungen zwischen dem Adobe-Cloud-Speicher und dem alten Workfront-Speicher verschieben, kopieren und konvertieren.
+
+### Verschieben und Kopieren von Objekten
+
+Die folgende Tabelle zeigt, wo Sie Workfront-Objekte basierend auf ihrem Speichermodell verschieben oder kopieren können:
+
+| Aus | Bis | Aufgaben, Teilaufgaben, Probleme und Vorlagenaufgaben | Projekte und Programme |
+|---|---|---|---|
+| Legacy-Workfront-Speicher | Legacy-Workfront-Speicher | Ja | Ja |
+| Cloud-Speicherplatz von Adobe | Cloud-Speicherplatz von Adobe | Ja | Ja |
+| Legacy-Workfront-Speicher | Cloud-Speicherplatz von Adobe | Ja | Nein |
+| Cloud-Speicherplatz von Adobe | Legacy-Workfront-Speicher | Nein | Nein |
+
+>[!NOTE]
+>
+>Wenn Sie ein älteres Workfront-Speicherobjekt in den Adobe-Cloud-Speicher verschieben oder kopieren, bleiben die Dokumente, Dateiordner, Testsendungen und Genehmigungs-Workflows im Originalprojekt oder der Originalvorlage. Weitere Informationen finden Sie unter [Objektportabilität](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) in [Unterschiede im Adobe Cloud-Speicher](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
+
+### Objekte konvertieren
 
 In drei bestimmten Fällen können Sie ein veraltetes Workfront-Speicherobjekt in Adobe Cloud-Speicher konvertieren:
 
@@ -121,7 +138,8 @@ In drei bestimmten Fällen können Sie ein veraltetes Workfront-Speicherobjekt i
 
 Dokumente und Dokumentenordner werden während keiner dieser Konvertierungen vom alten Workfront-Speicher in den Adobe-Cloud-Speicher verschoben.
 
-Weitere Informationen finden Sie unter [Objektportabilität](/help/quicksilver/review-and-approve-work/workfront-storage.md#object-portability) in [Wechseln zu Workfront im Adobe Cloud-Speicher](/help/quicksilver/review-and-approve-work/workfront-storage.md).
+Weitere Informationen finden Sie unter [Ältere Objekte in Adobe Cloud-Speicher konvertieren](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md).
+
 
 ## Aktivieren von Adobe Cloud Storage
 
@@ -137,7 +155,7 @@ Informationen zur Aktivierung der Adobe-Cloud-Datenspeicherung in Ihrer Umgebung
 
 ## Adobe Cloud-Speicher in Sandbox-Umgebungen
 
-Der Adobe-Cloud-Speicher ist in [!DNL Workfront] Sandbox-Umgebungen verfügbar, sodass Sie ihn testen können, bevor Sie ihn in der Produktionsumgebung aktivieren. Der Frame.io-Viewer ist jedoch nicht in Sandbox verfügbar, sodass das vollständige, einheitliche Überprüfungs- und Validierungserlebnis in der Produktion validiert werden muss.
+Der Adobe-Cloud-Speicher ist in [!DNL Workfront] Sandbox-Umgebungen verfügbar, sodass Sie ihn testen können, bevor Sie ihn in der Produktion aktivieren. Der Frame.io-Viewer ist jedoch nicht in Sandbox verfügbar, sodass das vollständige, einheitliche Überprüfungs- und Validierungserlebnis in der Produktion validiert werden muss.
 
 >[!IMPORTANT]
 >
@@ -145,7 +163,7 @@ Der Adobe-Cloud-Speicher ist in [!DNL Workfront] Sandbox-Umgebungen verfügbar, 
 >
 >Um den Adobe-Cloud-Speicher in einer Sandbox zu testen, erstellen Sie neue Adobe-Cloud-Speicherprojekte und laden Sie Dokumente direkt in diese Umgebung hoch.
 
-Wenn Sie über eine benutzerdefinierte Aktualisierungs-Sandbox verfügen, müssen Sie sie nach dem Upgrade auf eine Version von Workfront aktualisieren, die Adobe Cloud Storage unterstützt, um auf die Adobe Cloud Storage-Funktionen in der Sandbox zuzugreifen. Weitere Informationen finden Sie unter [Die benutzerdefinierte  [!DNL Adobe Workfront] -Sandbox-Umgebung](/help/quicksilver/administration-and-setup/set-up-workfront/workfront-testing-environments/wf-custom-refresh-sandbox-environment.md).
+Wenn Sie über eine benutzerdefinierte Aktualisierungs-Sandbox verfügen, müssen Sie sie nach dem Upgrade auf eine Version von Workfront aktualisieren, die Adobe Cloud Storage unterstützt, um auf die Adobe Cloud Storage-Funktionen in der Sandbox zuzugreifen. Weitere Informationen finden Sie unter [Die [!DNL Adobe Workfront] benutzerdefinierte Sandbox-Aktualisierungsumgebung](/help/quicksilver/administration-and-setup/set-up-workfront/workfront-testing-environments/wf-custom-refresh-sandbox-environment.md).
 
 ## Zu beachten
 

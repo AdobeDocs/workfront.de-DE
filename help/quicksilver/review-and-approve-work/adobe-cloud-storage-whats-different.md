@@ -6,10 +6,10 @@ description: Machen Sie sich mit den wichtigsten Unterschieden bei Adobe Cloud-S
 author: Courtney
 feature: System Setup and Administration, Work Management, Digital Content and Documents
 role: Admin
-source-git-commit: cfb774ed82c0d5c0dc8fccd6e64dfd280cf82be3
+source-git-commit: 0b888ca2331d2564924477e02226e08d3ec6ceb0
 workflow-type: tm+mt
-source-wordcount: '1744'
-ht-degree: 0%
+source-wordcount: '1997'
+ht-degree: 2%
 ---
 # Unterschiede im Adobe Cloud-Speicher
 
@@ -40,7 +40,7 @@ Die größte tägliche Änderung mit Adobe Cloud Storage ist der neue Dokumentbe
 | [Objektberechtigungszuordnung](#object-permissions-mapping) | Berechtigungen zum Verwalten und Beitragen sind beide in Frame.io den Optionen Bearbeiten und Freigeben zugeordnet. Karten nur zu Kommentaren anzeigen. | Berechtigungen werden in Workfront verwaltet. Benutzer von „Verwalten“ und „Beitragen“ erhalten in Frame.io externe Freigabefunktionen. |
 | [Prüfungs- und Genehmigungs-Viewer](#review-and-approval-viewer) | Der Frame.io-Viewer ersetzt den Workfront Proofing Viewer. | Sie ist für alle Workfront-Benutzer enthalten, einschließlich externer Benutzer, die einer Überprüfung oder Genehmigung zugewiesen sind. Es unterstützt Markup, Kommentare mit Zeitstempel, Versionsverlauf, Mobile, 40+ Formate und Dateien mit bis zu 500 GB. |
 | [Regeln für die Objektbenennung](#object-naming-rules) | Es gelten strenge Benennungsregeln: eindeutige Namen innerhalb eines Portfolios oder Projekts, keine Sonderzeichen, kein Punkt oder Leerzeichen am Ende und eine Beschränkung auf 255 Zeichen. | Workfront benennt ungültige Zeichen in Portfolio- und Projektnamen automatisch um. Es wird ein Fehler für Programme, Aufgaben, Probleme und Anfragen angezeigt. Prüfen Sie die Vorlagen, die neue Projektnamen und -strukturen generieren. |
-| [Objektportabilität](#object-portability) | In den meisten Szenarien können Sie Objekte nur zwischen Speichermodellen verschieben, kopieren und konvertieren. | Sie können ein älteres Objekt in drei bestimmte Fälle in den Adobe-Cloud-Speicher konvertieren. Dokumente und Dokumentordner werden während der Konvertierung nicht aus dem alten Speicher verschoben. |
+| [Objektportabilität](#object-portability) | Sie können Objekte zwischen Projekten verschieben oder kopieren, die dasselbe Speichermodell verwenden. Sie können auch einige Objekte vom alten Workfront-Speicher in den Adobe-Cloud-Speicher verschieben oder kopieren. | Wenn Sie ein Objekt vom alten Workfront-Speicher in den Adobe-Cloud-Speicher verschieben oder kopieren, bleiben Dokumente, Dateiordner, Korrekturabzüge und Genehmigungs-Workflows im Originalprojekt oder der Originalvorlage. Sie können ein älteres Objekt in drei bestimmte Fälle in den Adobe-Cloud-Speicher konvertieren. |
 | [Funktionen nicht verfügbar](#capabilities-not-available-on-adobe-cloud-storage-objects) | Workfront Proof, der Workfront-Dokument-Viewer, Favoriten-Dokumente und Anfragedokumente sind nicht Teil des Erlebnisses. | Ältere Objekte behalten diese Funktionen bei. Workfront Proof erhält keine neuen Investitionen und wird in einer zukünftigen Version eingestellt. |
 | [Speicherkontingent](#storage-quota) | Der Speicher wird für ältere Workfront-Projekte und Adobe-Cloud-Speicherprojekte mit 60 GB pro lizenziertem Anwender ohne feste Obergrenze gepoolt. | Systemadministratoren können die Speichernutzung auf der Seite „Kundeninformationen“ im Setup einsehen. |
 | [Obergrenze für die jährliche Videoüberprüfung](#annual-video-review-cap) | Für Anfragen zum Nachweis von Videos gilt eine Obergrenze auf Unternehmensebene von 10 % der gebührenpflichtigen Workfront-Benutzerlizenzen (Standard und Light). | Sobald Sie die Obergrenze erreicht haben, können Sie bis zum nächsten Jahreszeitraum keine neuen Videoprüfungen erstellen. In-App-Benachrichtigungen werden zu 80 % bzw. 100 % empfangen. Die Begrenzung gilt nicht für Frame.io Enterprise-Kunden. |
@@ -113,13 +113,45 @@ Die folgenden Regeln gelten für Adobe Cloud-Speicherprojekte:
 
 Wenn Sie ungültige Zeichen in einen Portfolio- oder Projektnamen eingeben, benennt Workfront den Namen automatisch um. Wenn Sie ungültige Zeichen in ein Programm, eine Aufgabe, ein Problem oder einen Anforderungsnamen eingeben, zeigt Workfront einen Fehler an.
 
+Wenn Sie eine Aufgabe, ein Problem oder eine Vorlagenaufgabe vom alten Workfront-Speicher in den Adobe-Cloud-Speicher verschieben oder kopieren, benennt Workfront das Objekt und seine Unteraufgaben automatisch um, wenn ihre Namen diesen Regeln nicht entsprechen. Beispielsweise ersetzt Workfront jedes unzulässige Zeichen durch einen Bindestrich (-).
+
 >[!TIP]
 >
 >Wenn Sie Adobe-Cloud-Speicherprojekte aus Vorlagen erstellen, überprüfen Sie Ihre vorhandenen Vorlagen, damit die Projektnamen und die Struktur, die sie generieren, den obigen Regeln entsprechen.
 
 ## Objektportabilität
 
-In den meisten Szenarien können Sie Workfront-Objekte nur zwischen Speichermodellen verschieben, kopieren und konvertieren. Sie können beispielsweise eine Aufgabe von einem Adobe-Cloud-Speicherprojekt in ein anderes Adobe-Cloud-Speicherprojekt verschieben. In drei bestimmten Fällen können Sie ein veraltetes Workfront-Speicherobjekt in Adobe Cloud-Speicher konvertieren.
+Die folgende Tabelle zeigt, wo Sie Workfront-Objekte basierend auf ihrem Speichermodell verschieben oder kopieren können:
+
+| Aus | Bis | Aufgaben, Teilaufgaben, Probleme und Vorlagenaufgaben | Projekte und Programme |
+|---|---|---|---|
+| Legacy-Workfront-Speicher | Legacy-Workfront-Speicher | Ja | Ja |
+| Cloud-Speicherplatz von Adobe | Cloud-Speicherplatz von Adobe | Ja | Ja |
+| Legacy-Workfront-Speicher | Cloud-Speicherplatz von Adobe | Ja | Nein |
+| Cloud-Speicherplatz von Adobe | Legacy-Workfront-Speicher | Nein | Nein |
+
+### Verschieben und Kopieren von alten Workfront-Speicherobjekten in den Adobe Cloud-Speicher
+
+Wenn Sie eine Aufgabe, ein Problem oder eine Vorlagenaufgabe vom alten Workfront-Speicher in den Adobe-Cloud-Speicher verschieben:
+
+* Teilaufgaben und andere untergeordnete Objekte wie Kommentare, benutzerdefinierte Felder und Zuweisungen werden mit dem Objekt verschoben.
+* Dokumente, Dateiordner, Korrekturabzüge und Genehmigungs-Workflows verbleiben im ursprünglichen Projekt oder in der ursprünglichen Vorlage.
+* Arbeitsgenehmigungen, aufzulösende Objektverknüpfungen und Dokumentanhänge zu Kommentaren werden entfernt.
+
+Wenn Sie eine Aufgabe, ein Problem oder eine Vorlagenaufgabe aus dem alten Workfront-Speicher in den Adobe-Cloud-Speicher kopieren:
+
+* Teilaufgaben sind in der Kopie enthalten.
+* Dokumente, Dateiordner, Korrekturabzüge, Arbeitsgenehmigungen und Dokumentanhänge zu Kommentaren werden nicht kopiert.
+
+### Konvertieren veralteter Workfront-Speicherobjekte in Adobe Cloud-Speicher
+
+In drei bestimmten Fällen können Sie ein veraltetes Workfront-Speicherobjekt in Adobe Cloud-Speicher konvertieren:
+
+* Konvertieren einer alten Workfront-Speicheraufgabe in ein Adobe-Cloud-Speicherprojekt.
+* Konvertieren eines alten Workfront-Speicherportfolios in ein Adobe-Cloud-Speicherportfolio.
+* Erstellen Sie ein Adobe-Cloud-Speicherprojekt aus einer alten Workfront-Speichervorlage.
+
+Weitere Informationen finden Sie unter [Ältere Objekte in Adobe Cloud-Speicher konvertieren](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md).
 
 <!--
 During a group-scoped rollout, only members of the group that has Adobe cloud storage can convert an Adobe cloud storage object, such as a request, into a project. Users outside the group, including Workfront administrators, see the error "User is not eligible for this operation."
@@ -127,7 +159,6 @@ During a group-scoped rollout, only members of the group that has Adobe cloud st
 For more information, see [Plan your Adobe cloud storage rollout](/help/quicksilver/review-and-approve-work/plan-adobe-cloud-storage-rollout.md).
 -->
 
-Weitere Informationen finden Sie unter [Ältere Objekte in Adobe Cloud-Speicher konvertieren](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md).
 
 ## Funktionen nicht verfügbar in Adobe Cloud-Speicherobjekten
 

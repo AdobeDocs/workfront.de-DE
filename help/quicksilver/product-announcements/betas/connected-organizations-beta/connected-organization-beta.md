@@ -6,7 +6,16 @@ author: Alina
 feature: Product Announcements
 role: User, Admin
 recommendations: noDisplay, noCatalog
-source-git-commit: 8f8f4e7962bfde525470842caecd49f03b758b29
+feature_v2:
+  - id: a0dacc9f-0e23-495b-8e9f-a77c2e60b40c
+    internal-label: Work management
+subfeature_v2:
+  - id: c10f2e93-7a58-4212-aa24-684c265ebe76
+    internal-label: Requests
+role_v2:
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+source-git-commit: ea962a3458b52b2bd7f18f5922930b4929dd9440
 workflow-type: tm+mt
 source-wordcount: '2241'
 ht-degree: 1%
@@ -88,14 +97,14 @@ Die erste Phase des Beta-Programms ermöglicht es Ihnen, die beiden Instanzen zu
 
 |                                   |                                                                                                                                                                                                                                                                                                                                       |
 | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Funktion** | **Was tut sie** |
+| **Funktion** | **Funktion** |
 | **Verbundene Organisationen** | Verknüpft die beiden Workfront-Instanzen zwischen den beiden Organisationen. Während der Beta-Phase konfiguriert Adobe die Verbindung. Ein Self-Service-Setup befindet sich derzeit in der Entwicklung. |
 | **Anfrageformulare** | Die Client-Firma erstellt ein Anfrageformular, veröffentlicht es und gibt es über die Freigabeeinstellungen des Formulars für eine Anbieter-Firma frei. |
-| **KI-gestützter Anforderungseingang** | Der Auftraggeber des Clients kann die Funktion zum Ausfüllen eines KI-Formulars verwenden, um eine Eingabeaufforderung einzugeben und Dateien anzuhängen, anstatt ein langes Formular auszufüllen. Das System ordnet diesen Inhalt den Formularfeldern zu und zeigt die Zuordnung zur Überprüfung an. Der Antragsteller akzeptiert das Ergebnis und übermittelt das Formular. |
+| **KI-unterstützter Anforderungseingang** | Der Auftraggeber des Clients kann die Funktion zum Ausfüllen eines KI-Formulars verwenden, um eine Eingabeaufforderung einzugeben und Dateien anzuhängen, anstatt ein langes Formular auszufüllen. Das System ordnet diesen Inhalt den Formularfeldern zu und zeigt die Zuordnung zur Überprüfung an. Der Antragsteller akzeptiert das Ergebnis und übermittelt das Formular. |
 | **Gespiegelte Anfragen** | Die gesendete Anfrage wird im Bereich Anfragen des Anbieterunternehmens als schreibgeschützte Kopie angezeigt, einschließlich benutzerdefinierter Feldwerte. |
-| **Konvertierung von Anfrage zu Projekt** | Der Dienstleister wandelt die Anfrage in ein Projekt um und wählt das Portfolio, das Programm und die Vorlage aus, um die Arbeit zu starten. Das neue -Objekt in der Instanz des Anbieters ist mit der ursprünglichen Anfrage des Clients verknüpft. Die Details der eigentlichen Arbeit auf Anbieterseite sind für das anfragende Unternehmen nicht sichtbar. |
-| **Zwei-Wege-Kommentare** | Kommentare zum Antrag sind auf beiden Seiten sichtbar und kommen fast sofort an, sodass beide Parteien an einem Ort auf eine Einigung hinarbeiten können. |
-| **Anfordern der Annahme** | Sobald sich beide Seiten einig sind, akzeptiert der Provider die Anfrage und der Client kann sehen, dass sie akzeptiert wurde. |
+| **Konversion von Anfrage zu Projekt** | Der Dienstleister wandelt die Anfrage in ein Projekt um und wählt das Portfolio, das Programm und die Vorlage aus, um die Arbeit zu starten. Das neue -Objekt in der Instanz des Anbieters ist mit der ursprünglichen Anfrage des Clients verknüpft. Die Details der eigentlichen Arbeit auf Anbieterseite sind für das anfragende Unternehmen nicht sichtbar. |
+| **Bidirektionale Kommentare** | Kommentare zum Antrag sind auf beiden Seiten sichtbar und kommen fast sofort an, sodass beide Parteien an einem Ort auf eine Einigung hinarbeiten können. |
+| **Akzeptanzanfrage** | Sobald sich beide Seiten einig sind, akzeptiert der Provider die Anfrage und der Client kann sehen, dass sie akzeptiert wurde. |
 | **Von KI entworfene Statusaktualisierungen** | Wenn ein Anfragender in einem Kommentar nach dem Status fragt, kann der Anbieter mithilfe von KI-Befehlen schnell und konsistent einen Antwortentwurf erstellen. <br> Der Entwurf enthält Informationen aus den mit der Anfrage verbundenen Objekten, z. B. geplantes Abschlussdatum, Bedingung und Stunden, die für die geplanten Stunden protokolliert wurden. <br> Es handelt sich dabei um eine Zusammenfassung der wichtigsten Informationen, nicht um einen Export nach Feld. Eine Person prüft und bearbeitet sie, bevor sie eine Antwort an den Client sendet. |
 
 ## Beta-Version verwenden
@@ -143,8 +152,8 @@ Der Workflow umfasst die folgenden Schritte:
 
 ### Voraussetzungen
 
-* Sie müssen Systemadministrator sein und in beiden Fällen uneingeschränkten Zugriff auf den Bereich **Setup** haben.
-* Die anfragende Instanz benötigt die eindeutige Kunden **GUID** der empfangenden Instanz.
+* Sie müssen in beiden Instanzen Systemadministrator mit vollem Zugriff auf den Bereich **Setup** sein.
+* Die anfordernde Instanz benötigt die eindeutige Kunden-GUID **der empfangenden Instanz**.
 * Das Formular, das Sie freigeben möchten, muss veröffentlicht werden.
 
 ### &#x200B;1. Erstellen einer Instanzverbindung
@@ -152,13 +161,13 @@ Der Workflow umfasst die folgenden Schritte:
 Richten Sie in der anfordernden Instanz (dem Client) Folgendes ein:
 
 1. Melden Sie sich bei der Client-Umgebung an und gehen Sie zu **Setup** > **Instanzverbindungen**. Die Seite listet alle Verbindungen auf und ist leer, wenn noch keine vorhanden sind.
-1. Klicken Sie **Verbindung erstellen**.
-1. Fügen Sie im Feld **Verbindung erstellen** die **Empfangsinstanz-GUID“**. Dies ist ein Pflichtfeld.
+1. Klicken Sie auf **Verbindung erstellen**.
+1. Fügen Sie im Feld **Verbindung erstellen** die **GUID der Empfängerinstanz** hinzu. Dies ist ein Pflichtfeld.
 1. (Optional) Legen Sie ein **Ablaufdatum** fest. Die Verbindung funktioniert nach diesem Datum nicht mehr.
-1. Klicken Sie **Verbindung erstellen**.
+1. Klicken Sie auf **Verbindung erstellen**.
 
    Die neue Verbindung wird in der Liste der Verbindungen mit dem Status **Ausstehend** angezeigt.
-1. Wählen Sie die neue Verbindung aus, um deren Details anzuzeigen.
+1. Select verwendet die neue Verbindung, um deren Details anzuzeigen.
 
    >[!TIP]
    >
@@ -169,25 +178,25 @@ Richten Sie in der anfordernden Instanz (dem Client) Folgendes ein:
 
 Richten Sie in der empfangenden Instanz (dem Anbieter) Folgendes ein:
 
-1. Melden Sie sich bei der Instanz des Anbieters an und gehen Sie zu **Hauptmenü** > **Setup** > **Verbindungen**.
+1. Melden Sie sich bei der Instanz des Anbieters an und gehen Sie zum **Hauptmenü** > **Setup** > **Verbindungen der Instanz**.
 1. Klicken Sie auf den Namen, um die Verbindung von der empfangenden Instanz aus zu öffnen. In einem Banner wird die folgende Meldung angezeigt: **Eine Instanz möchte eine Verbindung zu Ihrer Instanz herstellen. Wählen Sie mindestens einen geeigneten Empfänger aus und bestätigen Sie dann die Verbindung. Es wird nichts freigegeben, bis Sie dies tun.**
-1. Öffnen **unter &quot;** Empfänger“ die Liste **Suchgruppen und Benutzer** und wählen Sie aus, wer Arbeit von der anfordernden Instanz erhalten kann. Sie können Gruppen und einzelne Benutzer auswählen. <!--asking Anna K if this should be teams and users, instead of groups; it's groups in the UI-->
-1. Klicken Sie **Bestätigen**, um die Verbindung zu akzeptieren, oder klicken Sie auf eine der folgenden Optionen:
+1. Öffnen Sie unter **Berechtigte Empfänger** die Liste **Gruppen und Benutzer suchen** und wählen Sie aus, wer Arbeit von der anfragenden Instanz erhalten kann. Sie können Gruppen und einzelne Benutzer auswählen. <!--asking Anna K if this should be teams and users, instead of groups; it's groups in the UI-->
+1. Klicken Sie auf **Bestätigen**, um die Verbindung zu akzeptieren, oder klicken Sie auf eine der folgenden Optionen:
 
    * **Ablehnen**, um die Verbindung abzulehnen.
-   * **Schließen**, um sie ausstehend zu lassen.
+   * **Schließen**, um es ausstehend zu lassen.
 
-   Die Meldung „Changes saved“ (Änderungen gespeichert) wird angezeigt, und der Verbindungsstatus ändert sich in **Active**. Die Liste zeigt jetzt die zulässigen Empfänger, das Erstellungsdatum und das Ablaufdatum an.
+   Die Meldung „Changes saved“ wird angezeigt, und der Verbindungsstatus ändert sich in **Active**. Die Liste zeigt jetzt die zulässigen Empfänger, das Erstellungsdatum und das Ablaufdatum an.
 
    >[!TIP]
    >
-   >**Bestätigen** bleibt abgeblendet, bis Sie mindestens einen geeigneten Empfänger auswählen.
+   >**Bestätigen** bleibt abgeblendet, bis Sie mindestens einen geeigneten Empfänger ausgewählt haben.
 
 ### &#x200B;3. Freigeben eines Anfrageformulars von der anfragenden Organisation
 
 In der Workfront-Instanz des Clients:
 
-1. Wechseln Sie **Hauptmenü** > **Anfragen** und klicken Sie auf **Formulare anfordern**.
+1. Wechseln Sie zum **Hauptmenü** > **Anfragen** und klicken Sie auf **Anfrageformulare**.
 1. Öffnen Sie das veröffentlichte Formular, das Sie freigeben möchten.
 1. Klicken Sie auf **Freigabe**.
 
@@ -196,9 +205,9 @@ In der Workfront-Instanz des Clients:
    * **Interne Freigabe**
    * **Öffentliche Freigabe**
    * **Verbundene Organisationen**
-1. Öffnen Sie die **Verbundene Organisationen** .
-1. Wählen **Feld** Organisation“ die Instanz des verbundenen Anbieters aus.
-1. Wählen Sie im Feld **Benutzer und Gruppen** aus, wer in dieser Organisation das Formular verwenden kann. Benutzer und Gruppen hinzufügen.
+1. Öffnen Sie die Registerkarte **Verbundene Organisationen**.
+1. Wählen Sie im Feld **Organisation** die Instanz des verbundenen Anbieters aus.
+1. Wählen Sie im Feld **Benutzer und Gruppen** aus, wer in dieser Organisation das Formular verwenden darf. Benutzer und Gruppen hinzufügen.
 1. Klicken Sie auf **Speichern**.
 
 Eine **Ihre Änderungen wurden erfolgreich gespeichert** Meldung bestätigt die Freigabe. <!--need to submit a UI text change - remove "successfully"-->
@@ -207,22 +216,22 @@ Eine **Ihre Änderungen wurden erfolgreich gespeichert** Meldung bestätigt die 
 
 Senden Sie als Benutzer in der Client-Instanz eine Anfrage wie folgt:
 
-1. Melden Sie sich bei der Workfront-Instanz des Clients an und gehen Sie zu **Hauptmenü** > **Anfragen**.
+1. Melden Sie sich bei der Workfront-Instanz des Clients an und navigieren Sie zum **Hauptmenü** > **Anfragen**.
 
-   Auf **Seite „Neue Anfrage senden** werden die neuesten Formulare aufgelistet, einschließlich des soeben freigegebenen.
+   Auf der Seite **Neue Anfrage senden** werden die neuesten Formulare aufgelistet, einschließlich des soeben freigegebenen.
 
-   Oben wird ein Hinweis angezeigt **Firmenübergreifende Anforderung: Mit diesem Formular gesendete Anfragen sind für die verbundene Organisation sichtbar.**
+   Am oberen Rand wird eine Anmerkung mit **unternehmensübergreifenden Anfragen angezeigt: Mit diesem Formular gesendete Anfragen sind für die verbundene Organisation sichtbar.**
 1. Füllen Sie das Formular manuell aus oder verwenden Sie **Formular ausfüllen**, damit KI es für Sie erledigt.
 1. (Optional) Gehen Sie wie folgt vor, um das Formular „Ausfüllen“ zu verwenden:
 
-   1. Klicken Sie **Formular ausfüllen**.
+   1. Klicken Sie auf **Formular ausfüllen**.
    1. Beschreiben Sie Ihre Anfrage, fügen Sie eine zugehörige E-Mail ein oder klicken Sie auf **Dateien anhängen**, um eine Datei hochzuladen. AI findet die relevanten Details und wendet sie auf das Formular an.
-   1. Klicken Sie **Auf Formular anwenden**. In einer Fortschrittsleiste wird **Formular ausfüllen** angezeigt, während Feldwerte generiert werden.
+   1. Klicken Sie auf **Auf Formular anwenden**. In einer Fortschrittsleiste wird angezeigt, dass **Ihr Formular ausfüllt**, während Feldwerte generiert werden.
    1. Um den KI-Schritt zu überspringen, klicken Sie auf **Überspringen**.
 1. Überprüfen Sie die generierten Werte und bearbeiten Sie alle Elemente, die geändert werden müssen.
-1. Klicken Sie **Senden** um die Anfrage zu senden.
+1. Klicken Sie auf **Senden**, um die Anfrage zu senden.
 
-   Eine **Anfrage erfolgreich gesendet** wird mit dem Link **Ihre Anfrage anzeigen** angezeigt.
+   Eine **Anfrage erfolgreich gesendet** Nachricht wird mit einem **Link zur Anforderung anzeigen** angezeigt.
 
    Die neue Anfrage wird der Anfrageliste mit dem Formularnamen und dem Status **Neu** sowohl in der Client- als auch in der Anbieterinstanz hinzugefügt.
 
@@ -234,29 +243,29 @@ Senden Sie als Benutzer in der Client-Instanz eine Anfrage wie folgt:
 
 ### &#x200B;5. Überprüfen der Anfrage und Erstellen eines Projekts
 
-1. Melden Sie sich bei der Workfront-Instanz des Anbieters an und gehen Sie zu **Hauptmenü** > **Anfragen**.
+1. Melden Sie sich bei der Workfront-Instanz des Anbieters an und navigieren Sie zum **Hauptmenü** > **Anfragen**.
 
 Die eingehende Anfrage wird in der Liste angezeigt.
 
-Der **Typ** der Anfrage wird als &quot;**: &lt; Name der Client-Instanz >** markiert, wodurch er als von der verbundenen Organisation stammend markiert wird.
+Der **Typ** der Anfrage wird als **Extern: &lt; Name der Client-Instanz >** markiert, wodurch er als von der verbundenen Organisation stammend markiert wird.
 
-1. Öffnen Sie die Anfrage. Neben dem Titel wird ein **Freigegeben für: &lt; Name der Client-Instanz >**-Badge angezeigt, und das Bedienfeld „Kommentare“ zeigt die folgende **Firmenübergreifende Konversation** Hinweis: **Diese Diskussion ist für &lt; Name der Organisation des Kunden > sichtbar.**
+1. Öffnen Sie die Anfrage. Neben dem Titel wird das Abzeichen **Freigegeben für: &lt; Name der Client-Instanz >** angezeigt und im Bedienfeld „Kommentare“ wird die folgende **unternehmensübergreifende Konversation angezeigt** Hinweis: **Diese Diskussion ist für &lt; Name der Organisation des Kunden sichtbar >.**
 1. Überprüfen Sie die Anfrageinformationen und die Formularantworten.
-1. Klicken Sie auf das **Mehr**-Menü rechts neben dem Anfragenamen und dann auf **Objekt erstellen**.
-1. Aktualisieren Sie **Dialogfeld &quot;** erstellen“ die folgenden Felder:
-   * **Aktion**: Wählen Sie eine Aktion aus dem Menü aus. Beispiel: **Ein einzelnes Projekt erstellen**
-   * **Projektvorlage**: Eine verfügbare Vorlage auswählen.
-   * **Projektinhaber**: Fügen Sie einen Projektinhaber hinzu.
+1. Klicken Sie auf das Menü **Mehr** rechts neben dem Anfragenamen und dann auf **Objekt erstellen**.
+1. Aktualisieren Sie im Dialogfeld **Objekt erstellen** die folgenden Felder:
+   * **Aktion**: Select eine Aktion aus dem Menü aus. Beispiel: **Einzelnes Projekt erstellen**
+   * **Projektvorlage**: Select ist eine verfügbare Vorlage.
+   * **Projektbesitzer**: Fügen Sie einen Projektbesitzer hinzu.
    * **Modul**: Wählen Sie ein Produkt aus, in dem das Objekt angezeigt werden soll. Wenn Sie **Workflow** auswählen, wird ein Projekt in der Instanz des Anbieters von Workfront erstellt.
    * **Benutzerdefinierte Formulare**: Fügen Sie bei Bedarf benutzerdefinierte Formulare an.
-   * **Portfolio** und **Program**: Fügen Sie Portfolios oder Programme für das neue Projekt hinzu.
+   * **Portfolio** und **Programm**: Fügen Sie Portfolios oder Programme für das neue Projekt hinzu.
 1. Klicken Sie auf **Erstellen**.
 
-   Die Anfrage in der Instanz des Anbieters ist jetzt mit dem neuen Projekt verknüpft, und der Status der Anfrage ändert sich in **In Bearbeitung**, wenn das Projekt den Status „Aktuell“ hat. Die anfragende Instanz des Clients sieht die Statusänderung in der eigenen Kopie der Anfrage.
+   Die Anfrage in der Instanz des Anbieters ist jetzt mit dem neuen Projekt verknüpft und der Status der Anfrage ändert sich in **In Bearbeitung**, wenn das Projekt den Status „Aktuell“ hat. Die anfragende Instanz des Clients sieht die Statusänderung in der eigenen Kopie der Anfrage.
 
 ### &#x200B;6. Mitwirken am unternehmensübergreifenden Gespräch
 
-Benutzer in beiden Organisationen können zu ihren jeweiligen Anfragen Stellung nehmen. Das Banner **Firmenübergreifende Konversation** erinnert daran, dass alles, was hier geschrieben ist, für die andere Organisation sichtbar ist.
+Benutzer in beiden Organisationen können zu ihren jeweiligen Anfragen Stellung nehmen. Das Banner **Firmenübergreifende Konversation** erinnert daran, dass alles, was hier geschrieben wurde, für die andere Organisation sichtbar ist.
 
 Führen Sie einen der folgenden Schritte aus:
 
@@ -267,13 +276,13 @@ Führen Sie einen der folgenden Schritte aus:
 
 1. So aktualisieren Sie die Anfrage aus der Instanz des Anbieters:
 
-   1. Öffnen Sie die Anfrage. Der neue Kommentar wird mit einer Beschriftung **Neu** hervorgehoben.
-   1. Klicken Sie **Antwort** schreiben Sie die Antwort und klicken Sie auf **Senden**.
+   1. Öffnen Sie die Anfrage. Der neue Kommentar wird mit einer **neuen**-Kennzeichnung hervorgehoben.
+   1. Klicken Sie auf **Antwort**, schreiben Sie die Antwort und klicken Sie auf **Senden**.
 
 1. Folgenachricht für die Client-Instanz:
 
    1. Öffnen Sie die Anfrage. Die Antwort des Anbieters erscheint unter dem ursprünglichen Kommentar.
-   1. Klicken Sie auf **Gefällt mir**, um es zu bestätigen, oder **Antwort hinzufügen**, um die Diskussion fortzusetzen.
+   1. Klicken Sie auf **Gefällt mir**, um es zu bestätigen, oder auf **Antwort hinzufügen**, um die Diskussion fortzusetzen.
 
 
 
@@ -316,11 +325,11 @@ Der Workflow für verbundene Organisationen bietet folgende Vorteile:
 
 * **Kein instanzenübergreifender Zugriff**: In Ihrer Instanz sind keine Benutzer aus der Partnerorganisation erforderlich, sodass keine Gastanmeldungen und keine zusätzlichen Lizenzen vorhanden sind.
 
-* **Mindest erforderliche Freigabe**: Es werden nur die für die Synchronisierung konfigurierten Daten freigegeben. Alles andere verbleibt in der ursprünglichen Instanz.
+* **Mindest erforderliche Freigabe**: Nur die für die Synchronisierung konfigurierten Daten werden freigegeben. Alles andere verbleibt in der ursprünglichen Instanz.
 
 * **Unabhängige Kontrollen**: Jede Organisation verfügt über eigene Benutzer, Berechtigungen und Workflows.
 
-* **Umfang auf Teamebene**: Anfragen richten sich nur an die Agenturteams, die mithilfe der bestehenden Zugriffssteuerungen von Workfront für die Zusammenarbeit mit diesem Client eingerichtet wurden.
+* **Umfang auf Team-Ebene**: Anfragen richten sich nur an die Agententeams, die mithilfe der bestehenden Workfront-Zugriffssteuerungen für die Zusammenarbeit mit diesem Client eingerichtet wurden.
 
 ## Roadmap-Ausblick
 
@@ -361,7 +370,7 @@ In den folgenden Phasen wird unser aktueller Entwicklungs- und Veröffentlichung
 <td><strong>Phase 4</strong></td>
 <td><ul>
 <li><p>Gemeinsamer Kontext zwischen Partnern</p></li>
-<li><p>Verwendung von Adobe Brand Intelligence-<!--by the agency--> vor der Überprüfung, wobei der Zugriff vom Team gesteuert wird</p></li>
+<li><p>Verwendung von Adobe Brand Intelligence <!--by the agency--> vor der Überprüfung, wobei der Zugriff durch das Team gesteuert wird</p></li>
 <li><p>Kontextbezogene Funktionen wie Schätzung</p></li>
 </ul></td>
 <td>Langfristig</td>

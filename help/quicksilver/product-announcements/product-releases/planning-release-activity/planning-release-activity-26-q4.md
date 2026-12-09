@@ -18,7 +18,7 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 311e830b96b3b2529301f1b8350037928512d411
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '3412'
 ht-degree: 0%
@@ -41,7 +41,7 @@ CX Coworker kann jetzt 10.000 oder mehr Datensätze aus Excel-Tabellen importier
 
 Sie können die vorhandene Funktionalität zum Anhängen von Dateien in Coworker verwenden, um Datensätze mit derselben strukturierten Ausgabe in der Vorschau anzuzeigen und zu importieren, sodass die Ergebnisse für Dateien jeder Größe konsistent bleiben.
 
-Weitere Informationen finden Sie unter [Verwenden von CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/use-coworker-in-workfront.md).
+Weitere Informationen finden Sie unter [Verwenden von CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md).
 
 <!--
 
@@ -71,7 +71,7 @@ For information, see [Enable an Adobe Workfront Planning workspace to GenStudio 
 
 Workfront Planning unterstützt jetzt die Aktivierungstypen für dynamische Kreativbilder und dynamische Kreativvideos für Meta Dynamic Creative-Objekte. Diese Optionen sind im Feld Typ des Aktivierungsdatensatzes verfügbar, sodass Aktivierungen von Meta Dynamic Creative-Objekten nicht mehr blockiert werden.
 
-Weitere Informationen finden Sie [Erste Schritte mit der Adobe Workfront Planning and Adobe GenStudio for Performance Marketing-Integration](/help/quicksilver/planning/planning-and-genstudio-integration/get-started-with-workfront-planning-and-genstudio-integration.md).
+Weitere Informationen finden Sie unter [Erste Schritte mit der Adobe Workfront Planning and Adobe GenStudio for Performance Marketing-Integration](/help/quicksilver/planning/planning-and-genstudio-integration/get-started-with-workfront-planning-and-genstudio-integration.md).
 
 <!--
 
@@ -101,7 +101,7 @@ Wir haben Kenntnisse zu Coworker und dem Workfront MCP-Server hinzugefügt, um P
 
 Sie können jetzt Geschäftsregeln für Datensatztypen entweder mit Coworker oder dem Workfront MCP erstellen, auflisten, anzeigen, aktualisieren und löschen. Die neuen Fähigkeiten helfen Ihnen auch, Geschäftsregelformeln zu generieren, die von der Formelmaschine akzeptiert werden, sodass Sie weniger ungültige Formeln erhalten.
 
-Weitere Informationen finden Sie unter [Workfront-Kenntnisse in CX Enterprise Coworker](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md) oder [Verwenden des Adobe Workfront MCP-Servers](/help/quicksilver/workfront-basics/coworker-in-workfront/use-coworker-in-workfront.md).
+Weitere Informationen finden Sie unter [Workfront-Kenntnisse in CX Enterprise Coworker](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md) oder [Verwenden des Adobe Workfront MCP-Servers](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md).
 
 <!--
 
@@ -133,7 +133,7 @@ Die Filteroperatoren mit mehreren Werten in allen Planning-Ansichten wurden in �
 
 Dies ist ein reines Label-Update. Ihre vorhandenen Filter werden automatisch migriert und verhalten sich weiterhin genauso wie zuvor.
 
-Die Änderungen sind in Filtern in allen Planning-Ansichten sichtbar. Weitere Informationen finden Sie unter [Verwalten der Tabellenansicht](/help/quicksilver/planning/views/manage-the-table-view.md).
+Die Änderungen sind in Filtern in allen Planning-Ansichten sichtbar. Weitere Informationen finden Sie unter [Tabellenansicht verwalten](/help/quicksilver/planning/views/manage-the-table-view.md).
 
 ## Hinzufügen von Aggregatoren für Nicht-Zahlenfelder in der Tabellenansicht
 
@@ -155,7 +155,7 @@ Zu den zahlenbezogenen Feldtypen wurde KEINE hinzugefügt. KEINE ist der Standar
 
 Aggregatoren für die folgenden Systemfelder werden nicht unterstützt: „Erstellt von“, „Zuletzt geändert von“ und „Datensatz-ID“.
 
-Weitere Informationen finden Sie unter [Verwalten der Tabellenansicht](/help/quicksilver/planning/views/manage-the-table-view.md).
+Weitere Informationen finden Sie unter [Tabellenansicht verwalten](/help/quicksilver/planning/views/manage-the-table-view.md).
 
 ## Workspace-Inhaber ändern
 
@@ -197,7 +197,7 @@ Berechtigungen auf Feldebene werden konsistent in allen Ansichten, Datensatzdeta
 
 Benutzende ohne Zugriff sehen keine eingeschränkten Felder, während Admins Berechtigungen konfigurieren können, ohne Datensätze umzustrukturieren oder separate Arbeitsbereiche zu erstellen.
 
-Weitere Informationen finden Sie unter [Freigeben von Workfront-Planungsfeldern](/help/quicksilver/planning/access/share-fields.md).
+Weitere Informationen finden Sie unter [Workfront-Planungsfelder freigeben](/help/quicksilver/planning/access/share-fields.md).
 
 ## Planungsanfrage freigeben
 
@@ -211,7 +211,7 @@ Sie können jetzt im neuen Anfrageerlebnis im Bereich Anfragen eine Planungsanfr
 
 Sie können anderen Benutzern eine der folgenden Berechtigungen für die Anfrage erteilen: Anzeigen, Mitwirken oder Verwalten.
 
-Weitere Informationen finden Sie unter [Freigeben von &#x200B;](/help/quicksilver/planning/requests/share-requests.md)).
+Weitere Informationen finden Sie unter [Freigeben von Planungsdatensätzen](/help/quicksilver/planning/requests/share-requests.md).
 
 ## Mehrstufige Validierungen für Planungsanfragen einrichten
 
@@ -223,7 +223,7 @@ Weitere Informationen finden Sie unter [Freigeben von &#x200B;](/help/quicksilve
 
 Workspace-Admins können jetzt ein- oder mehrstufige Genehmigungsprozesse für jedes Planungsanfrageformular erstellen, einen oder mehrere Genehmiger oder Teams für jede Phase zuweisen und vorhandene Genehmigungsvorlagen wiederverwenden, um die Einrichtung zu beschleunigen. Anfragen werden automatisch weitergeleitet, sobald alle erforderlichen genehmigenden Personen in einer Phase ihre Genehmigung erteilt haben, und jede genehmigende Person wird benachrichtigt, wenn eine Anfrage ihre Phase erreicht. Anfordernde und genehmigende Personen können verfolgen, in welchem Stadium sich eine Anforderung befindet, und sehen, welche Genehmigungen noch ausstehen.
 
-Weitere Informationen finden Sie unter [Erstellen und Verwalten eines Anfrageformulars in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
+Weitere Informationen finden Sie unter [Anforderungsformular erstellen und verwalten in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
 
 ## Verbesserungen bei der Anzeige von Logik und Feldbearbeitung in Planungsanfrageformularen
 
@@ -251,7 +251,7 @@ Workfront- und Workspace-Administratoren können jetzt beim Konfigurieren des An
 
 Anfordernde können die folgenden Berechtigungen für eine von ihnen gesendete Anfrage erhalten: Anzeigen, Beitragen oder Verwalten. Benutzer können eine Anfrage kommentieren, bearbeiten, freigeben oder anzeigen. Die Funktionen, die nicht für sie freigegeben sind, sind abgeblendet, wenn das Freigabefeld in einer Anfrage angezeigt wird.
 
-Weitere Informationen finden Sie unter [Erstellen und Verwalten eines Anfrageformulars in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
+Weitere Informationen finden Sie unter [Anforderungsformular erstellen und verwalten in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
 
 ## Ausfüllen eines KI-Formulars ruft Daten aus Datensätzen ab, auf die mit einem Link verwiesen wird
 
@@ -262,7 +262,7 @@ Weitere Informationen finden Sie unter [Erstellen und Verwalten eines Anfragefor
 
 Das Ausfüllen eines KI-Formulars kann jetzt Felddaten direkt aus einem Planungsdatensatz abrufen, auf den über seine Verknüpfung verwiesen wird, und sie beim Ausfüllen eines Formulars als Kontext verwenden. Fügen Sie einfach die direkte URL des Datensatzes in die Eingabeaufforderung ein. Die Details werden automatisch abgerufen, um Formularwerte vorzuschlagen.
 
-Weitere Informationen finden Sie unter [Verwenden von Formularausfüllen mit KI zum Ausfüllen einer Anfrage mithilfe von Eingabeaufforderungen oder Dokumenten](/help/quicksilver/manage-work/requests/create-requests/autofill-from-prompt-document.md).
+Weitere Informationen finden Sie unter [Verwenden von „Formularausfüllen mit KI“, um eine Anfrage mithilfe von Eingabeaufforderungen oder Dokumenten auszufüllen](/help/quicksilver/manage-work/requests/create-requests/autofill-from-prompt-document.md).
 
 ## CX Enterprise Coworker in Workfront Planning verfügbar
 
@@ -284,7 +284,7 @@ Coworker ersetzt den aktuellen KI-Assistenten als eine leistungsfähigere Mögli
 >
 >CX Enterprise Coworker ist derzeit nicht für Organisationen im Gesundheits- und Finanzwesen oder in einigen anderen Branchen mit sensiblen Daten verfügbar. Der KI-Assistent steht diesen Organisationen weiterhin zur Verfügung.
 
-Weitere Informationen finden Sie unter [Übersicht über CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+Weitere Informationen finden Sie unter [Übersicht über CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 
 ## Das Symbol KI-Assistent wurde zur Vorbereitung des CX Enterprise Coworker-Launches aus der Vorschau für Datensatzdetails entfernt
 
@@ -303,7 +303,7 @@ Zur Vorbereitung auf den Launch der Adobe CX Enterprise Coworker in Workfront ha
 >
 >CX Enterprise Coworker ist derzeit nicht für Organisationen im Gesundheits- und Finanzwesen oder in einigen anderen Branchen mit sensiblen Daten verfügbar. Der KI-Assistent steht diesen Organisationen weiterhin zur Verfügung.
 
-Weitere Informationen finden Sie unter [CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-in-workfront.md).
+Weitere Informationen finden Sie unter [CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-in-workfront.md).
 
 ## Verbessertes Erlebnis beim Duplizieren von Datensätzen mit verbundenen Feldern vom Typ Eins-zu-eins- oder Eins-zu-viele-Verbindung
 
@@ -317,7 +317,7 @@ Datensätze können jetzt auch dupliziert werden, wenn verbundene Eins-zu-eins- 
 
 Der Dialog zur Lösung von Verbindungskonflikten wurde aktualisiert, um dieses neue Verhalten widerzuspiegeln und mehr Flexibilität bei der Verwaltung von verbundenen Datensätzen zu bieten.
 
-Weitere Informationen finden Sie unter [Duplizieren von Datensätzen](/help/quicksilver/planning/records/copy-or-duplicate-records.md).
+Weitere Informationen finden Sie unter [Datensätze duplizieren](/help/quicksilver/planning/records/copy-or-duplicate-records.md).
 
 ## Verwalten der Sichtbarkeit von Datensatzminiaturansichten und -farben in der Tabellenansicht über die Spalte des Primärfelds
 
@@ -331,7 +331,7 @@ Sie können jetzt die Sichtbarkeit der Miniaturansichten und Farben der Datensä
 
 Mit diesem Update werden die Miniaturansicht und die Farbeinstellungen aus dem Feldsymbol in der Symbolleiste der Tabellenansicht entfernt.
 
-Weitere Informationen finden Sie unter [Verwalten der Tabellenansicht](/help/quicksilver/planning/views/manage-the-table-view.md).
+Weitere Informationen finden Sie unter [Tabellenansicht verwalten](/help/quicksilver/planning/views/manage-the-table-view.md).
 
 ## Erstellen von Geschäftsregeln für Datensatztypen
 
@@ -357,8 +357,8 @@ Weitere Informationen finden Sie unter [Konfigurieren von Geschäftsregeln für 
 >
 >Mit dieser Aktualisierung wurden auch die folgenden Menüoptionen im Menü Mehr eines Datensatztyps aktualisiert:
 >
->* **Anfrageformulare erstellen** und **Anfrageformulare verwalten** wurde in &quot;**Formulare“**
->* **Automatisierungen verwalten** wurde in &quot;**&quot;**
+>* **Anfrageformulare erstellen** und **Anfrageformulare verwalten** hat sich in **Anfrageformulare geändert**
+>* **Automatisierungen verwalten** wurde in **Automatisierungen** geändert
 
 ## Benutzerdefinierte Wochen für die Zeitleisten-Ansicht
 
@@ -370,7 +370,7 @@ Weitere Informationen finden Sie unter [Konfigurieren von Geschäftsregeln für 
 
 Als Workfront-Administrator können Sie jetzt benutzerdefinierte Wochen zusätzlich zu benutzerdefinierten Quartalen konfigurieren. Benutzerdefinierte Wochen und Quartale werden in der Ansicht Workfront-Planung angezeigt. Workfront generiert sequenzielle Wochen ab Woche 1 zu Beginn des benutzerdefinierten Quartals 1.
 
-Sie können die Wochentitel anpassen, die in der Zeitleisten -Ansicht sichtbar sind. Sie können ein vordefiniertes Format auswählen oder ein benutzerdefiniertes Format eingeben.
+Sie können die Wochenbeschriftungen anpassen, die in der Zeitleisten -Ansicht sichtbar sind. Sie können ein vordefiniertes Format auswählen oder ein benutzerdefiniertes Format eingeben.
 
 Benutzerdefinierte Wochen werden in Workfront nicht angezeigt. Sie sind nur in der Ansicht Workfront-Planungs-Zeitleiste sichtbar.
 
@@ -428,7 +428,7 @@ Weitere Informationen finden Sie unter [Verwalten der Timeline-Ansicht](/help/qu
 
 Die Kalenderwochenansicht zeigt jetzt nur die ersten 1.000 Datensätze über den sichtbaren Wochenzeitraum an. Wenn mehr Datensätze vorhanden sind, wird unten im Kalender die folgende Meldung angezeigt, die angibt, dass zusätzliche Datensätze verfügbar sind: „Es gibt mehr Datensätze. Mehr laden.“
 
-Weitere Informationen finden Sie unter [Verwalten der Kalenderansicht](/help/quicksilver/planning/views/manage-the-calendar-view.md).
+Weitere Informationen finden Sie unter [Kalenderansicht verwalten](/help/quicksilver/planning/views/manage-the-calendar-view.md).
 
 ## Spaltenüberschriften für abhängige verbundene Datensatzfelder aktualisiert
 
@@ -453,7 +453,7 @@ Weitere Informationen finden Sie unter [Abhängige Verbindungen verwalten](/help
 
 Es gibt neue visuelle Indikatoren, wenn Sie mehrere Zeilen in die Tabellenansicht ziehen und dort ablegen. Ein markanteres Pluszeichen und eine Zahlenanzeige zeigen jetzt an, wie viele Zeilen für die Drag-and-Drop-Aktion ausgewählt sind.
 
-Weitere Informationen finden Sie unter [Verwalten der Tabellenansicht](/help/quicksilver/planning/views/manage-the-table-view.md).
+Weitere Informationen finden Sie unter [Tabellenansicht verwalten](/help/quicksilver/planning/views/manage-the-table-view.md).
 
 ## Weiterleiten des gesendeten Anfrageobjekts an den richtigen Arbeitsbereich bei Verwendung globaler Datensatztypen
 
@@ -469,7 +469,7 @@ Datensätze, die durch Senden einer Anfrage über einen sekundären Arbeitsberei
 
 Wenn das Eingabeformular ein Workspace-Feld enthält und ein(e) Benutzende(r) vor dem Senden einen Arbeitsbereich auswählt, wird die Anfrage an den ausgewählten Arbeitsbereich weitergeleitet, unabhängig davon, wo das Formular gestartet wurde. Dadurch wird sichergestellt, dass Datensätze ab ihrer Erstellung im vorgesehenen Arbeitsbereich organisiert werden.
 
-Weitere Informationen finden Sie unter [Senden von Adobe Workfront-Planungsanfragen zum Erstellen von Datensätzen](/help/quicksilver/planning/requests/submit-requests.md).
+Weitere Informationen finden Sie unter [Adobe Workfront-Planungsanfragen zum Erstellen von Datensätzen einreichen](/help/quicksilver/planning/requests/submit-requests.md).
 
 ## Einführung in die Fähigkeiten des Workfront Planning Solution Architect
 
@@ -480,14 +480,14 @@ Weitere Informationen finden Sie unter [Senden von Adobe Workfront-Planungsanfra
 
 Wir veröffentlichen eine neue Qualifikation, den Workfront Planning Solution Architect, der agentische Best-Practice-Anleitungen für Workfront Planning direkt in Claude integriert:
 
-* **Konfigurieren** Sie neue Planungsarbeitsbereiche, die spezifiziert werden müssen, wobei der Workfront MCP-Server in Ihrer Umgebung eingerichtet wird.
-* **Audit** vorhandene Konfigurationen für Antimuster im großen Maßstab.
-* **Nutzung überprüfen** anhand empfohlener Beschränkungen (Datensätze, Verbindungen, Hierarchietiefe).
-* **Fragen stellen** jederzeit über Planning.
+* **Konfigurieren** neuer Planning-Workspaces gemäß Spezifikation, wobei der Workfront MCP-Server Setup in Ihrer Umgebung ausführt.
+* **Überprüfen** vorhandener Konfigurationen auf AntiPatterns in großem Maßstab.
+* **Nutzung überprüfen** anhand empfohlener Limits (Datensätze, Verbindungen, Hierarchietiefe).
+* **Fragen** zur Planung jederzeit stellen.
 
 Über die anfängliche Einrichtung hinaus unterstützt die Qualifikation die fortlaufende Governance, indem sie Konfigurationsabweichungen erfasst, bevor sie zu Reibungen führen, das Erreichen von Grenzwerten kennzeichnet, bevor sie zu Blockern werden, konsistente Standards in allen Arbeitsbereichen durchsetzt, unabhängig davon, wer sie konfiguriert, und jedem Team genaue Antworten gibt, ohne auf einen Spezialisten zu warten. Zusammen deckt dies den gesamten Lebenszyklus ab, d. h. die ordnungsgemäße Einrichtung und Beibehaltung eines Arbeitsbereichs bei steigender Nutzung.
 
-Weitere Informationen finden Sie unter [Kenntnisse für die direkte Installation verfügbar](/help/quicksilver/workfront-basics/workfront-mcp-server/direct-skills.md).
+Weitere Informationen finden Sie unter [Für die direkte Installation verfügbare Kenntnisse](/help/quicksilver/ai-in-workfront/workfront-mcp-server/direct-skills.md).
 
 ## Zeilen per Drag-and-Drop in die Tabellenansicht ziehen
 
@@ -499,7 +499,7 @@ Weitere Informationen finden Sie unter [Kenntnisse für die direkte Installation
 
 Das Ziehen und Ablegen einzelner Zeilen in der Tabellenansicht wurde visuell verbessert.
 
-Weitere Informationen finden Sie unter [Verwalten der Tabellenansicht](/help/quicksilver/planning/views/manage-the-table-view.md).
+Weitere Informationen finden Sie unter [Tabellenansicht verwalten](/help/quicksilver/planning/views/manage-the-table-view.md).
 
 
 ## Abhängige verbundene Datensatzfelder
@@ -558,7 +558,7 @@ Die folgenden Änderungen sind in dieser Verbesserung enthalten: 
 * Sie können aktivieren, um beim Erstellen von verbundenen Datensatzfeldern neben dem Namen und dem Bild eines Datensatzes auch die Farbe anzuzeigen. 
 * Der Abschnitt Farbe im Bereich Einstellungen wurde ebenfalls optimiert, indem die Option „Keine“ entfernt wurde.  
 
-Weitere Informationen finden Sie unter [Erstellen von Datensätzen](/help/quicksilver/planning/records/create-records.md). 
+Weitere Informationen finden Sie unter [Einträge erstellen](/help/quicksilver/planning/records/create-records.md). 
 
 ## Die Planung von Designer erfordert jetzt die Zustimmung von Beta
 
@@ -572,4 +572,4 @@ Dazu haben wir die Option Planning Designer im Abschnitt Setup unter dem Abschni
 
 Der Start von Planning Designer ohne eine akzeptierte Beta-Vereinbarung fordert jetzt zur Annahme auf, bevor Workspace Builder geöffnet wird.
 
-Weitere Informationen finden Sie [Erste Schritte mit der Adobe Workfront Planning Designer](/help/quicksilver/planning/general/planning-ai-designer.md).
+Weitere Informationen finden Sie unter [Erste Schritte mit der Adobe Workfront Planning Designer](/help/quicksilver/planning/general/planning-ai-designer.md).

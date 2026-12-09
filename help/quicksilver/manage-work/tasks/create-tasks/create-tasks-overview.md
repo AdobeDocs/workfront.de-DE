@@ -28,18 +28,16 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9053a824ecec4feb35a612b26aebb91904ef2546
+source-git-commit: 0b888ca2331d2564924477e02226e08d3ec6ceb0
 workflow-type: tm+mt
-source-wordcount: 926
+source-wordcount: '952'
 ht-degree: 0%
-
 ---
-
 # Erstellen von Aufgaben – Überblick
 
 Sie können Aufgaben in einem Projekt erst erstellen, nachdem Sie das Projekt erstellt haben.
 
-Nachdem Sie beispielsweise ein Projekt erstellt haben, können Sie Aufgaben hinzufügen und sie ändern, um den Projektplan zu organisieren. Weitere Informationen zum Erstellen eines Projekts finden Sie unter [Erstellen eines Projekts](../../../manage-work/projects/create-projects/create-project.md). Informationen zum Erstellen von Aufgaben finden Sie unter [Erstellen von Aufgaben in einem Projekt](../../../manage-work/tasks/create-tasks/create-tasks-in-project.md).
+Nachdem Sie beispielsweise ein Projekt erstellt haben, können Sie Aufgaben hinzufügen und sie ändern, um den Projektplan zu organisieren. Weitere Informationen zum Erstellen eines Projekts finden Sie unter [Projekt erstellen](../../../manage-work/projects/create-projects/create-project.md). Informationen zum Erstellen von Aufgaben finden Sie unter [Erstellen von Aufgaben in einem Projekt](../../../manage-work/tasks/create-tasks/create-tasks-in-project.md).
 
 In diesem Artikel werden Überlegungen, Einschränkungen und Standardeinstellungen beschrieben, die beim Erstellen von Aufgaben gelten.
 
@@ -47,15 +45,15 @@ In diesem Artikel werden Überlegungen, Einschränkungen und Standardeinstellung
 
 Sie können Aufgaben auf folgende Weise für ein Projekt erstellen:
 
-* von Grund auf neu erstellen, wie [Erstellen von Aufgaben in einem Projekt](../../../manage-work/tasks/create-tasks/create-tasks-in-project.md) beschrieben.
-* Kopieren Sie Aufgaben in dasselbe Projekt oder in ein neues Projekt oder duplizieren Sie Aufgaben für dasselbe Projekt, wie unter [&#x200B; und doppelte Aufgaben beschrieben](../../../manage-work/tasks/manage-tasks/copy-and-duplicate-tasks.md).
+* Von Grund auf neu erstellen, wie in [Aufgaben in einem Projekt erstellen](../../../manage-work/tasks/create-tasks/create-tasks-in-project.md) beschrieben.
+* Kopieren Sie Aufgaben in dasselbe Projekt oder in ein neues Projekt oder duplizieren Sie Aufgaben für dasselbe Projekt, wie unter [Kopieren und Duplizieren von Aufgaben](../../../manage-work/tasks/manage-tasks/copy-and-duplicate-tasks.md) beschrieben.
 * Verschieben von Aufgaben von einem Projekt in ein anderes, wie unter [Verschieben von Aufgaben](../../../manage-work/tasks/manage-tasks/move-tasks.md) beschrieben.
 
 ## Einschränkungen beim Erstellen von Aufgaben
 
 Wenn Sie den richtigen Zugriff und die richtigen Berechtigungen haben, können Sie Aufgaben für ein Projekt erstellen. In den folgenden Fällen können Sie jedoch möglicherweise keine Aufgaben erstellen:
 
-* Ihr Adobe Workfront-Administrator oder ein Gruppenadministrator muss das Hinzufügen von Aufgaben zu einem Projekt aktivieren, das sich in Ihren Projektvoreinstellungen im Status Abgeschlossen oder Inaktiv befindet. Informationen zum Festlegen von Projektvoreinstellungen finden Sie [Konfigurieren von systemweiten Projektvoreinstellungen](../../../administration-and-setup/set-up-workfront/configure-system-defaults/set-project-preferences.md).
+* Ihr Adobe Workfront-Administrator oder ein Gruppenadministrator muss das Hinzufügen von Aufgaben zu einem Projekt aktivieren, das sich in Ihren Projektvoreinstellungen im Status Abgeschlossen oder Inaktiv befindet. Informationen zum Festlegen von Projektvoreinstellungen finden Sie unter [Systemweite Projektvoreinstellungen konfigurieren](../../../administration-and-setup/set-up-workfront/configure-system-defaults/set-project-preferences.md).
 * Sie können keine Aufgaben zu einem Projekt hinzufügen, das sich in der Phase „Ausstehende Genehmigung“ befindet.
 
 ## Die maximal zulässige Anzahl von Aufgaben für ein Projekt
@@ -78,7 +76,7 @@ Es gibt zwei Arten von Standardinformationen, die von Workfront bei der Erstellu
 
 * Standardinformationen auf Systemebene
 
-  Ihr Workfront-Administrator oder ein Gruppenadministrator legt die Standardeinstellungen für Aufgaben auf Systemebene im Bereich Aufgaben und Probleme der Projektvoreinstellungen fest. Informationen zu Aufgaben- und Problemeinstellungen finden Sie [Konfigurieren von systemweiten Aufgaben- und Problemeinstellungen](../../../administration-and-setup/set-up-workfront/configure-system-defaults/set-task-issue-preferences.md) oder [Konfigurieren von Aufgaben- und Problemeinstellungen für eine Gruppe](../../../administration-and-setup/manage-groups/create-and-manage-groups/configure-task-issue-preferences-group.md).
+  Ihr Workfront-Administrator oder ein Gruppenadministrator legt die Standardeinstellungen für Aufgaben auf Systemebene im Bereich Aufgaben und Probleme der Projektvoreinstellungen fest. Informationen zu den Voreinstellungen für Aufgaben und Probleme finden Sie unter [Systemweite Voreinstellungen für Aufgaben und Probleme konfigurieren](../../../administration-and-setup/set-up-workfront/configure-system-defaults/set-task-issue-preferences.md) oder [Voreinstellungen für Aufgaben und Probleme für eine Gruppe konfigurieren](../../../administration-and-setup/manage-groups/create-and-manage-groups/configure-task-issue-preferences-group.md).
 
 * Standardinformationen auf Projektebene
 
@@ -95,15 +93,15 @@ Beachten Sie beim Definieren von Standardinformationen, die mit Aufgaben verknü
 * Sie können diese Standardeinstellungen ändern, wenn Sie Aufgaben im Feld Aufgabe bearbeiten hinzufügen, aber nicht, wenn Sie Aufgaben in der Inline-Bearbeitung hinzufügen.
 * Sie können den Validierungsprozess und die benutzerdefinierten Formulare für Aufgaben in einer Vorlage definieren.
 
-   * Wenn ein Projekt über diese Vorlage erstellt wird, werden der Genehmigungsprozess und benutzerdefinierte Formulare automatisch auf das Projekt angewendet.
-   * Wenn eine Vorlage an ein vorhandenes Projekt angehängt wird, behält das Projekt den ursprünglichen Aufgabengenehmigungsprozess und die benutzerdefinierten Formulareinstellungen bei, sofern sie definiert sind. Wenn sie nicht definiert sind, werden die Einstellungen aus der Vorlage zu den Einstellungen für das Projekt.
-   * Wenn eine Vorlage an ein vorhandenes Projekt angehängt wird, behalten die Aufgaben, die dem Projekt über die Vorlage hinzugefügt werden, den Genehmigungsprozess und die benutzerdefinierten Formulareinstellungen bei, die sie für die Vorlage hatten, unabhängig von den Aufgabeneinstellungen für das Projekt.
+  * Wenn ein Projekt über diese Vorlage erstellt wird, werden der Genehmigungsprozess und benutzerdefinierte Formulare automatisch auf das Projekt angewendet.
+  * Wenn eine Vorlage an ein vorhandenes Projekt angehängt wird, behält das Projekt den ursprünglichen Aufgabengenehmigungsprozess und die benutzerdefinierten Formulareinstellungen bei, sofern sie definiert sind. Wenn sie nicht definiert sind, werden die Einstellungen aus der Vorlage zu den Einstellungen für das Projekt.
+  * Wenn eine Vorlage an ein vorhandenes Projekt angehängt wird, behalten die Aufgaben, die dem Projekt über die Vorlage hinzugefügt werden, den Genehmigungsprozess und die benutzerdefinierten Formulareinstellungen bei, die sie für die Vorlage hatten, unabhängig von den Aufgabeneinstellungen für das Projekt.
 
-  Informationen zum Anhängen einer Vorlage an ein Projekt finden Sie unter [Anhängen einer Vorlage an ein Projekt](../../../manage-work/projects/create-and-manage-templates/attach-template-to-project.md).
+  Informationen zum Anhängen einer Vorlage an ein Projekt finden Sie unter [Vorlage an ein Projekt anhängen](../../../manage-work/projects/create-and-manage-templates/attach-template-to-project.md).
 
 * Wenn Sie das Projekt kopieren, werden die Standardeinstellungen der Aufgabe auf das neue Projekt übertragen.
 
-  Informationen zum Kopieren eines Projekts finden Sie unter [Kopieren eines Projekts](../../../manage-work/projects/manage-projects/copy-project.md).
+  Informationen zum Kopieren eines Projekts finden Sie unter [Projekt kopieren](../../../manage-work/projects/manage-projects/copy-project.md).
 
 * Wenn Sie Aufgaben von einem Projekt in ein anderes kopieren und das Zielprojekt unterschiedliche Standardeinstellungen für Aufgaben hat, behalten die kopierten Aufgaben die Standardeinstellungen des ursprünglichen Projekts bei, es sei denn, sie werden beim Kopieren gelöscht.
 * Wenn Sie eine Aufgabe im selben Projekt duplizieren, werden die benutzerdefinierten Formulare und der Genehmigungsprozess an die doppelte Aufgabe übertragen.
@@ -114,6 +112,6 @@ Beachten Sie beim Definieren von Standardinformationen, die mit Aufgaben verknü
 
   Informationen zum Verschieben von Aufgaben finden Sie unter [Aufgaben verschieben](../../../manage-work/tasks/manage-tasks/move-tasks.md).
 
-* Wenn Ihr Unternehmen sowohl den alten Workfront- als auch den Adobe-Cloud-Speicher verwendet, können Sie keine Aufgaben zwischen Projekten verschieben oder kopieren, die unterschiedliche Speichertypen verwenden.
+* Wenn Ihr Unternehmen sowohl den alten Workfront-Speicher als auch den Adobe-Cloud-Speicher verwendet, können Sie Aufgaben aus einem alten Workfront-Speicherprojekt in ein Adobe-Cloud-Speicherprojekt verschieben oder kopieren. Sie können keine Aufgaben aus einem Adobe Cloud-Speicherprojekt in ein Legacy-Workfront-Speicherprojekt verschieben oder kopieren.
 
-  Weitere Informationen finden Sie unter [Übersicht über das Dokumentenmanagement für Projekte und zugehörige Objekte](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+  Weitere Informationen finden Sie unter [Objektportabilität](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) in [Unterschiede im Adobe Cloud-Speicher](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).

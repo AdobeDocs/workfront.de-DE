@@ -19,7 +19,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '913'
 ht-degree: 1%
@@ -28,7 +28,7 @@ ht-degree: 1%
 
 Auf dieser Seite werden die mit der Version vom dritten Quartal 2025 vorgenommenen Projektverbesserungen für die Vorschau-Umgebung beschrieben. Diese Verbesserungen werden wie angegeben in der Produktionsumgebung verfügbar gemacht.
 
-Eine Liste aller Änderungen, die zu diesem Zeitpunkt im dritten Quartal 2025 verfügbar sind, finden Sie unter [Versionsübersicht für das dritte Quartal 2025](/help/quicksilver/product-announcements/product-releases/25-q3-release-activity/25-q3-release-overview.md).
+Eine Liste aller Änderungen, die zu diesem Zeitpunkt im dritten Quartal 2025 verfügbar sind, finden Sie in der [Versionsübersicht für das dritte Quartal 2025](/help/quicksilver/product-announcements/product-releases/25-q3-release-activity/25-q3-release-overview.md).
 
 ## Aktualisierungen des Erlebnisses bei einer Anfrage
 
@@ -53,9 +53,9 @@ Informationen zum Erstellen einer Anfrage finden Sie unter [Erstellen und Senden
 >
 > Vorschau und Produktion: 24. Juni 2025 
 
-Wir haben ein neues Feld Tatsächliche Stunden hinzugefügt, das die für Projekte, Aufgaben und Probleme protokollierte Zeit dezimal in Stunden speichert. Das Feld wird wie `actualWorkRequiredDouble` in der Workfront-Datenbank gespeichert.
+Wir haben ein neues Feld Tatsächliche Stunden hinzugefügt, das die für Projekte, Aufgaben und Probleme protokollierte Zeit dezimal in Stunden speichert. Das Feld wird in der Workfront-Datenbank als `actualWorkRequiredDouble` gespeichert.
 
-Das vorhandene Feld „Tatsächliche Stunden“ wurde in „Frühere Tatsächliche Stunden“ umbenannt. Das Feld speichert die für Projekte, Aufgaben und Probleme protokollierte Zeit in Minuten und wird `actualWorkRequired` in der Workfront-Datenbank gespeichert.
+Das vorhandene Feld „Tatsächliche Stunden“ wurde in „Frühere Tatsächliche Stunden“ umbenannt. Das Feld speichert die für Projekte, Aufgaben und Probleme protokollierte Zeit in Minuten und wird in der Workfront-Datenbank als `actualWorkRequired` gespeichert.
 
 Sowohl die Felder Tatsächliche Stunden als auch Legacy Tatsächliche Stunden sind in Projekt-, Aufgaben- und Problemansichten und Berichten sichtbar.
 
@@ -84,11 +84,11 @@ Weitere Informationen finden Sie unter [Tatsächliche Stunden anzeigen](/help/qu
 >
 >Informationen zu API-Versionen finden Sie unter [API-Versionierung und Support-Zeitplan](/help/quicksilver/wf-api/api/api-version-support-schedule.md).
 
-Diese Aktualisierung führt zu einer Änderung der Art und Weise, wie die tatsächlichen Stunden für Projekte, Aufgaben und Probleme in der Datenbank gespeichert werden. Ab dieser Aktualisierung verwenden die tatsächlichen Stunden ein `actualWorkRequiredDouble` (mit einem Wert in Stunden).
+Diese Aktualisierung führt zu einer Änderung der Art und Weise, wie die tatsächlichen Stunden für Projekte, Aufgaben und Probleme in der Datenbank gespeichert werden. Ab dieser Aktualisierung verwenden die tatsächlichen Stunden ein Wertefeld von `actualWorkRequiredDouble` (mit einem Wert in Stunden).
 
-Vor diesem Update wurden die tatsächlichen Stunden mit einem Wert von `actualWorkRequired` (mit einem Wert in Minuten) gespeichert. Diese Aktualisierung stellt sicher, dass die tatsächlichen Stunden bei der Berechnung mithilfe eines API-Aufrufs genauer gezählt werden.
+Vor diesem Update wurden die tatsächlichen Stunden mit einem Wertfeld von `actualWorkRequired` (mit einem Wert in Minuten) gespeichert. Diese Aktualisierung stellt sicher, dass die tatsächlichen Stunden bei der Berechnung mithilfe eines API-Aufrufs genauer gezählt werden.
 
-Aufgrund dieser Änderung müssen Sie möglicherweise alle API-Aufrufe aktualisieren, die auf das ursprüngliche Wertfeld verweisen. Sie sollten keine Änderungen vornehmen, wenn Sie in den API-Aufrufen ein Wertefeld von `actualWorkRequiredExpression` verwenden.
+Aufgrund dieser Änderung müssen Sie möglicherweise alle API-Aufrufe aktualisieren, die auf das ursprüngliche Wertfeld verweisen. Sie sollten keine Änderungen vornehmen, wenn Sie ein Wertefeld von `actualWorkRequiredExpression` in den API-Aufrufen verwenden.
 
 Diese Aktualisierung ändert nicht die Berechnungen für die tatsächlichen Stunden für Projekte, Aufgaben und Probleme in Spalten mit berechneten benutzerdefinierten Feldern.
 
@@ -110,7 +110,7 @@ Die folgende Funktion ist jetzt verfügbar:
 
 Es wurden keine weiteren Änderungen zur Aktualisierung des Prozentsatzes der abgeschlossenen Aufgaben und Probleme in anderen Bereichen von Workfront eingeführt.
 
-Weitere Informationen finden Sie unter [Anzeigen und Aktualisieren des Prozentsatzes für abgeschlossene Aufgaben](/help/quicksilver/manage-work/projects/updating-work-in-a-project/view-update-percent-complete-for-tasks.md).
+Weitere Informationen finden Sie unter [Prozentwert der abgeschlossenen Aufgaben anzeigen und aktualisieren](/help/quicksilver/manage-work/projects/updating-work-in-a-project/view-update-percent-complete-for-tasks.md).
 
 ## Mehr Transparenz bei der Verwendung des KI-Assistenten für Projekte, Aufgaben und Probleme
 
@@ -124,6 +124,6 @@ Um klarer zu machen, wie der KI-Assistent Antworten auf Fragen zu Workfront-Proj
 
 Zuvor waren diese Informationen in der Antwort des KI-Assistenten nicht verfügbar.
 
-Informationen zur Verwendung des KI-Assistenten, um Informationen zu Workfront-Elementen zu erhalten, finden [&#x200B; unter „Verwenden des KI-Assistenten zur Arbeit mit Projekten, Aufgaben und Problemen](/help/quicksilver/workfront-basics/ai-assistant/work-with-pti-through-ai-assisant.md).
+Informationen zur Verwendung des KI-Assistenten, um Informationen zu Workfront-Elementen zu erhalten, finden Sie unter [Verwenden des KI-Assistenten zur Arbeit mit Projekten, Aufgaben und Problemen](/help/quicksilver/ai-in-workfront/ai-assistant/work-with-pti-through-ai-assisant.md).
 
 

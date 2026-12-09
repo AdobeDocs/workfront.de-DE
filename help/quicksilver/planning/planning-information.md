@@ -35,7 +35,7 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8789c5c75e104be60de42e76a8951e9380b112ef
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '796'
 ht-degree: 66%
@@ -120,13 +120,13 @@ Die folgenden Abschnitte enthalten Artikel, in denen die derzeit für Workfront-
 
 * [Überblick über den KI-Assistenten von Adobe Workfront-Planung](/help/quicksilver/planning/general/planning-ai-assistant-overview.md): Mit dem KI-Assistenten für Workfront-Planung können Sie mithilfe von Befehlen nach Einträgen suchen oder Einträge erstellen, aktualisieren oder löschen und den Assistenten die Arbeit für Sie erledigen lassen.
 
-* [Verwenden des Workfront MCP-Servers für Planning-Objekte](/help/quicksilver/workfront-basics/workfront-mcp-server/use-workfront-mcp-server.md): Mit dem Adobe Workfront MCP-Server können Sie Workfront-Elemente suchen, erstellen, aktualisieren und verwalten, indem Sie eine KI-Agentenplattform in natürlicher Sprache anfragen. Die -Plattform entscheidet, welche Workfront-Aktionen aufgerufen werden sollen, und übernimmt die Unterhaltung mit Workfront für Sie.
+* [Workfront MCP-Server für Planning-Objekte verwenden](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md): Mit dem Adobe Workfront MCP-Server können Sie Workfront-Elemente suchen, erstellen, aktualisieren und verwalten, indem Sie eine KI-Agentenplattform in natürlicher Sprache anfordern. Die -Plattform entscheidet, welche Workfront-Aktionen aufgerufen werden sollen, und übernimmt die Unterhaltung mit Workfront für Sie.
 
 * [Konfigurieren von Automatisierungen in Adobe Workfront-Planung](/help/quicksilver/planning/records/configure-automations-to-create-records.md): Sie können Automatisierungen in Adobe Workfront-Planung konfigurieren, die bei Aktivierung Objekte in Workfront oder Einträge in Workfront-Planung erstellen, wenn sie durch einen Eintrag in Workfront-Planung ausgelöst werden.
 
-* [Adobe Workfront Planning and Adobe GenStudio for Performance Marketing-Integration: Artikelindex](/help/quicksilver/planning/planning-and-genstudio-integration/planning-and-genstudio-integration-article-index.md): In Workfront Planning können Sie Datensätze aus GenStudio for Performance Marketing im GenStudio Workspace verwalten.
+* [Adobe Workfront Planning and Adobe GenStudio for Performance Marketing-Integration: Artikelindex](/help/quicksilver/planning/planning-and-genstudio-integration/planning-and-genstudio-integration-article-index.md): Sie können in Workfront Planning Datensätze aus GenStudio for Performance Marketing im GenStudio Workspace verwalten.
 
-* **Workfront Planning-Reporting-Funktionen**: Sie können Workfront Planning-Informationen in einem Bericht mit dem Workfront Canvas-Dashboard oder in Workfront Data Connect anzeigen, das Snowflake-Technologie verwendet. Weitere Informationen finden Sie unter [Adobe Workfront Planning Reporting: Artikelindex](/help/quicksilver/planning/reporting/reporting-in-planning-article-index.md).
+* **Berichterstellungsfunktionen für Workfront Planning**: Sie können Workfront-Planungsinformationen in einem Bericht mit dem Workfront-Arbeitsflächen-Dashboard oder in Workfront Data Connect anzeigen, das Snowflake-Technologie verwendet. Weitere Informationen finden Sie unter [Adobe Workfront-Planungsberichte: Artikelindex](/help/quicksilver/planning/reporting/reporting-in-planning-article-index.md).
 
 * [Best Practices für die Adobe Workfront-Planung: Artikelindex](/help/quicksilver/planning/best-practices.md/best-practices-article-index.md): Erfahren Sie Tipps zum Rollout der Adobe Workfront-Planung in Ihrem Unternehmen mithilfe einer Strategie, die der Sicherheit Priorität einräumt, Unterbrechungen minimiert und schnelle Erfolge liefert.
 
@@ -140,7 +140,7 @@ Eine aktuelle Liste der veröffentlichten Funktionen finden Sie unter [Adobe Wor
 
 ## Workfront Planning als eigenständiges Produkt
 
-Kunden können Workfront Planning erwerben, ohne eine Workflow-Lizenz zu erwerben. Weitere Informationen finden Sie [Erste Schritte mit Adobe Workfront Planning als eigenständiges Produkt](/help/quicksilver/planning/planning-sta/planning-sta-overview.md).
+Kunden können Workfront Planning erwerben, ohne eine Workflow-Lizenz zu erwerben. Weitere Informationen finden Sie unter [Erste Schritte mit Adobe Workfront Planning als eigenständiges Produkt](/help/quicksilver/planning/planning-sta/planning-sta-overview.md).
 
 ## Workfront Planning and Ideation Space (Beta)
 

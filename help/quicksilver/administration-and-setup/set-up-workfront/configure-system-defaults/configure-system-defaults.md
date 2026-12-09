@@ -4,7 +4,7 @@ content-type: reference
 product-area: system-administration;setup
 navigation-topic: set-up-workfront
 title: 'Konfigurieren von Systemstandards: Artikelindex'
-description: Als [!DNL Adobe Workfront] können Sie die Systemstandardwerte konfigurieren, z. B. die Voreinstellungen für alle Projekte, die von Ihren Benutzern erstellt werden.
+description: Als [!DNL Adobe Workfront]-Administrator können Sie die Systemstandardwerte konfigurieren, z. B. die Voreinstellungen für alle Projekte, die von Ihren Benutzern erstellt werden.
 author: Lisa
 feature: System Setup and Administration
 role: Admin
@@ -29,10 +29,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ccfa144db57972aa6a43f169964ea3c792d782bc
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
-source-wordcount: '137'
-ht-degree: 33%
+source-wordcount: '134'
+ht-degree: 34%
 ---
 # Konfigurieren von Systemstandards: Artikelindex
 
@@ -44,7 +44,7 @@ Dieser Abschnitt enthält die folgenden Artikel:
 * [Konfigurieren von Anfragetypen](../../../administration-and-setup/set-up-workfront/configure-system-defaults/configure-request-types.md)
 * [Anpassen der standardmäßigen Anfragetypen](../../../administration-and-setup/set-up-workfront/configure-system-defaults/customize-default-issue-types.md)
 * [Systemweite Filter, Ansichten und Gruppierungen erstellen, bearbeiten und freigeben](../../../administration-and-setup/set-up-workfront/configure-system-defaults/create-and-share-default-fvgs.md)
-* [Einstellungen [!UICONTROL Ressourcenverwaltung] konfigurieren](../../../administration-and-setup/set-up-workfront/configure-system-defaults/configure-resource-mgmt-preferences.md)
+* [Einstellungen für [!UICONTROL Ressourcenverwaltung] konfigurieren](../../../administration-and-setup/set-up-workfront/configure-system-defaults/configure-resource-mgmt-preferences.md)
 * [Risikotypen bearbeiten und erstellen](../../../administration-and-setup/set-up-workfront/configure-system-defaults/edit-create-risk-types.md)
 * [Benutzerdefinierte Ausgabentypen erstellen](../../../administration-and-setup/set-up-workfront/configure-system-defaults/create-custom-expense-types.md)
 * [Scorecard erstellen](../../../administration-and-setup/set-up-workfront/configure-system-defaults/create-scorecard.md)
@@ -54,5 +54,4 @@ Dieser Abschnitt enthält die folgenden Artikel:
 * [Konfigurieren der benutzerdefinierten Lokalisierung](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-custom-localization.md)
 * [Aktivieren des Adobe-Cloud-Speichers für Ihr Unternehmen](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-esm.md)
 * [Alte Portfolios in Adobe Cloud-Speicher konvertieren](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/convert-portfolios-to-acs.md)
-* [KI-Mitwirkende konfigurieren](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md)
 * [Alte Portfolios in Adobe Cloud-Speicher konvertieren](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/convert-portfolios-to-acs.md)

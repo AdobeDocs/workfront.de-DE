@@ -17,9 +17,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
-source-wordcount: '718'
+source-wordcount: '719'
 ht-degree: 7%
 ---
 # Zugriff auf Markenberechtigungen gewähren
@@ -64,7 +64,7 @@ Weitere Details zu den Informationen in dieser Tabelle finden Sie unter [Zugriff
 * Ihr Unternehmen muss über GenStudio Foundation verfügen.
   * KI-Reviewer in Workfront bietet die in GenStudio Foundation verfügbaren Funktionen für Asset-Prüfungs- und Genehmigungs-Workflows. Sie müssen nicht direkt auf GenStudio Foundation zugreifen, um Ihre Arbeit abzuschließen. Ihr Zugriff auf GenStudio Foundation-Funktionen über AI Reviewer fällt unter die Bedingungen Ihres Workfront-Vertrags.
 * Adobe muss eine unterzeichnete Adobe Gen AI-Vereinbarung in der Datei haben.
-Weitere Informationen zum Unterzeichnen des Vertrags finden Sie unter [Unterschreiben des Adobe Gen AI-Vertrags](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
+Weitere Informationen zum Unterzeichnen des Vertrags finden Sie unter [Unterschreiben des Adobe Gen AI-Vertrags](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md).
 
 ## &#x200B;1. Konfigurieren von Markenberechtigungen in der Admin Console
 
@@ -154,4 +154,4 @@ So gewähren Sie Zugriff auf die Zugriffsebenen von Marken in Workfront:
    ![Einstellung für Zugriff auf Marken zulassen](assets/access-for-brands.png)
 1. Klicken Sie auf **Speichern**.
 
-Nachdem Sie Marken konfiguriert haben, können Sie einen KI-Reviewer erstellen, der Assets im Überprüfungs- und Genehmigungs-Workflow anhand der Markenrichtlinien überprüft. Weitere Informationen finden Sie unter [Konfigurieren von KI-Mitwirkenden](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md).
+Nachdem Sie Marken konfiguriert haben, können Sie einen KI-Reviewer erstellen, der Assets im Überprüfungs- und Genehmigungs-Workflow anhand der Markenrichtlinien überprüft. Weitere Informationen finden Sie unter [Konfigurieren von KI-Mitwirkenden](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md).

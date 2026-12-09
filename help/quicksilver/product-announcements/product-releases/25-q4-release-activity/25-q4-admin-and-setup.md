@@ -25,7 +25,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '626'
 ht-degree: 4%
@@ -34,7 +34,7 @@ ht-degree: 4%
 
 Auf dieser Seite werden Admin-Verbesserungen beschrieben, die mit der Version vom vierten Quartal 2025 in der Vorschau-Umgebung vorgenommen wurden. Diese Verbesserungen werden wie angegeben in der Produktionsumgebung verfügbar gemacht.
 
-Eine Liste aller Änderungen, die zu diesem Zeitpunkt im vierten Quartal 2025-Versionszyklus verfügbar sind, finden Sie unter [Versionsübersicht für das vierte Quartal 2025](/help/quicksilver/product-announcements/product-releases/25-q4-release-activity/25-q4-release-overview.md).
+Eine Liste aller Änderungen, die zu diesem Zeitpunkt im vierten Quartal 2025-Versionszyklus verfügbar sind, finden Sie in der [Versionsübersicht für das vierte Quartal 2025](/help/quicksilver/product-announcements/product-releases/25-q4-release-activity/25-q4-release-overview.md).
 
 ## Bestätigung beim Entfernen eines benutzerdefinierten Formulars aus einem Objekt
 
@@ -63,7 +63,7 @@ Es gibt einige kleine Funktionsunterschiede zum aktuellen Benutzerprofil, darunt
 * Einige Kontrollkästchen (z. B. das Markieren des Benutzers als aktiv) wurden in Umschalter oder Schaltflächen geändert.
 * Die Option „Arbeit, die ich mir selbst zuweise, an meiner Registerkarte „Arbeiten“ unter „Voreinstellungen“ senden wurde in „Aufgabenstatus automatisch auf „In Bearbeitung“ setzen, wenn Aufgaben selbst zugewiesen werden“ umbenannt, um den Zweck widerzuspiegeln.
 
-Weitere Informationen finden Sie [Bearbeiten des Benutzerprofils](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md).
+Weitere Informationen finden Sie unter [Benutzerprofil bearbeiten](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md).
 
 ## Neue Pinnwand-Administratoransicht
 
@@ -73,9 +73,9 @@ Weitere Informationen finden Sie [Bearbeiten des Benutzerprofils](/help/quicksil
 >* Produktions-Schnellveröffentlichung: 15. Oktober 2025
 >* Produktion für alle Kunden: 16. Oktober 2025
 
-Die Admin-Ansicht der Pinnwände enthält eine Liste aller Pinnwände in Ihrem Konto, die Systemadministratoren verwenden können, um einen schnellen Überblick über die gesamten Pinnwand-Details zu erhalten, einschließlich des Zeitpunkts der letzten Aktualisierung, der Anzahl der Karten, die jede Karte hat, und mehr.
+Die Pinnwand-Administratoransicht enthält eine Liste aller Pinnwände in Ihrem Konto, die Systemadministratoren verwenden können, um einen schnellen Überblick über die gesamten Pinnwand-Details zu erhalten, einschließlich des Zeitpunkts der letzten Aktualisierung, der Anzahl der Karten, die jede Karte hat, und mehr.
 
-Weitere Informationen finden Sie unter [Verwalten der Pinnwand-Administratoransicht](/help/quicksilver/agile/get-started-with-boards/manage-boards-admin-view.md).
+Weitere Informationen finden Sie unter [Verwalten der Administratoransicht der Pinnwände](/help/quicksilver/agile/get-started-with-boards/manage-boards-admin-view.md).
 
 ## Aktivieren der KI-Beta-Funktionen für Ihr Unternehmen
 
@@ -89,9 +89,9 @@ Damit Sie bevorstehende KI-Funktionen leichter sehen und beeinflussen können, h
 
 Zuvor konnten Beta-Funktionen von Systemadministratoren nicht aktiviert werden.
 
-Weitere Informationen zum Festlegen von Systemvoreinstellungen finden Sie [Konfigurieren von Systemvoreinstellungen](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
+Weitere Informationen zum Festlegen von Systemvoreinstellungen finden Sie unter [Systemvoreinstellungen konfigurieren](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
 
-Voraussetzungen für die Aktivierung von KI-Funktionen finden Sie unter [Voraussetzungen für den KI-Assistenten](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant).
+Voraussetzungen für die Aktivierung von KI-Funktionen finden Sie unter [Voraussetzungen für den KI-Assistenten](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant).
 
 
 

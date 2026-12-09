@@ -3,9 +3,9 @@ user-guide-title: Handbuch für Workfront
 user-guide-description: Nutzen Sie die Dokumente, Tutorials und zusätzlichen Ressourcen, um zu erfahren, wie Sie Adobe Workfront in Ihrem Unternehmen implementieren und effektiv nutzen können.
 role: User
 feature-set: Workfront
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
-source-wordcount: '14807'
+source-wordcount: '14823'
 ht-degree: 90%
 ---
 # Handbuch für Workfront {#using}
@@ -503,9 +503,6 @@ ht-degree: 90%
       * [Alte Portfolios in Adobe Cloud-Speicher konvertieren](administration-and-setup/set-up-workfront/configure-system-defaults/convert-portfolios-to-acs.md)
       * [Erstellen und Bearbeiten von Geschäftsregeln](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/business-rules.md)
       * [Konfigurieren der benutzerdefinierten Lokalisierung](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-custom-localization.md)
-      * [KI-Mitwirkende konfigurieren](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md)
-      * [Konfigurieren von vordefinierten KI-Mitwirkenden](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-prebuilt-ai-collaborators.md)
-      * [KI-Mitwirkung](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/ai-collaborators-overview.md)
     * Konfigurieren von Voreinstellungen für Zeitpläne und Arbeitszeittabellen {#configure-timesheets-schedules}
       * [Konfigurieren von Voreinstellungen für Zeitpläne und Arbeitszeittabellen](administration-and-setup/set-up-workfront/configure-timesheets-schedules/configure-timesheets-and-schedules.md)
       * [Überblick über Zeitpläne](administration-and-setup/set-up-workfront/configure-timesheets-schedules/schedules-overview.md)
@@ -967,30 +964,6 @@ ht-degree: 90%
       * [Kennzeichnen eines Elements als „Fertig“ im Startseiten-Bereich](workfront-basics/using-home/using-the-home-area/mark-item-done-in-home.md)
       * [Verwenden des Bereichs „Meine Aktualisierungen“](workfront-basics/using-home/using-the-home-area/my-updates-area.md)
       * [Verwenden des Widgets „Meine Anfragen“](workfront-basics/using-home/using-the-home-area/my-requests-widget.md)
-  * KI-Assistent {#ai-assistant}
-    * [KI-Assistent](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant.md)
-    * [Überblick über den KI-Assistenten](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md)
-    * [Erstellen von Zusammenfassungen mithilfe des KI-Assistenten](/help/quicksilver/workfront-basics/ai-assistant/summarize-this.md)
-    * [Anfordern von Hilfe beim KI-Assistenten](/help/quicksilver/workfront-basics/ai-assistant/use-ai-to-retrieve-instructions.md)
-    * [Best Practices für Prompts im KI-Assistenten](/help/quicksilver/workfront-basics/ai-assistant/ai-prompts-best-practices.md)
-    * [Überarbeiten von berechneten Feldformeln mit dem KI-Assistenten](/help/quicksilver/workfront-basics/ai-assistant/use-ai-assistant-to-check-formulas.md)
-    * [Verwenden des KI-Assistenten für die Arbeit mit Projekten, Aufgaben und Problemen](/help/quicksilver/workfront-basics/ai-assistant/work-with-pti-through-ai-assisant.md)
-    * [Aktivieren oder Deaktivieren des KI-Assistenten](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md)
-    * [Unterzeichnen der Adobe GenAI-Vereinbarung](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)
-    * [Automatisches Ausfüllen einer Anfrage mit KI](/help/quicksilver/workfront-basics/ai-assistant/autofill-request-with-ai.md)
-    * [Überblick über den Projektzustand](/help/quicksilver/workfront-basics/ai-assistant/project-health-overview.md)
-  * Workfront MCP-Server {#workfront-mcp-server}
-    * [Workfront MCP-Server: Artikelindex](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server.md)
-    * [Adobe Workfront MCP-Server - Übersicht](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-overview.md)
-    * [Konfigurieren des Adobe Workfront MCP-Servers](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md)
-    * [Verwenden des Adobe Workfront MCP-Servers](/help/quicksilver/workfront-basics/workfront-mcp-server/use-workfront-mcp-server.md)
-    * [Adobe Workfront MCP-Server-Tools](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md)
-    * [Für die direkte Installation verfügbare Kenntnisse](/help/quicksilver/workfront-basics/workfront-mcp-server/direct-skills.md)
-  * CX Enterprise Coworker in Workfront {#coworker-in-workfront}
-    * [CX Enterprise Coworker in Workfront: Artikelindex](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-in-workfront.md)
-    * [Überblick über CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)
-    * [Workfront-Kenntnisse in CX Enterprise Coworker](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md)
-    * [Verwenden von CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/use-coworker-in-workfront.md)
   * Aktualisieren von Arbeitselementen und Anzeigen von Aktualisierungen {#update-work-items-view-updates}
     * [Aktualisieren von Arbeitselementen und Anzeigen von Aktualisierungen: Artikelindex](workfront-basics/updating-work-items-and-viewing-updates/update-work-items-and-view-updates.md)
     * [Überblick über den Abschnitt „Aktualisierungen“](workfront-basics/updating-work-items-and-viewing-updates/updates-tab-overview.md)
@@ -1107,6 +1080,37 @@ ht-degree: 90%
     * [Mehrere Registerkarten im Browser führen zur Abmeldung von Workfront](workfront-basics/tips-tricks-and-troubleshooting/multiple-browser-tabs-cause-logout.md)
     * [Freigeben von Objekten ohne Generieren von Benachrichtigungen](workfront-basics/tips-tricks-and-troubleshooting/how-to-share-objects-without-sending-out-notifications.md)
     * [Aktualisierte Zeitzonennamen](/help/quicksilver/workfront-basics/tips-tricks-and-troubleshooting/deprecated-time-zone-names.md)
+* KI in Workfront {#ai-in-workfront}
+  * [KI in Workfront: Artikelindex](ai-in-workfront/ai-in-workfront.md)
+  * KI-Assistent {#ai-assistant}
+    * [KI-Assistent](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant.md)
+    * [Überblick über den KI-Assistenten](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md)
+    * [Erstellen von Zusammenfassungen mithilfe des KI-Assistenten](/help/quicksilver/ai-in-workfront/ai-assistant/summarize-this.md)
+    * [Anfordern von Hilfe beim KI-Assistenten](/help/quicksilver/ai-in-workfront/ai-assistant/use-ai-to-retrieve-instructions.md)
+    * [Best Practices für Prompts im KI-Assistenten](/help/quicksilver/ai-in-workfront/ai-assistant/ai-prompts-best-practices.md)
+    * [Überarbeiten von berechneten Feldformeln mit dem KI-Assistenten](/help/quicksilver/ai-in-workfront/ai-assistant/use-ai-assistant-to-check-formulas.md)
+    * [Verwenden des KI-Assistenten für die Arbeit mit Projekten, Aufgaben und Problemen](/help/quicksilver/ai-in-workfront/ai-assistant/work-with-pti-through-ai-assisant.md)
+    * [Aktivieren oder Deaktivieren des KI-Assistenten](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md)
+    * [Unterzeichnen der Adobe GenAI-Vereinbarung](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md)
+    * [Automatisches Ausfüllen einer Anfrage mit KI](/help/quicksilver/ai-in-workfront/ai-assistant/autofill-request-with-ai.md)
+    * [Überblick über den Projektzustand](/help/quicksilver/ai-in-workfront/ai-assistant/project-health-overview.md)
+  * Workfront MCP-Server {#workfront-mcp-server}
+    * [Workfront MCP-Server: Artikelindex](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server.md)
+    * [Adobe Workfront MCP-Server - Übersicht](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server-overview.md)
+    * [Konfigurieren des Adobe Workfront MCP-Servers](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md)
+    * [Verwenden des Adobe Workfront MCP-Servers](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md)
+    * [Adobe Workfront MCP-Server-Tools](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server-tools.md)
+    * [Für die direkte Installation verfügbare Kenntnisse](/help/quicksilver/ai-in-workfront/workfront-mcp-server/direct-skills.md)
+  * CX Enterprise Coworker in Workfront {#coworker-in-workfront}
+    * [CX Enterprise Coworker in Workfront: Artikelindex](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-in-workfront.md)
+    * [Überblick über CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)
+    * [Workfront-Kenntnisse in CX Enterprise Coworker](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md)
+    * [Verwenden von CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md)
+  * KI-Mitwirkung {#ai-collaborators}
+    * [KI-Mitwirkende: Artikelindex](/help/quicksilver/ai-in-workfront/ai-collaborators/ai-collaborators.md)
+    * [KI-Mitwirkung](/help/quicksilver/ai-in-workfront/ai-collaborators/ai-collaborators-overview.md)
+    * [KI-Mitwirkende konfigurieren](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md)
+    * [Konfigurieren von vordefinierten KI-Mitwirkenden](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)
 * Agile {#agile}
   * [Agile](agile/agile.md)
   * [Überblick über Pinnwände](agile/boards-overview.md)
@@ -2270,7 +2274,7 @@ ht-degree: 90%
     * [Liste der Arbeitsbereichsvorlagen](planning/architecture/workspace-templates.md)
   * Felder in Adobe Workfront-Planung {#adobe-workfront-planning-fields}
     * [Felder: Artikelindex](planning/fields/fields-information.md)
-    * [Überblick über Felder](planning/fields/fields-overview.md)
+    * [Übersicht über Workfront-Planungsfelder](planning/fields/fields-overview.md)
     * [Erstellen von Feldern](planning/fields/create-fields.md)
     * [Bearbeiten von Einstellungen für Felder](planning/fields/edit-fields.md)
     * [Löschen von Feldern](planning/fields/delete-fields.md)

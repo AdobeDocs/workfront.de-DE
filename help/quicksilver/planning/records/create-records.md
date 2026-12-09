@@ -30,7 +30,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '3769'
 ht-degree: 1%
@@ -187,7 +187,7 @@ Old:
 
   * Datensätze, die zum ursprünglichen Arbeitsbereich eines globalen Datensatztyps hinzugefügt wurden, sind vom ursprünglichen Arbeitsbereich aus sichtbar.
   * Datensätze, die zu einem sekundären Arbeitsbereich eines globalen Datensatztyps hinzugefügt wurden, sind nur in dem Arbeitsbereich sichtbar, in dem sie erstellt wurden, sowie im ursprünglichen Arbeitsbereich des globalen Datensatztyps.
-    Weitere Informationen finden Sie unter [Übersicht über Workspace-Datensatztypen](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
+    Weitere Informationen finden Sie unter [Übersicht über Workspace-übergreifende Datensatztypen](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
 
 * Je nach ihren Berechtigungen für den Arbeitsbereich und die Datensatztypen können Benutzer Datensätze wie folgt erstellen:
 
@@ -210,27 +210,27 @@ Old:
 
    Der Arbeitsbereich wird geöffnet und die Datensatztypen werden als Karten angezeigt.
 
-1. Klicken Sie auf eine Karte vom Typ Datensatz. Weitere Informationen zum Erstellen eines Datensatztyps finden Sie unter [Erstellen von Datensatztypen](/help/quicksilver/planning/architecture/create-record-types.md).
+1. Klicken Sie auf eine Karte vom Typ Datensatz. Informationen zum Erstellen eines Datensatztyps finden Sie unter [Erstellen von Datensatztypen](/help/quicksilver/planning/architecture/create-record-types.md).
 
    Die Seite Datensatztyp wird in der Ansicht geöffnet, auf die Sie zuletzt zugegriffen haben. Standardmäßig wird eine Seite mit dem Datensatztyp in der Tabellenansicht geöffnet.
    Alle Datensätze des ausgewählten Typs werden in der Ansicht angezeigt.
 
 1. (Bedingt) Klicken Sie in einer beliebigen Ansicht in der oberen rechten Ecke Ihres Bildschirms auf eines der folgenden Elemente, je nach den Berechtigungen für den Arbeitsbereich und den Datensatztyp:
 
-   * Klicken Sie **Neuer Datensatz**, wenn Sie für den Arbeitsbereich und den Datensatztyp die Berechtigung Beitragen oder eine höhere Berechtigung haben
+   * Klicken Sie auf **Neuer Datensatz**, wenn Sie für den Arbeitsbereich und den Datensatztyp die Berechtigung Beitragen oder höher haben
 
      ODER
 
-   * Klicken Sie **Datensatz anfordern**, wenn Sie über Anzeigeberechtigungen für den Arbeitsbereich und den Datensatztyp verfügen.
+   * Klicken Sie auf **Datensatz anfordern**, wenn Sie über Anzeigeberechtigungen für den Arbeitsbereich und den Datensatztyp verfügen.
 
 1. (Bedingt) Wenn Sie auf **Neuer Datensatz** geklickt haben, führen Sie folgende Schritte aus:
 
    1. Klicken Sie auf eine der folgenden Möglichkeiten, um einen Datensatz zu erstellen, und klicken Sie dann auf **Weiter**:
 
       * **Manuell hinzufügen**. Das Vorschaufeld des Datensatzes wird geöffnet.\
-        Fügen Sie Informationen über den Datensatz hinzu, wie im Abschnitt [Erstellen von Datensätzen durch Hinzufügen inline über die Tabellenansicht des Datensatztyps](#create-records-by-adding-them-inline-from-the-record-type-table-view) in diesem Artikel beschrieben, beginnend mit Schritt 6. <!--insure this stays accurate-->
+        Fügen Sie Informationen über den Datensatz hinzu, wie im Abschnitt [Erstellen von Datensätzen beschrieben, indem Sie sie inline über die Tabellenansicht vom Datensatztyp](#create-records-by-adding-them-inline-from-the-record-type-table-view) in diesem Artikel hinzufügen, beginnend mit Schritt 6. <!--insure this stays accurate-->
       * **Aus Datei hochladen**
-        Fügen Sie Datensätze hinzu, wie im Artikel [Erstellen von Datensätzen durch Importieren von Informationen aus einer CSV- oder Excel-Datei](/help/quicksilver/planning/records/import-file-to-create-records.md) beschrieben, beginnend mit Schritt 6. <!--ensure this stays accurate-->
+        Fügen Sie Datensätze hinzu, wie im Artikel [Erstellen Sie Datensätze durch Importieren von Informationen aus einer CSV- oder Excel-Datei](/help/quicksilver/planning/records/import-file-to-create-records.md) beschrieben, beginnend mit Schritt 6. <!--ensure this stays accurate-->
       * **Anfrage senden**
         Das Anfrageformular des Datensatztyps wird geöffnet.
 
@@ -240,11 +240,11 @@ Old:
         >
         >Einige Datensatztypen können mehrere Formulare aufweisen. Klicken Sie auf eines, um es zu öffnen.
 
-        Fügen Sie den Datensatz hinzu, wie im Artikel [Senden von Adobe Workfront-Planungsanfragen zum Erstellen von Datensätzen](/help/quicksilver/planning/requests/submit-requests.md) beschrieben, beginnend mit Schritt 6. <!--ensure this stays accurate-->
+        Fügen Sie den Datensatz hinzu, wie im Artikel [Adobe Workfront-Planungsanfragen einreichen, um Datensätze zu erstellen](/help/quicksilver/planning/requests/submit-requests.md), beginnend mit Schritt 6. <!--ensure this stays accurate-->
 
       ![Drei Möglichkeiten zum Erstellen des Datensatzauswahl-Modals](assets/three-ways-to-create-records-choice-modal.png)
 
-1. (Bedingt) Wenn Sie auf **Eintrag anfragen** klicken, führen Sie folgende Schritte aus:
+1. (Bedingt) Wenn Sie auf **Datensatz anfragen** geklickt haben, führen Sie folgende Schritte aus:
 
    1. (Bedingt) Wenn der Datensatztyp über mehr als ein Anfrageformular verfügt, klicken Sie auf eines, um es auszuwählen.
    2. Fahren Sie mit dem Hinzufügen von Informationen im Formular fort, um den Datensatz zu erstellen, wie im Artikel [Senden von Adobe Workfront-Planungsanfragen zum Erstellen von Datensätzen](/help/quicksilver/planning/requests/submit-requests.md) beschrieben, beginnend mit Schritt 6. <!--ensure this stays accurate-->
@@ -284,7 +284,7 @@ You can import records from other applications by linking them to existing recor
 
 Sie können Datensätze in der Tabellenansicht einer Datensatztypseite erstellen, indem Sie sie inline hinzufügen.
 
-Informationen zum Bearbeiten von Datensatzinformationen finden Sie unter [Bearbeiten von Datensätzen](/help/quicksilver/planning/records/edit-records.md).
+Informationen zum Bearbeiten von Datensatzinformationen finden Sie unter [Datensätze bearbeiten](/help/quicksilver/planning/records/edit-records.md).
 
 {{step1-to-planning}}
 
@@ -292,25 +292,25 @@ Informationen zum Bearbeiten von Datensatzinformationen finden Sie unter [Bearbe
 
    Der Arbeitsbereich wird geöffnet und die Datensatztypen werden als Karten angezeigt.
 
-1. Klicken Sie auf eine Karte vom Typ Datensatz. Weitere Informationen zum Erstellen eines Datensatztyps finden Sie unter [Erstellen von Datensatztypen](/help/quicksilver/planning/architecture/create-record-types.md).
+1. Klicken Sie auf eine Karte vom Typ Datensatz. Informationen zum Erstellen eines Datensatztyps finden Sie unter [Erstellen von Datensatztypen](/help/quicksilver/planning/architecture/create-record-types.md).
 
    Die Seite Datensatztyp wird in der Ansicht geöffnet, auf die Sie zuletzt zugegriffen haben. Standardmäßig wird eine Seite mit dem Datensatztyp in der Tabellenansicht geöffnet.
    Datensätze des ausgewählten Typs werden in der Ansicht angezeigt.
 
 1. (Bedingt) Führen Sie in der Tabellenansicht einen der folgenden Schritte aus:
 
-   * Klicken Sie **Neuer Datensatz** in der letzten Zeile der Tabelle oder nach dem letzten Datensatz in einer Gruppierung
+   * Klicken Sie auf **Neuer Datensatz** in der letzten Zeile der Tabelle oder nach dem letzten Datensatz in einer Gruppierung
 
      >[!TIP]
      >
      >Wenn Sie in einer Gruppierung oder Untergruppierung nach dem letzten Datensatz einen neuen Datensatz hinzufügen, füllt Workfront automatisch die in den Gruppierungen enthaltenen Felder. Sie können diese Felder bei Bedarf manuell bearbeiten, und die Datensätze können aus der Gruppierung entfernt werden.
 
-   * Klicken Sie **einer beliebigen Spalte oder Zeile** Tabelle auf der Tastatur auf „Umschalt+Eingabe“. Dadurch wird eine leere Zeile unter dem Datensatz hinzugefügt, von dem aus Sie beginnen.
-   * Bewegen Sie den Mauszeiger über das Primärfeld eines Datensatzes und klicken Sie auf das Menü **Mehr** ![Mehr](assets/more-menu.png) rechts neben dem Feld und dann auf **Datensatz oben einfügen** oder **Datensatz unten einfügen**.
+   * Klicken Sie in einer beliebigen Spalte oder Zeile der Tabelle auf **Umschalt+Eingabe** auf der Tastatur. Dadurch wird eine leere Zeile unter dem Datensatz hinzugefügt, von dem aus Sie beginnen.
+   * Bewegen Sie den Mauszeiger über das Primärfeld eines Datensatzes und klicken Sie auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png) rechts neben dem Feld und dann auf **Datensatz über** einfügen oder **Datensatz unter** einfügen.
 
-   ![Hinzufügen einer neuen Kampagne in der Tabellenzeile](assets/adding-a-new-campaign-in-table-row.png)
+   ![Neue Kampagne in Tabellenzeile hinzufügen](assets/adding-a-new-campaign-in-table-row.png)
 
-   Workfront lädt für jeden neuen Datensatz automatisch eine Miniaturansicht hoch. Sie können diese Bilder später ändern. Weitere Informationen finden Sie [Hinzufügen eines Cover-Bildes zu einem Datensatz](/help/quicksilver/planning/records/add-a-cover-image-to-a-record.md).
+   Workfront lädt für jeden neuen Datensatz automatisch eine Miniaturansicht hoch. Sie können diese Bilder später ändern. Weitere Informationen finden Sie unter [Hinzufügen eines Cover-Bildes zu einem Datensatz](/help/quicksilver/planning/records/add-a-cover-image-to-a-record.md).
 
    Der Tabelle wird ein neuer Datensatz hinzugefügt.
 
@@ -318,7 +318,7 @@ Informationen zum Bearbeiten von Datensatzinformationen finden Sie unter [Bearbe
 
    ODER
 
-   Klicken Sie auf **Details öffnen**-Symbol ![Details öffnen“ im Feld &#x200B;](assets/open-details-icon-in-table-name-field.png)Tabellenname“ links neben dem Datensatznamen.
+   Klicken Sie auf das Symbol **Details öffnen**![Detailsymbol öffnen im Feld „Tabellenname“](assets/open-details-icon-in-table-name-field.png) links neben dem Datensatznamen.
 
    Das Vorschaufeld wird in der Tabelle geöffnet.
 
@@ -326,21 +326,21 @@ Informationen zum Bearbeiten von Datensatzinformationen finden Sie unter [Bearbe
 
    >[!NOTE]
    >
-   >  * Es gibt keine Pflichtfelder für Datensätze. Es wird jedoch empfohlen, Informationen für das Primärfeld eines Datensatzes hinzuzufügen, da es hilfreich ist, Datensätze zu identifizieren, wenn Datensätze miteinander verknüpft werden. Weitere Informationen zu Primärfeldern finden Sie unter [Verwalten der Tabellenansicht](/help/quicksilver/planning/views/manage-the-table-view.md) und [Übersicht über Primäre Felder](/help/quicksilver/planning/fields/primary-field-overview.md).
+   >  * Es gibt keine Pflichtfelder für Datensätze. Es wird jedoch empfohlen, Informationen für das Primärfeld eines Datensatzes hinzuzufügen, da es hilfreich ist, Datensätze zu identifizieren, wenn Datensätze miteinander verknüpft werden. Weitere Informationen zu Primärfeldern finden Sie unter [Tabellenansicht verwalten](/help/quicksilver/planning/views/manage-the-table-view.md) und [Übersicht über Primäre Felder](/help/quicksilver/planning/fields/primary-field-overview.md).
    >
    >  * Felder, die auf andere Datensatztypen oder berechnete Felder verweisen, sind schreibgeschützt.
 
-1. (Bedingt) Fügen Sie beim Hinzufügen von Datensätzen in der Tabelle vor dem Öffnen des Vorschaufelds des Datensatzes weitere Informationen in jeder Zeile hinzu und klicken Sie dann auf der Tastatur auf **Eingabetaste** um die Änderungen zu speichern.
+1. (Bedingt) Fügen Sie beim Hinzufügen von Datensätzen in der Tabelle vor dem Öffnen des Vorschaufelds des Datensatzes weitere Informationen in jeder Zeile hinzu. Klicken Sie dann auf der Tastatur auf **Eingabetaste**, um die Änderungen zu speichern.
 
    ODER
 
-   Klicken Sie auf den Namen des neuen Datensatzes oder auf das Symbol **Details öffnen** ![Detailsymbol öffnen im Feld &quot;](assets/open-details-icon-in-table-name-field.png)&quot; links neben dem Datensatznamen, um das Vorschaufeld zu öffnen und die Datensatzinformationen im Detailbereich zu bearbeiten.
+   Klicken Sie auf den Namen des neuen Datensatzes oder auf das Symbol **Details öffnen**-Symbol ![Details öffnen im Feld „Tabellenname“](assets/open-details-icon-in-table-name-field.png) links neben dem Datensatznamen, um das Vorschaufeld zu öffnen und die Datensatzinformationen im Detailbereich zu bearbeiten.
 
    >[!TIP]
    >
    >Sie können auf das Symbol **Details öffnen** nur über das Namensfeld des Datensatzes zugreifen, wenn das Namensfeld ein primäres Feld ist.
 
-1. (Optional) Klicken Sie im Vorschaufeld des Datensatzes auf das Symbol **In neuer Registerkarte öffnen** ![Details in einer neuen Registerkarte öffnen](assets/open-details-in-a-new-tab-icon.png) in der oberen rechten Ecke, um die Seite des Datensatzes in einer neuen Registerkarte zu öffnen. Bearbeitung des Datensatzes auf der Datensatzseite fortsetzen. Weitere Informationen finden Sie unter [Datensätze bearbeiten](/help/quicksilver/planning/records/edit-records.md).
+1. (Optional) Klicken Sie im Vorschaufeld des Datensatzes auf das Symbol **In neuer Registerkarte öffnen**![Details in einer neuen Registerkarte öffnen](assets/open-details-in-a-new-tab-icon.png) in der oberen rechten Ecke, um die Seite des Datensatzes in einer neuen Registerkarte zu öffnen. Bearbeitung des Datensatzes auf der Datensatzseite fortsetzen. Weitere Informationen finden Sie unter [Datensätze bearbeiten](/help/quicksilver/planning/records/edit-records.md).
 
    Workfront speichert Ihre Änderungen automatisch.
 
@@ -349,14 +349,14 @@ Informationen zum Bearbeiten von Datensatzinformationen finden Sie unter [Bearbe
 1. (Optional) Verwenden Sie in der Tabellenansicht die folgenden Tastaturbefehle, um das Hinzufügen neuer Datensätze oder deren Informationen rückgängig zu machen oder wiederherzustellen, wenn Sie sie in der Tabellenansicht hinzufügen:
 
    * STRG + Z (⌘ + Z für Mac), um eine Änderung rückgängig zu machen
-   * Strg+Umsch+Z (⌘+Umschalt+Z für Mac) zum Wiederherstellen einer Änderung
+   * Strg + Umsch + Z (⌘ + Umsch + Z für Mac), um eine Änderung wiederherzustellen
 
 
 ## Erstellen von Datensätzen durch Hinzufügen in der Zeitleisten-Ansicht vom Datensatztyp
 
 Sie können Datensätze in der Zeitleisten-Ansicht einer Datensatztypseite erstellen, indem Sie in die Zeitleiste doppelklicken.
 
-Weitere Informationen zum Erstellen einer Zeitleistenansicht finden Sie unter [Verwalten der Zeitleistenansicht](/help/quicksilver/planning/views/manage-the-timeline-view.md).
+Informationen zum Erstellen einer Zeitleisten-Ansicht finden Sie unter [Verwalten der Zeitleisten-Ansicht](/help/quicksilver/planning/views/manage-the-timeline-view.md).
 
 {{step1-to-planning}}
 
@@ -385,7 +385,7 @@ Weitere Informationen zum Erstellen einer Zeitleistenansicht finden Sie unter [V
 1. Aktualisieren Sie die folgenden Informationen:
 
 
-   * **Name**: Geben Sie den Namen des Datensatzes ein. Wenn Sie es leer lassen, benennt Workfront es **mit &quot;**&quot;.
+   * **Name**: Geben Sie den Namen des Datensatzes ein. Wenn Sie es leer lassen, benennt Workfront es standardmäßig **Ohne Titel**.
 
      >[!TIP]
      >
@@ -397,17 +397,17 @@ Weitere Informationen zum Erstellen einer Zeitleistenansicht finden Sie unter [V
 
      Standardmäßig sind Datumswerte vorab ausgewählt, je nachdem, wie Sie die Zeitleisten -Ansicht anzeigen. Die folgenden Szenarien sind vorhanden:
 
-     * Nach **Jahr**: Das Start- und Enddatum des Datensatzes erstrecken sich über einen Monat.
-     * Nach **Quartal**: Das Start- und Enddatum des Datensatzes erstrecken sich über eine Woche.
-     * Nach **Monat**: Das Start- und Enddatum des Datensatzes erstrecken sich über drei Tage.
+     * Nach **Jahr**: Das Start- und Enddatum des Eintrags erstrecken sich über einen Monat.
+     * Bis **Quartal**: Beginn und Ende des Eintrags erstrecken sich über eine Woche.
+     * Bis **Monat**: Das Start- und Enddatum des Eintrags erstrecken sich über drei Tage.
 
 1. (Optional) Klicken Sie auf eines der folgenden Symbole:
 
-   * **Erweitern** ![Symbol „Erweitern](assets/expand-icon.png), um die Datensatzdetails im Vorschaufenster zu öffnen.
-   * **Löschen** ![Löschen-Symbol](assets/delete-icon.png), um den Datensatz zu löschen.
-   * **Schließen** ![Schließen-Symbol](assets/close-icon.png), um das neue Datensatzfeld zu schließen.
+   * **Erweitern** ![Symbol erweitern](assets/expand-icon.png), um die Datensatzdetails im Vorschaufenster zu öffnen.
+   * **Löschen** ![Symbol „Löschen“](assets/delete-icon.png), um den Datensatz zu löschen.
+   * **Schließen** ![Schließen-Symbol](assets/close-icon.png) zum Schließen des neuen Datensatzfelds.
 
-   Der Datensatz wird sofort zur Zeitleiste sowie zur Tabellen- und Kalenderansicht hinzugefügt, es sei denn, Sie haben auf das Symbol **Löschen** geklickt.
+   Der Datensatz wird sofort zur Zeitleiste sowie zu den Tabellen- und Kalenderansichten hinzugefügt, es sei denn, Sie haben auf das Symbol **Löschen** geklickt.
 
 1. (Optional) Bewegen Sie den Mauszeiger über einen Rand der Datensatzleiste in der Zeitleiste und ziehen Sie die Enden der Leiste per Drag-and-Drop an ein anderes Datum. Dadurch werden das Start- und Enddatum des Datensatzes automatisch geändert.
 
@@ -427,7 +427,7 @@ Weitere Informationen zum Erstellen einer Zeitleistenansicht finden Sie unter [V
 
 Sie können Datensätze in der Kalenderansicht einer Datensatztypseite erstellen, indem Sie auf eine beliebige Stelle im Kalender doppelklicken.
 
-Weitere Informationen zum Erstellen einer Kalenderansicht finden Sie unter [Verwalten der Kalenderansicht](/help/quicksilver/planning/views/manage-the-calendar-view.md).
+Informationen zum Erstellen einer Kalenderansicht finden Sie unter [Verwalten der Kalenderansicht](/help/quicksilver/planning/views/manage-the-calendar-view.md).
 
 {{step1-to-planning}}
 
@@ -452,7 +452,7 @@ Weitere Informationen zum Erstellen einer Kalenderansicht finden Sie unter [Verw
 
 1. Aktualisieren Sie die folgenden Informationen:
 
-   * **Name**: Geben Sie den Namen des Datensatzes ein. Wenn Sie es leer lassen, benennt Workfront es **mit &quot;**&quot;.
+   * **Name**: Geben Sie den Namen des Datensatzes ein. Wenn Sie es leer lassen, benennt Workfront es standardmäßig **Ohne Titel**.
 
      >[!TIP]
      >
@@ -464,14 +464,14 @@ Weitere Informationen zum Erstellen einer Kalenderansicht finden Sie unter [Verw
 
      Standardmäßig sind Datumswerte abhängig von der Anzeige der Kalenderansicht vorab ausgewählt. Die folgenden Szenarien sind vorhanden:
 
-     * Nach **Monat**: Das Start- und Enddatum des Datensatzes erstrecken sich über einen Tag.
-     * Nach **Woche**: Das Start- und Enddatum des Datensatzes erstrecken sich über zwei Tage.
+     * Bis **Monat**: Das Start- und Enddatum des Eintrags erstrecken sich über einen Tag.
+     * Bis **Woche**: Das Start- und Enddatum des Eintrags erstrecken sich über zwei Tage.
 
 1. (Optional) Klicken Sie auf eines der folgenden Symbole:
 
-   * **Erweitern** ![Symbol „Erweitern](assets/expand-icon.png), um die Datensatzdetails im Vorschaufenster zu öffnen.
-   * **Löschen** ![Löschen-Symbol](assets/delete-icon.png), um den Datensatz zu löschen.
-   * **Schließen** ![Schließen-Symbol](assets/close-icon.png), um das neue Datensatzfeld zu schließen.
+   * **Erweitern** ![Symbol erweitern](assets/expand-icon.png), um die Datensatzdetails im Vorschaufenster zu öffnen.
+   * **Löschen** ![Symbol „Löschen“](assets/delete-icon.png), um den Datensatz zu löschen.
+   * **Schließen** ![Schließen-Symbol](assets/close-icon.png) zum Schließen des neuen Datensatzfelds.
 
    Der Datensatz wird sofort zum Kalender sowie zu den Tabellen- und Zeitleisten-Ansichten hinzugefügt, es sei denn, Sie haben auf das Symbol **Löschen** geklickt.
 1. (Optional und bedingt) Wählen Sie **Monat** aus dem Dropdown-Menü in der oberen Ecke aus, bewegen Sie den Mauszeiger über einen der Ränder der Datensatzleiste im Kalender und ziehen Sie die Enden der Leiste dann auf ein anderes Datum. Dadurch werden das Start- und Enddatum des Datensatzes automatisch geändert.
@@ -493,7 +493,7 @@ Weitere Informationen zum Erstellen einer Kalenderansicht finden Sie unter [Verw
 
    Stellen Sie sicher, dass die Tabellenansicht über die Spalten (oder Felder) verfügt, die Sie mit den neuen Datensatzinformationen füllen möchten.
 
-1. Klicken Sie **Neu &lt; Name des Datensatztyps >** in der letzten Zeile der Tabelle, um der Tabelle so viele neue Zeilen hinzuzufügen, wie Sie möchten.
+1. Klicken Sie in der letzten Zeile der Tabelle auf **Neuer &lt; Name des Datensatztyps >**, um der Tabelle so viele neue Zeilen hinzuzufügen, wie Sie möchten.
 
    Fügen Sie beispielsweise 10 Zeilen zur Tabellenansicht hinzu, wenn Sie die Informationen für 10 neue Datensätze aus einer anderen Anwendung einfügen möchten.
 
@@ -533,13 +533,13 @@ In diesem Abschnitt wird beschrieben, wie Sie Workfront Planning-Datensätze ers
 >
 >Das Erstellen von Workfront-Projekten und -Portfolios beim Verbinden mit Workfront-Planungsdatensätzen ähnelt dem Erstellen von Planungsdatensätzen beim Verbinden aus anderen Datensätzen.
 >
->Informationen zum Erstellen von Workfront-Objekten in Workfront Planning finden Sie unter [Erstellen von Workfront-Objekten in Workfront Planning beim Verbinden mit Datensätzen](/help/quicksilver/planning/records/create-workfront-objects-from-workfront-planning.md).
+>Informationen zum Erstellen von Workfront-Objekten aus Workfront Planning finden Sie unter [Erstellen von Workfront-Objekten aus Workfront Planning beim Verbinden mit Datensätzen](/help/quicksilver/planning/records/create-workfront-objects-from-workfront-planning.md).
 
 Sie müssen über Folgendes verfügen, bevor Sie neue Datensätze hinzufügen können, indem Sie sie mit vorhandenen Datensätzen verbinden:
 
 * Verbundene Datensatztypen Weitere Informationen finden Sie unter [Verbinden von Datensatztypen](/help/quicksilver/planning/architecture/connect-record-types.md).
 * Einträge.
-* Die richtigen Zugriffsberechtigungen in Workfront Planning und Workfront, wie im Abschnitt [Zugriffsanforderungen“ in &#x200B;](#access-requirements) Artikel beschrieben.
+* Die richtigen Zugriffsberechtigungen in Workfront Planning und Workfront, wie im Abschnitt [Zugriffsanforderungen](#access-requirements) in diesem Artikel beschrieben.
 
 So erstellen Sie Datensätze, während Sie sie mit anderen Datensätzen verbinden:
 
@@ -552,14 +552,14 @@ So erstellen Sie Datensätze, während Sie sie mit anderen Datensätzen verbinde
 
    * Ein Verbindungsfeld im Abschnitt Planung eines Projekts, Portfolios oder Programms in Workfront.
 
-     Weitere Informationen finden Sie unter [Verwalten von Datensatzverbindungen aus Workfront-Objekten](/help/quicksilver/planning/records/manage-records-in-planning-section.md).
+     Weitere Informationen finden Sie unter [Verwalten von Datensatzverbindungen von Workfront-Objekten](/help/quicksilver/planning/records/manage-records-in-planning-section.md).
 
-1. (Bedingt) Wenn Sie beim Versuch, eine Verbindung herzustellen, einen Datensatz nicht finden können, klicken Sie auf **+ Hinzufügen**
+1. (Bedingt) Wenn Sie beim Verbindungsversuch einen Datensatz nicht finden können, klicken Sie auf **+ Hinzufügen**
 
    ODER
-   Geben Sie einen Namen ein und klicken Sie dann auf **+ Hinzufügen**. Auf die Schaltfläche **+ Hinzufügen** folgt der Name des Datensatztyps, mit dem Sie eine Verbindung herstellen. Beispiel: „Hinzufügen von Marken“, wenn eine Marke zu einer bestehenden Kampagne hinzugefügt wird. Der eingegebene Name folgt auch der Schaltfläche Hinzufügen .
+   Beginnen Sie mit der Eingabe eines Namens und klicken Sie dann auf **+ Hinzufügen**. Auf die Schaltfläche **+ Hinzufügen** folgt der Name des Datensatztyps, mit dem Sie eine Verbindung herstellen. Beispiel: „Hinzufügen von Marken“, wenn eine Marke zu einer bestehenden Kampagne hinzugefügt wird. Der eingegebene Name folgt auch der Schaltfläche Hinzufügen .
 
-   ![Schaltfläche „Hinzufügen“ zum Erstellen von Datensätzen im hervorgehobenen Kontext](assets/add-button-to-create-records-in-context-highlighted.png)
+   ![Schaltfläche zum Hinzufügen, um Datensätze im hervorgehobenen Kontext zu erstellen](assets/add-button-to-create-records-in-context-highlighted.png)
 
    Der Datensatz wird erstellt und dem verbundenen Datensatzfeld hinzugefügt.
 
@@ -579,13 +579,13 @@ Klicken Sie auf den Namen, um die Detailseite zu öffnen und dort Informationen 
 
 Nachdem jemand ein Anfrageformular für einen Datensatztyp erstellt und es entweder im Bereich Anfragen veröffentlicht oder einen Link zum Anfrageformular für Sie freigegeben hat, können Sie eine Anfrage senden, die einen Datensatz für diesen Datensatztyp erstellt.
 
-Weitere Informationen finden Sie unter [Erstellen und Verwalten eines Anfrageformulars in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
+Weitere Informationen finden Sie unter [Anforderungsformular erstellen und verwalten in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
 
 Sowohl Workfront-Benutzer als auch externe Benutzer Ihres Unternehmens können Anfragen an Planning-Datensatztypen senden und Datensätze erstellen, wenn sie einen Link zum Anfrageformular haben.
 
 Nur Workfront-Benutzende können Anfragen hinzufügen, die Datensätze aus dem Bereich Anfragen von Workfront erstellen.
 
-Weitere Informationen finden Sie unter [Senden von Adobe Workfront-Planungsanfragen zum Erstellen von Datensätzen](/help/quicksilver/planning/requests/submit-requests.md).
+Weitere Informationen finden Sie unter [Adobe Workfront-Planungsanfragen zum Erstellen von Datensätzen einreichen](/help/quicksilver/planning/requests/submit-requests.md).
 
 ## Erstellen von Datensätzen beim Importieren von Datensatztypen aus einer CSV- oder Excel-Datei
 
@@ -607,7 +607,7 @@ Sie können auch die Funktion **Datei anhängen** des Workfront CX Enterprise Co
 
 CX Enterprise Coworker ist derzeit nicht für Organisationen im Gesundheits- und Finanzwesen oder in einigen anderen Branchen mit sensiblen Daten verfügbar. KI-Assistent steht diesen Organisationen zur Verfügung.
 
-Weitere Informationen finden Sie unter [Verwenden von CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/use-coworker-in-workfront.md).
+Weitere Informationen finden Sie unter [Verwenden von CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md).
 
 ## Erstellen von Datensätzen mithilfe von Automatisierungen
 
@@ -630,26 +630,26 @@ Alle Datensätze werden bei ihrer Erstellung automatisch einer Farbe zugeordnet.
    Die Farbe wird sofort auf den neuen Datensatz in den folgenden Bereichen angewendet:
 
    * Als Balken links neben dem Datensatznamen oder dem Primärfeld in den Tabellen-, Timeline- und Kalenderansichten.
-   * Als Kreis links neben dem Datensatznamen auf der Seite „Details **des**.
+   * Als Kreis links neben dem Datensatznamen auf der Seite **Details** des Datensatzes.
 
-     Weitere Informationen finden Sie unter [Seitenlayout für Einträge verwalten](/help/quicksilver/planning/records/manage-the-record-page.md).
+     Weitere Informationen finden Sie unter [Seiten-Layout für Datensätze verwalten](/help/quicksilver/planning/records/manage-the-record-page.md).
 1. (Bedingt) Führen Sie einen der folgenden Schritte aus, um die Farbe eines Datensatzes anzuzeigen:
 
-   * Klicken Sie in der Tabellenansicht oben in **Datensatzliste auf** Symbol „Felder“ in der Symbolleiste und aktivieren Sie dann die Einstellung **Farbe**. Links neben dem Primärfeld des Datensatzes wird ein Balken hinzugefügt.
+   * Klicken Sie in der Tabellenansicht oben in einer Datensatzliste auf das Symbol **Felder** in der Symbolleiste und aktivieren Sie dann die Einstellung **Farbe**. Links neben dem Primärfeld des Datensatzes wird ein Balken hinzugefügt.
 
-     ![Farbleiste der Tabellenansicht des Datensatzes](assets/table-record-color-bar.png)
+     ![Farbleiste für Tabellenansicht-Datensatz](assets/table-record-color-bar.png)
 
-     Weitere Informationen finden Sie unter [Verwalten der Tabellenansicht](/help/quicksilver/planning/views/manage-the-table-view.md).
-   * Klicken Sie in der Zeitleisten-Ansicht auf **Einstellungen** > **Balkenstil** und aktivieren Sie dann die Einstellung **Farbe**. Am linken Rand der Datensatzleiste wird eine Leiste hinzugefügt, wenn Sie die Leiste farblich mit &quot;**&quot;**.
+     Weitere Informationen finden Sie unter [Tabellenansicht verwalten](/help/quicksilver/planning/views/manage-the-table-view.md).
+   * Klicken Sie in der Zeitleisten-Ansicht auf **Einstellungen** > **Balkenstil** und aktivieren Sie dann die Einstellung **Farbe**. Am linken Rand der Datensatzleiste wird ein Balken hinzugefügt, wenn Sie auswählen, dass der Balken durch **Datensatz** farbcodiert werden soll.
 
-     ![Farbleiste der Zeitleisten-Ansicht des Datensatzes](assets/timeline-record-color-bar.png)
+     ![Farbbalken der Zeitleisten-Ansicht](assets/timeline-record-color-bar.png)
 
      Weitere Informationen finden Sie unter [Verwalten der Timeline-Ansicht](/help/quicksilver/planning/views/manage-the-timeline-view.md).
-   * Klicken Sie in der Kalenderansicht auf **Einstellungen** > **Balkenstil** und aktivieren Sie dann die Einstellung **Farbe**. Die Farbe des Datensatzbalkens entspricht der Datensatzfarbe, und am linken Rand des Datensatzbalkens wird ein dunklerer Farbton derselben Farbe hinzugefügt, wenn Sie den Balken mit &quot;**&quot;**.
+   * Klicken Sie in der Kalenderansicht auf **Einstellungen** > **Balkenstil** und aktivieren Sie dann die Einstellung **Farbe**. Die Farbe des Datensatzbalkens entspricht der Datensatzfarbe, und am linken Rand des Datensatzbalkens wird ein dunklerer Farbton derselben Farbe hinzugefügt, wenn Sie den Balken durch **Datensatz** farbcodieren möchten.
 
-     ![Farbleiste der Kalenderansicht des Datensatzes](assets/calendar-record-color-bar.png)
+     ![Farbbalken für Kalenderansicht](assets/calendar-record-color-bar.png)
 
-     Weitere Informationen finden Sie unter [Verwalten der Kalenderansicht](/help/quicksilver/planning/views/manage-the-calendar-view.md).
+     Weitere Informationen finden Sie unter [Kalenderansicht verwalten](/help/quicksilver/planning/views/manage-the-calendar-view.md).
 
    Die Farbeinstellung ist standardmäßig deaktiviert.
 
@@ -658,7 +658,7 @@ Alle Datensätze werden bei ihrer Erstellung automatisch einer Farbe zugeordnet.
    1. Klicken Sie in der Tabellenansicht auf die Farbleiste Datensatz .
       ODER
       Klicken Sie auf der Seite „Datensatzdetails“ oder „Vorschau“ auf den Kreis der Datensatzfarbe.
-   1. Klicken Sie auf **Farbfelder** oder die Registerkarte **Benutzerdefiniert**, um eine neue Farbe auszuwählen.
+   1. Klicken Sie auf die Registerkarte **Farbfelder** oder **Benutzerdefiniert**, um eine neue Farbe auszuwählen.
 
       Nach der Auswahl wird die neue Farbe sofort angewendet.
 

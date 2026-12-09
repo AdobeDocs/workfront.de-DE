@@ -34,10 +34,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: '1781'
-ht-degree: 3%
+source-wordcount: '1937'
+ht-degree: 2%
 ---
 # Kopieren und Duplizieren von Aufgaben
 
@@ -127,9 +127,19 @@ Beachten Sie beim Kopieren einer Aufgabe Folgendes:
 
 * Sie können jeweils nur eine Aufgabe kopieren oder mehrere Aufgaben gleichzeitig kopieren, wenn Sie Aufgaben in einer Liste bearbeiten.
 
-* Wenn Ihr Unternehmen sowohl den alten Workfront- als auch den Adobe-Cloud-Speicher verwendet, können Sie keine Aufgaben zwischen Projekten kopieren, die unterschiedliche Speichertypen verwenden.
+* Wenn Ihr Unternehmen sowohl den alten Workfront-Speicher als auch den Adobe-Cloud-Speicher verwendet, können Sie Aufgaben zwischen Projekten kopieren, die dasselbe Speichermodell verwenden. Sie können auch Aufgaben aus einem alten Workfront-Speicherprojekt in ein Adobe-Cloud-Speicherprojekt kopieren. Sie können keine Aufgaben aus einem Adobe Cloud-Speicherprojekt in ein Legacy-Workfront-Speicherprojekt kopieren.
 
-  Weitere Informationen finden Sie unter [Übersicht über die Dokumentenverwaltung für Projekte und zugehörige Objekte](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+  Weitere Informationen finden Sie unter [Objektportabilität](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) in [Unterschiede im Adobe Cloud-Speicher](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
+
+* Wenn Sie eine Aufgabe aus einem alten Workfront-Speicherprojekt in ein Adobe-Cloud-Speicherprojekt kopieren:
+
+  * Teilaufgaben sind in der Kopie enthalten.
+  * Dokumente, Dateiordner, Korrekturabzüge und Arbeitsgenehmigungen werden nicht kopiert.
+  * Kommentare und Dokumentanhänge zu Kommentaren werden nicht kopiert.
+
+  Workfront benennt die kopierte Aufgabe und ihre Teilaufgaben automatisch um, wenn ihre Namen nicht den Benennungsregeln für den Adobe Cloud-Speicher entsprechen.
+
+  Weitere Informationen finden Sie unter [Regeln für die Objektbenennung](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules) in [Unterschiede im Adobe Cloud-Speicher](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 ## Aufgaben in eine Liste kopieren {#copy-tasks-in-a-list}
 
@@ -223,7 +233,8 @@ Sie können Aufgaben nicht nur in eine Aufgabenliste kopieren, sondern auch nach
      </tr> 
      <tr> 
       <td role="rowheader">Genehmigungsprozess</td> 
-      <td>Alle Genehmigungsprozesse werden aus der Aufgabe entfernt.</td> 
+      <td><p>Alle Genehmigungsprozesse werden aus der Aufgabe entfernt.</p>
+      <p>Wenn Sie eine Aufgabe aus einem alten Workfront-Speicherprojekt in ein Adobe-Cloud-Speicherprojekt kopieren, ist diese Option deaktiviert und nicht verfügbar.</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader">Fortschritt</td> 
@@ -239,7 +250,8 @@ Sie können Aufgaben nicht nur in eine Aufgabenliste kopieren, sondern auch nach
      </tr> 
      <tr> 
       <td role="rowheader">Dokumente</td> 
-      <td> <p>Die an die Aufgabe angehängten Dokumente werden nicht an die kopierte Aufgabe übertragen. Dazu gehören Versionen, Testsendungen und verknüpfte Dokumente.</p> <p>Dies umfasst keine Dokumentengenehmigungen. Dokumentgenehmigungen können beim Kopieren einer Aufgabe niemals kopiert werden.</p> </td> 
+      <td> <p>Die an die Aufgabe angehängten Dokumente werden nicht an die kopierte Aufgabe übertragen. Dazu gehören Versionen, Testsendungen und verknüpfte Dokumente.</p> <p>Dies umfasst keine Dokumentengenehmigungen. Dokumentgenehmigungen können beim Kopieren einer Aufgabe niemals kopiert werden.</p>
+      <p>Wenn Sie eine Aufgabe aus einem alten Workfront-Speicherprojekt in ein Adobe-Cloud-Speicherprojekt kopieren, ist diese Option deaktiviert und nicht verfügbar.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">Erinnerungsnachrichten</td> 

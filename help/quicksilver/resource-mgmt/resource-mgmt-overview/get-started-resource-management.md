@@ -33,7 +33,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 02a97fd6bb32c285e1bef5d614ea4ca713c83a40
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1227'
 ht-degree: 3%
@@ -72,7 +72,7 @@ Workfront verfügt über mehrere Tools zum Verwalten von Ressourcen. Jedes Tool 
 
 * Verwenden Sie das folgende Tool, um die tatsächliche Arbeit (Aufgaben und Probleme) zu planen oder Ressourcen zuzuweisen:
 
-  * **Der Workload Balancer**: Er gehört zu einem Schritt des Ressourcen-Managements auf niedrigerer Ebene, in dem Sie Ihre Ressourcen der eigentlichen Arbeit (Aufgaben und Probleme) zuweisen können, die sie erledigen müssen, und zwar auf der Grundlage der für die Fertigstellung benötigten Stunden und ihrer Verfügbarkeit. Mit dem Workload Balancer können Sie Benutzende oder Arbeitsagenten der tatsächlichen Arbeit zuweisen, die derzeit nicht zugewiesen oder Aufgabengebieten zugewiesen ist.
+  * **Der Workload-Balancer**: Er gehört zu einem Schritt des Ressourcen-Managements auf niedrigerer Ebene, in dem Sie Ihre Ressourcen der eigentlichen Arbeit (Aufgaben und Probleme) zuweisen können, die sie erledigen müssen, und zwar auf der Grundlage der für die Fertigstellung benötigten Stunden und ihrer Verfügbarkeit. Mit dem Workload Balancer können Sie Benutzende oder Arbeitsagenten der tatsächlichen Arbeit zuweisen, die derzeit nicht zugewiesen oder Aufgabengebieten zugewiesen ist.
 
     Weitere Informationen zum Workfront-Balancer finden Sie unter [Der Workload-Balancer: Artikelindex](../../resource-mgmt/workload-balancer/workload-balancer.md).
 
@@ -108,7 +108,7 @@ Workfront verfügt über mehrere Tools zum Verwalten von Ressourcen. Jedes Tool 
 
 Die Verwaltung von Ressourcen in Workfront umfasst die folgenden Schritte:
 
-* **Konfiguration**: Als Systemadministrator, Ressourcenmanager oder Projektbesitzer müssen Sie bestimmte Felder und Objekte in Ihrer Workfront-Instanz konfigurieren, bevor Sie Ihre Ressourcen verwalten können. Weitere Informationen zu den Voraussetzungen für die Verwaltung von Ressourcen in Workfront finden Sie im Abschnitt [Voraussetzungen für ein präzises Ressourcenmanagement](#prerequisites-for-accurate-resource-management) in diesem Artikel.\
+* **Konfiguration**: Als Systemadministrator, Ressourcenmanager oder Projektbesitzer müssen Sie bestimmte Felder und Objekte in Ihrer Workfront-Instanz konfigurieren, bevor Sie Ihre Ressourcen verwalten können. Weitere Informationen zu den Voraussetzungen für die Verwaltung von Ressourcen in Workfront finden Sie im Abschnitt [Voraussetzungen für eine präzise Ressourcenverwaltung](#prerequisites-for-accurate-resource-management) in diesem Artikel.\
   Zusätzlich zu Projekten mit Arbeitselementen müssen Sie auch die folgenden Elemente in Workfront konfigurieren:
 
   * Benutzende\
@@ -118,10 +118,10 @@ Die Verwaltung von Ressourcen in Workfront umfasst die folgenden Schritte:
     Weitere Informationen zum Erstellen von Aufgabengebieten finden Sie im Artikel [Erstellen und Verwalten von Aufgabengebieten](../../administration-and-setup/set-up-workfront/organizational-setup/create-manage-job-roles.md).
 
   * Arbeitsagenten
-    Weitere Informationen zum Erstellen von Arbeitsagenten finden Sie unter [Konfigurieren eines Arbeitsagenten](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-work-agent) im Artikel [Konfigurieren von KI-Mitwirkenden](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md).
+    Weitere Informationen zum Erstellen von Arbeitsagenten finden Sie unter [Konfigurieren eines Arbeitsagenten](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-work-agent) im Artikel [Konfigurieren von KI-Mitwirkenden](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md).
 
   * Zeitpläne\
-    Weitere Informationen zum Erstellen von Zeitplänen finden Sie im Artikel [Erstellen eines Zeitplans](../../administration-and-setup/set-up-workfront/configure-timesheets-schedules/create-schedules.md).
+    Weitere Informationen zum Erstellen von Zeitplänen finden Sie im Artikel [Zeitplan erstellen](../../administration-and-setup/set-up-workfront/configure-timesheets-schedules/create-schedules.md).
 
   * Projektpräferenzen
 
@@ -133,7 +133,7 @@ Die Verwaltung von Ressourcen in Workfront umfasst die folgenden Schritte:
 
   * Ressourcenpools
 
-    Weitere Informationen zum Erstellen von Ressourcenpools finden Sie unter [Ressourcenpools erstellen](../../resource-mgmt/resource-planning/resource-pools/create-resource-pools.md).
+    Weitere Informationen zum Erstellen von Ressourcenpools finden Sie unter [Erstellen von Ressourcenpools](../../resource-mgmt/resource-planning/resource-pools/create-resource-pools.md).
 
   * Voreinstellungen für das Ressourcen-Management
 
@@ -155,7 +155,7 @@ Die Verwaltung von Ressourcen in Workfront umfasst die folgenden Schritte:
   For more information, see [Workload Balancer overview](../workload-balancer/overview-workload-balancer.md). 
 -->
 
-* **Analyse**: Als Ressourcen-Manager, Projekt-Inhaber oder Personen-Manager können Sie den Auslastungsbericht prüfen, um zu sehen, wie die budgetierten und geplanten Zuweisungen Ihrer Ressourcen mit den tatsächlichen verglichen werden. Überprüfen Sie Informationen nach Stunden, Kosten oder Umsatz. Weitere Informationen zum Auslastungsbericht finden Sie unter [Informationen zur Ressourcenauslastung anzeigen](../../resource-mgmt/resource-utilization/view-utilization-information.md).
+* **Analyse**: Als Ressourcen-Manager, Projekt-Inhaber oder Personen-Manager können Sie den Auslastungsbericht überprüfen, um zu verstehen, wie die budgetierten und geplanten Zuweisungen Ihrer Ressourcen mit den tatsächlichen verglichen werden. Überprüfen Sie Informationen nach Stunden, Kosten oder Umsatz. Weitere Informationen zum Auslastungsbericht finden Sie unter [Informationen zur Ressourcenauslastung anzeigen](../../resource-mgmt/resource-utilization/view-utilization-information.md).
 
 ## Zugriff erforderlich, um Ressourcen mithilfe der Ressourcenverwaltungs-Tools in Workfront anzuzeigen und zu verwalten
 
@@ -184,9 +184,9 @@ Sie müssen einer der folgenden Benutzer sein und über die folgenden Zugriffs- 
   >You do not have to be a Resource Manager to use the Resource Planner, Scenario Planner, or the Workload Balancer. 
 -->
 
-Informationen zum Zugriff auf Budgetressourcen finden Sie im Artikel [Zugriff auf Budgetressourcen erforderlich](../../resource-mgmt/resource-planning/access-needed-to-budget-resources.md).
+Informationen zum Zugriff, der zum Budgetieren von Ressourcen erforderlich ist, finden Sie im Artikel [Zugriff, der zum Budgetieren von Ressourcen erforderlich ist](../../resource-mgmt/resource-planning/access-needed-to-budget-resources.md).
 
-Informationen zum Zugriff, der zum Verwalten von Ressourcen im Workload Balancer benötigt wird, finden Sie unter [Zugriff erforderlich zum Verwalten von Ressourcen im Workload Balancer](../../resource-mgmt/workload-balancer/access-needed-manage-resources-balancer.md).
+Informationen zum Zugriff, der zum Verwalten von Ressourcen im Workload Balancer erforderlich ist, finden Sie unter [Zugriff, der zum Verwalten von Ressourcen im Workload Balancer erforderlich ist](../../resource-mgmt/workload-balancer/access-needed-manage-resources-balancer.md).
 
 ## Voraussetzungen für ein genaues Ressourcenmanagement  {#prerequisites-for-accurate-resource-management}
 
@@ -195,8 +195,8 @@ Sie müssen eine Reihe von Anforderungen erfüllen, bevor Sie die Tools für das
 Informationen zu den Anforderungen der einzelnen Ressourcenverwaltungstools in Workfront finden Sie unter folgenden Themen:
 
 * Der Abschnitt [Voraussetzungen für die Arbeit im Ressourcenplaner](../../resource-mgmt/resource-planning/get-started-resource-planner.md#prerequisites-for-working-in-the-resource-planner) im Artikel [Ressourcenplaner - Übersicht](../../resource-mgmt/resource-planning/get-started-resource-planner.md).
-* Der Abschnitt [Best Practices für die Verwendung des Workload &#x200B;](../../resource-mgmt/workload-balancer/overview-workload-balancer.md#best-practices-for-using-the-workload-balancer)) im Artikel [Übersicht über den Workload Balancer](../../resource-mgmt/workload-balancer/overview-workload-balancer.md).
-* [Zugriff zum Budgetressourcen in Adobe Workfront erforderlich](../../resource-mgmt/resource-planning/access-needed-to-budget-resources.md).
+* Der Abschnitt [Best Practices für die Verwendung des Workload Balancer](../../resource-mgmt/workload-balancer/overview-workload-balancer.md#best-practices-for-using-the-workload-balancer) im Artikel [Übersicht über den Workload Balancer](../../resource-mgmt/workload-balancer/overview-workload-balancer.md).
+* [Zugriff erforderlich, um Ressourcen in Adobe Workfront zu budgetieren](../../resource-mgmt/resource-planning/access-needed-to-budget-resources.md).
 * [Zugriff erforderlich, um Ressourcen im Workload Balancer zu verwalten](../../resource-mgmt/workload-balancer/access-needed-manage-resources-balancer.md).
 
 <!--

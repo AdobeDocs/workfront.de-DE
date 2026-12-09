@@ -32,13 +32,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: 2229
-ht-degree: 5%
-
+source-wordcount: '2554'
+ht-degree: 4%
 ---
-
 # Kopieren und Verschieben von Vorlagenaufgaben
 
 <!--Audited: 05/2026-->
@@ -110,53 +108,68 @@ Beachten Sie beim Kopieren von Vorlagenaufgaben Folgendes:
 
 * Die folgenden Informationen werden nicht an die kopierte Aufgabe übertragen:
 
-   * Meilensteine
+  * Meilensteine
 
 * Sie haben die Möglichkeit, einige mit der Vorlagenaufgabe verknüpfte Elemente während des Kopiervorgangs in die kopierte Aufgabe zu kopieren. Standardmäßig werden die folgenden Objekte jedoch nicht an die kopierte Aufgabe übertragen:
 
-   * Benutzerkommentare
+  * Benutzerkommentare
 
 * Benutzerdefinierte Formulare werden mit der Vorlagenaufgabe kopiert, wenn Sie eine Vorlagenaufgabe kopieren. Die Informationen in den benutzerdefinierten Feldern werden nur dann an die neue Vorlagenaufgabe übertragen, wenn Sie Benutzerdefinierte Daten kopieren.
 
 * Die folgenden Elemente werden standardmäßig an die kopierte Vorlagenaufgabe übertragen:
 
-   * Teilaufgaben
+  * Teilaufgaben
 
 Beachten Sie beim Verschieben von Vorlagenaufgaben Folgendes:
 
 * Die folgenden Informationen werden standardmäßig an die verschobene Aufgabe übertragen:
 
-   * Benutzerdefinierte Formulare und Informationen zu benutzerdefinierten Feldern
-   * Teilaufgaben
-   * Benutzerkommentare
+  * Benutzerdefinierte Formulare und Informationen zu benutzerdefinierten Feldern
+  * Teilaufgaben
+  * Benutzerkommentare
 
 * Die folgenden Informationen werden nicht an die verschobene Aufgabe übertragen:
 
-   * Meilensteine.
+  * Meilensteine.
 
-* Sie können eine Vorlagenaufgabe nicht von einer alten Workfront-Speichervorlage in eine Adobe-Cloud-Speichervorlage kopieren oder verschieben. Auch das Gegenteil ist wahr. Ihre Workfront-Instanz verfügt möglicherweise nicht über beide Arten von Dokumentspeicher.
+* Sie können eine Vorlagenaufgabe zwischen Vorlagen kopieren oder verschieben, die dasselbe Speichermodell verwenden. Sie können auch eine Vorlagenaufgabe aus einer alten Workfront-Speichervorlage kopieren oder in eine Adobe-Cloud-Speichervorlage verschieben. Sie können eine Vorlagenaufgabe nicht von einer Adobe-Cloud-Speichervorlage in eine ältere Workfront-Speichervorlage kopieren oder verschieben. Ihre Workfront-Instanz verfügt möglicherweise nicht über beide Arten von Dokumentspeicher.
 
-  Weitere Informationen finden Sie unter [Übersicht über das Dokumentenmanagement für Projekte und zugehörige Objekte](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+  Weitere Informationen finden Sie unter [Objektportabilität](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) in [Unterschiede im Adobe Cloud-Speicher](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
+
+* Wenn Sie eine Vorlagenaufgabe aus einer alten Workfront-Speichervorlage in eine Adobe-Cloud-Speichervorlage kopieren:
+
+  * Teilaufgaben sind in der Kopie enthalten.
+  * Dokumente, Dateiordner, Korrekturabzüge und Arbeitsgenehmigungen werden nicht kopiert.
+  * Dokumentanhänge zu Kommentaren werden nicht kopiert.
+
+* Wenn Sie eine Vorlagenaufgabe aus einer alten Workfront-Speichervorlage in eine Adobe-Cloud-Speichervorlage verschieben:
+
+  * Teilaufgaben werden mit der Vorlagenaufgabe verschoben.
+  * Dokumente, Dateiordner, Korrekturabzüge und Genehmigungs-Workflows bleiben auf der ursprünglichen Vorlage.
+  * Arbeitsgenehmigungen und Links für anfragelösende Objekte werden entfernt.
+  * Dokumentanhänge zu Kommentaren werden entfernt.
+
+* Wenn Sie eine Vorlagenaufgabe aus einer alten Workfront-Speichervorlage in eine Adobe-Cloud-Speichervorlage kopieren oder verschieben, benennt Workfront die Vorlagenaufgabe und ihre Unteraufgaben automatisch um, wenn ihre Namen nicht den Benennungsregeln für den Adobe-Cloud-Speicher entsprechen. Weitere Informationen finden Sie unter [Regeln für die Objektbenennung](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules) in [Unterschiede im Adobe Cloud-Speicher](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 ## Vorlagenaufgaben kopieren
 
 Sie können eine einzelne Vorlagenaufgabe kopieren oder mehrere Vorlagenaufgaben stapelweise kopieren.
 
 1. Wechseln Sie zu der Vorlage, die die Vorlagenaufgabe oder Vorlagenaufgaben enthält, die Sie kopieren möchten.
-1. Klicken Sie **linken Bedienfeld** Vorlagenaufgaben“.
+1. Klicken Sie im linken Bedienfeld auf **Vorlagenaufgaben**.
 1. Führen Sie einen der folgenden Schritte aus:
    * Klicken Sie auf den Namen einer Vorlagenaufgabe, um sie zu öffnen.
-   * Eine oder mehrere Vorlagenaufgaben in der Liste auswählen.
-1. (Bedingt) Klicken Sie auf das **Mehr**-Menü ![Mehr-Symbol](assets/more-icon.png) oben in der Vorlagenaufgabenliste oder rechts neben dem Namen der Vorlagenaufgabe, wenn Sie die Aufgabe geöffnet haben. Klicken Sie dann je nachdem, von wo aus Sie auf die Option Kopieren zugreifen, auf **Kopieren nach** oder **Kopieren**.
+   * Select : Eine oder mehrere Vorlagenaufgaben in der Liste.
+1. (Bedingt) Klicken Sie auf das Menü **Mehr** ![Mehr Symbol](assets/more-icon.png) oben in der Vorlagenaufgabenliste oder rechts neben dem Namen der Vorlagenaufgabe, wenn Sie die Aufgabe geöffnet haben. Klicken Sie dann auf **Kopieren nach** oder **Kopieren**, je nachdem, von wo aus Sie auf die Kopieroption zugreifen.
 Das Feld Vorlagenaufgabe kopieren wird geöffnet.
-   ![Feld für Vorlagenaufgabe kopieren](assets/copy-template-task-box-unshimmed.png)
+   ![Aufgabenkasten für Vorlage kopieren](assets/copy-template-task-box-unshimmed.png)
 1. (Optional) Benennen Sie die Vorlagenaufgabe im Feld **Name der Vorlagenaufgabe** um.
 
    >[!TIP]
    >
    >Dieses Feld ist abgeblendet und kann nicht bearbeitet werden, wenn mehrere Vorlagenaufgaben in einer Liste kopiert werden sollen. Sie können den Mauszeiger über das Feld Name der Vorlagenaufgabe bewegen, und eine Liste aller ausgewählten Vorlagenaufgaben wird angezeigt.
 
-1. Geben Sie zunächst den Namen der **Zielvorlage** in das Feld **Zielvorlage auswählen** ein, in das Sie die Vorlagenaufgabe kopieren möchten, und wählen Sie sie aus, wenn sie in der Liste angezeigt wird.
+1. Geben Sie den Namen der **Zielvorlage**, in die Sie die Vorlagenaufgabe kopieren möchten, in das Feld **Select-Zielvorlage** ein und wählen Sie ihn aus, wenn er in der Liste angezeigt wird.
 
    >[!TIP]
    >
@@ -166,19 +179,19 @@ Das Feld Vorlagenaufgabe kopieren wird geöffnet.
 
    >[!TIP]
    >
-   >Sie müssen eine Vorlage mit einem ähnlichen Dokumentspeichertyp auswählen. Sie können keine Vorlagenaufgaben in eine Vorlage mit einem anderen Speichertyp als der ursprünglichen Vorlage kopieren. Ihre Workfront-Instanz verfügt möglicherweise nicht über beide Arten von Dokumentspeicher.
+   >Sie können Vorlagenaufgaben in eine Vorlage mit demselben Speichermodell oder aus einer alten Workfront-Speichervorlage in eine Adobe-Cloud-Speichervorlage kopieren. Sie können keine Vorlagenaufgaben aus einer Adobe-Cloud-Speichervorlage in eine ältere Workfront-Speichervorlage kopieren. Ihre Workfront-Instanz verfügt möglicherweise nicht über beide Arten von Dokumentspeicher.
    >
-   >Weitere Informationen finden Sie unter [Übersicht über das Dokumentenmanagement für Projekte und zugehörige Objekte](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+   >Weitere Informationen finden Sie unter [Objektportabilität](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) in [Unterschiede im Adobe Cloud-Speicher](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 
-1. (Bedingt) Klicken Sie auf **Zugriff anfordern** um Zugriff auf die Zielvorlage anzufordern, wenn Sie keinen Zugriff auf die ausgewählte Vorlage haben.
+1. (Bedingt) Klicken Sie auf **Zugriff anfordern**, um Zugriff auf die Zielvorlage anzufordern, wenn Sie keinen Zugriff auf die ausgewählte Vorlage haben.
 1. (Bedingt) Kopieren Sie die Vorlagenaufgabe weiterhin in die ausgewählte Zielvorlage, ohne Zugriff anzufordern, wenn Sie Zugriff zum Hinzufügen von Vorlagenaufgaben zu einer der Vorlagenaufgaben in der Zielvorlage haben.
 
-1. Klicken Sie **linken** auf „Optionen“ und heben Sie dann die Auswahl der Vorlagenaufgabenattribute auf, die Sie nicht mit der Vorlagenaufgabe kopieren möchten. Alle Optionen sind standardmäßig ausgewählt.
+1. Klicken Sie im linken Bedienfeld auf **Optionen** und heben Sie dann die Auswahl der Vorlagenaufgabenattribute auf, die Sie nicht mit der Vorlagenaufgabe kopieren möchten. Alle Optionen sind standardmäßig ausgewählt.
 
    >[!TIP]
    >
-   >Wenn Sie **Alle auswählen** deaktivieren, werden alle Optionen deaktiviert.
+   >Durch Deaktivieren von **Select alle** werden alle Optionen deaktiviert.
 
    Deaktivieren Sie die Auswahl aus den folgenden Optionen, um sie nicht in die kopierte Vorlagenaufgabe zu übertragen. In der folgenden Tabelle wird beschrieben, was passiert, wenn die Optionen deaktiviert sind:
 
@@ -212,7 +225,8 @@ Das Feld Vorlagenaufgabe kopieren wird geöffnet.
      </tr> 
      <tr> 
       <td role="rowheader">Genehmigungsprozess</td> 
-      <td>Alle Genehmigungsprozesse werden aus der Vorlagenaufgabe entfernt.</td> 
+      <td><p>Alle Genehmigungsprozesse werden aus der Vorlagenaufgabe entfernt.</p>
+      <p>Wenn Sie eine Vorlagenaufgabe aus einer alten Workfront-Speichervorlage in eine Adobe-Cloud-Speichervorlage kopieren, ist diese Option deaktiviert und nicht verfügbar.</p></td> 
      </tr>
 
    <tr> 
@@ -232,7 +246,8 @@ Das Feld Vorlagenaufgabe kopieren wird geöffnet.
       <td role="rowheader">Dokumente</td> 
       <td> <p>Die an die Vorlagenaufgabe angehängten Dokumente werden nicht an die kopierte Vorlagenaufgabe übertragen. Dazu gehören Versionen, Testsendungen und verknüpfte Dokumente.</p> <p><b>NOTIZ</b></p>
 
-   <p>Dies umfasst keine Dokumentengenehmigungen. Dokumentgenehmigungen können niemals kopiert werden, wenn eine Vorlagenaufgabe kopiert wird.</p> </td> 
+   <p>Dies umfasst keine Dokumentengenehmigungen. Dokumentgenehmigungen können niemals kopiert werden, wenn eine Vorlagenaufgabe kopiert wird.</p>
+      <p>Wenn Sie eine Vorlagenaufgabe aus einer alten Workfront-Speichervorlage in eine Adobe-Cloud-Speichervorlage kopieren, ist diese Option deaktiviert und nicht verfügbar.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">Erinnerungsnachrichten</td> 
@@ -246,24 +261,24 @@ Das Feld Vorlagenaufgabe kopieren wird geöffnet.
    </table>
 
 
-1. (Optional) Klicken Sie **linken Bereich auf**&#x200B;Übergeordnetes Element auswählen) und wählen Sie dann die Vorlagenaufgabe in der Zielvorlage aus, die Sie zum übergeordneten Element der kopierten Vorlagenaufgabe werden möchten.
+1. (Optional) Klicken Sie im linken Bereich auf **Übergeordnetes Select** und wählen Sie dann die Vorlagenaufgabe in der Zielvorlage aus, die Sie der kopierten Vorlagenaufgabe übergeordnet werden möchten.
 
    >[!TIP]
    >
    >Wenn Sie auswählen, mehrere Vorlagenaufgaben in eine Liste zu kopieren, werden alle ausgewählten Vorlagenaufgaben zu untergeordneten Aufgaben des ausgewählten übergeordneten Elements und werden nach den vorhandenen untergeordneten Aufgaben hinzugefügt.
 
-   Wählen Sie ein übergeordnetes Element aus, indem Sie einen der folgenden Schritte ausführen:
+   Select ist ein übergeordnetes Element, indem Sie einen der folgenden Schritte ausführen:
 
    * Wählen Sie in der Aufgabenliste eine der übergeordneten Elemente im Vorlagenplan aus.
    * Klicken Sie auf das Suchsymbol ![Suchsymbol](assets/search-icon.png) und suchen Sie nach einer übergeordneten Vorlagenaufgabe anhand des Namens.
 
    Die Vorlagenaufgabe sollte in der Liste angezeigt werden.
 
-1. Wählen Sie das Optionsfeld für das übergeordnete Element aus, nachdem Sie es gefunden haben.
+1. Nachdem Sie das Optionsfeld gefunden haben, wählen Sie Select für das übergeordnete Element aus.
 
    Wenn Sie keine übergeordnete Vorlagenaufgabe auswählen, werden die Vorlagenaufgaben nicht als Unteraufgaben, sondern als Hauptvorlagenaufgaben kopiert und an das Ende der Vorlagenaufgabenliste in der Zielvorlage gesetzt.
 
-1. Klicken Sie **Vorlagenaufgabe kopieren**.
+1. Klicken Sie auf **Vorlagenaufgabe kopieren**.
 
    Die kopierten Vorlagenaufgaben befinden sich nun auf der angegebenen Vorlage und sind entweder Teilaufgaben der ausgewählten übergeordneten Vorlagenaufgabe oder die letzten Vorlagenaufgaben auf der Vorlage.
 
@@ -273,13 +288,13 @@ Das Feld Vorlagenaufgabe kopieren wird geöffnet.
 Sie können eine Vorlagenaufgabe entweder in eine andere Vorlagenaufgabe in derselben Vorlage oder in eine andere Vorlage verschieben. Sie können eine Vorlagenaufgabe oder mehrere Vorlagenaufgaben in großen Mengen verschieben.
 
 1. Wechseln Sie zu der Vorlage, die die Vorlagenaufgabe oder Vorlagenaufgaben enthält, die Sie verschieben möchten.
-1. Klicken Sie **linken Bedienfeld** Vorlagenaufgaben“.
+1. Klicken Sie im linken Bedienfeld auf **Vorlagenaufgaben**.
 1. Führen Sie einen der folgenden Schritte aus:
    * Klicken Sie auf den Namen einer Vorlagenaufgabe, um sie zu öffnen.
-   * Eine oder mehrere Vorlagenaufgaben in der Liste auswählen.
-1. (Bedingt) Klicken Sie auf das **Mehr**-Menü ![Mehr-Symbol](assets/more-icon.png) oben in der Vorlagenaufgabenliste oder rechts neben dem Namen der Vorlagenaufgabe, wenn Sie die Aufgabe geöffnet haben, und klicken Sie dann auf **Verschieben nach** oder **Verschieben**, je nachdem, von wo aus Sie auf die Option Verschieben zugreifen.
+   * Select : Eine oder mehrere Vorlagenaufgaben in der Liste.
+1. (Bedingt) Klicken Sie auf das Menü **Mehr** ![Mehr Symbol](assets/more-icon.png) oben in der Vorlagenaufgabenliste oder rechts neben dem Namen der Vorlagenaufgabe, wenn Sie die Aufgabe geöffnet haben. Klicken Sie dann auf **Verschieben nach** oder **Verschieben**, je nachdem, von wo aus Sie auf die Option Verschieben zugreifen.
 Das Feld Vorlagenaufgabe verschieben wird geöffnet.
-   ![Feld für Vorlagenaufgabe verschieben](assets/move-template-task-box-unshimmed.png)
+   ![Aufgabenkasten für Vorlage verschieben](assets/move-template-task-box-unshimmed.png)
 
 1. (Optional) Benennen Sie die Vorlagenaufgabe im Feld **Name der Vorlagenaufgabe** um.
 
@@ -287,25 +302,25 @@ Das Feld Vorlagenaufgabe verschieben wird geöffnet.
    >
    >Dieses Feld ist abgeblendet und kann nicht bearbeitet werden, wenn ausgewählt wird, mehrere Vorlagenaufgaben in einer Liste zu verschieben. Sie können den Mauszeiger über das Feld Name der Vorlagenaufgabe bewegen, und eine Liste aller ausgewählten Vorlagenaufgaben wird angezeigt.
 
-1. Geben Sie zunächst den Namen der **Zielvorlage** in das Feld **Zielvorlage auswählen** ein, in das Sie die Vorlagenaufgabe verschieben möchten, und wählen Sie sie aus, wenn sie in der Liste angezeigt wird.
+1. Geben Sie den Namen der **Zielvorlage**, in die Sie die Vorlagenaufgabe verschieben möchten, in das Feld **Select-Zielvorlage** ein und wählen Sie ihn aus, wenn er in der Liste angezeigt wird.
 
    >[!TIP]
    >
    >* Sie können auch mit der Eingabe der Referenznummer beginnen oder die ID der Vorlage eingeben. Auf diese Weise können Sie zwischen Vorlagen mit identischen Namen unterscheiden.
    >
-   >* Sie müssen eine Vorlage mit einem ähnlichen Dokumentspeichertyp auswählen. Sie können keine Vorlagenaufgaben in eine Vorlage mit einem anderen Speichertyp als der ursprünglichen Vorlage kopieren. Ihre Workfront-Instanz verfügt möglicherweise nicht über beide Arten von Dokumentspeicher.
+   >* Sie können Vorlagenaufgaben in eine Vorlage mit demselben Speichermodell oder von einer alten Workfront-Speichervorlage in eine Adobe-Cloud-Speichervorlage verschieben. Vorlagenaufgaben können nicht von einer Adobe Cloud-Speichervorlage in eine ältere Workfront-Speichervorlage verschoben werden. Ihre Workfront-Instanz verfügt möglicherweise nicht über beide Arten von Dokumentspeicher.
    >
-   >Weitere Informationen finden Sie unter [Übersicht über das Dokumentenmanagement für Projekte und zugehörige Objekte](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+   >Weitere Informationen finden Sie unter [Objektportabilität](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) in [Unterschiede im Adobe Cloud-Speicher](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
-1. (Bedingt) Klicken Sie auf **Zugriff anfordern** um Zugriff auf die Vorlage anzufordern, wenn Sie keinen Zugriff auf die Zielvorlage haben.
+1. (Bedingt) Klicken Sie auf **Zugriff anfordern**, um Zugriff auf die Vorlage anzufordern, wenn Sie keinen Zugriff auf die Zielvorlage haben.
 1. (Bedingt) Verschiebt die Vorlagenaufgabe weiterhin in die ausgewählte Zielvorlage, ohne Zugriff anzufordern, wenn ihr Zugriff zum Hinzufügen von Vorlagenaufgaben zu einer der Vorlagenaufgaben in der Zielvorlage habt.
 
-1. Klicken Sie **linken** auf „Optionen“ und heben Sie dann die Auswahl der Vorlagenaufgabenattribute auf, die Sie nicht mit der Vorlagenaufgabe kopieren möchten. Alle Optionen sind standardmäßig ausgewählt.
+1. Klicken Sie im linken Bedienfeld auf **Optionen** und heben Sie dann die Auswahl der Vorlagenaufgabenattribute auf, die Sie nicht mit der Vorlagenaufgabe kopieren möchten. Alle Optionen sind standardmäßig ausgewählt.
 
    >[!TIP]
    >
    >* Der Abschnitt Optionen ist erst verfügbar, nachdem Sie eine Zielvorlage ausgewählt haben.
-   >* Wenn Sie **Alle auswählen** deaktivieren, werden alle Optionen deaktiviert.
+   >* Durch Deaktivieren von **Select alle** werden alle Optionen deaktiviert.
 
    Deaktivieren Sie die Auswahl aus den folgenden Optionen, um die Informationen nicht an die verschobene Vorlagenaufgabe zu übertragen. In der folgenden Tabelle wird beschrieben, was passiert, wenn die Optionen deaktiviert sind:
 
@@ -341,7 +356,8 @@ Das Feld Vorlagenaufgabe verschieben wird geöffnet.
      </tr> 
      <tr> 
       <td role="rowheader">Genehmigungsprozess</td> 
-      <td>Alle Genehmigungsprozesse werden aus der Vorlagenaufgabe entfernt.</td> 
+      <td><p>Alle Genehmigungsprozesse werden aus der Vorlagenaufgabe entfernt.</p>
+      <p>Wenn Sie eine Vorlagenaufgabe von einer alten Workfront-Speichervorlage in eine Adobe-Cloud-Speichervorlage verschieben, ist diese Option deaktiviert und nicht verfügbar.</p></td> 
      </tr>
 
    <tr> 
@@ -368,6 +384,8 @@ Das Feld Vorlagenaufgabe verschieben wird geöffnet.
 
    Wenn die Vorlagenaufgabe nach dem Verschieben gelöscht wird, werden die wiederhergestellten Dokumente im Bereich Dokumente auf der Benutzerseite des Administrators platziert, der sie wiederherstellt. </li> </ul>
 
+   <p>Wenn Sie eine Vorlagenaufgabe von einer alten Workfront-Speichervorlage in eine Adobe-Cloud-Speichervorlage verschieben, ist diese Option deaktiviert und nicht verfügbar. Die Dokumente bleiben auf der ursprünglichen Vorlage.</p>
+
    </td> 
      </tr> 
      <tr> 
@@ -381,23 +399,23 @@ Das Feld Vorlagenaufgabe verschieben wird geöffnet.
     </tbody> 
    </table>
 
-1. (Optional) Klicken Sie **linken Bereich auf**&#x200B;Übergeordnetes Element auswählen) und wählen Sie dann die Vorlagenaufgabe in der Zielvorlage aus, die Sie zum übergeordneten Element der verschobenen Vorlagenaufgabe werden möchten.
+1. (Optional) Klicken Sie im linken Bereich auf **Übergeordnetes Select** und wählen Sie dann die Vorlagenaufgabe in der Zielvorlage aus, die Sie das übergeordnete Element der verschobenen Vorlagenaufgabe werden möchten.
 
    >[!TIP]
    >
    >Wenn Sie auswählen, dass mehrere Vorlagenaufgaben in einer Liste verschoben werden sollen, werden alle ausgewählten Vorlagenaufgaben zu untergeordneten Aufgaben des ausgewählten übergeordneten Elements und werden nach den vorhandenen untergeordneten Aufgaben hinzugefügt.
 
-   Wählen Sie ein übergeordnetes Element aus, indem Sie einen der folgenden Schritte ausführen:
+   Select ist ein übergeordnetes Element, indem Sie einen der folgenden Schritte ausführen:
 
    * Wählen Sie in der Aufgabenliste eine der übergeordneten Elemente im Vorlagenplan aus.
    * Klicken Sie auf das Suchsymbol ![Suchsymbol](assets/search-icon.png) und suchen Sie nach einer übergeordneten Vorlagenaufgabe anhand des Namens.
 
    Die Vorlagenaufgabe sollte in der Liste angezeigt werden.
 
-1. Wählen Sie das Optionsfeld für das übergeordnete Element aus, nachdem Sie es gefunden haben.
+1. Nachdem Sie das Optionsfeld gefunden haben, wählen Sie Select für das übergeordnete Element aus.
 
    Wenn Sie keine übergeordnete Vorlagenaufgabe auswählen, werden die Vorlagenaufgaben nicht als Unteraufgaben, sondern als Hauptvorlagenaufgaben verschoben und an das Ende der Vorlagenaufgabenliste in der Zielvorlage platziert.
 
-1. Klicken Sie **Vorlagenaufgabe verschieben**.
+1. Klicken Sie auf **Vorlagenaufgabe verschieben**.
 
    Die verschobenen Vorlagenaufgaben befinden sich nun auf der angegebenen Vorlage und sind entweder Teilaufgaben der ausgewählten übergeordneten Vorlagenaufgabe oder die letzten Vorlagenaufgaben auf der Vorlage.

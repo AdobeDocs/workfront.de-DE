@@ -38,7 +38,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 79d16240fafd23700fc6dcfb297aad66747ad7cc
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1642'
 ht-degree: 10%
@@ -186,7 +186,7 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
      </tr>
      <tr> 
       <td role="rowheader">KI aktivieren </td> 
-      <td>Durch Aktivieren der Einstellungen im Bereich KI-Voreinstellungen können Sie KI aktivieren, einschließlich KI-Assistent. <p><b>HINWEIS</b>: Ihre Organisation muss bestimmte Anforderungen erfüllen, um KI zu aktivieren. Weitere Informationen zu KI, einschließlich der Anforderungen, finden Sie unter Übersicht über den <a href="/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md">KI-Assistenten</a>.</p></td> 
+      <td>Durch Aktivieren der Einstellungen im Bereich KI-Voreinstellungen können Sie KI aktivieren, einschließlich KI-Assistent. <p><b>HINWEIS</b>: Ihre Organisation muss bestimmte Anforderungen erfüllen, um KI zu aktivieren. Weitere Informationen zu KI, einschließlich der Anforderungen, finden Sie unter Übersicht über den <a href="/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md">KI-Assistenten</a>.</p></td> 
      </tr>
     <tr> 
       <td role="rowheader">KI-gestützte Formularausfüllung </td> 
@@ -205,11 +205,11 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
      </tr>
      <tr> 
       <td role="rowheader">Schreibgeschützte MCP-Tools</td> 
-      <td>Ermöglicht dem Workfront MCP-Server die Durchführung von Leseaktionen für Workfront-Daten, z. B. das Suchen oder Auflisten von Projekten, Aufgaben oder anderen Elementen. Standardmäßig ist diese Option aktiviert.<p>Weitere Informationen zum Workfront MCP-Server finden Sie unter <a href="/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md">Konfigurieren des Adobe Workfront MCP-Servers</a>.</p></td> 
+      <td>Ermöglicht dem Workfront MCP-Server die Durchführung von Leseaktionen für Workfront-Daten, z. B. das Suchen oder Auflisten von Projekten, Aufgaben oder anderen Elementen. Standardmäßig ist diese Option aktiviert.<p>Weitere Informationen zum Workfront MCP-Server finden Sie unter <a href="/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md">Konfigurieren des Adobe Workfront MCP-Servers</a>.</p></td> 
      </tr>
      <tr> 
       <td role="rowheader">MCP-Tools schreiben</td> 
-      <td>Ermöglicht dem Workfront-MCP-Server das Erstellen, Aktualisieren und Löschen von Aktionen für Workfront-Daten. Standardmäßig ist diese Option deaktiviert.<p>Weitere Informationen zum Workfront MCP-Server finden Sie unter <a href="/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md">Konfigurieren des Adobe Workfront MCP-Servers</a>.</p></td> 
+      <td>Ermöglicht dem Workfront-MCP-Server das Erstellen, Aktualisieren und Löschen von Aktionen für Workfront-Daten. Standardmäßig ist diese Option deaktiviert.<p>Weitere Informationen zum Workfront MCP-Server finden Sie unter <a href="/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md">Konfigurieren des Adobe Workfront MCP-Servers</a>.</p></td> 
      </tr>
      <tr> 
       <td role="rowheader">Autorisierte Umleitungs-URLs</td> 
@@ -229,7 +229,7 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
 Mit autorisierten Umleitungs-URLs können Sie eine benutzerdefinierte KI-Agent-Plattform verbinden, deren OAuth-Rückruf-URL für Ihre Organisation eindeutig ist, z. B. eine URL, die eine Verbindung oder eine Mandanten-ID enthält.
 
-Weitere Informationen dazu, wann Sie möglicherweise eine autorisierte Umleitungs-URL benötigen, finden Sie unter [Verbindung mit OAuth herstellen](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md#connect-with-oauth) in [Konfigurieren des Adobe Workfront MCP-Servers](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md).
+Weitere Informationen dazu, wann Sie möglicherweise eine autorisierte Umleitungs-URL benötigen, finden Sie unter [Verbindung mit OAuth herstellen](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md#connect-with-oauth) in [Konfigurieren des Adobe Workfront MCP-Servers](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md).
 
 +++ Erweitern Sie , um schrittweise Anweisungen zum Verwalten autorisierter Umleitungs-URLs für MCP anzuzeigen.
 
