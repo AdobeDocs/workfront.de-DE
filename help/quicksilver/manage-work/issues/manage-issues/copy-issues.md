@@ -30,13 +30,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: 1061
-ht-degree: 5%
-
+source-wordcount: '1175'
+ht-degree: 4%
 ---
-
 # Probleme kopieren
 
 <!--Audited: 08/2025-->
@@ -77,7 +75,7 @@ Sie können Probleme aus den folgenden Objekten kopieren:
   </tr> 
   <tr> 
    <td role="rowheader">Konfiguration der Zugriffsebene</td> 
-   <td> <p>Zugriff auf Anfragen bearbeiten</p> <p>Anzeigen oder Hochladen des Zugriffs auf Projekte und Aufgaben</p> </td> 
+   <td> <p>Zugriff auf Anfragen bearbeiten</p> <p>Zugriff auf Projekte und Aufgaben anzeigen oder höher</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">Objektberechtigungen</td> 
@@ -139,11 +137,19 @@ Die folgenden Objekte werden standardmäßig nicht in das neue Problem kopiert:
 Beachten Sie beim Kopieren von Problemen, die Dokumente enthalten oder mit einer Anfrage-Warteschlange verbunden sind, Folgendes:
 
 * **Wenn ein Problem mit einer Anfrage-Warteschlange verknüpft ist:** Wenn Sie ein Problem in ein anderes Objekt kopieren und das Problem mit einer Anfrage-Warteschlange verknüpft ist, ist das kopierte Problem nicht mehr mit der ursprünglichen Warteschlange verknüpft, von der das erste Problem stammt.
-* **Wenn ein Dokument an das Problem angehängt wird:** Wenn Sie ein Problem in ein anderes Objekt kopieren und dem Problem ein Dokument angehängt ist, werden das Dokument und seine Versionen ebenfalls an das neue Problem angehängt. Korrekturabzüge oder Genehmigungen, die mit dem Dokument verknüpft sind, werden nicht verschoben.
-* **Wenn ein Problem mit einem Dokument oder Ordner verknüpft ist:** Wenn Sie ein Problem kopieren, das Dokumente oder Ordner mit einem Drittanbieterdienst wie Google Drive verknüpft hat, werden die Links zu den Dokumenten auf das kopierte Problem übertragen.
-* **Wenn Sie Probleme zwischen Projekten mit unterschiedlichen Speichertypen kopieren**: Sie können kein Problem aus einem alten Workfront-Speicherprojekt in ein Adobe-Cloud-Speicherprojekt kopieren. Auch das Gegenteil ist wahr. Ihre Workfront-Instanz verfügt möglicherweise nicht über beide Arten von Dokumentspeicher.
+* **Wenn ein Dokument an das Problem angehängt ist:** Wenn Sie ein Problem in ein anderes Objekt kopieren und dem Problem ein Dokument angehängt ist, werden das Dokument und seine Versionen ebenfalls an das neue Problem angehängt. Korrekturabzüge oder Genehmigungen, die mit dem Dokument verknüpft sind, werden nicht verschoben.
+* **Wenn ein Problem mit einem Dokument oder einem Ordner verknüpft ist:** Wenn Sie ein Problem kopieren, das Dokumente oder Ordner mit einem Drittanbieterdienst wie Google Drive verknüpft hat, werden die Links zu den Dokumenten auf das kopierte Problem übertragen.
+* **Wenn Sie Probleme zwischen Projekten mit unterschiedlichen Speichertypen kopieren**: Sie können ein Problem aus einem alten Workfront-Speicherprojekt in ein Adobe-Cloud-Speicherprojekt kopieren. Sie können ein Problem nicht aus einem Adobe Cloud-Speicherprojekt in ein Legacy-Workfront-Speicherprojekt kopieren. Ihre Workfront-Instanz verfügt möglicherweise nicht über beide Arten von Dokumentspeicher.
 
-  Weitere Informationen finden Sie unter [Übersicht über das Dokumentenmanagement für Projekte und zugehörige Objekte](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+  Weitere Informationen finden Sie unter [Objektportabilität](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) in [Unterschiede im Adobe Cloud-Speicher](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
+
+* **Wenn Sie ein Problem aus einem alten Workfront-Speicherprojekt in ein Adobe-Cloud-Speicherprojekt kopieren**:
+
+  * Benutzerdefinierte Felder und Zuweisungen werden kopiert.
+  * Kommentare werden kopiert, wenn Sie die Option Aktualisierungen auswählen. Dokumentanhänge zu Kommentaren werden nicht kopiert.
+  * Dokumente, Dateiordner, Korrekturabzüge und Arbeitsgenehmigungen werden nicht kopiert.
+
+  Workfront benennt das kopierte Problem automatisch um, wenn der Name nicht den Benennungsregeln für den Adobe Cloud-Speicher entspricht. Weitere Informationen finden Sie unter [Regeln für die Objektbenennung](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules) in [Unterschiede im Adobe Cloud-Speicher](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 ## Probleme in eine Liste kopieren
 
@@ -155,8 +161,8 @@ Sie können ein oder mehrere Probleme aus einer Problemliste oder aus einem Prob
 
    Zu einem Problembericht gehen.
 
-1. Wenn Sie sich für ein Projekt entschieden haben, klicken Sie im **Bereich auf** Probleme“.
-1. Wählen Sie das oder die zu kopierenden Probleme aus und klicken Sie oben in der Problemliste auf **Mehr** und dann auf **Kopieren nach**.
+1. Wenn Sie sich für ein Projekt entschieden haben, klicken Sie im linken Bedienfeld auf **Probleme**.
+1. Select erstellt das/die zu kopierende(n) Problem(e) und klickt oben in der Problemliste auf das Menü **Mehr** und dann auf **Kopieren nach**.
 
    ![Problem in Liste kopieren](assets/copy-issue-in-list-nwe-350x169.png)
 
@@ -172,21 +178,21 @@ Sie können ein oder mehrere Probleme aus einer Problemliste oder aus einem Prob
 
 Sie können ein Problem kopieren, wenn Sie es anzeigen.
 
-1. Gehen Sie zu einem Problem, das Sie kopieren möchten, und klicken Sie dann auf das Menü **Mehr** ![Mehr](assets/more-icon.png) rechts neben dem Problemnamen und dann **Kopieren nach**.
+1. Gehen Sie zu einem Problem, das Sie kopieren möchten, und klicken Sie dann auf das Menü **Mehr** ![Mehr Menü](assets/more-icon.png) rechts neben dem Problemnamen und dann auf **Kopieren nach**.
 
    ![Kopie auf Anfrageebene](assets/nwe-copy-at-issue-level-highlighted-350x580.png)
 
-   Das **Problem kopieren** wird angezeigt.
+   Das Feld **Problem kopieren** wird angezeigt.
 
    ![Problemfeld kopieren](assets/copy-issue-box-nwe-350x285.png)
 
-1. Geben **im Abschnitt „Zielprojekt auswählen** den Namen des Projekts an, in das Sie die Probleme kopieren möchten. Der Name des aktuellen Projekts wird standardmäßig angezeigt.
+1. Geben Sie im Abschnitt **Select-Zielprojekt** den Namen des Projekts an, in das Sie die Probleme kopieren möchten. Der Name des aktuellen Projekts wird standardmäßig angezeigt.
 
    >[!TIP]
    >
    >In der Liste werden nur 100 Projekte angezeigt.
 
-1. (Bedingt) Klicken Sie auf **Zugriff anfordern** wenn Sie keinen Zugriff haben, um Probleme in das Projekt zu kopieren.
+1. (Bedingt) Klicken Sie auf **Zugriff anfordern**, wenn Sie keinen Zugriff haben, um Probleme in das Projekt zu kopieren.
 1. (Bedingt) Kopieren Sie das Problem weiterhin in das ausgewählte Zielprojekt, ohne Zugriff anzufordern, wenn Sie Zugriff zum Hinzufügen von Problemen zu einer der Aufgaben im Zielprojekt haben.
 
    ![Problem kopieren und Zugriff anfordern](assets/copy-issue-request-access-from-project-nwe-350x125.png)
@@ -195,7 +201,7 @@ Sie können ein Problem kopieren, wenn Sie es anzeigen.
    >
    >Ähnliche Meldungen werden angezeigt, wenn das ausgewählte Projekt ausstehend, genehmigt, abgeschlossen oder eingestellt ist und der Workfront-Administrator das Hinzufügen von Problemen zu diesen Projekten verhindert. Weitere Informationen finden Sie unter [Systemweite Projektvoreinstellungen konfigurieren](../../../administration-and-setup/set-up-workfront/configure-system-defaults/set-project-preferences.md).
 
-1. (Optional) Heben Sie im **Optionen** die Auswahl eines der in der folgenden Tabelle aufgelisteten Elemente auf, um sie aus dem neuen Problem zu entfernen. Alle Optionen sind standardmäßig ausgewählt.
+1. (Optional) Heben Sie im Abschnitt **Optionen** die Auswahl eines der in der folgenden Tabelle aufgelisteten Elemente auf, um sie aus dem neuen Problem zu entfernen. Alle Optionen sind standardmäßig ausgewählt.
 
    >[!NOTE]
    >
@@ -215,7 +221,8 @@ Sie können ein Problem kopieren, wenn Sie es anzeigen.
      </tr> 
      <tr> 
       <td role="rowheader">Dokumente</td> 
-      <td><span style="line-height: 1.5;">Entfernt alle Elemente auf der Registerkarte „Dokumente“, einschließlich Dokumentversionen, verknüpfter Dokumente und Ordner.</span> <br>Standardmäßig können Korrekturabzüge und Genehmigungen nicht in ein anderes Problem kopiert werden.</td> 
+      <td><span style="line-height: 1.5;">Entfernt alle Elemente auf der Registerkarte „Dokumente“, einschließlich Dokumentversionen, verknüpfter Dokumente und Ordner.</span> <br>Standardmäßig können Korrekturabzüge und Genehmigungen nicht in ein anderes Problem kopiert werden.
+      <p>Wenn Sie ein Problem aus einem alten Workfront-Speicherprojekt in ein Adobe-Cloud-Speicherprojekt kopieren, ist diese Option deaktiviert und nicht verfügbar.</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader">Berechtigungen</td> 
@@ -232,7 +239,7 @@ Sie können ein Problem kopieren, wenn Sie es anzeigen.
     </tbody> 
    </table>
 
-1. (Optional) Wählen Sie im **Aufgabe auswählen** die Aufgabe aus, in die Sie das Problem verschieben möchten.
+1. (Optional) Wählen Sie im Abschnitt **Select-Aufgabe** die Aufgabe aus, in die Sie das Problem verschieben möchten.
 1. Klicken Sie auf **Problem kopieren** oder **Probleme kopieren**, wenn Sie mehrere Probleme in einer Liste ausgewählt haben.
 
    Die kopierten Probleme werden dem angegebenen Projekt hinzugefügt.

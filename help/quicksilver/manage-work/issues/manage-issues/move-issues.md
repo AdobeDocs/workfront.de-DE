@@ -30,13 +30,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 37be1f25fa54f3efd4113478496e95db3c8bce1c
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: 929
+source-wordcount: '1054'
 ht-degree: 4%
-
 ---
-
 # Probleme verschieben
 
 <!--Audited: 12/2024-->
@@ -78,7 +76,7 @@ Sie können Probleme zwischen den folgenden Objekten verschieben:
   </tr> 
   <tr> 
    <td role="rowheader">Konfigurationen der Zugriffsebene</td> 
-   <td> <p>Zugriff auf Anfragen bearbeiten</p> <p>Anzeigen oder Hochladen des Zugriffs auf Projekte und Aufgaben</p> </td> 
+   <td> <p>Zugriff auf Anfragen bearbeiten</p> <p>Zugriff auf Projekte und Aufgaben anzeigen oder höher</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">Objektberechtigungen</td> 
@@ -129,14 +127,25 @@ Old:
 
 Beachten Sie beim Verschieben von Problemen, die Dokumente enthalten oder mit einer Anfrage-Warteschlange verbunden sind, Folgendes:
 
-* Ihr System- oder Gruppenadministrator kann verhindern, dass Probleme, bei denen Stunden protokolliert wurden, verschoben werden, je nachdem, wie er die Voreinstellung Benutzer dürfen Aufgaben verschieben konfiguriert hat, und Probleme mit protokollierten Stunden im Bereich Setup . Weitere Informationen finden Sie [Konfigurieren von systemweiten Aufgaben- und Problemvoreinstellungen](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/set-task-issue-preferences.md).
+* Ihr System- oder Gruppenadministrator kann verhindern, dass Probleme, die Stunden protokolliert haben, verschoben werden, je nachdem, wie er die Einstellung Benutzern erlauben, Aufgaben zu verschieben konfiguriert hat, und Probleme mit protokollierten Stunden im Bereich Setup . Weitere Informationen finden Sie unter [Konfigurieren von systemweiten Voreinstellungen für Aufgaben und Probleme](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/set-task-issue-preferences.md).
 
-* **Wenn ein Problem mit einer Anfrage-Warteschlange verknüpft ist:** Wenn Sie ein Problem in ein anderes Objekt verschieben und das Problem mit einer Anfrage-Warteschlange verknüpft ist, ist das verschobene Problem nicht mehr mit der ursprünglichen Warteschlange verknüpft, von der das erste Problem stammt.
-* **Wenn ein Dokument an das Problem angehängt wird:** Wenn Sie ein Problem in ein anderes Objekt verschieben und dem Problem ein Dokument angehängt ist, werden das Dokument, seine Versionen und Korrekturabzüge auch an das neue Problem angehängt. Genehmigungen, die mit dem Dokument verknüpft sind, werden nicht verschoben.
-* **Wenn ein Problem mit einem Dokument oder Ordner verknüpft ist:** Wenn Sie ein Problem verschieben, das Dokumente oder Ordner mit einem Drittanbieterdienst wie Google Drive verknüpft hat, werden die Links zu den Dokumenten mit dem Problem verschoben.
-* **Wenn Sie Probleme zwischen Projekten mit verschiedenen Speichertypen verschieben**: Sie können ein Problem nicht aus einem alten Workfront-Speicherprojekt in ein Adobe-Cloud-Speicherprojekt kopieren. Auch das Gegenteil ist wahr. Ihre Workfront-Instanz verfügt möglicherweise nicht über beide Arten von Dokumentspeicher.
+* **Wenn ein Problem mit einer Anfrage-Warteschlange verknüpft ist:** Wenn Sie ein Problem in ein anderes Objekt verschieben und das Problem mit einer Anfrage-Warteschlange verknüpft ist, ist das verschobene Problem nicht mehr mit der ursprünglichen Warteschlange verknüpft, aus der das erste Problem stammt.
+* **Wenn ein Dokument an das Problem angehängt ist:** Wenn Sie ein Problem in ein anderes Objekt verschieben und dem Problem ein Dokument angehängt ist, werden das Dokument, seine Versionen und Korrekturabzüge ebenfalls an das neue Problem angehängt. Genehmigungen, die mit dem Dokument verknüpft sind, werden nicht verschoben.
+* **Wenn ein Problem mit einem Dokument oder einem Ordner verknüpft ist:** Wenn Sie ein Problem verschieben, das Dokumente oder Ordner mit einem Drittanbieterdienst wie Google Drive verknüpft hat, werden die Links zu den Dokumenten mit dem Problem verschoben.
+* **Wenn Sie Probleme zwischen Projekten mit unterschiedlichen Speichertypen verschieben**: Sie können ein Problem aus einem alten Workfront-Speicherprojekt in ein Adobe-Cloud-Speicherprojekt verschieben. Sie können ein Problem nicht aus einem Adobe Cloud-Speicherprojekt in ein Legacy-Workfront-Speicherprojekt verschieben. Ihre Workfront-Instanz verfügt möglicherweise nicht über beide Arten von Dokumentspeicher.
 
-  Weitere Informationen finden Sie unter [Übersicht über das Dokumentenmanagement für Projekte und zugehörige Objekte](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+  Weitere Informationen finden Sie unter [Objektportabilität](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) in [Unterschiede im Adobe Cloud-Speicher](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
+
+* **Wenn Sie ein Problem aus einem alten Workfront-Speicherprojekt in ein Adobe-Cloud-Speicherprojekt verschieben**:
+
+  * Kommentare, benutzerdefinierte Felder und Arbeitsaufträge werden mit dem Problem verschoben.
+  * Dokumente, Dateiordner, Korrekturabzüge und Genehmigungs-Workflows verbleiben im ursprünglichen Projekt.
+  * Arbeitsgenehmigungen und Links für anfragelösende Objekte werden entfernt.
+  * Dokumentanhänge zu Kommentaren werden entfernt.
+
+  Workfront benennt das Problem automatisch um, wenn der Name nicht den Benennungsregeln für den Adobe-Cloud-Speicher entspricht.
+
+  Weitere Informationen finden Sie unter [Regeln für die Objektbenennung](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules) in [Unterschiede im Adobe Cloud-Speicher](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 ## Probleme in einer Liste verschieben
 
@@ -148,10 +157,10 @@ Sie können ein oder mehrere Probleme aus einer Problemliste oder einem Problemb
 
    Zu einem Problembericht gehen.
 
-1. Wenn Sie sich für ein Projekt entschieden haben, klicken Sie im **Bereich auf** Probleme“.
-1. Wählen Sie das zu verschiebende Problem bzw. die zu verschiebenden Probleme aus und klicken Sie oben in der Problemliste auf **Mehr** und dann auf **Verschieben nach**.
+1. Wenn Sie sich für ein Projekt entschieden haben, klicken Sie im linken Bedienfeld auf **Probleme**.
+1. Select zeigt das oder die zu verschiebenden Probleme an und klickt oben in der Problemliste auf das Menü **Mehr** und dann auf **Verschieben nach**.
 
-   ![Kopieren und Verschieben nach Links](assets/copy-and-move-to-links-for-issue-in-a-list-nwe-350x119.png)
+   ![Links kopieren und verschieben](assets/copy-and-move-to-links-for-issue-in-a-list-nwe-350x119.png)
 
 1. Fahren Sie mit dem Verschieben der Probleme fort, wie im Abschnitt [Verschieben eines einzelnen Problems](#move-a-single-issue) beschrieben, beginnend mit Schritt 2.
 
@@ -161,21 +170,21 @@ Sie können ein Problem beim Anzeigen verschieben.
 
 ### Einzelnes Problem verschieben
 
-1. Gehen Sie zu einem Problem, das Sie verschieben möchten, und klicken Sie auf das Menü **Mehr** ![Mehr](assets/more-icon.png) rechts neben dem Problemnamen und dann auf **Verschieben nach**.
+1. Um zu einem Problem zu wechseln, das Sie verschieben möchten, klicken Sie auf das Menü **Mehr** ![Mehr Menü](assets/more-icon.png) rechts neben dem Problemnamen und dann auf **Verschieben nach**.
 
    ![Auf Anfrageebene verschieben](assets/nwe-move-at-issue-level-highlighted-350x579.png)
 
-   Das **Problem verschieben** wird angezeigt.
+   Das Feld **Problem verschieben** wird angezeigt.
 
    ![Problemfeld verschieben](assets/move-issue-box-nwe-350x280.png)
 
-1. Geben **im Abschnitt „Zielprojekt auswählen** den Namen des Projekts an, in das Sie die Probleme verschieben möchten. Der Name des aktuellen Projekts wird standardmäßig angezeigt.
+1. Geben Sie im Abschnitt **Select-Zielprojekt** den Namen des Projekts an, in das Sie die Probleme verschieben möchten. Der Name des aktuellen Projekts wird standardmäßig angezeigt.
 
    >[!TIP]
    >
    >In der Liste werden nur 100 Projekte angezeigt.
 
-1. (Bedingt) Klicken Sie auf **Zugriff anfordern** wenn Sie keinen Zugriff haben, um Probleme in das Projekt zu verschieben.
+1. (Bedingt) Klicken Sie auf **Zugriff anfordern**, wenn Sie keinen Zugriff haben, um Probleme in das Projekt zu verschieben.
 1. (Bedingt) Das Problem wird weiterhin in das ausgewählte Zielprojekt verschoben, ohne Zugriff anzufordern, wenn Sie Zugriff zum Hinzufügen von Problemen zu einer der Aufgaben im Zielprojekt haben.
 
    ![Problem verschieben und Zugriff anfordern](assets/move-issue-request-access-from-project-nwe-350x118.png)
@@ -184,7 +193,7 @@ Sie können ein Problem beim Anzeigen verschieben.
    >
    >Ähnliche Meldungen werden angezeigt, wenn das ausgewählte Projekt ausstehend, genehmigt, abgeschlossen oder eingestellt ist und der Workfront-Administrator das Hinzufügen von Problemen zu diesen Projekten verhindert. Weitere Informationen finden Sie unter [Systemweite Projektvoreinstellungen konfigurieren](../../../administration-and-setup/set-up-workfront/configure-system-defaults/set-project-preferences.md).
 
-1. (Optional) Heben Sie im **Optionen** die Auswahl eines der in der folgenden Tabelle aufgelisteten Elemente auf, um sie aus dem verschobenen Problem zu entfernen. Alle Optionen sind standardmäßig ausgewählt.
+1. (Optional) Heben Sie im Abschnitt **Optionen** die Auswahl eines der in der folgenden Tabelle aufgelisteten Elemente auf, um sie aus dem verschobenen Problem zu entfernen. Alle Optionen sind standardmäßig ausgewählt.
 
    >[!IMPORTANT]
    >
@@ -215,8 +224,9 @@ Sie können ein Problem beim Anzeigen verschieben.
    Wenn Sie sich dafür entscheiden, die Dokumente nicht mit dem Problem verschieben zu lassen, werden die Dokumente gelöscht und für 30 Tage in den Papierkorb gelegt. Ein Administrator kann sie wiederherstellen und sie werden bei dem verschobenen Problem wiederhergestellt.
 
    Wenn das Problem nach dem Verschieben gelöscht wird, werden die wiederhergestellten Dokumente im Bereich Dokumente der Benutzerseite des Administrators platziert, der sie wiederherstellt.
-   <br> </p> </td>
-   </tr> 
+   <br> </p>
+   <p>Wenn Sie ein Problem von einem alten Workfront-Speicherprojekt in ein Adobe-Cloud-Speicherprojekt verschieben, ist diese Option deaktiviert und nicht verfügbar. Die Dokumente verbleiben beim ursprünglichen Projekt.</p> </td> 
+     </tr> 
      <tr> 
       <td role="rowheader">Berechtigungen</td> 
       <td>Entfernt die Entitäten, für die das Problem freigegeben ist. </td> 
@@ -229,7 +239,7 @@ Sie können ein Problem beim Anzeigen verschieben.
    </table>
 
 
-1. (Optional) Wählen Sie im **Aufgabe auswählen** die Aufgabe aus, in die Sie das Problem verschieben möchten.
+1. (Optional) Wählen Sie im Abschnitt **Select-Aufgabe** die Aufgabe aus, in die Sie das Problem verschieben möchten.
 1. Klicken Sie auf **Problem verschieben** oder **Probleme verschieben**, wenn Sie mehrere Probleme in einer Liste ausgewählt haben.
 
    Die verschobenen Probleme werden dem angegebenen Projekt hinzugefügt.

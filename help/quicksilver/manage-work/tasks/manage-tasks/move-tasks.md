@@ -34,10 +34,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 37be1f25fa54f3efd4113478496e95db3c8bce1c
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: '1417'
-ht-degree: 4%
+source-wordcount: '1589'
+ht-degree: 3%
 ---
 # Verschieben von Aufgaben
 
@@ -143,9 +143,20 @@ Beachten Sie beim Verschieben einer Aufgabe Folgendes:
 
   * Meilensteine
 
-* Wenn Ihr Unternehmen sowohl den alten Workfront- als auch den Adobe-Cloud-Speicher verwendet, können Sie keine Aufgaben zwischen Projekten verschieben, die unterschiedliche Speichertypen verwenden.
+* Wenn Ihr Unternehmen sowohl den alten Workfront-Speicher als auch den Adobe-Cloud-Speicher verwendet, können Sie Aufgaben zwischen Projekten verschieben, die dasselbe Speichermodell verwenden. Sie können auch Aufgaben aus einem alten Workfront-Speicherprojekt in ein Adobe-Cloud-Speicherprojekt verschieben. Sie können keine Aufgaben aus einem Adobe Cloud-Speicherprojekt in ein Legacy-Workfront-Speicherprojekt verschieben.
 
-  Weitere Informationen finden Sie unter [Übersicht über die Dokumentenverwaltung für Projekte und zugehörige Objekte](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+  Weitere Informationen finden Sie unter [Objektportabilität](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) in [Unterschiede im Adobe Cloud-Speicher](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
+
+* Wenn Sie eine Aufgabe aus einem alten Workfront-Speicherprojekt in ein Adobe-Cloud-Speicherprojekt verschieben:
+
+  * Teilaufgaben und Probleme werden mit der Aufgabe verschoben.
+  * Dokumente, Dateiordner, Korrekturabzüge und Genehmigungs-Workflows verbleiben im ursprünglichen Projekt.
+  * Arbeitsgenehmigungen und Links für anfragelösende Objekte werden entfernt.
+  * Dokumentanhänge zu Kommentaren werden entfernt.
+
+  Workfront benennt die Aufgabe und ihre Unteraufgaben automatisch um, wenn ihre Namen nicht den Benennungsregeln für den Adobe Cloud-Speicher entsprechen.
+
+  Weitere Informationen finden Sie unter [Regeln für die Objektbenennung](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules) in [Unterschiede im Adobe Cloud-Speicher](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 ## Verschieben von Aufgaben in einer Liste
 
@@ -246,7 +257,8 @@ Sie können eine Aufgabe nicht nur aus einer Aufgabenliste verschieben, sondern 
      </tr> 
      <tr> 
       <td role="rowheader">Genehmigungsprozess</td> 
-      <td>Alle Genehmigungsprozesse werden aus der Aufgabe entfernt.</td> 
+      <td><p>Alle Genehmigungsprozesse werden aus der Aufgabe entfernt.</p>
+      <p>Wenn Sie eine Aufgabe aus einem alten Workfront-Speicherprojekt in ein Adobe-Cloud-Speicherprojekt verschieben, ist diese Option deaktiviert und nicht verfügbar.</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader">Fortschritt</td> 
@@ -266,6 +278,8 @@ Sie können eine Aufgabe nicht nur aus einer Aufgabenliste verschieben, sondern 
       <p>Hinweis: Wenn Sie die Dokumente nicht mit der Aufgabe verschieben möchten, werden die Dokumente gelöscht und für 30 Tage in den Papierkorb gelegt. Ein Administrator kann sie wiederherstellen und sie werden bei der verschobenen Aufgabe wiederhergestellt. </p>
 
    <p>Wenn die Aufgabe nach dem Verschieben gelöscht wird, werden die wiederhergestellten Dokumente im Bereich Dokumente der Benutzerseite des Administrators platziert, der sie wiederherstellt.</p>
+
+   <p>Wenn Sie eine Aufgabe aus einem alten Workfront-Speicherprojekt in ein Adobe-Cloud-Speicherprojekt verschieben, ist diese Option deaktiviert und nicht verfügbar. Die Dokumente verbleiben beim ursprünglichen Projekt.</p>
 
    </td> 
      </tr> 
@@ -299,7 +313,7 @@ Sie können eine Aufgabe nicht nur aus einer Aufgabenliste verschieben, sondern 
 
    Die Aufgabe wird in der Liste angezeigt.
 
-   ![Übergeordnete Select-Aufgabe beim Verschieben einer Aufgabe mit Suchfunktion &#x200B;](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)
+   ![Übergeordnete Select-Aufgabe beim Verschieben einer Aufgabe mit Suchfunktion ](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)
 
    >[!NOTE]
    >
