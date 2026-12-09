@@ -23,10 +23,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
 workflow-type: tm+mt
-source-wordcount: '107'
-ht-degree: 37%
+source-wordcount: '109'
+ht-degree: 36%
 ---
 # Felder: Artikelindex
 
@@ -42,7 +42,7 @@ Als Führungskraft der Marketing-Abteilung können Sie mit Adobe Workfront-Planu
 
 In den Artikeln in den folgenden Abschnitten wird beschrieben, wie Sie Workfront Planning-Felder erstellen und konfigurieren können:
 
-* [Feldübersicht](/help/quicksilver/planning/fields/fields-overview.md)
+* [Übersicht über Workfront-Planungsfelder](/help/quicksilver/planning/fields/fields-overview.md)
 * [Erstellen von Feldern](/help/quicksilver/planning/fields/create-fields.md)
 * [Importieren von Feldern aus Adobe Workfront](/help/quicksilver/planning/fields/import-fields-from-workfront.md)
 * [Bearbeiten von Einstellungen für Felder](/help/quicksilver/planning/fields/edit-fields.md)

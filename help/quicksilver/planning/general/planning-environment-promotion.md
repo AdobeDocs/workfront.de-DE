@@ -5,7 +5,16 @@ author: Alina, Becky
 feature: Workfront Planning
 role: User, Admin
 recommendations: noDisplay, noCatalog
-source-git-commit: 58aec1c9c7dc45c5ecb6ad5d070a4e34b29c458c
+feature_v2:
+  - id: 9e23143e-3f4f-5cbb-821d-095a63bee200
+    internal-label: Strategic Planning
+role_v2:
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+topic_v2:
+  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
+source-git-commit: ea962a3458b52b2bd7f18f5922930b4929dd9440
 workflow-type: tm+mt
 source-wordcount: '1433'
 ht-degree: 2%
@@ -19,7 +28,7 @@ ht-degree: 2%
 
 <span class="preview">Die Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Sie ist seit dem 12. November 2026 nur für ausgewählte Kundinnen und Kunden in ihren Produktions- und Sandbox-Umgebungen verfügbar. Zu einem späteren Zeitpunkt werden dieselben Funktionen auch in der Produktions-, Vorschau- und Sandbox-Umgebung für alle Kunden verfügbar sein. </span>
 
-<span class="preview">Informationen zu Versionen finden Sie [Produktversionen](/help/quicksilver/product-announcements/product-releases/product-releases.md) . </span>
+<span class="preview">Informationen zu Versionen finden Sie unter [Produktversionen](/help/quicksilver/product-announcements/product-releases/product-releases.md) . </span>
 
 
 >[!IMPORTANT]
@@ -51,7 +60,7 @@ Sie können Workfront Planning-Arbeitsbereiche und deren zusätzliche Objekte mi
 
 Anstatt alles manuell neu zu erstellen, stellen Sie die Konfiguration in einem Paket in der Quellumgebung zusammen und installieren Sie es in der Zielumgebung.
 
-Die Verwendung der Umgebungsförderung mit Planning ähnelt der Verwendung für Workfront. Weitere Informationen finden Sie im Abschnitt „Umgebungs-Promotion“ im Artikel [Adobe Workfront-Testumgebungen](/help/quicksilver/administration-and-setup/set-up-workfront/workfront-testing-environments/wf-testing-environments.md).
+Die Verwendung der Umgebungsförderung mit Planning ähnelt der Verwendung für Workfront. Weitere Informationen finden Sie im Abschnitt „Umgebungsförderung“ im Artikel [Adobe Workfront-Testumgebungen](/help/quicksilver/administration-and-setup/set-up-workfront/workfront-testing-environments/wf-testing-environments.md).
 
 ## Überlegungen zur Verwendung der Umgebungsförderung mit Planning
 
@@ -143,7 +152,7 @@ Weitere Informationen zu Zugriffsanforderungen für Workfront finden Sie unter [
 
 Im Folgenden finden Sie die wichtigsten Schritte zur Förderung der Planungskonfiguration in einer anderen Umgebung:
 
-* [Erstellen Sie ein Paket in der Quellumgebung](#create-a-package-in-the-source-environment)
+* [Paket in der Quellumgebung erstellen](#create-a-package-in-the-source-environment)
 * [Package zur Installation vorbereiten](#make-the-package-ready-to-install)
 * [Installieren des Pakets in der Zielumgebung](#install-the-package-in-the-target-environment)
 * [Überprüfen der Ergebnisse](#verify-the-results)
@@ -153,23 +162,23 @@ Befolgen Sie die Anweisungen in den folgenden Abschnitten, um eine Planning-Konf
 ### Erstellen eines Pakets in der Quellumgebung
 
 1. Wechseln Sie in eine Quellumgebung, in der die gewünschte Konfiguration vorhanden ist.
-1. Klicken Sie in der Quellumgebung auf das **Hauptmenü** ![Hauptmenü](assets/main-menu-shell.png) und gehen Sie dann zu **Setup** > **System** > **Umgebungsförderung**.
+1. Klicken Sie in der Quellumgebung auf das **Hauptmenü** ![Hauptmenü](assets/main-menu-shell.png) und navigieren Sie dann zu **Einrichtung** > **System** > **Umgebungsaktion**.
 Die Liste **Konfigurationspakete** zeigt vorhandene Pakete mit ihrem Status, ihrer Quellumgebung und dem Ort ihrer Bereitstellung an.
-1. Klicken Sie **Paket erstellen**.
+1. Klicken Sie auf **Paket erstellen**.
 
    >[!TIP]
    >
    >Ein Paket benötigt mindestens ein Objekt, bevor es zusammengestellt und installiert werden kann.
 1. Geben Sie auf der Registerkarte **Paketdetails** einen **Namen** und eine **Beschreibung** für das Paket ein. Die Quellumgebung ist bereits mit der aktuellen Umgebung (Quelle) ausgefüllt.
-1. Wählen Sie in der Liste der Objekttypen auf der linken Seite **Planning Workspace** aus.
+1. Wählen Sie in der Liste der Objekttypen auf der linken Seite **Arbeitsbereich planen**.
 1. Suchen Sie nach dem Arbeitsbereich, den Sie weiterleiten möchten, aktivieren Sie das entsprechende Kontrollkästchen und klicken Sie auf **Arbeitsbereich hinzufügen**. Der Arbeitsbereich wird unter **Paketinhalt** angezeigt.
 
-   ![Workspace für die Umgebungsförderung ausgewählt](assets/workspace-selected-for-environment-promotion.png)
-1. Klicken Sie **Speichern und zusammenführen**.
+   ![Workspace für die Umgebungs-Promotion ausgewählt](assets/workspace-selected-for-environment-promotion.png)
+1. Klicken Sie auf **Speichern und zusammenführen**.
 
-   Workfront stellt das Paket zusammen und fügt einen Eintrag auf der Registerkarte **Updates** des Pakets hinzu. Was das Paket enthält, können Sie auf der Registerkarte Inhalt überprüfen.
+   Workfront stellt das Paket zusammen und fügt einen Eintrag auf der Registerkarte **Aktualisierungen** des Pakets hinzu. Sie können überprüfen, was das Paket enthält, indem Sie auf der Registerkarte Inhalt klicken.
 1. (Bedingt und optional) Klicken Sie stattdessen auf **Speichern und schließen**, wenn Sie den Vorgang später abschließen möchten.
-1. (Optional) Klicken Sie auf **Inhalte**, um den Inhalt des Pakets zu überprüfen, oder klicken Sie auf **Bereitstellungen**, um festzustellen, ob dieses Paket mehrmals bereitgestellt wurde.
+1. (Optional) Klicken Sie auf **Inhalt**, um den Inhalt des Pakets zu überprüfen, oder klicken Sie auf **Bereitstellungen**, um zu sehen, ob dieses Paket mehrmals bereitgestellt wurde.
 
    Fahren Sie mit der Installation fort.
 
@@ -177,18 +186,18 @@ Die Liste **Konfigurationspakete** zeigt vorhandene Pakete mit ihrem Status, ihr
 
 Vor der Installation des Pakets in der Zielumgebung wird empfohlen, es in einer Testumgebung zu testen.
 
-1. Nachdem das Paket wie im vorherigen Abschnitt beschrieben erstellt wurde, klicken Sie auf **Paketdetails** und klicken Sie auf **Bearbeiten**, setzen Sie **Status** auf **Testing** und klicken Sie dann auf **Speichern und schließen**.
+1. Nachdem das Paket wie im vorherigen Abschnitt beschrieben fertig erstellt wurde, klicken Sie auf **Paketdetails** und klicken Sie auf **Bearbeiten**, setzen Sie den **Status** auf **Testen** und klicken Sie dann auf **Speichern und schließen**.
 
    >[!TIP]
    >
-   >Nach der Erstellung des Pakets wird sein Status auf &quot;**&quot;**. Der **Aktiv**-Status ist erst verfügbar, nachdem Sie das Paket zuvor getestet haben.
+   >Nach der Erstellung des Pakets wird sein Status auf **Entwurf** festgelegt. Der Status **Aktiv** ist erst verfügbar, nachdem Sie das Paket getestet haben.
 1. (Empfohlen) Klicken Sie auf **Installieren** und wählen Sie eine der verfügbaren Testumgebungen aus, um sie dort bereitzustellen und die Konfiguration zu testen.
 
    >[!TIP]
    >
-   >Die Produktionsumgebung ist nicht als eine der Optionen verfügbar, wenn der Status auf „Testen **festgelegt**.
+   >Die Produktionsumgebung ist nicht als eine der Optionen verfügbar, wenn der Status auf **Testen** festgelegt ist.
 
-1. Klicken Sie nach der Installation in einer Testumgebung erneut auf **Bearbeiten** und legen Sie **Status** auf **Aktiv** fest. Klicken Sie dann auf **Speichern und schließen**.
+1. Klicken Sie nach der Installation in einer Testumgebung erneut auf **Bearbeiten** und legen Sie den **Status** auf **Aktiv** fest. Klicken Sie dann auf **Speichern und schließen**.
 
    >[!TIP]
    >
@@ -200,9 +209,9 @@ Vor der Installation des Pakets in der Zielumgebung wird empfohlen, es in einer 
 ### Installieren des Pakets in der Zielumgebung
 
 1. Klicken Sie auf der Paketseite nach der Überprüfung auf **Installieren**.
-1. Wählen Sie in **Liste** Zielumgebung“ die Umgebung aus, für die die Bereitstellung erfolgen soll (z. B. Ihre Produktionsumgebung), und klicken Sie auf **Weiter**. Das Standardziel ist die aktuelle Umgebung.
-1. Bestätigen Sie auf der **Paketinformationen** die Quellumgebung und die Umgebung, in der Sie bereitstellen.
-1. Erweitern Sie im Abschnitt **Objektzuordnung** jede Objektgruppierung, z. B. einen **Planning Workspace**, um die Objekte zu überprüfen.
+1. Wählen Sie in der Liste **Zielumgebung** die Umgebung aus, für die die Bereitstellung durchgeführt werden soll (z. B. Ihre Produktionsumgebung), und klicken Sie auf **Weiter**. Das Standardziel ist die aktuelle Umgebung.
+1. Bestätigen Sie auf der Seite **Paketinformationen** die Quellumgebung und die Umgebung, in der Sie bereitstellen.
+1. Erweitern Sie im Abschnitt **Objektzuordnung** jede Objektgruppierung, z. B. einen **Planungsarbeitsbereich**, um die Objekte zu überprüfen.
 
    >[!TIP]
    >
@@ -212,8 +221,8 @@ Vor der Installation des Pakets in der Zielumgebung wird empfohlen, es in einer 
 
 
    * **Neu erstellen**: Fügt das Objekt zum Ziel hinzu. Verwenden Sie diese Option, wenn keine Kollision erkannt wird.
-   * **Use existing**: Ordnet das Objekt einem Objekt zu, das bereits im Ziel vorhanden ist, z. B. einem Arbeitsbereich mit demselben Namen.
-   * **Mit neuem Namen erstellen**: Fügt das Objekt unter einem von Ihnen angegebenen Namen hinzu.
+   * **Vorhandenes verwenden**: Ordnet das Objekt einem Objekt zu, das bereits im Ziel vorhanden ist, z. B. einem Arbeitsbereich mit demselben Namen.
+   * **Mit neuem Namen erstellen**: Fügt das Objekt unter einem angegebenen Namen hinzu.
    * **Überschreiben**: Ersetzt das vorhandene Objekt im Ziel durch das Objekt aus dem Paket.
 
    >[!TIP]
@@ -221,14 +230,14 @@ Vor der Installation des Pakets in der Zielumgebung wird empfohlen, es in einer 
    >Wenn das System keinen Arbeitsbereich mit derselben ID findet, versucht es, anhand des Arbeitsbereichsnamens eine Übereinstimmung zu finden.
 
 1. (Optional) Um mehrere Objekte gleichzeitig zu ändern, aktivieren Sie die entsprechenden Kontrollkästchen, wählen Sie eine Aktion in der Liste Bereitstellungsaktion oben in der Gruppe aus und klicken Sie auf Auf ausgewählte anwenden. Verwenden Sie die Filter oberhalb der Liste, z. B. Nur Fehler anzeigen , um den Fokus auf bestimmte Objekte zu legen.
-1. Beheben Sie alle Fehlerindikatoren. Wenn Sie für **Objekt „Vorhandenes verwenden** auswählen, müssen Sie auch das Objekt auswählen, dem es zugeordnet ist.  Andernfalls wird im Status ein Fehler angezeigt und **Bereitstellen** bleibt nicht verfügbar.
-1. Klicken Sie **Bereitstellen** und dann **Bereitstellen** zur Bestätigung.
+1. Beheben Sie alle Fehlerindikatoren. Wenn Sie **Vorhandenes verwenden** für ein Objekt auswählen, müssen Sie auch das Objekt auswählen, dem es zugeordnet ist.  Andernfalls wird im Status ein Fehler angezeigt und **Bereitstellen** bleibt nicht verfügbar.
+1. Klicken Sie zur Bestätigung auf **Bereitstellen** und dann auf **Bereitstellen**.
 
 
-   Workfront zeigt eine Installationsseite mit der Meldung **Dieses Paket wird installiert** an. Dies kann einige Minuten dauern.
+   Workfront zeigt eine Installationsseite mit der Meldung **Dieses Paket wird installiert**. Dies kann einige Minuten dauern.
 
-   Nach Abschluss der Installation zeigt die Seite eine Erfolgsmeldung, die Umgebung, in der das Paket installiert wurde, und eine Liste der installierten Objekte mit jeweils einem Status wie **Verwendet vorhanden** oder **Installiert (Neu erstellen)**.
-1. (Optional) Klicken Sie auf **Installation zurücksetzen**, falls erforderlich, um die Installation rückgängig zu machen und die Konfiguration aus der Zielumgebung zu entfernen.
+   Nach Abschluss der Installation zeigt die Seite eine Erfolgsmeldung, die Umgebung, in der das Paket installiert wurde, und eine Liste der installierten Objekte mit jeweils einem Status an, z. B. **Verwendet vorhanden** oder **Installiert (Neu erstellen)**.
+1. (Optional) Klicken Sie auf **Installation zurücksetzen**, wenn erforderlich, um die Installation rückgängig zu machen und die Konfiguration aus der Zielumgebung zu entfernen.
 
    Überprüfen Sie die Installationsergebnisse.
 

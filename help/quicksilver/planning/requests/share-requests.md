@@ -9,17 +9,14 @@ product_v2:
   - id: c4a86a5d-6562-4fc6-aa00-bfa25833aed9
     internal-label: Workfront
 feature_v2:
-  - id: a0dacc9f-0e23-495b-8e9f-a77c2e60b40c
-    internal-label: Work management
-subfeature_v2:
-  - id: eb361af2-3e4f-4a79-b5f3-7a344ac5794c
-    internal-label: Workfront Planning
+  - id: 9e23143e-3f4f-5cbb-821d-095a63bee200
+    internal-label: Strategic Planning
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: ea962a3458b52b2bd7f18f5922930b4929dd9440
 workflow-type: tm+mt
 source-wordcount: '533'
 ht-degree: 5%
@@ -111,11 +108,11 @@ Stellen Sie sicher, dass Sie das neue Anfrageerlebnis verwenden.
 1. Suchen Sie eine Planning-Anfrage und klicken Sie darauf, um sie zu öffnen.
 1. Klicken Sie auf **Freigabe**.
 
-   Das **Freigeben**-Feld wird für die ausgewählte Anfrage geöffnet.
+   Das Feld **Freigeben** wird für die ausgewählte Anfrage geöffnet.
 
-   ![Feld für die Anforderungsfreigabe](assets/requests-sharing-box.png)
+   ![Freigabefeld für Anfragen](assets/requests-sharing-box.png)
 
-1. Geben **im Feld „Zugriff auf diese Anfrage gewähren** den Namen eines Benutzers, Teams, einer Rolle, einer Gruppe oder eines Unternehmens ein und klicken Sie auf den Namen, wenn er/sie in der Liste angezeigt wird.
+1. Geben Sie im Feld **Zugriff auf diese Anfrage gewähren** den Namen eines Benutzers, Teams, einer Rolle, einer Gruppe oder eines Unternehmens ein und klicken Sie darauf, wenn er/sie in der Liste angezeigt wird.
 
    In der Liste werden nur aktive Entitäten angezeigt.
 1. Wählen Sie aus dem Dropdown-Menü rechts neben dem Namen jeder Entität eine der folgenden Berechtigungsebenen aus:
@@ -123,9 +120,9 @@ Stellen Sie sicher, dass Sie das neue Anfrageerlebnis verwenden.
    * Verwalten
    * Mitwirken
    * Ansicht
-1. (Optional) Klicken Sie für jede Berechtigungsstufe auf das Symbol für granulare Berechtigungen und wählen Sie granulare Berechtigungen wie **Bearbeiten**, **Kommentar**, **Freigeben** oder **Löschen** aus oder heben Sie die Auswahl auf.
+1. (Optional) Klicken Sie für jede Berechtigungsstufe auf das Symbol für granulare Berechtigungen und wählen Sie granulare Berechtigungen aus bzw. heben Sie die Auswahl auf, z. B. **Bearbeiten**, **Kommentar**, **Freigeben** oder **Löschen**.
 
-   ![Detaillierte Berechtigungen für Anfragen](assets/granular-permissions-on-requests.png)
+   ![Granulare Berechtigungen für Anfragen](assets/granular-permissions-on-requests.png)
 1. (Optional) Erweitern Sie die Zeile Übernommene Berechtigungen , um anzuzeigen, wer Berechtigungen aus dem Arbeitsbereich und vom Datensatztyp erhält.
 
    >[!TIP]

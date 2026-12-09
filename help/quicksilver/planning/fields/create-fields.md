@@ -6,7 +6,7 @@ role: User, Admin
 author: Alina
 recommendations: noDisplay, noCatalog
 exl-id: 7e2bb0ee-5f25-4307-9fec-876590c0ae1a
-last-update: 2026-04-01T18:23:03.000Z
+last-update: '2026-04-01T18:23:03.000Z'
 git-commit-file: c04fc32836179ccbd80a7de3978493caf8ba8670
 TQID: 'https://experienceleague.adobe.com/S5Cb-wdfeCKuogJgIlfVZ-J3rUn0ca0NG1-SSD2SPJA'
 product_v2:
@@ -17,13 +17,9 @@ feature_v2:
     internal-label: Administration
   - id: f48b5020-b9cd-4d99-bc6e-42c35e90c1f8
     internal-label: Integrations
-  - id: a0dacc9f-0e23-495b-8e9f-a77c2e60b40c
-    internal-label: Work management
 subfeature_v2:
   - id: e147ce9d-7675-49bd-8a32-44f27d865560
     internal-label: Get started
-  - id: eb361af2-3e4f-4a79-b5f3-7a344ac5794c
-    internal-label: Workfront Planning
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -32,13 +28,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
+source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
 workflow-type: tm+mt
-source-wordcount: '6327'
+source-wordcount: '6329'
 ht-degree: 1%
 ---
 <!--
-Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=de ??
+Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=en ??
 -->
 
 <!--
@@ -72,7 +68,7 @@ Sie können Felder in Workfront Planning auf folgende Weise erstellen:
 * [Durch Importieren von Datensatztypen mithilfe einer Excel- oder CSV-Datei](#create-fields-when-importing-record-types-from-a-csv-or-excel-file)
 * [Durch Importieren von Kopien bestehender Workfront-Felder](#create-fields-by-importing-them-from-workfront)
 
-Weitere Informationen zu Workfront Planning-Feldern finden Sie unter [Feldübersicht](/help/quicksilver/planning/fields/fields-overview.md).
+Weitere Informationen zu Workfront-Planungsfeldern finden Sie unter [Übersicht über Workfront-Planungsfelder](/help/quicksilver/planning/fields/fields-overview.md).
 
 ## Zugriffsanforderungen
 
@@ -496,17 +492,17 @@ Sie können ein Datumsfeld verwenden, um zusätzliche Informationen im Datums- u
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Datensatzseite angezeigt wird. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
    * **Datumsformat**: Der Typ des Datumsformats, das Sie in diesem Feld anzeigen möchten. <!--update this casing - submitted bug for it-->
-   * Wählen Sie aus den folgenden Formaten aus:
+   * Select in den folgenden Formaten:
      * **Kurz**: 6/9/26
      * **Medium**: 9. Juni 2026
      * **Lang** 9. Juni 2026
-     * **Uhrzeit einschließen**: Wählen Sie diese Option aus, wenn Sie einen Zeitstempel einbeziehen möchten. Diese Option ist standardmäßig deaktiviert. Nach dem Speichern des Felds kann keine Zeit eingeschlossen werden.
+     * **Uhrzeit einbeziehen**: Select verwendet diese Option, wenn Sie einen Zeitstempel einbeziehen möchten. Diese Option ist standardmäßig deaktiviert. Nach dem Speichern des Felds kann keine Zeit eingeschlossen werden.
 
    * Wählen Sie aus den folgenden Optionen aus:
 
      * **24hr**: Beispiel: 18:00
      * **12hr**: Beispiel: 18:00 Uhr
-     * **Allen Benutzern dieselbe Zeitzone anzeigen**, und dann eine **Zeitzone auswählen**: Wählen Sie diese Option aus, wenn Sie allen Benutzern, die sich das Feld ansehen, denselben Zeitstempel anzeigen möchten, unabhängig von der Zeitzone ihrer Benutzer. Die ausgewählte Zeitzone wird der Spaltenüberschrift für dieses Feld hinzugefügt.
+     * **Allen Benutzern dieselbe Zeitzone anzeigen**, und dann eine **Zeitzone auswählen**: Select Dies ist möglich, wenn Sie allen Benutzern, die das Feld ansehen, denselben Zeitstempel anzeigen möchten, unabhängig von der Zeitzone ihrer Benutzer. Die ausgewählte Zeitzone wird der Spaltenüberschrift für dieses Feld hinzugefügt.
    * **Feldzugriff**: Geben Sie die Berechtigungen an, die andere Benutzer für dieses Feld haben sollen.
 
 1. Klicken Sie auf **Erstellen**.
@@ -527,7 +523,7 @@ Zahlenfeldtypen erfassen Informationen in einem Zahlenformat.
 
 1. Beginnen Sie mit der Erstellung eines Felds, wie im Abschnitt [Felder von Grund auf neu erstellen](#create-fields-from-scratch) in diesem Artikel beschrieben, und wählen Sie dann den Feldtyp **Zahl** aus.
 
-   ![Feldtyp &#x200B;](assets/number-field-type.png)
+   ![Feldtyp ](assets/number-field-type.png)
 1. Fügen Sie in die Registerkarte **Neues Feld** folgende Informationen ein:
 
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Datensatzseite angezeigt wird.
@@ -692,7 +688,7 @@ Weitere Informationen finden Sie unter Übersicht über [Formelfelder](/help/qui
    >
    >* Sie können auf ein Feld verweisen, das bis zu vier Felder (und Objekte) vom aktuellen Datensatztyp entfernt ist. Wenn Sie z. B. ein Formelfeld für eine Aktivitätsdatensatzart (1) erstellen und die Aktivität mit der Kampagnendatensatzart (2) verknüpft ist, die mit einem Workfront-Projekt (3) verbunden ist, können Sie in der Formel, die Sie für die Aktivitätsdatensatzart erstellen, auf das Budgetfeld (4) des Projekts verweisen.
    >
-   >![Beispiel für ein Formelprojekt: Vier Felder für Budget entfernt &#x200B;](assets/formula-example-project-budget-four-fields-removed.png)
+   >![Beispiel für ein Formelprojekt: Vier Felder für Budget entfernt ](assets/formula-example-project-budget-four-fields-removed.png)
    >
 
 1. (Optional) Klicken Sie auf **Maximieren**, um das Feld Formel in einem größeren Bereich zu öffnen.
@@ -722,7 +718,7 @@ Weitere Informationen finden Sie unter Übersicht über [Formelfelder](/help/qui
      >
      >Wenn das Ergebnis der Formel nicht mit dem ausgewählten Format übereinstimmt, wird im Feld an der Stelle, an der es angezeigt wird, eine Fehlermeldung angezeigt.
 
-1. &#x200B;
+1. 
    * Aktualisieren Sie das Feld **Feldzugriff**, um die Berechtigungen anzugeben, die andere Benutzer für dieses Feld haben sollen.
 
 1. Klicken Sie auf **Erstellen**.
@@ -804,14 +800,14 @@ Mit dem Feldtyp Erstellungsdatum können Sie das Datum, an dem der Datensatz ers
 
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Datensatzseite angezeigt wird. <!--this might change and they might prepopulate it with "Created date"-->
    * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
-   * **Datumsformat**: Select in den folgenden Formaten:
+   * **Datumsformat**: Wählen Sie aus den folgenden Formaten:
 
      * **Gebietsschema**: Entspricht dem Gebietsschema Ihres Browsers.
      * **Standard**: 05/16/2023
      * **Lang**: 16. Mai 2023
      * **Europäisch**: 16/05/2023
      * **ISO**: 16.05.2023
-   * **Uhrzeit einbeziehen**: Select verwendet diese Option, wenn Sie einen Zeitstempel einbeziehen möchten. Diese Option ist standardmäßig deaktiviert. Nach dem Speichern des Felds kann keine Zeit eingeschlossen werden.
+   * **Uhrzeit einschließen**: Wählen Sie diese Option aus, wenn Sie einen Zeitstempel einbeziehen möchten. Diese Option ist standardmäßig deaktiviert. Nach dem Speichern des Felds kann keine Zeit eingeschlossen werden.
 
      Wählen Sie aus den folgenden Optionen aus:
 

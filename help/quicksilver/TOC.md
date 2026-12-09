@@ -3,9 +3,9 @@ user-guide-title: Handbuch für Workfront
 user-guide-description: Nutzen Sie die Dokumente, Tutorials und zusätzlichen Ressourcen, um zu erfahren, wie Sie Adobe Workfront in Ihrem Unternehmen implementieren und effektiv nutzen können.
 role: User
 feature-set: Workfront
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
 workflow-type: tm+mt
-source-wordcount: '14807'
+source-wordcount: '14809'
 ht-degree: 90%
 ---
 # Handbuch für Workfront {#using}
@@ -2270,7 +2270,7 @@ ht-degree: 90%
     * [Liste der Arbeitsbereichsvorlagen](planning/architecture/workspace-templates.md)
   * Felder in Adobe Workfront-Planung {#adobe-workfront-planning-fields}
     * [Felder: Artikelindex](planning/fields/fields-information.md)
-    * [Überblick über Felder](planning/fields/fields-overview.md)
+    * [Übersicht über Workfront-Planungsfelder](planning/fields/fields-overview.md)
     * [Erstellen von Feldern](planning/fields/create-fields.md)
     * [Bearbeiten von Einstellungen für Felder](planning/fields/edit-fields.md)
     * [Löschen von Feldern](planning/fields/delete-fields.md)
@@ -2375,7 +2375,7 @@ ht-degree: 90%
       * [Erfassen der Zeit mit dem Adobe Workfront-Plug-in](workfront-integrations-and-apps/adobe-workfront-for-creative-cloud/wf-cc-log-time.md)
       * [Verwalten von  [!DNL Adobe Workfront] -Benachrichtigungen über Adobe Creative Cloud](/help/quicksilver/workfront-integrations-and-apps/adobe-workfront-for-creative-cloud/wf-cc-notifications.md)
     * Hochladen von Dokumenten und Korrekturabzügen mit dem Adobe Workfront-Plug-in für Creative Cloud-Anwendungen {#upload-docs-proofs-wf-cc}
-      * {hide-from-toc}[Dokumente und Korrekturabzüge von der  [!DNL Adobe Workfront plugin]  in die  [!DNL Creative Cloud] hochladen](workfront-integrations-and-apps/adobe-workfront-for-creative-cloud/upload-documents-and-proofs.md)
+      * {hide-from-toc}[Dokumente und Korrekturabzüge von der  [!DNL Adobe Workfront plugin]  in die  [!DNL Creative Cloud]](workfront-integrations-and-apps/adobe-workfront-for-creative-cloud/upload-documents-and-proofs.md) hochladen
       * [Hochladen von Dokumenten und Korrekturabzügen mit dem Adobe Workfront-Plug-in für Creative Cloud-Anwendungen](workfront-integrations-and-apps/adobe-workfront-for-creative-cloud/wf-cc-docs-proofs-toc.md)
       * [Hochladen von Korrekturabzügen aus Photoshop](workfront-integrations-and-apps/adobe-workfront-for-creative-cloud/wf-cc-proofs-ps.md)
       * [Hochladen von Dokumenten aus Photoshop](workfront-integrations-and-apps/adobe-workfront-for-creative-cloud/wf-cc-docs-ps.md)

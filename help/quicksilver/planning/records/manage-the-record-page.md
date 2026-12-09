@@ -30,12 +30,14 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b81918ef8da7c7a4eeb9797b65a5af964db93911
+source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
 workflow-type: tm+mt
 source-wordcount: '1791'
 ht-degree: 2%
 ---
+
 # Verwalten des Layouts der Eintragsseite
+
 
 <!--
 <span class="preview">The information highlighted on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
@@ -51,7 +53,7 @@ Die Datensatzvorschau ist eine kleinere Ansicht der Datensatzseite, die in der A
 
 Wenn Sie das Layout einer Datensatzvorschau und -seite ändern, wirken sich die Änderungen auf die Vorschaufelder und Detailseiten aller Datensätze desselben Typs aus.
 
-In diesem Artikel wird beschrieben, wie Sie das Layout und Aussehen eines Datensatzvorschaufelds oder einer Datensatzseite ändern können. Weitere Informationen zum Bearbeiten von Datensätzen finden Sie unter [Bearbeiten von Datensätzen](/help/quicksilver/planning/records/edit-records.md).
+In diesem Artikel wird beschrieben, wie Sie das Layout und Aussehen eines Datensatzvorschaufelds oder einer Datensatzseite ändern können. Informationen zum Bearbeiten von Datensätzen finden Sie unter [Datensätze bearbeiten](/help/quicksilver/planning/records/edit-records.md).
 
 Sie müssen Datensatztypen und Datensätze erstellen, bevor Sie die Datensatzseiten bearbeiten können.
 
@@ -193,13 +195,13 @@ Old:
 
 * Änderungen an der Datensatzvorschau werden sofort auf der Seite mit den Datensatzdetails angezeigt. Auf der Datensatzseite vorgenommene Änderungen sind auch im Feld für die Datensatzvorschau sichtbar.
 
-* Das Hinzufügen eines Cover- oder Miniaturbilds zu einem Datensatz gehört nicht zum Gesamtlayout der Datensatzvorschau oder -seite. Sie können jedem Datensatz eindeutige Titelbilder oder Miniaturansichten hinzufügen. Weitere Informationen finden Sie unter [Hinzufügen eines Titelbilds zu einem &#x200B;](/help/quicksilver/planning/records/add-a-cover-image-to-a-record.md) und [Hinzufügen einer Miniaturansicht zu einem Datensatz](/help/quicksilver/planning/records/add-thumbnails-to-records.md).
+* Das Hinzufügen eines Cover- oder Miniaturbilds zu einem Datensatz gehört nicht zum Gesamtlayout der Datensatzvorschau oder -seite. Sie können jedem Datensatz eindeutige Titelbilder oder Miniaturansichten hinzufügen. Weitere Informationen finden Sie unter [Hinzufügen eines Titelbilds zu einem Datensatz](/help/quicksilver/planning/records/add-a-cover-image-to-a-record.md) und [Hinzufügen einer Miniaturansicht zu einem Datensatz](/help/quicksilver/planning/records/add-thumbnails-to-records.md).
 
 * Sie können der Seite eines Datensatzes zusätzliche Seiten der folgenden Typen hinzufügen:
 
   * Seite „Verbundene Einträge“
 
-    Weitere Informationen finden Sie im Abschnitt [Hinzufügen einer verbundenen Datensatzseite zu einem Datensatz](#add-a-connected-records-page-to-a-record).
+    Weitere Informationen finden Sie im Abschnitt [Hinzufügen einer Seite mit verbundenen Datensätzen zu einem Datensatz](#add-a-connected-records-page-to-a-record).
 
 ## Hinzufügen von Abschnitten zu einer Datensatzvorschau oder Seite
 
@@ -208,7 +210,7 @@ Beachten Sie beim Hinzufügen von Abschnitten zu einer Datensatzseite Folgendes:
 * Abschnitte können nur hinzugefügt werden, wenn alle Felder eines Datensatzes angezeigt werden. Es ist nicht möglich, Abschnitte hinzuzufügen, wenn die in einer Tabellenansicht ausgeblendeten Felder ausgeblendet werden.
 * Es gibt keine Begrenzung dafür, wie viele Abschnitte Sie auf einer Seite haben können.
 * Es ist nicht möglich, einen leeren Abschnitt zu verwenden. Mindestens ein Feld in einem Abschnitt ist erforderlich.
-* Sie können Felder per Drag-and-Drop von einem Abschnitt in einen anderen ziehen. Weitere Informationen finden Sie im Abschnitt [Verwalten von Feldern auf der Datensatzvorschau oder Detailseite](#manage-fields-in-the-records-details-tab) in diesem Artikel.
+* Sie können Felder per Drag-and-Drop von einem Abschnitt in einen anderen ziehen. Weitere Informationen finden Sie im Abschnitt [Felder in der Datensatzvorschau oder auf der Detailseite verwalten](#manage-fields-in-the-records-details-tab) in diesem Artikel.
 * Wenn Sie alle Felder aus einem Abschnitt entfernen, wird der Abschnitt automatisch gelöscht und kann nicht wiederhergestellt werden.
 
 So fügen Sie einen Abschnitt zu einer Datensatzvorschau oder Seite hinzu:
@@ -227,23 +229,23 @@ So fügen Sie einen Abschnitt zu einer Datensatzvorschau oder Seite hinzu:
 
    ODER
 
-   Klicken Sie in der Tabellenansicht auf das Symbol **Details öffnen** ![Detailsymbol öffnen im Feld „Tabellenname](assets/open-details-icon-in-table-name-field.png) in der ersten Spalte.
+   Klicken Sie in der Tabellenansicht auf das Symbol **Details öffnen** ![Detailsymbol öffnen im Feld „Tabellenname“](assets/open-details-icon-in-table-name-field.png) in der ersten Spalte.
 
    Die Vorschau des Datensatzes wird in der Ansicht geöffnet.
 
    ![Detailfeld](assets/details-box.png)
 
-1. (Optional) Klicken Sie auf **Symbol** In neuer Registerkarte öffnen![&#x200B; (Details in einer neuen Registerkarte öffnen](assets/open-details-in-a-new-tab-icon.png) in der oberen rechten Ecke der Datensatzvorschau, um die Seite des Datensatzes in einer neuen Registerkarte zu öffnen.
+1. (Optional) Klicken Sie auf das Symbol **In neuer Registerkarte öffnen**![Details in einem neuen Registerkartensymbol öffnen](assets/open-details-in-a-new-tab-icon.png) in der oberen rechten Ecke der Datensatzvorschau, um die Seite des Datensatzes in einer neuen Registerkarte zu öffnen.
 
    Die Datensatzseite wird geöffnet. Die Registerkarte Details wird standardmäßig geöffnet.
 
    ![Detailseite](assets/details-page.png)
 
-1. Bewegen **auf der Registerkarte** Details“ der Datensatzvorschau oder -seite den Mauszeiger über den Leerraum links neben den Feldern und klicken Sie dann auf das Symbol **Abschnitt hinzufügen** ![Abschnittssymbol hinzufügen](assets/add-section-icon.png), um einen Abschnitt hinzuzufügen.
+1. Bewegen Sie auf der Registerkarte **Details** der Datensatzvorschau oder Seite den Mauszeiger über den Leerraum links von den Feldern und klicken Sie dann auf das Symbol **Abschnitt hinzufügen** ![Abschnittssymbol hinzufügen](assets/add-section-icon.png), um einen Abschnitt hinzuzufügen.
 1. Klicken Sie in den Namen des Abschnitts und ersetzen Sie **Nicht benannter Abschnitt** durch einen Namen. Klicken Sie dann auf die Eingabetaste. Die unter dem Abschnitt angezeigten Felder sind automatisch Teil des neuen Abschnitts.
-1. Ziehen Sie die Felder per Drag-and-Drop in den neuen Abschnitt, wie im Abschnitt [Verwalten von Feldern in der Datensatzvorschau oder auf der Detailseite](#manage-fields-in-the-records-details-tab) in diesem Artikel beschrieben.
+1. Ziehen Sie Felder per Drag-and-Drop in den neuen Abschnitt, wie im Abschnitt [Verwalten von Feldern in der Datensatzvorschau oder auf der Detailseite](#manage-fields-in-the-records-details-tab) in diesem Artikel beschrieben.
 
-1. (Optional) Bewegen Sie den Mauszeiger über den Namen eines Abschnitts und klicken Sie auf das **Mehr** Menü ![Mehr](assets/more-menu.png).
+1. (Optional) Bewegen Sie den Mauszeiger über den Namen eines Abschnitts und klicken Sie auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png).
 
    ![Weitere Menüoptionen für Abschnitt auf Datensatzseite](assets/more-menu-options-for-section-on-record-page.png)
 1. (Optional) Führen Sie einen der folgenden Schritte aus, um den Abschnitt zu bearbeiten:
@@ -254,25 +256,25 @@ So fügen Sie einen Abschnitt zu einer Datensatzvorschau oder Seite hinzu:
      >
      > Sie können einen Abschnitt inline umbenennen, indem Sie auf den Namen klicken.
 
-   * Klicken Sie **Nach oben**, um den Abschnitt um eine Position nach oben zu verschieben
+   * Klicken Sie auf **Nach oben**, um den Abschnitt um eine Position nach oben zu verschieben
 
      ODER
 
-     Klicken Sie **Nach unten**, um den Abschnitt um eine Position nach unten zu verschieben.
+     Klicken Sie auf **Nach unten**, um den Abschnitt um eine Position nach unten zu verschieben.
      Alle Felder im Abschnitt werden mit dem Abschnitt verschoben.
 
-   * Klicken Sie **Löschen**, um den Abschnitt zu löschen. Der Abschnitt wurde gelöscht und kann nicht wiederhergestellt werden. Alle Benutzer, die auf die Datensätze dieses Typs zugreifen, sehen den gelöschten Abschnitt nicht mehr.
+   * Klicken Sie auf **Löschen**, um den Abschnitt zu löschen. Der Abschnitt wurde gelöscht und kann nicht wiederhergestellt werden. Alle Benutzer, die auf die Datensätze dieses Typs zugreifen, sehen den gelöschten Abschnitt nicht mehr.
 
 1. Klicken Sie auf den nach unten zeigenden Pfeil links neben einem Abschnittsnamen, um ihn zu reduzieren, oder auf den nach rechts zeigenden Pfeil, um ihn zu erweitern.
 Alle Abschnitte sind standardmäßig erweitert.
 
-1. (Optional) Klicken Sie auf das **grab**-Symbol ![grab-Symbol](assets/grab-icon.png) links neben dem Namen eines Abschnitts und ziehen Sie ihn dann an die gewünschte Stelle.
+1. (Optional) Klicken Sie auf das **Grab**-Symbol ![Grab icon](assets/grab-icon.png) links neben dem Namen eines Bereichs und ziehen Sie ihn dann an die gewünschte Stelle.
 
    Die neue Position des Abschnitts wird sowohl in der Vorschau als auch auf der Seite aller Datensätze desselben Typs für alle Benutzer aktualisiert, die die Datensätze anzeigen.
 
    Alle Änderungen an Abschnitten und der Feldreihenfolge werden automatisch gespeichert.
 
-1. (Optional) Klicken Sie auf das **Export**-Menü ![Export-Symbol auf der Seite mit &#x200B;](assets/export-icon-in-record-details-page.png) Datensatzdetails), um die Registerkarte Details in eine Word- oder PDF-Datei zu exportieren. Weitere Informationen finden Sie [Exportieren der Details eines Datensatzes](/help/quicksilver/planning/records/export-the-record-page.md).
+1. (Optional) Klicken Sie auf das Symbol **Export**-Menü ![Export auf der Seite mit den Datensatzdetails](assets/export-icon-in-record-details-page.png), um die Registerkarte „Details“ in eine Word- oder PDF-Datei zu exportieren. Weitere Informationen finden Sie unter [Details eines Datensatzes exportieren](/help/quicksilver/planning/records/export-the-record-page.md).
 
    >[!TIP]
    >
@@ -285,15 +287,20 @@ Alle Abschnitte sind standardmäßig erweitert.
 
    ![Registerkarte „Verbindungen“ im Datensatz in Workfront Planning](assets/connections-tab-on-record-in-workfront-planning.png)
 
-1. (Optional) Wählen Sie die Einstellung **Alle Datensätze anzeigen** in der oberen rechten Ecke der Registerkarte Verbindungen aus. Alle verbundenen Datensatztypen werden angezeigt, einschließlich der Datensätze, die noch keine verbundenen Datensätze haben. Standardmäßig ist der Umschalter deaktiviert und Datensatztypen ohne verbundene Datensätze sind ausgeblendet.
+1. (Optional) Die Einstellung **Alle Datensätze anzeigen** in Select rechts oben auf der Registerkarte „Verbindungen“. Alle verbundenen Datensatztypen werden angezeigt, einschließlich der Datensätze, die noch keine verbundenen Datensätze haben. Standardmäßig ist der Umschalter deaktiviert und Datensatztypen ohne verbundene Datensätze sind ausgeblendet.
 
 1. (Optional) Klicken Sie auf **Verbinden**, um den verbundenen Datensatztypen weitere Datensätze hinzuzufügen. Weitere Informationen finden Sie unter [Datensätze verbinden](/help/quicksilver/planning/records/connect-records.md).
 
-1. (Optional) Bewegen Sie den Mauszeiger über eine Datensatzkarte und klicken Sie dann auf das Symbol zum Trennen des Datensatzes **-** und anschließend auf **Trennen**. <!--this is copied to the Manage the Planning page in Workfront article; update in both articles-->
+1. (Optional) Bewegen Sie den Mauszeiger über eine Datensatzkarte und klicken Sie dann auf das Symbol zum Trennen des Datensatzes **-**. Klicken Sie dann auf **Trennen**. <!--this is copied to the Manage the Planning page in Workfront article; update in both articles-->
 Folgendes geschieht:
    * Der Datensatz ist nicht mehr mit dem Workfront-Objekt verbunden.
    * Das Workfront-Objekt wird auch aus dem verknüpften Feld des Datensatzes aus Workfront Planning entfernt.
    * Die Werte für die Workfront-Suchfelder, die mit dem Planungsdatensatz verbunden sind, werden ebenfalls gelöscht.
+
+<!--
+1. <span class="preview">(Optional and conditional) If your workspace manager created a record type hierarchy for your workspace and if you have records connected to the current record, click the **hierarchy** icon ![Record hierarchy map icon](assets/record-hierarchy-map-icon.png) to open the record hierarchy map. </span>
+   <span class="preview">For more information, see the [Manage the record hierarchy map](#manage-the-record-hierarchy-map) section in this article. </span>
+-->
 
 ## Felder in der Registerkarte „Details“ des Datensatzes verwalten
 
@@ -311,7 +318,7 @@ Folgendes geschieht:
 
    ODER
 
-   Klicken Sie in der Tabellenansicht auf das Symbol **Details öffnen** ![Detailsymbol öffnen im Feld „Tabellenname](assets/open-details-icon-in-table-name-field.png) in der ersten Spalte.
+   Klicken Sie in der Tabellenansicht auf das Symbol **Details öffnen** ![Detailsymbol öffnen im Feld „Tabellenname“](assets/open-details-icon-in-table-name-field.png) in der ersten Spalte.
 
    Die Vorschau des Datensatzes wird in der Ansicht geöffnet.
 
@@ -334,41 +341,41 @@ Folgendes geschieht:
 
 
 
-1. Um alle Felder anzuzeigen, erweitern Sie das Dropdown-Menü Seitenansicht und wählen Sie dann **Alle Felder** aus.
+1. Um alle Felder anzuzeigen, erweitern Sie das Dropdown-Menü Seitenansicht und wählen Sie **Alle Felder** aus.
 1. (Optional) Klicken Sie auf **Neue Details**, um eine neue Seite hinzuzufügen und sie anzupassen. Gehen Sie dann wie folgt vor:
 
    1. Fügen Sie im Feld **Ansicht erstellen** einen Namen für die neue Detailseitenansicht hinzu und klicken Sie dann auf **Erstellen**.
-   1. Bewegen Sie den Mauszeiger über die Felder in der Ansicht und klicken Sie auf das **Feld ausblenden**-Symbol ![Feldsymbol ausblenden](assets/hide-field-in-details-page-icon.png) links neben den Feldern, um das Feld auszublenden.
+   1. Bewegen Sie den Mauszeiger über die Felder in der Ansicht und klicken Sie auf das Symbol **Feld ausblenden** ![Feldsymbol ausblenden](assets/hide-field-in-details-page-icon.png) links neben den Feldern, um das Feld auszublenden.
 
       >[!TIP]
       >
       >* Benutzerdefinierte Seiten sind für jeden sichtbar, der auf den Datensatz zugreift.
       >* Die letzte Seitenansicht, die Sie auswählen, wird standardmäßig geöffnet, wenn Sie einen anderen Datensatz desselben Typs öffnen.
 
-   1. (Optional) Klicken Sie auf **Feldsymbol** ![Feldsymbol](assets/fields-icon.png) oben auf der Detailseite und blenden Sie dann Felder auf der Detailseite aus oder ein.
+   1. (Optional) Klicken Sie oben auf der Detailseite auf das Symbol **Felder** ![Felder](assets/fields-icon.png) und blenden Sie dann Felder auf der Detailseite aus oder ein.
 
       >[!TIP]
       >
-      >Das Symbol **Felder** ist nicht verfügbar, wenn Sie die Detailseite in der Ansicht **Ausgewählte Tabelle** oder **Alle Felder** anzeigen.
+      >Das Symbol **Felder** ist nicht verfügbar, wenn Sie die Detailseite in der **ausgewählten Tabellenansicht** oder den **Ansichten Alle Felder** anzeigen.
 
-   1. (Optional) Um den Namen einer benutzerdefinierten Detailseitenansicht zu bearbeiten, bewegen Sie den Mauszeiger über den Namen der Ansicht und klicken Sie auf das Symbol **Mehr** ![Mehr](assets/more-menu.png) und klicken Sie dann auf **Bearbeiten**.
-   1. (Optional) Um eine benutzerdefinierte Detailseitenansicht zu löschen, bewegen Sie den Mauszeiger über den Namen der Ansicht und klicken Sie auf das **Mehr**-Symbol ![Mehr](assets/more-menu.png), klicken Sie dann zur Bestätigung auf **Löschen** und dann auf **Löschen**. Gelöschte Detailseitenansichten können nicht wiederhergestellt werden.
+   1. (Optional) Um den Namen einer benutzerdefinierten Detailseitenansicht zu bearbeiten, bewegen Sie den Mauszeiger über den Namen der Ansicht und klicken Sie auf das Symbol **Mehr** ![Mehr Symbol](assets/more-menu.png) und klicken Sie dann auf **Bearbeiten**.
+   1. (Optional) Um eine benutzerdefinierte Detailseitenansicht zu löschen, bewegen Sie den Mauszeiger über den Namen der Ansicht und klicken Sie auf das Symbol **Mehr** ![Mehr Symbol](assets/more-menu.png), klicken Sie dann auf **Löschen**, dann auf **Löschen** zur Bestätigung. Gelöschte Detailseitenansichten können nicht wiederhergestellt werden.
 
 1. (Optional) Wenn Sie zu einem verbundenen Datensatz navigieren möchten, klicken Sie auf den Namen dieses Datensatzes im Breadcrumb oben auf der Detailseite.
 
-   Wenn Sie den Namen eines Datensatzes im Breadcrumb nicht sehen können, klicken Sie auf **Mehr**. Dadurch wird der Breadcrumb in mehreren Zeilen angezeigt. Klicken Sie **Weniger**, um den Breadcrumb zu kürzen und in einer Zeile anzuzeigen.
+   Wenn der Name eines Datensatzes im Breadcrumb nicht angezeigt wird, klicken Sie auf **Mehr**. Dadurch wird der Breadcrumb in mehreren Zeilen angezeigt. Klicken Sie auf **Weniger**, um den Breadcrumb zu kürzen und in einer Zeile anzuzeigen.
 
    >[!TIP]
    >
    >Sie müssen über verbundene Datensatztypen, Datensätze und Hierarchien in Ihrem Arbeitsbereich verfügen, damit Breadcrumbs auf der Detailseite des Datensatzes angezeigt werden können.
 
-1. (Optional) Klicken Sie auf **Symbol** In neuer Registerkarte öffnen![&#x200B; (Detailfeld in einem neuen Registerkartensymbol öffnen](assets/open-details-in-a-new-tab-icon.png) <!--check the icon; they are changing it--> in der oberen rechten Ecke der Datensatzvorschau, um die Seite des Datensatzes in einer neuen Registerkarte zu öffnen.
+1. (Optional) Klicken Sie auf das Symbol **In neuer Registerkarte öffnen** ![Detailfeld in einem neuen Registerkartensymbol öffnen](assets/open-details-in-a-new-tab-icon.png) <!--check the icon; they are changing it--> in der oberen rechten Ecke der Datensatzvorschau, um die Seite des Datensatzes in einer neuen Registerkarte zu öffnen.
 
-   Die Seite **Details** wird auf einer neuen Registerkarte geöffnet.
+   Die Seite mit den **Details** zum Datensatz wird auf einer neuen Registerkarte geöffnet.
 
    ![Detailseite](assets/details-page.png)
 
-1. Klicken Sie auf der **„Details** auf das **grab**-Symbol ![grab icon](assets/grab-icon.png) links neben einem Feldnamen und ziehen Sie es dann an die gewünschte Stelle.
+1. Klicken Sie auf der Registerkarte **Details** des Datensatzes auf das **grab**-Symbol ![grab-Symbol](assets/grab-icon.png) links neben einem Feldnamen und ziehen Sie es dann an die gewünschte Stelle.
 
    >[!TIP]
    >
@@ -384,7 +391,82 @@ Folgendes geschieht:
 
 Sie können Informationen aus verbundenen Datensätzen oder Objekten anzeigen, indem Sie eine Registerkarte für eine Seite „Verbundene Datensätze“ zum Detailbereich eines Datensatzes hinzufügen. Dadurch werden die verbundenen Datensätze in einer Tabellen- oder Listenansicht zur Registerkarte hinzugefügt.
 
-Weitere Informationen finden Sie unter [Hinzufügen einer verbundenen Datensatzseite zu einem Datensatz](/help/quicksilver/planning/records/add-a-connected-records-page-to-a-record.md).
+Weitere Informationen finden Sie unter [Hinzufügen einer Seite mit verbundenen Datensätzen zu einem Datensatz](/help/quicksilver/planning/records/add-a-connected-records-page-to-a-record.md).
+
+
+<!--
+
+<div class="preview">
+
+## Manage the record hierarchy map 
+
+Your workspace manager might create record type hierarchies for your workspaces. 
+
+For information, see [Create workspace hierarchies ](/help/quicksilver/planning/architecture/create-workspace-hierarchies.md).
+
+You can see the same hierarchies between the actual records of those types when they are connected. 
+
+Consider the following when working with connected records: 
+
+* You can view the record hierarchy in the breadcrumb of a record at the top of a record Details page. 
+* You can view connected records in the Connections page of a record. 
+* You can view more information about the connected records, remove them or access their Details page when you display the record hierarchy map on the Connections page. 
+
+To view connected records in the record hierarchy map: 
+
+1. Open a record in the workspace.
+1. Go to the **Connections** page.
+1. Switch between the display options at the top of the page:
+   * **Cards:** Shows connected records as cards.
+   * **Map:** Shows connected records as a hierarchy map, with the record you opened in the context of the hierarchy.
+
+1. In the hierarchy man, review the connected records. The top-level record displays in the left of the map. All other records connect to the top-level record or to other records, and the dependencies are connected. 
+1. (Optional) Click the **+** icon on a record card to expand the record and see its full details.
+1. (Optional) Select a record to open its Details preview page.
+1. To change the display of the hierarchy map, do one of the following: 
+
+   * Click **View** to configure fields that you want to display on each card. You can select from all the visible records' fields. The name of the record and the record type display by default. 
+   * Click **Expand all**, then **Expand all records** to confirm, to view all connected records in the hierarchy.
+   * Click **Collapse all** to view the top-level record and its immediate connections. This is the default view. 
+   * Click the **Full screen** icon ![Full screen icon](assets/full-screen-icon.png) to open the hierarchy map in full screen. 
+   * Click the **Rotate icon** ![Rotate icon](assets/rotate-icon.png) to rotate the hierarchy and display the top-level record at the top of the hierarchy. All other connections display underneath it. 
+   * Click the **Fit to screen icon** ![Fit to screen icon](assets/fit-to-screen-icon.png) to fit the hierarchy map to the screen, or click the magnifying glass to minimize or maximize the display of the hierarchy map. 
+
+1. (Optional) Click **Export**.
+
+      >[!TIP]
+      >
+      >Before you export, expand the cards that you want to show in full detail. Details that appear only on hover are not included in the export.
+
+1. (Optional) Save or share the exported file.
+
+-->
+
+</div>
+
+<!--
+
+I am not seeing these - should they be added to the top??
+
+## Preview connections from the Details page
+
+Use the hover preview to check connections without leaving the record you're working on.
+
+1. Open a record in the workspace.
+2. On the **Details** page, find a connection field.
+3. Hover over a connected record to see a preview of its connections.
+4. (Optional) Select the connected record to open it.
+
+If a connection field is controlled by a dependent connection, the preview shows which values are currently limiting the available choices.
+
+## Related information
+
+* Connection fields
+* Set up workspace permissions
+* Connections page
+
+-->
+
 
 <!--
 this content has been moved to the page linked above
