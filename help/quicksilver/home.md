@@ -139,7 +139,7 @@ Die Suche in der Dokumentation kann bei strategischer Vorgehensweise effizienter
 ### Erkunden der Lern- und Schulungsabschnitte
 
 * **Schulungsmaterialien**: Navigieren Sie zur Seite für [Workfront-Schulungen](https://experienceleague.adobe.com/de/browse/workfront). Dort finden Sie eine Bibliothek mit Schulungsvideos und -artikeln, die Ihnen dabei helfen, die Funktionen und Einstellungen von Workfront besser zu verstehen. Sie können auch unter [learning.adobe.com](https://learning.adobe.com/) auf kostenpflichtige Schulungsmaterialien zugreifen.
-* **Kurse**: Suchen Sie nach [Kursen für strukturiertes Lernen](https://experienceleague.adobe.com/home?Solution=Workfront#courses), die Sie in einer logischen Reihenfolge durch verschiedene Funktionen von Workfront führen.
+* **Kurse**: Suchen Sie nach [Kursen für strukturiertes Lernen](https://experienceleague.adobe.com/home?lang=de&Solution=Workfront#courses), die Sie in einer logischen Reihenfolge durch verschiedene Funktionen von Workfront führen.
 
 ### Antwortsuche in Community-Foren
 
