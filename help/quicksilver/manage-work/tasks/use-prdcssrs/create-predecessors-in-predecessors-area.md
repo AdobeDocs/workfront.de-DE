@@ -26,7 +26,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 00c44bda4c719c94bd974cca133a0d8faf47612a
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
 source-wordcount: '428'
 ht-degree: 8%
@@ -91,35 +91,35 @@ Erstellen einer Vorgängeraufgabe für eine Projektaufgabe:
 
 1. Klicken Sie im linken Bedienfeld auf **Vorgänger**.
 
-1. Klicken Sie im Abschnitt **Vorgänger** auf **Vorgänger hinzufügen**. Das **Vorgänger hinzufügen** wird geöffnet.
+1. Klicken Sie im Abschnitt **Vorgänger** auf **Vorgänger hinzufügen**. Das Dialogfeld **Vorgänger hinzufügen** wird geöffnet.
 
 1. (Optional) Um einen projektübergreifenden Vorgänger hinzuzufügen, ersetzen Sie den Namen des Projekts im Feld **Übergeordnetes Projekt** durch ein anderes Projekt.
 
-   Weitere Informationen finden Sie [Erstellen von projektübergreifenden Vorgängern](../../../manage-work/tasks/use-prdcssrs/cross-project-predecessors.md).
+   Weitere Informationen finden Sie unter [Erstellen von projektübergreifenden Vorgängern](../../../manage-work/tasks/use-prdcssrs/cross-project-predecessors.md).
 
    >[!TIP]
    >
    >Sie können keine vorlagenübergreifenden Vorgänger für Vorlagenaufgaben erstellen.
 
 
-1. Geben Sie im Feld **Aufgaben** den Namen der Aufgabe(n) ein, die Sie als Vorgänger festlegen möchten, und wählen Sie sie aus, wenn sie in der Dropdown-Liste angezeigt werden.
+1. Geben Sie in das Feld **Aufgaben** den Namen der Aufgabe(n) ein, die Sie als Vorgänger festlegen möchten, und wählen Sie sie aus, wenn sie in der Dropdown-Liste angezeigt werden.
 
-1. Wählen Sie einen **Abhängigkeitstyp** aus.
+1. Select a **Abhängigkeitstyp**.
 
    Weitere Informationen finden Sie unter [Übersicht über Aufgabenabhängigkeitstypen](../../../manage-work/tasks/use-prdcssrs/task-dependency-types.md).
 
-1. Geben Sie einen **Verzögerung** Betrag ein.
+1. Geben Sie einen **Nachholbetrag** ein.
 
-   Weitere Informationen finden Sie unter &#x200B;[Übersicht über Verzögerungstypen](../../../manage-work/tasks/use-prdcssrs/lag-types.md).
+   Weitere Informationen finden Sie unter Übersicht über &#x200B;[Verzögerungstypen](../../../manage-work/tasks/use-prdcssrs/lag-types.md).
 
    ![Dialogfeld „Vorgänger hinzufügen“](assets/add-predecessor-dialog-box.png)
 
-1. Aktivieren Sie **Kontrollkästchen** Erzwungen“, wenn Sie die Vorgängerbeziehung zwischen den beiden Aufgaben erzwingen möchten.
+1. Select aktiviert das Kontrollkästchen **Erzwungen**, wenn Sie die Vorgängerbeziehung zwischen den beiden Aufgaben erzwingen möchten.
 
-   Weitere Informationen finden Sie unter [Erzwingen von Vorgängern](../../../manage-work/tasks/use-prdcssrs/enforced-predecessors.md).
+   Weitere Informationen finden Sie unter [Vorgänger erzwingen](../../../manage-work/tasks/use-prdcssrs/enforced-predecessors.md).
 
 1. Klicken Sie auf **Speichern**.
 
-1. (Optional) Um einen Vorgänger zu entfernen, wählen Sie ihn in der Liste der Vorgänger aus und klicken **in der** unten auf dem Bildschirm auf „Entfernen“.
+1. (Optional) Um einen Vorgänger zu entfernen, wählen Sie ihn in der Liste der Vorgänger aus und klicken Sie auf **Entfernen** in der Aktionsleiste am unteren Bildschirmrand.
 
    Der Vorgänger wird aus der Liste entfernt. Die Vorgängeraufgabe wird nicht aus ihrem Projekt gelöscht.

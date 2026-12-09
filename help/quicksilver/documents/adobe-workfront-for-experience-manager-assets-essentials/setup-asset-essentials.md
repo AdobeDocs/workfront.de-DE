@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '683'
-ht-degree: 6%
+source-wordcount: '689'
+ht-degree: 5%
 ---
 # Integration von Experience Manager Assets Essentials konfigurieren
 
@@ -68,7 +68,7 @@ Verbinden Sie Ihre Arbeit mit Ihren Inhalten in Experience Manager Assets Essent
    </td>
   </tr>
   <tr>
-   <td><strong>Zusätzliche Produkte</strong>
+   <td><strong>Weitere Produkte</strong>
    </td>
    <td>Sie müssen über Experience Manager Assets as a Cloud Service oder Assets Essentials verfügen und Sie müssen dem Produkt als Benutzer hinzugefügt werden.
    </td>
@@ -97,8 +97,11 @@ Weitere Details zu den Informationen in dieser Tabelle finden Sie unter [Zugriff
 
 {{step-1-to-setup}}
 
-1. Wählen Sie **Dokumente** ![Dokumentensymbol](assets/document-icon.png) im linken Bedienfeld aus und wählen Sie dann **Experience Manager Assets**.
-1. Wählen **Experience Manager-Integration hinzufügen** aus.
+1. Select **Dokumente** ![Dokumentensymbol](assets/document-icon.png) im linken Bedienfeld und wählen Sie dann **Experience Manager Assets** aus.
+1. Klicken Sie auf **Experience Manager-Integration hinzufügen**.
+
+Das Feld **Experience Manager Assets** wird geöffnet.
+
 1. Geben Sie Folgendes an:
 
    <table>
@@ -124,7 +127,7 @@ Weitere Details zu den Informationen in dieser Tabelle finden Sie unter [Zugriff
    </tr>
    </table>
 
-1. Klicken Sie **Speichern** oder gehen Sie zum Abschnitt [Einrichten von Metadaten (optional)](#set-up-metadata-optional) in diesem Artikel.
+1. Klicken Sie auf **Speichern** oder gehen Sie zum Abschnitt [Einrichten von Metadaten (optional)](#set-up-metadata-optional) in diesem Artikel.
 
 
 ## Einrichten von Metadaten (optional)
@@ -136,7 +139,7 @@ Ordnen Sie Workfront-Objektdaten Asset-Medienfeldern in Experience Manager Asset
 
 Bevor Sie beginnen, müssen Sie
 
-* Konfigurieren Sie ein Metadatenschema in Experience Manager Assets Essentials, wie in [Konfigurieren der Asset-Metadatenzuordnung zwischen Adobe Workfront und Experience Manager Assets](https://experienceleague.adobe.com/de/docs/experience-manager-cloud-service/content/assets/integrations/configure-asset-metadata-mapping) beschrieben.
+* Konfigurieren Sie ein Metadatenschema in Experience Manager Assets Essentials, wie unter [Konfigurieren der Asset-Metadatenzuordnung zwischen Adobe Workfront und Experience Manager Assets](https://experienceleague.adobe.com/de/docs/experience-manager-cloud-service/content/assets/integrations/configure-asset-metadata-mapping) beschrieben.
 * (Optional) Konfigurieren von benutzerdefinierten Formularfeldern in Workfront. Workfront verfügt über viele integrierte benutzerdefinierte Felder, die Sie verwenden können. Sie können jedoch auch eigene benutzerdefinierte Felder erstellen. Weitere Informationen finden Sie unter [Erstellen eines benutzerdefinierten Formulars](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
 
 ## Unterstützte Workfront- und Experience Manager Assets-Felder
@@ -147,7 +150,7 @@ Sie können jedes von Workfront unterstützte Feld einem Keyword in Experience M
 
 Um ein Feld mit einem Keyword zu verknüpfen, wählen Sie `xcm:keywords` in der Dropdown-Liste Experience Manager Assets-Feld im Bereich für die Metadatenzuordnung aus.
 
-Um mehrere einzeilige Textfelder Schlüsselwörtern zuzuordnen, geben Sie eine kommagetrennte Liste der Schlüsselwortwerte in die Workfront-Seite der Metadatenzuordnung ein und `xcm:keywords` auf der Experience Manager Assets-Seite. Jeder Feldwert wird einem separaten Keyword zugeordnet. Sie können ein berechnetes Feld verwenden, um mehrere Workfront-Felder in einem einzigen, durch Kommas getrennten Textfeld zu kombinieren.
+Um mehrere einzeilige Textfelder Schlüsselwörtern zuzuordnen, geben Sie eine kommagetrennte Liste der Schlüsselwortwerte in die Workfront-Seite der Metadatenzuordnung und `xcm:keywords` in die Experience Manager Assets-Seite ein. Jeder Feldwert wird einem separaten Keyword zugeordnet. Sie können ein berechnetes Feld verwenden, um mehrere Workfront-Felder in einem einzigen, durch Kommas getrennten Textfeld zu kombinieren.
 
 <!--
 Look for essentials article
@@ -159,7 +162,7 @@ For more information on keywords in Experience Manager Assets, including how to 
 
 Metadaten werden zugeordnet, wenn ein Asset zum ersten Mal von Workfront gepusht wird. Dokumente mit den integrierten oder benutzerdefinierten Feldern werden beim ersten Versand eines Assets an Experience Manager Assets Essentials automatisch den angegebenen Feldern zugeordnet.
 
-1. Wählen Sie in der **&#x200B;**&#x200B;Workfront ein integriertes oder benutzerdefiniertes Workfront-Feld aus.
+1. Wählen Sie in der Spalte **Workfront-Feld** ein integriertes oder benutzerdefiniertes Workfront-Feld aus.
 
    >[!NOTE]
    >
@@ -170,8 +173,8 @@ Metadaten werden zugeordnet, wenn ein Asset zum ersten Mal von Workfront gepusht
    Um ein Workfront-Feld einem Experience Manager Assets-Tag zuzuordnen, wählen Sie `xcm:keywords` aus.
 
 1. Wiederholen Sie die Schritte 1 und 2 nach Bedarf.
-   ![Aktivieren von Metadaten](assets/metadata-assets-essentials.png)
-1. Klicken Sie **Speichern** oder gehen Sie zum Abschnitt [Einrichten verknüpfter Ordner (optional)](#set-up-linked-folders-optional) in diesem Artikel.
+   ![Metadaten aktivieren](assets/metadata-assets-essentials.png)
+1. Klicken Sie auf **Speichern** oder gehen Sie zum Abschnitt [Einrichten verknüpfter Ordner (optional)](#set-up-linked-folders-optional) in diesem Artikel.
 
 
 ## Verknüpfte Ordner einrichten (optional)

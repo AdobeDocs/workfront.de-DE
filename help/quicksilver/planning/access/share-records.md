@@ -30,9 +30,9 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '2139'
+source-wordcount: '2144'
 ht-degree: 2%
 ---
 <!--update metadata with real information at release-->
@@ -330,13 +330,15 @@ Sie müssen ihren Zugriff aus dem Arbeitsbereich entfernen, wenn sie keine Berec
 
 Sie können einen Benutzer nicht aus geerbten Berechtigungen entfernen.
 
+### Entfernen der Berechtigung eines Benutzers aus einem Datensatz
+
 {{step1-to-planning}}
 
 1. Öffnen Sie den Arbeitsbereich, dessen Datensätze Sie nicht mehr freigeben möchten, und klicken Sie dann auf eine Karte vom Typ Datensatz. Dadurch wird die Seite „Datensatztyp“ geöffnet.
 1. Führen Sie einen der folgenden Schritte aus:
 
    * Bewegen Sie in der Tabellenansicht den Mauszeiger über den Namen eines Datensatzes und klicken Sie auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png) und dann auf **Freigeben**.
-   * Wählen Sie in der Tabellenansicht einen oder mehrere Datensätze aus und klicken Sie dann unten in der Liste auf der blauen Symbolleiste auf **Freigeben**.
+   * Wählen Sie in der Tabellenansicht einen Datensatz aus und klicken Sie dann unten in der Liste auf der blauen Symbolleiste auf **Freigeben**.
 
      Sie müssen Datensätze auswählen, die im selben Arbeitsbereich erstellt wurden.
    * Klicken Sie in einer beliebigen Ansicht auf den Namen eines Datensatzes und dann oben rechts auf der Detailseite des Datensatzes auf **Freigeben**.
@@ -351,3 +353,31 @@ Sie können einen Benutzer nicht aus geerbten Berechtigungen entfernen.
    Die Personen verfügen nicht mehr über die angegebenen Berechtigungen für den Datensatz. Sie haben jedoch weiterhin Berechtigungen für den Datensatztyp und den Arbeitsbereich, es sei denn, Sie entfernen sie auch aus diesen Berechtigungen.
 
    Die Benutzer, die vom Zugriff auf den Datensatz entfernt wurden, werden nicht darüber informiert, dass sie nicht mehr über diese Berechtigungen verfügen.
+
+<!--   
+
+<div class="preview">
+
+### Remove users' record permissions in bulk
+
+{{step1-to-planning}}
+
+1. Open the workspace whose records you want to stop sharing, then click a record type card. This opens the record type page.
+1. From the table view, click to select the records you want to remove permissions for, then click **Share** in the blue bar at the bottom of the view. 
+
+   The **Share** box opens.
+1. Add the name of a user, group, team, company, or job role whose permissions you want to remove, then expand the permissions drop-down menu to the right of their name, and click **Cancel past sharing**. 
+
+   ![Remove record permissions in bulk](assets/remove-record-permissions-in-bulk.png)
+
+   (********************check the ui text above - sent changes to team******************)
+
+1. Click **Save**.
+
+   People no longer have the indicated permissions to the records. However, they they still have permissions to the record type and the workspace, unless you also remove them from those permissions. 
+   
+   There is no notification for the users that have been removed from accessing the records that they no longer have these permissions.
+
+</div>
+
+-->

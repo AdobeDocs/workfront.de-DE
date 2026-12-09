@@ -28,7 +28,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
 source-wordcount: '884'
 ht-degree: 2%
@@ -48,7 +48,7 @@ Sie können an Adobe Workfront Planning-Datensätzen zusammenarbeiten, indem Sie
 Im rechten Bereich eines Datensatzes werden die folgenden Abschnitte angezeigt:
 
 * **Kommentare**: Zeigt Kommentare und Antworten an, die Benutzende zu Datensätzen hinzufügen.
-* **History**: Zeigt systemaufgezeichnete Änderungen an, die Benutzer an den Datensatzfeldern vornehmen. Weitere Informationen finden Sie unter [Übersicht über den Verlauf](/help/quicksilver/planning/records/history-section-overview.md).
+* **Verlauf**: Zeigt vom System aufgezeichnete Änderungen an, die Benutzer an den Datensatzfeldern vornehmen. Weitere Informationen finden Sie im Abschnitt [Versionsgeschichte - Übersicht](/help/quicksilver/planning/records/history-section-overview.md).
 
 ## Zugriffsanforderungen
 
@@ -200,24 +200,24 @@ Old:
 1. Klicken Sie auf eine Karte vom Typ Datensatz.
 Die Seite „Datensatztyp“ wird geöffnet und alle Datensätze dieses Typs werden angezeigt.
 
-1. Wählen Sie eine Tabellenansicht aus dem Dropdown **Menü** Ansicht“ aus.
+1. Wählen Sie eine Tabellenansicht aus dem Dropdown-Menü **Ansicht** aus.
 1. Klicken Sie auf den Namen eines Datensatzes in der Tabellenansicht.
 
-   Die Seite „Details **des** wird geöffnet. Der Bereich Kommentare wird standardmäßig im rechten Bedienfeld geöffnet.
+   Die Seite **Details** des Datensatzes wird geöffnet. Der Bereich Kommentare wird standardmäßig im rechten Bedienfeld geöffnet.
 
 1. (Bedingt) Wenn der rechte Bereich nicht standardmäßig geöffnet wird, klicken Sie auf das Symbol **Kommentare anzeigen** ![Kommentare anzeigen](assets/show-comments-icon.png) in der oberen rechten Ecke, um den Abschnitt Kommentare zu öffnen.
 
 1. Beginnen Sie mit der Eingabe eines Kommentars in das Feld **Neuer Kommentar**.
 
-   ![Leeres Kommentarfeld im Datensatz](assets/empty-comment-box-on-record.png)
+   ![Leeres Kommentarfeld für Eintrag](assets/empty-comment-box-on-record.png)
 
    >[!TIP]
    >
    >Wenn Sie den Abschnitt Kommentare verlassen, bevor Sie mit dem Eingeben und Senden eines Kommentars fertig sind, befindet sich der Kommentar auf der Seite im Entwurfsmodus, auch wenn Sie sich ab- und wieder anmelden. <!--this is no longer possible for records: Any images that are added to the comment are also saved in the draft. Drafts are saved for 7 days after which they are discarded and cannot be recovered. Drafted comments are only visible to the user entering them.-->
 
 1. (Optional) Um eine Änderung rückgängig zu machen oder wiederherzustellen, verwenden Sie die folgenden Tastenkombinationen:
-   * Strg+Z (⌘+Z für Mac), um eine Änderung rückgängig zu machen
-   * Strg+Y (⌘+Y für Mac), um eine Änderung wiederherzustellen
+   * STRG + Z (⌘+z für Mac), um eine Änderung rückgängig zu machen
+   * STRG + Y (⌘+Y für Mac), um eine Änderung wiederherzustellen
 1. Fügen Sie **@** hinzu, gefolgt vom Namen eines Benutzers oder Teams, um sie in der Aktualisierung zu taggen. Weitere Informationen finden Sie im Abschnitt [Überlegungen zum Kommentieren eines Datensatzes](#considerations-about-commenting-on-a-record) in diesem Artikel.
 
 1. (Optional) Verwenden Sie die Optionen in der Rich-Text-Symbolleiste, um Ihren Text zu formatieren, Emojis oder Links zu Ihrer Aktualisierung hinzuzufügen, um Ihren Inhalt zu verbessern.
@@ -230,16 +230,26 @@ Die Seite „Datensatztyp“ wird geöffnet und alle Datensätze dieses Typs wer
 
    Weitere Informationen zum Aktualisieren von Objekten, einschließlich Workfront-Planungsdatensätzen, finden Sie unter [Arbeit aktualisieren](/help/quicksilver/workfront-basics/updating-work-items-and-viewing-updates/update-work.md).
 
-1. Klicken Sie **Senden**, um den Kommentar aufzuzeichnen.
+1. Klicken Sie auf **Senden**, um den Kommentar aufzuzeichnen.
 
    Die Benutzer, die Sie in Ihrer Nachricht getaggt haben, erhalten Benachrichtigungen, dass eine neue Nachricht vorhanden ist.
 
-   Jeder, der über Anzeigeberechtigungen für den Datensatztyp verfügt, kann in der Tabellenansicht **Datensatzes, dem** Kommentar hinzugefügt haben, einen Indikator „Neuer Kommentar sehen.
+   Jeder, der über Anzeigeberechtigungen für den Datensatztyp verfügt, kann einen **neuen Kommentar** in der Tabellenansicht für den Datensatz sehen, dem Sie den Kommentar hinzugefügt haben.
 
-   ![Neues Kommentarsymbol in der Tabellenansicht](assets/new-comment-icon-in-table-view-highlighted.png)
+   ![Symbol für neuen Kommentar in Tabellenansicht](assets/new-comment-icon-in-table-view-highlighted.png)
 
-1. (Optional) Klicken Sie auf das **Mehr**-Symbol ![Mehr &#x200B;](assets/more-menu.png) oben rechts im Kommentar und dann auf **Löschen**, um den Kommentar zu löschen.
-1. (Optional) Klicken Sie auf das Symbol **Kommentare ausblenden** ![Symbol „Kommentare ausblenden](assets/hide-comments-icon.png), um das rechte Bedienfeld zu schließen.
+   <!--
+   1. <span class="preview">(Optional) To organize comments, click the **More** icon ![More menu icon](assets/more-menu.png) to the right of the comment, then click one of the following:</span>
+      * <span class="preview">**Pin**: Pinned threads display at the top of the Comments area. Only the original comment in a thread can be pinned.</span>
+      * <span class="preview">**Resolve**: Resolved comments are hidden from the Comments area. You cannot edit, delete, like, or pin comments that are marked as Resolved.</span>
+      * <span class="preview">**Unresolve**: This is available only when you previously resolved a comment.</span>
+      * <span class="preview">**Unpin thread**: This is available only when you previously pinned a thread.</span>
+   1. <span class="preview">(Optional and conditional) If you marked comments as resolved but you consider that there needs to be more interaction on them, click the **Filter** icon in the upper-right corner of the **Comments** area and deselect the **Hide resolved comments** setting.</span>
+      <span class="preview">For more information, see [Update work](/help/quicksilver/workfront-basics/updating-work-items-and-viewing-updates/update-work.md).</span>
+   -->
+
+1. (Optional) Klicken Sie oben rechts im Kommentar auf das Symbol **Mehr** ![Menü hinzufügen](assets/more-menu.png) und dann auf **Löschen**, um den Kommentar zu löschen.
+1. (Optional) Klicken Sie auf das Symbol **Kommentare ausblenden** ![Symbol zum Ausblenden von Kommentaren](assets/hide-comments-icon.png), um das rechte Bedienfeld zu schließen.
 
 <!--
       >[!TIP]
@@ -279,4 +289,4 @@ Die Seite „Datensatztyp“ wird geöffnet und alle Datensätze dieses Typs wer
 
 Sie können die am Datensatz vorgenommenen Änderungen im Abschnitt Verlauf des rechten Bedienfelds eines Datensatzes überprüfen.
 
-Weitere Informationen finden Sie unter [Übersicht über den Verlauf](/help/quicksilver/planning/records/history-section-overview.md).
+Weitere Informationen finden Sie im Abschnitt [Versionsgeschichte - Übersicht](/help/quicksilver/planning/records/history-section-overview.md).

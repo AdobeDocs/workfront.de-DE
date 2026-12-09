@@ -3,7 +3,7 @@ user-type: administrator
 product-area: system-administration
 navigation-topic: configure-system-defaults
 title: Scorecard erstellen
-description: Eine Scorecard misst, wie gut ein Projekt den zuvor festgelegten Kriterien eines Portfolios entspricht. Eine Scorecard spiegelt oft die Mission, die Werte und die strategischen Ziele eines Unternehmens wider.Portfolio-Manager definieren in der Regel die Scorecard-Fragen und -Antworten, um sicherzustellen, dass sie bei der Priorisierung und Auswahl des Projekts aussagekräftig und wertvoll sind. Ein [!DNL Adobe Workfront] erstellt die Scorecards anhand der Empfehlungen von Portfolio-Managern.
+description: Eine Scorecard misst, wie gut ein Projekt den zuvor festgelegten Kriterien eines Portfolios entspricht. Eine Scorecard spiegelt oft die Mission, die Werte und die strategischen Ziele eines Unternehmens wider.Portfolio-Manager definieren in der Regel die Scorecard-Fragen und -Antworten, um sicherzustellen, dass sie bei der Priorisierung und Auswahl des Projekts aussagekräftig und wertvoll sind. Ein [!DNL Adobe Workfront]-Administrator erstellt die Scorecards auf der Grundlage der Empfehlungen von Portfolio-Managern.
 author: Alina
 feature: System Setup and Administration
 role: Admin
@@ -25,9 +25,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '847'
+source-wordcount: '868'
 ht-degree: 4%
 ---
 # Erstellen von Scorecards
@@ -47,7 +47,7 @@ Eine Scorecard misst, wie gut ein Projekt den zuvor festgelegten Kriterien eines
 
 Als Portfolio-Manager können Sie die Scorecard-Fragen und -Antworten definieren, um sicherzustellen, dass sie bei der Priorisierung und Auswahl des Projekts aussagekräftig und wertvoll sind.
 
-Als [!DNL Adobe Workfront] können Sie Scorecards auf der Grundlage der Empfehlungen von Portfolio-Managern erstellen.
+Als [!DNL Adobe Workfront]-Administrator können Sie Scorecards auf der Grundlage der Empfehlungen von Portfolio-Managern erstellen.
 
 Die für eine Scorecard ausgewählten Fragen und Antworten müssen quantifizierbar sein, damit ein Alignment-Wert zum Vergleich verschiedener Projekte bereitgestellt werden kann.
 
@@ -87,7 +87,7 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
 {{step-1-to-setup}}
 
-1. Klicken Sie **[!UICONTROL Scorecards]** und dann auf **[!UICONTROL Neue Scorecard]**.
+1. Klicken Sie auf **[!UICONTROL Scorecards]** und dann auf **[!UICONTROL Neue Scorecard]**.
 
    Das Feld **Neue Scorecard** wird geöffnet.
 
@@ -97,7 +97,7 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
    Der Name wird angezeigt, wenn Sie die Scorecard mit dem Projekt verknüpfen. Die Beschreibung wird neben dem Scorecard-Namen in der Scorecard-Liste angezeigt.
 
-1. Klicken Sie auf **[!UICONTROL Dropdown-Menü]** Frage hinzufügen“, um den Abschnitt [!UICONTROL Scorecard-]&quot; zu öffnen, und geben Sie dann die folgenden Informationen für Ihre Frage an:
+1. Klicken Sie auf das Dropdown-Menü **[!UICONTROL Frage hinzufügen]**, um den Abschnitt [!UICONTROL Scorecard-Frage] zu öffnen, und geben Sie dann die folgenden Informationen für Ihre Frage an:
 
    <table style="table-layout:auto"> 
     <col> 
@@ -113,17 +113,17 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Negative Punkte]</td> 
-      <td>Wählen Sie diese Option, um anzugeben, dass [!DNL Workfront] von der Gesamtzahl der möglichen Punkte subtrahieren soll. Negative Scores können nicht zu den maximal möglichen Punkten einer Scorecard hinzugefügt werden.</td> 
+      <td>Select : Diese Option gibt an, dass [!DNL Workfront] von der Gesamtzahl der möglichen Punkte subtrahieren soll. Negative Scores können nicht zu den maximal möglichen Punkten einer Scorecard hinzugefügt werden.</td> 
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Anzeigetyp]</td> 
-      <td>Wählen Sie <strong>[!UICONTROL Value(0-100)]</strong>, wenn Sie ein numerisches Feld in der Scorecard anzeigen möchten, in dem Benutzer einen beliebigen Wert zwischen 0-100 angeben können.<p>Oder wählen Sie <strong>[!UICONTROL Dropdown]</strong> oder <strong>[!UICONTROL Optionsschaltflächen]</strong> aus, um eine Antwort zu erstellen, die Benutzer mithilfe dieses Steuerelements angeben können. Klicken Sie auf <strong>[!UICONTROL Antwort hinzufügen]</strong> und geben Sie dann die <strong>[!UICONTROL Value]</strong> in Prozentpunkten für diese Antwort ein, falls sie erfüllt ist. Wenn Sie 100 % auswählen, wird die Anzahl der für diese Frage zugewiesenen Punkte vollständig erreicht. Wenn Sie angeben möchten, dass diese Antwort nur einen Teil der gesamten Punktzahl für diese Frage enthält, wählen Sie einen niedrigeren Prozentwert aus. Wenn Ihre Frage beispielsweise mit 10 Punkten bewertet wird und Sie möchten, dass diese Antwort 5 dieser Punkte enthält, wählen Sie 50 % für Ihren Wert.</p>
-      <p>Wählen Sie <strong>[!UICONTROL Default]</strong>, wenn Sie angeben möchten, dass dies die Standardantwort ist.</strong></p>
+      <td>Select <strong>[!UICONTROL Value(0-100)]</strong>, wenn Sie ein numerisches Feld in der Scorecard anzeigen möchten, in dem Benutzerinnen und Benutzer einen beliebigen Wert zwischen 0-100 angeben können.<p>Oder wählen Sie <strong>[!UICONTROL Dropdown]</strong> oder <strong>[!UICONTROL Optionsschaltflächen]</strong> aus, um eine Antwort zu erstellen, die Benutzer mithilfe dieses Steuerelements angeben können. Klicken Sie auf <strong>[!UICONTROL Antwort hinzufügen]</strong> und geben Sie dann <strong>[!UICONTROL Wert]</strong> in Prozentpunkten für diese Antwort ein, falls sie erfüllt ist. Wenn Sie 100 % auswählen, wird die Anzahl der für diese Frage zugewiesenen Punkte vollständig erreicht. Wenn Sie angeben möchten, dass diese Antwort nur einen Teil der gesamten Punktzahl für diese Frage enthält, wählen Sie einen niedrigeren Prozentwert aus. Wenn Ihre Frage beispielsweise mit 10 Punkten bewertet wird und Sie möchten, dass diese Antwort 5 dieser Punkte enthält, wählen Sie 50 % für Ihren Wert.</p>
+      <p>Select <strong>[!UICONTROL Standard]</strong>, wenn Sie angeben möchten, dass diese Antwort die Standardantwort ist.</strong></p>
      </tr> 
     </tbody> 
    </table>
 
-1. Klicken Sie **[!UICONTROL Frage hinzufügen]**, um Ihrer Scorecard weitere Fragen und Antworten hinzuzufügen, indem Sie die gleichen Schritte ausführen.
+1. Klicken Sie auf **[!UICONTROL Frage hinzufügen]**, um Ihrer Scorecard weitere Fragen und Antworten hinzuzufügen, indem Sie die gleichen Schritte ausführen.
 
    >[!NOTE]
    >
@@ -134,9 +134,9 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
    Dadurch wird die Scorecard erstellt und Projektmanager können sie jetzt an ihren Projekt-Business-Case anhängen.
 
 
-1. <span class="preview">(Optional) Um eine Scorecard zu bearbeiten, wählen Sie sie in der Liste der Scorecards aus und klicken Sie dann **Bearbeiten** ![Scorecard bearbeiten](assets/edit-scorecard-icon.png) unten in der Liste. </span>
+1. <span class="preview">(Optional) Um eine Scorecard zu bearbeiten, wählen Sie sie in der Liste der Scorecards aus und klicken Sie dann unten auf **Bearbeiten** ![Scorecard bearbeiten](assets/edit-scorecard-icon.png). </span>
 
-1. <span class="preview">(Optional) Um eine Scorecard zu löschen, wählen Sie sie in der Liste der Scorecards aus und klicken Sie dann **Löschen** ![Scorecard löschen](assets/delete-scorecard-icon.png) am Ende der Liste. </span>
+1. <span class="preview">(Optional) Um eine Scorecard zu löschen, wählen Sie sie in der Liste der Scorecards aus und klicken Sie dann unten auf **Löschen** ![Scorecard löschen](assets/delete-scorecard-icon.png). </span>
 
 ## Kopieren einer vorhandenen Scorecard
 
@@ -144,10 +144,10 @@ Sie können eine Scorecard durch Kopieren und Bearbeiten einer vorhandenen Score
 
 {{step-1-to-setup}}
 
-1. Klicken Sie **[!UICONTROL linken]** auf „Scorecards“.
-1. Wählen Sie eine Scorecard in der Liste aus und klicken Sie dann oben **der Scorecard** Liste <span class="preview"> **auf das Symbol &quot;** kopieren![Scorecard kopieren](assets/copy-scorecard-icon.png) am unteren Rand der Liste</span>.
+1. Klicken Sie im linken Bedienfeld auf **[!UICONTROL Scorecards]**.
+1. Select eine Scorecard in der Liste, und klicken Sie dann oben in der Scorecard-Liste auf <span class="preview"> **Kopieren** oder unten in der Liste auf **Scorecard-Symbol** ![Kopieren](assets/copy-scorecard-icon.png).</span>
 
-   Das Scorecard **Feld „Kopieren** wird geöffnet.
+   Das Scorecard-Feld **Kopieren** wird geöffnet.
 
    ![Scorecard-Feld kopieren](assets/copy-scorecard-box.png)
 
@@ -160,14 +160,15 @@ Sie können eine Scorecard durch Kopieren und Bearbeiten einer vorhandenen Score
    * **Scorecard**: Aktualisieren Sie den Namen der Scorecard.  Standardmäßig wird der Name automatisch im folgenden Format aktualisiert:
 
      `Original scorecard name (Copy)`
-   * **Beschreibung**: Geben Sie zusätzliche Informationen zur Scorecard ein.
+   * **Beschreibung**: Geben Sie zusätzliche Informationen über die Scorecard ein.
 1. Klicken Sie auf **Speichern**.
 
    Dadurch wird eine neue Scorecard mit denselben Informationen wie bei der ursprünglichen Scorecard erstellt. Projektmanager können ihn jetzt ihrem Projekt-Business-Case zuordnen.
+1. (Optional) Klicken Sie auf **Exportieren** und wählen Sie dann **CSV** oder **XLSX**, um eine Liste von Scorecards in eine kommagetrennte oder Excel-Datei zu exportieren.
 
 ## Scorecard auf ein Projekt anwenden
 
-Ein Benutzer mit [!UICONTROL Verwalten]-Berechtigungen für ein Projekt kann eine Scorecard auf ein Projekt anwenden, nachdem die Scorecard vom [!DNL Workfront]-Administrator erstellt wurde.
+Ein Benutzer mit [!UICONTROL Verwaltungsberechtigungen] für ein Projekt kann eine Scorecard auf ein Projekt anwenden, nachdem die Scorecard vom [!DNL Workfront]-Administrator erstellt wurde.
 
 Eine Scorecard wird einem Projekt beim Erstellen eines Business Case für das Projekt hinzugefügt. Weitere Informationen zum Hinzufügen einer Scorecard zu einem Projekt finden Sie unter [Anwenden einer Scorecard auf ein Projekt und Generieren eines Ausrichtungswerts](../../../manage-work/projects/define-a-business-case/apply-scorecard-to-project-to-generate-alignment-score.md).
 

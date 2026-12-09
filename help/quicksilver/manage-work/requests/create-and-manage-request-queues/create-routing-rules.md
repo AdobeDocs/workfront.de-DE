@@ -30,7 +30,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: cda89e85b94d1669e33aa572dfd21cd9e594def9
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
 source-wordcount: '553'
 ht-degree: 7%
@@ -80,8 +80,8 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 ## Erstellen einer Routingregel
 
 1. Gehen Sie zu dem Projekt, dem Sie Routing-Regeln für Ihre Anfragen hinzufügen möchten.
-1. Klicken Sie **linken** auf „Routing-Regeln“.
-1. Klicken Sie **Neue Routingregel**, um die neue Regel hinzuzufügen. Das Feld **Neue Routingregel** wird geöffnet.
+1. Klicken Sie im linken Bedienfeld auf **Routingregeln**.
+1. Klicken Sie auf **Neue Routingregel**, um die neue Regel hinzuzufügen. Das Feld **Neue Routingregel** wird geöffnet.
 
    ![Neues Routingregel-Feld](assets/new-routing-rule-box.png)
 
@@ -130,7 +130,7 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
 1. Klicken Sie auf **Speichern**.
 
-   Dieser Prozess definiert nur die Routingregel. Um sicherzustellen, dass das Problem beim Senden an die Anfrage-Warteschlange weitergeleitet wird, müssen Sie die Routing-Regel auf der Registerkarte **Warteschlangendetails** unter **Standardroute** auswählen.
+   Dieser Prozess definiert nur die Routingregel. Um sicherzustellen, dass das Problem weitergeleitet wird, wenn es an die Anfrage-Warteschlange gesendet wird, müssen Sie die Routing-Regel auf der Registerkarte **Warteschlangendetails** unter **Standardroute** auswählen.
 
    Um eine vorhandene Routingregel zu bearbeiten, klicken Sie in eine beliebige Zelle, um Informationen hinzuzufügen oder zu ändern. Die Routingregel wird automatisch aktualisiert.
    Die Liste der Routing-Regeln ist eine erweiterte Liste und kann andere Funktionen als andere Listen in Workfront haben. Weitere Informationen zu erweiterten Listen finden Sie unter [Verwenden erweiterter Listen](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).

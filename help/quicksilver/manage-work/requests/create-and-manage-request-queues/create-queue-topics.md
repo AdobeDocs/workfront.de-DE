@@ -35,9 +35,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 00c44bda4c719c94bd974cca133a0d8faf47612a
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '991'
+source-wordcount: '1012'
 ht-degree: 6%
 ---
 # Erstellen von Warteschlangenthemen
@@ -119,7 +119,7 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 1. Erstellen Sie eine Routingregel, eine Themengruppe und ein benutzerdefiniertes Formular, wenn Sie sie mit Ihrem Warteschlangenthema verknüpfen möchten.\
    Weitere Informationen zum Erstellen von Routing-Regeln, Themengruppen oder benutzerdefinierten Formularen finden Sie in den folgenden Artikeln:
 
-   * [Routing-Regeln erstellen](../../../manage-work/requests/create-and-manage-request-queues/create-routing-rules.md)
+   * [Routingregeln erstellen](../../../manage-work/requests/create-and-manage-request-queues/create-routing-rules.md)
    * [Themengruppen erstellen](../../../manage-work/requests/create-and-manage-request-queues/create-topic-groups.md)
    * [Erstellen eines benutzerdefinierten Formulars](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)
 
@@ -134,9 +134,9 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
    Informationen zum Erstellen von Themengruppen finden Sie unter [Themengruppen erstellen](../../../manage-work/requests/create-and-manage-request-queues/create-topic-groups.md).
 
-1. Klicken Sie **linken Bedienfeld** Warteschlangenthemen“.
-1. Klicken Sie **Neues Warteschlangen-Thema**.
-1. Geben Sie im **Neues Warteschlangenthema** Folgendes ein:
+1. Klicken Sie im linken Bedienfeld auf **Warteschlangenthemen**.
+1. Klicken Sie auf **Neues Warteschlangen-Thema**.
+1. Geben Sie im Formular **Neues Warteschlangen-Thema** Folgendes ein:
 
    <table style="table-layout:auto"> 
     <col> 
@@ -152,17 +152,17 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Zu Themengruppe hinzufügen</strong> </td> 
-      <td> Wenn keine Themengruppen im Projekt vorhanden sind, wird der Name des Projekts standardmäßig als Themengruppe verwendet.<br>Wenn Sie von hier aus zusätzliche Themengruppen erstellen möchten, wählen Sie <strong>Neue Themengruppe erstellen</strong> aus dem Dropdown-Menü aus.<br><img src="assets/create-new-topic-group-within-queue-topic.png" alt="create_new_topic_group_within_queue_topic.png" style="width: 350;height: 203;"></td> 
+      <td> Wenn im Projekt keine Themengruppen vorhanden sind, wird der Name des Projekts standardmäßig als Themengruppe verwendet.<br>Wenn Sie von hier aus zusätzliche Themengruppen erstellen möchten, wählen Sie <strong>Neue Themengruppe erstellen</strong> aus dem Dropdown-Menü aus.<br><img src="assets/create-new-topic-group-within-queue-topic.png" alt="create_new_topic_group_within_queue_topic.png" style="width: 350;height: 203;"></td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Benutzerdefinierte Formulare</strong> </td> 
-      <td>Wählen Sie alle benutzerdefinierten Formulare aus, die Sie mit dem Warteschlangenthema verknüpfen möchten. Sie müssen benutzerdefinierte Formulare für Probleme erstellen, bevor Sie sie mit Warteschlangenthemen verknüpfen können. Informationen zum Erstellen benutzerdefinierter Formulare finden Sie unter <a href="/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md">Erstellen eines benutzerdefinierten Formulars</a>.</td> 
+      <td>Select : Alle benutzerdefinierten Formulare, die Sie mit dem Warteschlangenthema verknüpfen möchten. Sie müssen benutzerdefinierte Formulare für Probleme erstellen, bevor Sie sie mit Warteschlangenthemen verknüpfen können. Informationen zum Erstellen benutzerdefinierter Formulare finden Sie unter <a href="/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md">Erstellen eines benutzerdefinierten Formulars</a>.</td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Standardgenehmigung</strong></td> 
       <td> <p>Verknüpfen Sie einen Genehmigungsprozess mit diesem Warteschlangenthema. In diesem Dropdown-Menü werden nur Problemgenehmigungsprozesse angezeigt. Alle an diese Warteschlange gesendeten Probleme werden mit diesem Genehmigungsprozess verknüpft. Ihr Adobe Workfront-Administrator muss Genehmigungsprozesse auf Systemebene definieren, bevor Sie sie mit Warteschlangenthemen verknüpfen können. <span>Benutzende mit administrativem Zugriff auf Genehmigungsprozesse können auch gruppenspezifische Genehmigungsprozesse erstellen.</span> Weitere Informationen zum Erstellen von Genehmigungsprozessen finden Sie unter <a href="../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-approval-processes.md" class="MCXref xref">Erstellen eines Genehmigungsprozesses für Arbeitselemente</a>.<br></p> 
        <div> 
-        <p>Wichtig: Wenn sich die Gruppe des Projekts ändert, wird der gruppenspezifische Genehmigungsprozess, der mit vorhandenen Problemen verbunden ist, zu einem einmaligen Genehmigungsprozess. Weitere Informationen darüber, wie sich Änderungen an der Projektgruppe oder Änderungen im Genehmigungsprozess auf die Genehmigungseinstellungen auswirken, finden Sie unter <a href="../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/how-changes-affect-group-approvals.md" class="MCXref xref">Wie sich Änderungen an Gruppen- und Genehmigungsprozessen auf zugewiesene Genehmigungsprozesse auswirken</a>.</p> 
+        <p>Wichtig: Wenn sich die Gruppe des Projekts ändert, wird der gruppenspezifische Genehmigungsprozess, der mit vorhandenen Problemen verbunden ist, zu einem einmaligen Genehmigungsprozess. Weitere Informationen darüber, wie sich Änderungen an der Gruppe des Projekts oder Änderungen im Genehmigungsprozess auf die Genehmigungseinstellungen auswirken, finden Sie unter <a href="../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/how-changes-affect-group-approvals.md" class="MCXref xref">Auswirkungen von Änderungen an Gruppen- und Genehmigungsprozessen auf zugewiesene Genehmigungsprozesse</a>.</p> 
         <p>Beachten Sie beim Hinzufügen von Genehmigungsprozessen zu Warteschlangenthemen Folgendes: </p> 
         <ul style="list-style-type: circle;"> 
          <li>In der Liste werden nur aktive Genehmigungsprozesse angezeigt. </li> 
@@ -179,10 +179,10 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
       <td>Geben Sie die Routingregel an, die Sie mit dem Warteschlangenthema verknüpfen möchten. Sie müssen die Routingregel erstellen, bevor Sie sie an ein Warteschlangenthema anhängen können. Weitere Informationen finden Sie unter <a href="../../../manage-work/requests/create-and-manage-request-queues/create-routing-rules.md">Routing-Regeln erstellen</a>. </td> 
      </tr> 
      <tr> 
-      <td role="rowheader"><strong>Anforderungstypen</strong> </td> 
+      <td role="rowheader"><strong>Anfragetypen</strong> </td> 
       <td> <p>Wählen Sie aus, welche Art von Anfragen dieses Warteschlangenthema speichert. Die sichtbaren Optionen werden auf der Registerkarte <strong>Warteschlangendetails</strong> des Projekts festgelegt. Dies ist ein Pflichtfeld. </p> 
        <p><b>HINWEIS</b>:</p>
-      <p>Typen werden nur dann als Auswahl im Bereich Anfragen angezeigt, wenn der Anfragetyp sowohl auf den Seiten Warteschlangendetails als auch auf den Seiten Warteschlangenthema ausgewählt ist. Informationen zum Einrichten des Bereichs „Warteschlangendetails“ eines Projekts finden Sie unter <a href="../../../manage-work/requests/create-and-manage-request-queues/create-request-queue.md" class="MCXref xref">Erstellen einer Anfrage-Warteschlange</a>. </p> <p>Wählen Sie aus den folgenden Typen:</p> 
+      <p>Typen werden nur dann als Auswahl im Bereich Anfragen angezeigt, wenn der Anfragetyp sowohl auf den Seiten Warteschlangendetails als auch auf den Seiten Warteschlangenthema ausgewählt ist. Informationen zum Einrichten des Bereichs „Warteschlangendetails“ eines Projekts finden Sie unter <a href="../../../manage-work/requests/create-and-manage-request-queues/create-request-queue.md" class="MCXref xref">Erstellen einer Anfrage-Warteschlange</a>. </p> <p>Select von den folgenden Typen:</p> 
        <ul> 
         <li>Fehlerbericht</li> 
         <li>Änderungsanforderung</li> 
@@ -197,14 +197,18 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
 1. Klicken Sie auf **Speichern**.\
    Das Warteschlangenthema kann jetzt verwendet werden und wird im Bereich Anfragen von Workfront angezeigt, nachdem eine Anfrage-Warteschlange und eine Themengruppe ausgewählt wurden.
+1. (Optional) Klicken Sie in einer Liste mit Warteschlangenthemen auf **Exportieren**, um die Liste in eine der folgenden Dateien zu exportieren:
+
+   * CSV
+   * XLSX
 
 ## Warteschlangenthema bearbeiten
 
 So bearbeiten Sie ein vorhandenes Warteschlangenthema:
 
 1. Gehen Sie zu dem Projekt oder der Vorlage, das bzw. die das Warteschlangenthema enthält, das bzw. die Sie bearbeiten möchten.
-1. Klicken Sie **linken Bedienfeld** Warteschlangenthemen“.
-1. Aktivieren Sie das Kontrollkästchen neben dem Warteschlangenthema, das Sie bearbeiten möchten, und klicken Sie **der blauen Aktionsleiste am unteren Bildschirmrand auf** Bearbeiten“.
+1. Klicken Sie im linken Bedienfeld auf **Warteschlangenthemen**.
+1. Aktivieren Sie in Select das Kontrollkästchen neben dem Warteschlangenthema, das Sie bearbeiten möchten, und klicken Sie in der blauen Aktionsleiste am unteren Bildschirmrand auf **Bearbeiten**.
 
 Informationen zu den verfügbaren Bearbeitungsoptionen finden Sie unter [Warteschlangenthema erstellen](#create-a-queue-topic) in diesem Artikel.
 
@@ -213,7 +217,7 @@ Informationen zu den verfügbaren Bearbeitungsoptionen finden Sie unter [Wartesc
 Sie können ein oder mehrere Warteschlangenthemen gleichzeitig löschen.
 
 1. Gehen Sie zu dem Projekt oder der Vorlage, das/die das Warteschlangenthema enthält, das/die Sie löschen möchten.
-1. Klicken Sie **linken Bedienfeld** Warteschlangenthemen“.
+1. Klicken Sie im linken Bedienfeld auf **Warteschlangenthemen**.
 1. Klicken Sie auf das Kästchen neben dem Namen jedes Warteschlangen-Themas, das Sie löschen möchten. Im Feld wird ein Häkchen angezeigt.
-1. Klicken **unten** Bildschirm in der Aktionsleiste auf „Löschen“.
+1. Klicken Sie unten im Bildschirm in der Aktionsleiste auf **Löschen**.
 

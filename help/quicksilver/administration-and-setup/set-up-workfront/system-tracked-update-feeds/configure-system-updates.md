@@ -3,7 +3,7 @@ user-type: administrator
 product-area: system-administration;setup
 navigation-topic: system-tracked-update-feeds
 title: Systemaktualisierungen konfigurieren
-description: Workfront generiert automatische Systemaktualisierungen im Bereich [!UICONTROL Updates“ eines &#x200B;], um die Änderungen aufzuzeichnen, die Benutzende am Objekt vornehmen. Als [!DNL Workfront] können Sie konfigurieren, welche Objektfelder und Aktionen verfolgt [!DNL Workfront], um Systemaktualisierungen aufzuzeichnen.
+description: Workfront generiert automatische Systemaktualisierungen im Bereich [!UICONTROL Aktualisierungen] eines Objekts, um die Änderungen aufzuzeichnen, die Benutzende am Objekt durchführen. Als [!DNL Workfront]-Administrator können Sie konfigurieren, welche Objektfelder und Aktionen [!DNL Workfront] verfolgt, um Systemaktualisierungen aufzuzeichnen.
 author: Alina
 feature: System Setup and Administration
 role: Admin
@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '1032'
+source-wordcount: '1036'
 ht-degree: 9%
 ---
 # Konfigurieren von Systemaktualisierungen
@@ -42,7 +42,7 @@ ht-degree: 9%
 
 <span class="preview">Informationen zu Schnellversionen finden Sie unter [Aktivieren oder Deaktivieren von Schnellversionen für Ihre Organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
 
-[!DNL Adobe Workfront] generiert automatische Systemaktualisierungen im Bereich [!UICONTROL Updates“ eines &#x200B;], um die folgenden Ereignisse aufzuzeichnen:
+[!DNL Adobe Workfront] generiert automatische Systemaktualisierungen im Bereich [!UICONTROL Aktualisierungen] eines Objekts, um die folgenden Ereignisse aufzuzeichnen:
 
 * Änderungen, die Benutzer in einem Objektfeld vornehmen
 * Aktionen, die Benutzer für ein Objekt ausführen
@@ -53,11 +53,11 @@ Diese Systemaktualisierungen enthalten die folgenden Informationen:
 * Der Name des Benutzers, der die Änderung vorgenommen hat
 * Uhrzeit und Datum der Änderung
 
-Weitere Informationen zu Systemaktualisierungen finden Sie unter [System-getrackte Aktualisierungen](../system-tracked-update-feeds/system-tracked-update-feeds.md).
+Weitere Informationen zu Systemaktualisierungen finden Sie unter [Vom System verfolgte Aktualisierungen](../system-tracked-update-feeds/system-tracked-update-feeds.md).
 
-Als [!DNL Workfront] können Sie konfigurieren, welche Objektfelder und Aktionen verfolgt [!DNL Workfront], um Systemaktualisierungen aufzuzeichnen.
+Als [!DNL Workfront]-Administrator können Sie konfigurieren, welche Objektfelder und Aktionen [!DNL Workfront] verfolgt, um Systemaktualisierungen aufzuzeichnen.
 
-Sie könnten beispielsweise alle Änderungen nachverfolgen [!DNL Workfront], die Benutzer an den Namen von Problemen im gesamten System vornehmen. Jede Änderung des Problemnamens wird dann als Systemaktualisierung im Bereich [!UICONTROL Updates] des Problems angezeigt.
+Beispielsweise könnten Sie [!DNL Workfront] veranlassen, alle Änderungen zu verfolgen, die Benutzer an den Namen von Problemen im gesamten System vornehmen. Jede Änderung des Problemnamens wird dann als Systemaktualisierung im Bereich [!UICONTROL Aktualisierungen] des Problems angezeigt.
 
 ## Zugriffsanforderungen
 
@@ -113,39 +113,39 @@ Old:
 </table>
 -->
 
-## Bestimmen, welche Felder [!DNL Workfront] für einen Objekttyp nachverfolgt
+## Bestimmen, welche Felder [!DNL Workfront] für einen Objekttyp nachverfolgen
 
-Sie können bestimmen, welche Informationen [!DNL Workfront] nachverfolgt, wenn Benutzende in der gesamten [!DNL Workfront] Informationen ändern, die einem bestimmten Objekttyp zugeordnet sind. Dies geschieht durch Hinzufügen oder Entfernen der Felder, die für diesen Objekttyp nachverfolgt werden [!DNL Workfront].
-
->[!NOTE]
->
->* [!DNL Workfront] können Aktualisierungen über berechnete benutzerdefinierte Felder nicht verfolgen und aufzeichnen.
->* Sie können die Systemaktualisierung für Projekte, Aufgaben, Probleme, Portfolios, Programme und Benutzer anpassen. Sie können die Systemaktualisierung für Vorlagen, Dokumente oder Arbeitszeittabellen nicht anpassen, [!DNL Workfront] zeichnet jedoch Systemaktualisierungen für diese Objekte auf.
->
-
-
-### Felder hinzufügen, die verfolgt werden [!DNL Workfront] {#add-fields-you-want-workfront-to-track}
-
-Sie können Felder hinzufügen, die [!DNL Workfront] für einen bestimmten Objekttyp in der gesamten [!DNL Workfront] nachverfolgen möchten. Wenn Benutzende Informationen in diesem Feld ändern, zeichnet [!DNL Workfront] Informationen über die Änderung als Systemaktualisierung im Bereich [!UICONTROL Updates] für das Objekt auf.
+Sie können bestimmen, welche Informationen [!DNL Workfront] nachverfolgt, wenn Benutzende in der gesamten [!DNL Workfront]-Benutzeroberfläche Informationen ändern, die einem bestimmten Objekttyp zugeordnet sind. Dies geschieht durch Hinzufügen oder Entfernen der Felder, die [!DNL Workfront] für diesen Objekttyp verfolgen soll.
 
 >[!NOTE]
 >
->Sie können bis zu 300 integrierte und benutzerdefinierte Felder in den Aktualisierungs-Feeds verfolgen. Wenn Sie die maximale Anzahl von Feldern verfolgen und zusätzliche Felder verfolgen möchten, die nicht auf der Unterregisterkarte [!UICONTROL Alle Felder] angezeigt werden, müssen Sie zunächst einige der verfolgten Felder entfernen, um neue Felder zu verfolgen. Weitere Informationen zum Entfernen von Feldern aus den Aktualisierungsfeldern finden Sie unter [Entfernen von Feldern, die nicht verfolgt werden sollen](#remove-fields-you-don-t-want-tracked).
+>* [!DNL Workfront] kann Aktualisierungen zu berechneten benutzerdefinierten Feldern nicht verfolgen und aufzeichnen.
+>* Sie können die Systemaktualisierung für Projekte, Aufgaben, Probleme, Portfolios, Programme und Benutzer anpassen. Sie können die Systemaktualisierung für Vorlagen, Dokumente oder Arbeitszeittabellen nicht anpassen, aber [!DNL Workfront] zeichnet Systemaktualisierungen für diese Objekte auf.
+>
+
+
+### Felder hinzufügen, die [!DNL Workfront] verfolgen soll {#add-fields-you-want-workfront-to-track}
+
+Sie können Felder hinzufügen, die [!DNL Workfront] für einen bestimmten Objekttyp in der gesamten [!DNL Workfront]-Benutzeroberfläche verfolgen soll. Wenn Benutzende Informationen in diesem Feld ändern, zeichnet [!DNL Workfront] Informationen über die Änderung als Systemaktualisierung im Bereich [!UICONTROL Aktualisierungen] für das Objekt auf.
+
+>[!NOTE]
+>
+>Sie können bis zu 300 integrierte und benutzerdefinierte Felder in den Aktualisierungs-Feeds verfolgen. Wenn Sie die maximale Anzahl von Feldern nachverfolgen und zusätzliche Felder nachverfolgen möchten, die nicht in der Unterregisterkarte [!UICONTROL Alle Felder] angezeigt werden, müssen Sie zunächst einige der nachverfolgten Felder entfernen, um neue Felder nachverfolgen zu können. Weitere Informationen zum Entfernen von Feldern aus den Aktualisierungsfeldern finden Sie unter [Entfernen von Feldern, die nicht verfolgt werden sollen](#remove-fields-you-don-t-want-tracked).
 
 {{step-1-to-setup}}
 
 1. Klicken Sie im Bedienfeld links auf **[!UICONTROL Schnittstelle]** und dann auf **[!UICONTROL Feeds aktualisieren]**.
-1. (Optional) Klicken Sie auf der Registerkarte **Nachverfolgte Felder** auf eine der folgenden Unterregisterkarten, je nachdem, welche Feldtypen Sie im Aktualisierungsfeed nachverfolgen möchten:
+1. (Optional) Wählen Sie auf der Registerkarte **Nachverfolgte Felder** je nachdem, welche Feldtypen Sie im Aktualisierungs-Feed nachverfolgen möchten, im Dropdown-Menü eine der folgenden Optionen aus:
 
+   * **Alle Felder**: Zeigt eine Liste der integrierten und benutzerdefinierten Felder an.
    * **Integrierte Felder**: Zeigt eine Liste der integrierten Felder an.
    * **Benutzerdefinierte Felder**: Zeigt eine Liste der benutzerdefinierten Felder an. Sie müssen die benutzerdefinierten Felder erstellen, bevor sie in der Liste verfügbar sind.
-   * **Alle Felder**: Zeigt eine Liste der integrierten und benutzerdefinierten Felder an.
 
-1. Klicken Sie **[!UICONTROL Felder hinzufügen]** und wählen Sie dann aus der Dropdown-Liste das Objekt aus, das verfolgt werden soll.
+1. Klicken Sie auf **[!UICONTROL Felder hinzufügen]** und wählen Sie dann aus der Dropdown-Liste das Objekt aus, das verfolgt werden soll.
 
    Die manuelle Auswahl von Feldern ist nicht für alle Objekte verfügbar, die einen Bereich „Aktualisierungen“ aufweisen.
 
-   Auswahl aus Feldern für die folgenden Objekte:
+   Select aus -Feldern für die folgenden Objekte:
 
    * Projekt
    * Aufgabe
@@ -155,41 +155,41 @@ Sie können Felder hinzufügen, die [!DNL Workfront] für einen bestimmten Objek
    * Benutzerin oder Benutzer
 
    Das Feld **Felder hinzufügen** wird für jedes ausgewählte Objekt geöffnet.
-1. Beginnen Sie im Feld **Felder hinzufügen** entweder mit der Eingabe eines integrierten (standardmäßigen) Felds oder eines benutzerdefinierten Felds für das Objekt und wählen Sie es aus, wenn es in der Liste angezeigt wird.
+1. Beginnen Sie im Feld **Felder hinzufügen** mit der Eingabe eines integrierten (standardmäßigen) Felds oder eines benutzerdefinierten Felds für das Objekt und wählen Sie es aus, wenn es in der Liste angezeigt wird.
 
    >[!NOTE]
    >
-   >Wenn [!DNL Workfront] das Feld bereits nachverfolgt, können Sie es nicht ein zweites Mal aus der Liste hinzufügen.
+   >Wenn [!DNL Workfront] das Feld bereits nachverfolgt, kann es nicht ein zweites Mal aus der Liste hinzugefügt werden.
 
-1. Nachdem Sie alle Felder hinzugefügt haben, die Sie verfolgen [!DNL Workfront], klicken Sie auf **[!UICONTROL Hinzufügen]**.
-Die hinzugefügten integrierten Felder werden auf der Unterregisterkarte **[!UICONTROL Integrierte Felder]** und die benutzerdefinierten Felder werden auf der Unterregisterkarte **[!UICONTROL Benutzerdefinierte Felder]** angezeigt.
-Die Unterregisterkarte **[!UICONTROL Alle Felder]** zeigt sowohl die integrierten als auch die benutzerdefinierten Felder an, die [!DNL Workfront] nachverfolgt.
+1. Nachdem Sie alle Felder hinzugefügt haben, die [!DNL Workfront] verfolgen soll, klicken Sie auf **[!UICONTROL Hinzufügen]**.
+Die hinzugefügten integrierten Felder werden auf der Unterregisterkarte **[!UICONTROL Integrierte Felder]** und die benutzerdefinierten Felder auf der Unterregisterkarte **[!UICONTROL Benutzerdefinierte Felder]** angezeigt.
+Die Unterregisterkarte **[!UICONTROL Alle Felder]** zeigt sowohl die integrierten als auch die benutzerdefinierten Felder, die von [!DNL Workfront] verfolgt werden.
 
 ### Felder entfernen, die nicht verfolgt werden sollen {#remove-fields-you-don-t-want-tracked}
 
-Sie können Felder entfernen, die das System nicht für einen bestimmten Objekttyp über die [!DNL Workfront] nachverfolgen soll.
+Sie können Felder entfernen, die das System nicht für einen bestimmten Objekttyp über die gesamte [!DNL Workfront]-Benutzeroberfläche verfolgen soll.
 
 {{step-1-to-setup}}
 
-1. Klicken Sie **[!UICONTROL Schnittstelle]** und dann **[!UICONTROL Feeds aktualisieren]**.
+1. Klicken Sie auf **[!UICONTROL Schnittstelle]**, dann auf **[!UICONTROL Feeds aktualisieren]**.
 
-1. Wählen Sie auf **[!UICONTROL Registerkarte]** Getrackte Felder“ die Unterregisterkarte **[!UICONTROL Alle Felder]** aus. Sowohl die integrierten als auch die benutzerdefinierten Felder, die derzeit verfolgt werden, werden angezeigt.
+1. Wählen Sie auf der Registerkarte **[!UICONTROL Getrackte Felder]** die Unterregisterkarte **[!UICONTROL Alle Felder]** aus. Sowohl die integrierten als auch die benutzerdefinierten Felder, die derzeit verfolgt werden, werden angezeigt.
 
-1. Wählen Sie das Feld aus, das Sie mit dem Tracking stoppen möchten, und klicken Sie dann auf das Symbol **[!UICONTROL Entfernen]** (Symbol ![&#x200B; entfernen](assets/remove-icon.png).
+1. Select : Geben Sie das Feld an, dessen Tracking Sie stoppen möchten, und klicken Sie dann auf das Symbol **[!UICONTROL Entfernen]** ![Symbol entfernen](assets/remove-icon.png).
 
-1. Klicken Sie im angezeigten **[!UICONTROL Feld]** Feld entfernen“ zur Bestätigung auf **[!UICONTROL Ja,]** entfernen.
+1. Klicken Sie im angezeigten Feld **[!UICONTROL Feld]** „Entfernen“ auf **[!UICONTROL Ja, „Entfernen“]**, um zu bestätigen.
 
-   Aktualisierungen zu den zuvor verfolgten Feldern bleiben im Bereich [!UICONTROL Aktualisierungen] erhalten, in dem sie aufgezeichnet wurden.
+   Alle Aktualisierungen zu den zuvor verfolgten Feldern bleiben in dem Bereich [!UICONTROL Aktualisierungen] erhalten, in dem sie aufgezeichnet wurden.
 
 ## Bestimmen, welche Aktionen [!DNL Workfront] für einen Objekttyp nachverfolgt
 
-Sie können [!DNL Workfront] Aktionen verfolgen, die Benutzer für Objekte in der [!DNL Workfront] ausführen.
+Sie können festlegen, dass [!DNL Workfront] Aktionen verfolgt, die Benutzer für Objekte in der [!DNL Workfront]-Benutzeroberfläche ausführen.
 
-Sie können beispielsweise jedes Mal eine Aktualisierung aufzeichnen [!DNL Workfront], wenn ein Benutzer eine Zuweisung zu einer Aufgabe oder einem Problem ändert.
+Sie können beispielsweise [!DNL Workfront] jedes Mal eine Aktualisierung aufzeichnen lassen, wenn ein Benutzer eine Zuweisung zu einer Aufgabe oder einem Problem ändert.
 
-Die Änderung wird dann als Systemaktualisierung im Bereich [!UICONTROL Updates] für die Aufgabe oder das Problem angezeigt.
+Die Änderung wird dann als Systemaktualisierung im Bereich [!UICONTROL Aktualisierungen] für die Aufgabe oder das Problem angezeigt.
 
-Wenn Sie eine Aktion deaktivieren, werden alle zuvor aufgezeichneten Aktualisierungen zu dieser Aktion im Bereich [!UICONTROL Updates] beibehalten, in dem sie aufgezeichnet wurde. [!DNL Workfront] Beendet die Aufzeichnung neuer Aktualisierungen für die deaktivierte Aktion.
+Wenn Sie eine Aktion deaktivieren, werden alle zuvor aufgezeichneten Aktualisierungen zu dieser Aktion im Bereich [!UICONTROL Aktualisierungen] beibehalten, in dem sie aufgezeichnet wurde. [!DNL Workfront] stoppt die Aufzeichnung aller neuen Aktualisierungen für die deaktivierte Aktion.
 
 In der folgenden Tabelle werden die Aktionen beschrieben, die Sie für Objekte in [!DNL Workfront] nachverfolgen können:
 
@@ -258,15 +258,15 @@ In der folgenden Tabelle werden die Aktionen beschrieben, die Sie für Objekte i
  </tbody> 
 </table>
 
-So konfigurieren Sie, welche Aktionen Sie verfolgen [!DNL Workfront]:
+So konfigurieren Sie, welche Aktionen von [!DNL Workfront] verfolgt werden sollen:
 
 {{step-1-to-setup}}
 
-1. Klicken Sie **[!UICONTROL Schnittstelle]** und dann **[!UICONTROL Feeds aktualisieren]**.
+1. Klicken Sie auf **[!UICONTROL Schnittstelle]**, dann auf **[!UICONTROL Feeds aktualisieren]**.
 
-1. Klicken Sie auf **[!UICONTROL Registerkarte]** Aktionen“.
+1. Klicken Sie auf die Registerkarte **[!UICONTROL Aktionen]**.
 
-1. Aktivieren Sie das Kontrollkästchen einer Aktion, um sie zu aktivieren, oder deaktivieren Sie sie, um sie zu deaktivieren.
+1. Aktivieren Sie das Kontrollkästchen einer Aktion in Select, um sie zu aktivieren, oder deaktivieren Sie es, um sie zu deaktivieren.
 1. Klicken Sie auf **[!UICONTROL Speichern]**.
 
    <span class="preview">Die Schaltfläche **Speichern** wurde aus der Vorschau-Umgebung entfernt und die Änderungen werden automatisch gespeichert. </span>

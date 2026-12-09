@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c001918f8b5d59acee1211a5a655ac8b1a478744
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '559'
-ht-degree: 8%
+source-wordcount: '577'
+ht-degree: 9%
 ---
 # Layout-Vorlagen erstellen und verwalten
 
@@ -98,39 +98,43 @@ Weitere Informationen zu Layout-Vorlagen finden Sie unter [Layout-Vorlagen](../.
 
 {{step-1-to-setup}}
 
-1. Klicken Sie im linken Bereich auf **Schnittstelle** > **Layoutvorlagen**.
+1. Klicken Sie im linken Bedienfeld auf **Benutzeroberfläche** > **Layoutvorlagen**.
 
-1. Klicken Sie **Neue Layout-Vorlage**.
+1. Klicken Sie auf **Neue Layoutvorlage**.
 
    So bearbeiten Sie eine Layout-Vorlage:
 
    * Klicken Sie auf den Namen der Layout-Vorlage, die Sie ändern möchten, oder
    * <span class="preview">Aktivieren Sie das Kontrollkästchen neben der Layout-Vorlage in der Liste und klicken Sie auf **Bearbeiten** in der Aktionsleiste am unteren Bildschirmrand.</span>
 
-     Weitere Informationen zur Aktionsleiste und anderen Funktionen erweiterter Listen finden Sie unter [Verwenden erweiterter Listen](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
+     Informationen zur Aktionsleiste und anderen Funktionen der erweiterten Listen finden Sie unter [Verwenden der erweiterten Listen](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
 
-1. Wenn Sie eine neue Layout-Vorlage erstellen, geben Sie einen **Namen der Layout-Vorlage** und (optional) eine **Beschreibung** ein.
+1. Wenn Sie eine Layout-Vorlage erstellen, geben Sie einen **Namen der Layout-Vorlage** und (optional) eine **Beschreibung** dafür ein.
 
 1. Passen Sie Bereiche der Benutzeroberfläche an, wie in den folgenden Artikeln beschrieben:
 
    * [Anpassen des Hauptmenüs mithilfe einer Layout-Vorlage](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-main-menu.md)
    * [Anpassen des linken Bedienfelds mithilfe einer Layout-Vorlage](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-left-panel.md)
    * [Anpassen des Menüs Mehr mithilfe einer Layout-Vorlage](/help/quicksilver/administration-and-setup/customize-workfront/use-layout-templates/customize-more-menu.md)
-   * [Passen Sie angeheftete Seiten mithilfe einer Layout-Vorlage an](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-pinned-pages.md)
+   * [Angeheftete Seiten mithilfe einer Layout-Vorlage anpassen](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-pinned-pages.md)
    * [Anpassen der Detailansicht mithilfe einer Layout-Vorlage](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-details-view-layout-template.md)
    * [Anpassen des Panels „Zusammenfassung“ mithilfe einer Layout-Vorlage](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-home-summary-layout-template.md)
    * [Anpassen der Startseite mithilfe einer Layout-Vorlage](/help/quicksilver/administration-and-setup/customize-workfront/use-layout-templates/customize-new-home-layout-template.md)
    * [Anpassen der Landingpage mithilfe einer Layout-Vorlage](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-landing-page.md)
    * [Anpassen von Filtern, Ansichten und Gruppierungen mithilfe einer Layout-Vorlage](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-fvg-list-controls-layout-template.md)
    * [Anpassen der Terminologie der Benutzeroberfläche mithilfe einer Layout-Vorlage](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-terminology.md)
+1. (Optional) Klicken Sie auf Exportieren , um eine Liste der Layout-Vorlagen in eine Datei mit folgenden Formaten zu exportieren:
+
+   * CSV
+   * XLSX
 
 1. Testen Sie Ihre Layout-Vorlage weiter und stellen Sie sie den Benutzern zur Verfügung, wie in den folgenden Artikeln beschrieben:
 
-   * [Testen einer neuen Layout-Vorlage](../../../administration-and-setup/customize-workfront/use-layout-templates/test-a-layout-template.md)
-   * [Gewähren des administrativen Zugriffs für eine Layout-Vorlage](../../../administration-and-setup/customize-workfront/use-layout-templates/grant-admin-access-layout-template.md)
+   * [Neue Layoutvorlage testen](../../../administration-and-setup/customize-workfront/use-layout-templates/test-a-layout-template.md)
+   * [Administratorzugriff für eine Layout-Vorlage gewähren](../../../administration-and-setup/customize-workfront/use-layout-templates/grant-admin-access-layout-template.md)
    * [Zuweisen von Benutzern zu einer Layout-Vorlage](../../../administration-and-setup/customize-workfront/use-layout-templates/assign-users-to-layout-template.md)
 
 >[!TIP]
 >
->Sie können eine Layout-Vorlage auch erstellen, indem Sie sie kopieren und die kopierte Version ändern. Weitere Informationen finden Sie unter [Kopieren einer Layout-Vorlage](../../../administration-and-setup/customize-workfront/use-layout-templates/copy-a-layout-template.md).
+>Sie können eine Layout-Vorlage auch erstellen, indem Sie sie kopieren und die kopierte Version ändern. Weitere Informationen finden Sie unter [Layout-Vorlage kopieren](../../../administration-and-setup/customize-workfront/use-layout-templates/copy-a-layout-template.md).
 
