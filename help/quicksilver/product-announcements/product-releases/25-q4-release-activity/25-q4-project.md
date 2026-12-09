@@ -21,7 +21,7 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '321'
 ht-degree: 8%
@@ -30,7 +30,7 @@ ht-degree: 8%
 
 Auf dieser Seite werden die Projektverbesserungen beschrieben, die mit der Version vom vierten Quartal 2025 in der Vorschau-Umgebung vorgenommen wurden. Diese Verbesserungen werden wie angegeben in der Produktionsumgebung verfügbar gemacht.
 
-Eine Liste aller Änderungen, die zu diesem Zeitpunkt im vierten Quartal 2025-Versionszyklus verfügbar sind, finden Sie unter [Versionsübersicht für das vierte Quartal 2025](/help/quicksilver/product-announcements/product-releases/25-q4-release-activity/25-q4-release-overview.md).
+Eine Liste aller Änderungen, die zu diesem Zeitpunkt im vierten Quartal 2025-Versionszyklus verfügbar sind, finden Sie in der [Versionsübersicht für das vierte Quartal 2025](/help/quicksilver/product-announcements/product-releases/25-q4-release-activity/25-q4-release-overview.md).
 
 ## Neue Projektintegrität - Beta
 
@@ -43,7 +43,7 @@ Die neue Funktion „Projektdiagnose“ nutzt die Leistungsfähigkeit des KI-Ass
 
 Der KI-Assistent kann eine Bewertung des Projektzustands für ein Projekt, ein Programm und mehrere Projekte generieren.
 
-Weitere Informationen finden Sie unter [Projektdiagnose - Übersicht](/help/quicksilver/workfront-basics/ai-assistant/project-health-overview.md).
+Weitere Informationen finden Sie unter [Übersicht über die Projektintegrität](/help/quicksilver/ai-in-workfront/ai-assistant/project-health-overview.md).
 
 Diese Funktion befindet sich derzeit in der Betaphase.
 
@@ -74,7 +74,7 @@ For information and instructions about project intake forms, see [Create project
 
 Wir haben neue Ausdrücke mit der folgenden Verwendung zu Formelfeldern in Workfront Planning und zu berechneten benutzerdefinierten Feldern in Workfront hinzugefügt:
 
-* **REMOVEACCENTS(Zeichenfolge)**: Entfernt diakritische Zeichen aus allen Zeichen mit Akzenten in der Eingabezeichenfolge.
+* **REMOVEACCENTS(Zeichenfolge)**: Entfernt diakritische Zeichen aus allen akzentuierten Zeichen in der Eingabezeichenfolge.
 * **REPLACEPATTERN (Zeichenfolge, Muster, Ersatzzeichenfolge)**: Ersetzt die Übereinstimmungen des angegebenen Musters durch die Ersatzzeichenfolge.
 * **PASCAL(Zeichenfolge)**: Konvertiert die Eingabezeichenfolge in PascalCase, indem der erste Buchstabe eines jeden Worts großgeschrieben und alle Leerzeichen entfernt werden.
 
@@ -88,8 +88,8 @@ Weitere Informationen finden Sie unter [Übersicht über berechnete Datenausdrü
 >* Produktions-Schnellveröffentlichung: 11. September 2025
 >* Produktion für alle Kunden: 16. Oktober 2025
 
-Eine **Erweitert**-Schaltfläche ist jetzt für Zuweisungen in Listen verfügbar, sodass Sie schneller auf die Seite Erweiterte Zuweisungen zugreifen können. Das **Personen**-Symbol, um zu erweiterten Zuweisungen zu gelangen, ist auch für Zuweisungen in Listen verfügbar.
+Eine Schaltfläche **Erweitert** ist jetzt für Zuweisungen in Listen verfügbar, sodass Sie schneller auf die Seite „Erweiterte Zuweisungen“ zugreifen können. Das Symbol für **Personen**, über das Sie zu erweiterten Zuweisungen gelangen, ist auch für Zuweisungen in Listen verfügbar.
 
 Diese Änderung gilt sowohl für Aufgaben- als auch für Problemzuweisungen.
 
-Weitere Informationen finden Sie unter [Erstellen erweiterter Zuweisungen](/help/quicksilver/manage-work/tasks/assign-tasks/create-advanced-assignments.md).
+Weitere Informationen finden Sie unter [Erweiterte Zuweisungen erstellen](/help/quicksilver/manage-work/tasks/assign-tasks/create-advanced-assignments.md).

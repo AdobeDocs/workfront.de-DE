@@ -32,7 +32,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 95af5acdd910c0cbafd019dfe9f5397331d7370b
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1673'
 ht-degree: 12%
@@ -84,12 +84,12 @@ Weitere Details zu den Informationen in dieser Tabelle finden Sie unter [Zugriff
 
 {{step-1-to-setup}}
 
-1. Klicken **im linken** auf „Zugriffsebenen“.
-1. Wählen Sie die Zugriffsebene aus, die Sie kopieren und anpassen möchten, und klicken Sie dann auf das **Kopieren**-Symbol ![Kopieren](assets/copy-icon.png).
+1. Klicken Sie im linken Bedienfeld auf **Zugriffsebenen**.
+1. Select : Die Zugriffsebene, die Sie kopieren und anpassen möchten, und klicken Sie dann auf das Symbol **Kopieren** ![Symbol „Kopieren“](assets/copy-icon.png).
 
    ODER
 
-   Wenn Sie eine vorhandene Zugriffsebene bearbeiten, wählen Sie die Zugriffsebene aus, indem Sie auf das Kästchen links neben dieser Zugriffsebene und dann auf das Symbol **Bearbeiten** ![Bearbeiten](assets/edit-icon.png) klicken.
+   Wenn Sie eine vorhandene Zugriffsebene bearbeiten, wählen Sie die Zugriffsebene aus, indem Sie auf das Kästchen links neben dieser Zugriffsebene und dann auf das Symbol **Bearbeiten** ![Symbol bearbeiten](assets/edit-icon.png) klicken.
 
 1. Führen Sie im angezeigten Feld einen der folgenden Schritte aus, um mit der Konfiguration der benutzerdefinierten Zugriffsebene zu beginnen:
 
@@ -115,7 +115,7 @@ Weitere Details zu den Informationen in dieser Tabelle finden Sie unter [Zugriff
       <li>Mitwirkender oder Mitwirkende</li>
       <li>Keine</li>
      </ul> 
-      Weitere Informationen finden Sie unter <a href="/help/quicksilver/planning/access/access-overview.md">Zugriffsübersicht für Adobe Workfront Planning</a> 
+      Weitere Informationen finden Sie unter <a href="/help/quicksilver/planning/access/access-overview.md">Übersicht über den Zugriff auf Adobe Workfront Planning</a> 
       <p><b>WICHTIG</b></p>
       <p>Planning- und Workflow-Lizenzen arbeiten zusammen, um Benutzenden Zugriff auf Workfront zu gewähren. </p>
       <p>Sie können einer Benutzerin bzw. einem Benutzer unterschiedliche Stufen von Lizenztypen für Workflow- und Planning-Lizenzen zuweisen. Die Workflow-Lizenz darf jedoch nicht kleiner als die Planning-Lizenz sein. </p>
@@ -134,7 +134,7 @@ Weitere Details zu den Informationen in dieser Tabelle finden Sie unter [Zugriff
       <li>Leicht</li>
      </ul>
 
-   Weitere Informationen finden Sie unter <a href="/help/quicksilver/administration-and-setup/add-users/how-access-levels-work/licenses-overview.md" class="MCXref xref">Übersicht über neue Lizenzen</a> oder <a href="/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/wf-licenses.md">Überblick über Lizenzen</a>.
+   Weitere Informationen finden Sie unter <a href="/help/quicksilver/administration-and-setup/add-users/how-access-levels-work/licenses-overview.md" class="MCXref xref">Übersicht über neue Lizenzen</a> oder <a href="/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/wf-licenses.md">Übersicht über Lizenzen</a>.
 
 
 
@@ -144,7 +144,7 @@ Weitere Details zu den Informationen in dieser Tabelle finden Sie unter [Zugriff
    </table>
 
 
-1. (Bedingt) Wenn **Standard** oder **Plan** im Feld **Lizenztyp** ausgewählt ist, scrollen Sie zum Abschnitt **Administratorzugriff für zulassen** und wählen Sie Administratorzugriffsberechtigungen für diejenigen aus, die diese Zugriffsebene haben werden.
+1. (Bedingt) Wenn **Standard** oder **Plan** im Feld **Lizenztyp** ausgewählt ist, scrollen Sie zum Abschnitt **Administratorzugriff für** zulassen und wählen Sie Administratorzugriffsberechtigungen für diejenigen aus, die diese Zugriffsebene haben werden.
 
    <table style="table-layout:auto"> 
     <col> 
@@ -173,7 +173,7 @@ Weitere Details zu den Informationen in dieser Tabelle finden Sie unter [Zugriff
         <li>Ausgaben für von ihnen verwaltete Projekte, Aufgaben oder Probleme</li>
         <li>Ihre eigenen Kosten</li>
         <li>Die Ausgaben ihrer Untergebenen</li>
-       </ul><p><b>HINWEIS</b>: Dies ermöglicht es dem Benutzer nicht, neue Ausgabentypen zu erstellen.</p></td> 
+       </ul><p><b>HINWEIS</b>: Hiermit kann der Benutzer keine neuen Ausgabentypen erstellen.</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader">Meilensteine in meiner Gruppe</td> 
@@ -196,7 +196,7 @@ Weitere Details zu den Informationen in dieser Tabelle finden Sie unter [Zugriff
     </tbody> 
    </table>
 
-1. Klicken Sie **Zusätzliche Einschränkungen festlegen** und legen Sie dann eine der folgenden Einschränkungen für die Zugriffsebene fest.
+1. Klicken Sie auf **Zusätzliche Einschränkungen festlegen** und legen Sie dann eine der folgenden Einschränkungen für die Zugriffsebene fest.
 
    >[!IMPORTANT]
    >
@@ -224,7 +224,7 @@ Weitere Details zu den Informationen in dieser Tabelle finden Sie unter [Zugriff
      </tr> 
      <tr> 
       <td role="rowheader">Nur Firmen, Gruppen &amp; Teams anzeigen, der Sie angehören</td> 
-      <td>Ermöglicht Benutzenden, Elemente nur für Unternehmen, Gruppen und Teams anzuzeigen und freizugeben, denen sie angehören.<p><strong>HINWEIS</strong>: Benutzer mit Anforderer- oder Mitwirkerlizenzen können keine Unternehmen anzeigen, denen sie nicht angehören, selbst wenn diese Option aktiviert ist.</td> 
+      <td>Ermöglicht Benutzenden, Elemente nur für Unternehmen, Gruppen und Teams anzuzeigen und freizugeben, denen sie angehören.<p><strong>HINWEIS</strong>: Benutzer mit einer Anforderer- oder Mitwirkerlizenz können keine Unternehmen anzeigen, denen sie nicht angehören, selbst wenn diese Option aktiviert ist.</td> 
      </tr> 
      <tr> 
       <td role="rowheader">Anzeige von "Geplante Stunden" oder "Tatsächliche Stunden" nicht zulassen</td> 
@@ -238,9 +238,9 @@ Weitere Details zu den Informationen in dieser Tabelle finden Sie unter [Zugriff
    <tr>
       <td role="rowheader">CX-Coworker-Panel in Workfront deaktivieren</td> 
       <td>
-      <p>Wählen Sie diese Einstellung aus, um Benutzern den Zugriff auf das Bedienfeld „Mitarbeiter“ zu ermöglichen.</p> 
+      <p>Select verwendet diese Einstellung, um Benutzenden den Zugriff auf das Bedienfeld „Mitarbeiter“ zu ermöglichen.</p> 
       <p>Dies ist standardmäßig ausgewählt.</p>
-      <p>Weitere Informationen finden Sie unter <a href="/help/quicksilver/workfront-basics/coworker-in-workfront/use-coworker-in-workfront.md" class="MCXref xref">Verwenden von CX Enterprise Coworker in Workfront</a>.</p>
+      <p>Weitere Informationen finden Sie unter <a href="/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md" class="MCXref xref">Verwenden von CX Enterprise Coworker in Workfront</a>.</p>
       <p><b>HINWEIS:</b></p>
       <p>Nicht alle Kundinnen und Kunden haben Zugriff auf Mitarbeiter.</p>
       </td> 
@@ -253,9 +253,9 @@ Weitere Details zu den Informationen in dieser Tabelle finden Sie unter [Zugriff
         <tr>
       <td role="rowheader">Bereich zum Entwickeln von Ideen deaktivieren</td> 
       <td>
-      <p>Wählen Sie diese Einstellung aus, um Benutzern den Zugriff auf den Ideenraum zu ermöglichen.</p> 
+      <p>Select ermöglicht Benutzern mithilfe dieser Einstellung den Zugriff auf Ideation Space.</p> 
       <p>Dies ist standardmäßig ausgewählt.</p>
-      <p>Weitere Informationen finden Sie unter <a href="/help/quicksilver/planning/ideation/get-started-with-planning-ideation.md" class="MCXref xref">Erste Schritte mit Ideationsraum für Adobe Workfront Planning </a>.</p>
+      <p>Weitere Informationen finden Sie unter <a href="/help/quicksilver/planning/ideation/get-started-with-planning-ideation.md" class="MCXref xref">Erste Schritte mit Ideationsraum für die Adobe Workfront-Planung </a>.</p>
       <p><b>HINWEIS:</b></p>
       <p>Ideationsraum ist in Beta nur für Kunden verfügbar, die auch über ein Workfront-Planungspaket verfügen.</p>
       </td> 
@@ -269,24 +269,24 @@ Weitere Details zu den Informationen in dieser Tabelle finden Sie unter [Zugriff
 
    Sie können in diesem Abschnitt sowohl nach nativen als auch nach benutzerdefinierten Feldern suchen. Es gibt eine Beschränkung von 20 eingeschränkten Feldern.
 
-   Die Felder sind eingeschränkt, wenn die Zugriffsebene einem Benutzer als primäre Zugriffsebene oder über ein Geschäftsprofil zugewiesen wird. Weitere Informationen zu Geschäftsprofilen finden Sie unter [Geschäftsprofile - Übersicht](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/business-profiles.md).
+   Die Felder sind eingeschränkt, wenn die Zugriffsebene einem Benutzer als primäre Zugriffsebene oder über ein Geschäftsprofil zugewiesen wird. Weitere Informationen zu Geschäftsprofilen finden Sie unter [Übersicht über Geschäftsprofile](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/business-profiles.md).
 
    Ein eingeschränktes Feld ist für die Benutzenden im System weiterhin sichtbar, wird jedoch als leer angezeigt oder zeigt K. A. anstelle von tatsächlichen Daten an.
 
-1. (Bedingt und optional) Wenn Ihr Workfront-System für Benutzende eingerichtet ist, die mehreren Unternehmen angehören, sollten Sie die Sichtbarkeit für andere Benutzende auf Grundlage dessen einschränken, zu welchem Unternehmen sie gehören (**Personen in anderen Unternehmen sollten nur Benutzer von anzeigen**.
+1. (Bedingt und optional) Wenn Ihr Workfront-System für Benutzende eingerichtet ist, die mehreren Unternehmen angehören, sollten Sie die Sichtbarkeit für andere Benutzende darauf beschränken, zu welchem Unternehmen sie gehören. Gehen Sie dazu im Abschnitt **Personen in anderen Unternehmen sollten nur Benutzer von** anzeigen.
 
-   Sie können die Benutzer darauf beschränken, nur Benutzer aus ihrer eigenen Firma oder aus der Firma anzuzeigen, die Sie als primäre Firma angegeben haben. Die Primärfirma stellt in der Regel Ihr Workfront-Konto dar, in dem die meisten Ihrer Benutzenden arbeiten. Weitere Informationen zur primären Firma finden Sie unter [Firmen erstellen und bearbeiten](../../../administration-and-setup/set-up-workfront/organizational-setup/create-and-edit-companies.md).
+   Sie können die Benutzer darauf beschränken, nur Benutzer aus ihrer eigenen Firma oder aus der Firma anzuzeigen, die Sie als primäre Firma angegeben haben. Die Primärfirma stellt in der Regel Ihr Workfront-Konto dar, in dem die meisten Ihrer Benutzenden arbeiten. Weitere Informationen zur primären Firma finden Sie unter [Erstellen und Bearbeiten von Firmen](../../../administration-and-setup/set-up-workfront/organizational-setup/create-and-edit-companies.md).
 
    >[!NOTE]
    >
    >Wenn zwei Benutzer zu zwei verschiedenen Unternehmen gehören, aber beide Benutzer der primären Firma sehen können, können sie den Bereich Aktualisierungen sehen, der mit der primären Firma verknüpft ist.
 
-1. (Optional) Um Zugriffseinstellungen für andere Objekte und Bereiche in der Zugriffsebene, an der Sie arbeiten, zu konfigurieren, fahren Sie mit einem der in [Zugriff auf Adobe Workfront konfigurieren](../../../administration-and-setup/add-users/configure-and-grant-access/configure-access.md) aufgelisteten Artikel fort, z. B. [Zugriff auf Aufgaben gewähren](../../../administration-and-setup/add-users/configure-and-grant-access/grant-access-tasks.md) und [Zugriff auf Finanzdaten gewähren](../../../administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md).
+1. (Optional) Um Zugriffseinstellungen für andere Objekte und Bereiche in der Zugriffsebene, an der Sie arbeiten, zu konfigurieren, fahren Sie mit einem der Artikel fort, die unter [Konfigurieren des Zugriffs auf Adobe Workfront](../../../administration-and-setup/add-users/configure-and-grant-access/configure-access.md) aufgeführt sind, z. B. [Zugriff auf Aufgaben gewähren](../../../administration-and-setup/add-users/configure-and-grant-access/grant-access-tasks.md) und [Zugriff auf Finanzdaten gewähren](../../../administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md).
 1. Klicken Sie auf **Speichern**.
 
    Nachdem die Zugriffsebene erstellt wurde, können Sie sie einem Benutzer zuweisen (es sei denn, es handelt sich um eine Systemadministrator-Zugriffsebene).
 
-   Weitere Informationen finden Sie [Bearbeiten des Benutzerprofils](../../../administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md).
+   Weitere Informationen finden Sie unter [Benutzerprofil bearbeiten](../../../administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md).
 
    Informationen dazu, wie ein Adobe-Administrator einem Benutzer eine Systemadministrator-Zugriffsebene zuweist, finden Sie im Abschnitt [Erstellen von Systemadministratoren in Workfront mit dem Adobe Admin Console](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/admin-console.md#create-system-administrators-in-workfront-with-the-adobe-admin-console). im Artikel Verwalten von Benutzenden in der Adobe Admin Console.
 

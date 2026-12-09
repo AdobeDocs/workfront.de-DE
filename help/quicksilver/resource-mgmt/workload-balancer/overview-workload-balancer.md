@@ -31,7 +31,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 02a97fd6bb32c285e1bef5d614ea4ca713c83a40
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1256'
 ht-degree: 92%
@@ -139,7 +139,7 @@ Informationen zum Erstellen und Verwenden von Filtern im Workload Balancer finde
 
 * Sie können einem Arbeitsagenten Arbeit auf die gleiche Weise zuweisen wie einem Benutzer Arbeit. Der Arbeitsagent muss in Workfront vorhanden sein, damit er Aufgaben zugewiesen werden kann.
 
-  Informationen zum Erstellen von Arbeitsagenten finden Sie unter [Konfigurieren eines &#x200B;](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-work-agent)) im Artikel [Konfigurieren von KI-Mitwirkenden](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md).
+  Informationen zum Erstellen von Arbeitsagenten finden Sie unter [Konfigurieren eines Arbeitsagenten](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-work-agent) im Artikel [Konfigurieren von KI-Mitwirkenden](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md).
 
 ### Best Practices zum Einrichten von Aufgaben und Problemen {#best-practices-for-setting-up-tasks-and-issues}
 

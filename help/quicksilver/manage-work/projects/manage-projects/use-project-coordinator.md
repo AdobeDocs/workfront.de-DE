@@ -4,7 +4,7 @@ content-type: reference
 description: Erfahren Sie, wie Sie den Projektkoordinator verwenden, einen vorkonfigurierten KI-Mitarbeiter, der den Projektstatus überwacht und überfällige Aufgaben nachverfolgt.
 author: Becky
 feature: Work Management, Projects
-source-git-commit: ee344fe88ba7e4fb78a6d80ccbfe5cfa1ecbec47
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '513'
 ht-degree: 6%
@@ -16,9 +16,9 @@ Der Projektkoordinator ist ein vorkonfigurierter KI-Mitarbeiter, der Ihr Projekt
 
 Die Verwendung eines Projektkoordinators erfordert nicht, dass Sie einen Agenten außerhalb von Workfront konfigurieren.
 
-Anweisungen zum Konfigurieren eines Projektkoordinators finden Sie unter [Konfigurieren eines Projektkoordinators](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-project-coordinator) im Artikel Konfigurieren von KI-Mitwirkenden.
+Anweisungen zum Konfigurieren eines Projektkoordinators finden Sie unter [Konfigurieren eines Projektkoordinators](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-project-coordinator) im Artikel Konfigurieren von KI-Kollaborateuren.
 
-Weitere Informationen zu KI-Mitwirkenden im Allgemeinen finden Sie unter [Konfigurieren von KI-Mitwirkenden](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md).
+Weitere Informationen zu KI-Mitwirkenden im Allgemeinen finden Sie unter [Konfigurieren von KI-Mitwirkenden](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md).
 
 ## Zugriffsanforderungen
 
@@ -30,7 +30,7 @@ Weitere Informationen zu KI-Mitwirkenden im Allgemeinen finden Sie unter [Konfig
  <tbody> 
   <tr> 
    <td>[!DNL Adobe Workfront] Packstück</td> 
-   <td><p>Auswählen von, Prime oder Ultimate</p></td> 
+   <td><p>Select, Prime oder Ultimate</p></td> 
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] Lizenz</td> 
@@ -75,8 +75,8 @@ Weitere Informationen finden Sie unter [Anpassen von Objektkopfzeilen mithilfe e
 So weisen Sie einem Projekt einen Projektkoordinator zu:
 
 1. Wechseln Sie zu dem Projekt, dem Sie einen Projektkoordinator zuweisen möchten.
-1. Klicken Sie in der Kopfzeile des Projekts auf das Feld **Projektkoordinator**.
-1. Wählen Sie den Projektkoordinator aus, den Sie zuweisen möchten.
+1. Klicken Sie in der Projekt-Kopfzeile auf das Feld **Projektkoordinator**.
+1. Select : Der Projektkoordinator, den Sie zuweisen möchten.
 
    Im Fenster werden eine Beschreibung des ausgewählten Projektkoordinators sowie die Aktionen angezeigt, die der Projektkoordinator ausführt.
 1. Klicken Sie auf **Übernehmen**.
@@ -88,7 +88,7 @@ Zusätzlich zu den geplanten Updates können Sie jederzeit Trigger mit dem Proje
 Um den Projektkoordinator zu erwähnen:
 
 1. Wechseln Sie zu dem Projekt, dem der Projektkoordinator zugewiesen ist.
-1. Öffnen Sie **Bereich** Updates“ des Projekts.
+1. Öffnen Sie den Bereich **Aktualisierungen** des Projekts.
 1. Geben Sie im Feld Aktualisieren **@** ein und wählen Sie den Projektkoordinator aus.
 1. Fügen Sie Ihre Nachricht hinzu und veröffentlichen Sie dann das Update.
 
@@ -100,4 +100,4 @@ Um den Projektkoordinator zu erwähnen:
 
 ## Konfigurieren des Projektkoordinators
 
-Anweisungen zum Konfigurieren des Projektkoordinators finden Sie unter [Konfigurieren des Projektkoordinators](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-project-coordinator) im Artikel Konfigurieren von KI-Mitwirkenden.
+Anweisungen zum Konfigurieren des Projektkoordinators finden Sie unter [Konfigurieren des Projektkoordinators](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-project-coordinator) im Artikel Konfigurieren von KI-Mitwirkenden.

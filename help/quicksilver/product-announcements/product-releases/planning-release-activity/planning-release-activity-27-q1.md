@@ -18,7 +18,7 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 12313b324508721db1516fb49a18c6ffd5b6b311
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '4014'
 ht-degree: 1%
@@ -91,7 +91,7 @@ Der Aktivierungsdatensatztyp enthält jetzt ein natives Feld für die Markenverb
 
 Sie können jetzt Workfront-Planungskalender, Feiertage und benutzerdefinierte Ereignisse mithilfe der Planungskalendertools im Workfront MCP-Server erstellen und verwalten. Diese Tools funktionieren mit jedem MCP-kompatiblen KI-Client, einschließlich Claude, Copilot und anderen KI-Kabelbäumen.
 
-Weitere Informationen finden Sie unter [Adobe Workfront MCP-Server-Tools](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md).
+Weitere Informationen finden Sie unter [Adobe Workfront MCP-Server-Tools](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server-tools.md).
 
 ## Konfigurieren benutzerdefinierter Ereignisse und Feiertage
 

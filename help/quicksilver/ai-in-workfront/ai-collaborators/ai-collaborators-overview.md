@@ -1,0 +1,38 @@
+---
+user-type: administrator
+product-area: system-administration;setup
+navigation-upperic: configure-locations
+title: KI-Mitwirkung
+description: Als Adobe Workfront-Administrator können Sie KI-Mitwirkende konfigurieren und sie Projekten und Aufgaben zuweisen.
+author: Becky
+feature: System Setup and Administration
+role: Admin
+product_v2:
+  - id: c4a86a5d-6562-4fc6-aa00-bfa25833aed9
+    internal-label: Workfront
+feature_v2:
+  - id: d5896d07-2812-5418-8b18-8957a0d7f0fb
+    internal-label: System Setup and Administration
+role_v2:
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+workflow-type: tm+mt
+source-wordcount: '153'
+ht-degree: 2%
+---
+# KI-Mitwirkung
+
+KI-Mitwirkende sind KI-Agenten, die Sie Aufgaben auf dieselbe Weise zuweisen können wie eine Person. Sie können KI-Mitwirkende in Ihre vorhandenen Workflows integrieren und so Ihrem Team die Freiheit geben, sich auf das zu konzentrieren, was am wichtigsten ist.
+
+Zu den verfügbaren KI-Kollaboratortypen gehören KI-Reviewer, Arbeitsagenten und Projektkoordinatoren.
+
+Für Arbeitsagenten können Sie einen Agenten über eine unterstützte externe Plattform, einen vordefinierten KI-Mitarbeiter wie den Aufnahmekoordinator oder, falls in Ihrem Unternehmen Adobe CX Coworker aktiviert ist, den CX Enterprise Coworker-Mitarbeiter verbinden. Die native Option von Adobe erfordert keine Anmeldeinformationen für externe Plattformen. Eine Liste der Optionen finden Sie unter [Vordefinierte KI-Mitwirkende konfigurieren](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
+
+## KI-Mitwirkende bei der Arbeit
+
+Sehen Sie, wie ein KI-Mitwirkender Aufgaben in Workfront aufruft und abschließt.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3497105/?quality=12&learn=on)
+
+Weitere Informationen zu KI-Mitwirkenden finden Sie unter [Konfigurieren von KI-Mitwirkenden](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md).

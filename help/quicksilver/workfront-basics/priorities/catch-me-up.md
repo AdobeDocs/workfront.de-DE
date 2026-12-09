@@ -21,7 +21,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '177'
 ht-degree: 27%
@@ -32,7 +32,7 @@ Catch me up - powered by Workfront AI Assistant - fasst Aktualisierungen, hochge
 
 >[!NOTE]
 >
->Diese Funktion ist nur für Kundinnen und Kunden im Unified Adobe-Erlebnis mit dem KI-Assistenten verfügbar. Weitere Informationen zum KI-Assistenten finden Sie unter [KI-Assistent - Übersicht](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
+>Diese Funktion ist nur für Kundinnen und Kunden im Unified Adobe-Erlebnis mit dem KI-Assistenten verfügbar. Weitere Informationen zum KI-Assistenten finden Sie unter [Übersicht über den KI-Assistenten](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md).
 
 ## Zugriffsanforderungen
 
@@ -64,12 +64,12 @@ Weitere Details zu den Informationen in dieser Tabelle finden Sie unter [Zugriff
 
 1. Klicken Sie oben auf der Seite auf die Schaltfläche **Aufholen**.
 
-   ![Catch me up button](assets/catch-me-up-button.png)
+   ![Schaltfläche „Mich aufholen“](assets/catch-me-up-button.png)
 
-1. Wählen Sie den gewünschten Zeitrahmen aus:
-   * **Fassen Sie die letzten 24 Stunden zusammen**
+1. Select der gewünschte Zeitrahmen:
+   * **Zusammenfassen der letzten 24 Stunden**
    * **Zusammenfassen der letzten 3 Tage**
-   * **Fassen Sie die letzten 7 Tage zusammen**
+   * **Zusammenfassen der letzten 7 Tage**
 
    >[!NOTE]
    >

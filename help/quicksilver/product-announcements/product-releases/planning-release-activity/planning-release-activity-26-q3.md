@@ -18,7 +18,7 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: ccfa144db57972aa6a43f169964ea3c792d782bc
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '3286'
 ht-degree: 5%
@@ -54,7 +54,7 @@ Wir haben die folgenden Feldänderungen im Feld Zugriffsebene vorgenommen:
 
 * Das Feld Lizenztyp im Feld Zugriffsebene wurde in Workflow-Lizenztyp umbenannt. Bei dieser Neubeschriftung gibt es keine Funktionsänderungen.
 
-  Weitere Informationen finden Sie [Erstellen und Ändern benutzerdefinierter Zugriffsebenen](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/create-modify-access-levels.md).
+  Weitere Informationen finden Sie unter [Erstellen und Ändern benutzerdefinierter Zugriffsebenen](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/create-modify-access-levels.md).
 
 * Kunden, die auch ein Workfront Planning-Paket erworben haben, haben wir ein neues Feld für den Planning-Lizenztyp hinzugefügt, um die Benutzerlizenz für Workfront Planning zu veranschaulichen.
 Kunden, die eine gleiche Anzahl von Workflow- und Planning-Lizenzen erworben haben, verfügen über die folgenden Lizenztypen:
@@ -71,7 +71,7 @@ Kunden, die eine gleiche Anzahl von Workflow- und Planning-Lizenzen erworben hab
 >
 >Neue Kunden können Planning- und Workflow-Lizenzen in verschiedenen Mengen erwerben und sie mit einer beliebigen Kombination verwenden. In diesem Szenario ist der Lizenztyp „Planning Contributor“ nicht verfügbar.
 
-Weitere Informationen finden Sie unter [Adobe Workfront Planning-Zugriffsübersicht](/help/quicksilver/planning/access/access-overview.md).
+Weitere Informationen finden Sie unter [Übersicht über den Zugriff auf Adobe Workfront Planning](/help/quicksilver/planning/access/access-overview.md).
 
 ## Automatisierte Zugriffssteuerung für Workfront Planning in Snowflake
 
@@ -81,7 +81,7 @@ Weitere Informationen finden Sie unter [Adobe Workfront Planning-Zugriffsübersi
 >[!BADGE Außerplanmäßig]{type=Neutral}
 
 
-Diese Version führt eine automatisierte, berechtigungsgesteuerte Zugriffsverwaltung für Workfront Planning-Daten in Snowflake als Teil von Workfront Data Connect ein.
+Diese Version führt eine automatisierte, berechtigungsgesteuerte Zugriffsverwaltung für Workfront-Planungsdaten in Snowflake als Teil von Workfront Data Connect ein.
 
 Zunächst wird die sichere Ansichtserstellung auf Planungstabellen ausgeweitet, um die erforderliche Grundlage für die nachgelagerte Zugriffskontrolle zu schaffen und berechtigungsbasierte Gewährungen zu ermöglichen.
 
@@ -161,7 +161,7 @@ Sie können jetzt Felder für die Währungsplanung in Tabellen-, KPI- und Diagra
 
 Vor dieser Verbesserung wurden Währungsfelder in Arbeitsflächen-Dashboards nicht unterstützt.
 
-Weitere Informationen finden Sie unter [Verwenden von Währungsfeldern in Arbeitsflächen-Dashboards](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-canvas-dashboards/switch-currencies.md).
+Weitere Informationen finden Sie unter [Verwenden von Währungsfeldern in den Dashboards der Arbeitsfläche](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-canvas-dashboards/switch-currencies.md).
 
 ## Verbesserung der Benutzeroberfläche für die Zeilenfarbsteuerung
 
@@ -173,7 +173,7 @@ Weitere Informationen finden Sie unter [Verwenden von Währungsfeldern in Arbeit
 
 Das Erscheinungsbild des Zeilenfarbensteuerelements in der Tabellenansicht wurde aktualisiert.
 
-Weitere Informationen finden Sie unter [Verwalten der Tabellenansicht](/help/quicksilver/planning/views/manage-the-table-view.md).
+Weitere Informationen finden Sie unter [Tabellenansicht verwalten](/help/quicksilver/planning/views/manage-the-table-view.md).
 
 ## Standardoptionen für die Felder „Auswählen“ und „Personentyp“ hinzufügen
 
@@ -219,7 +219,7 @@ Neben einigen Navigationsänderungen und Designverbesserungen umfassen einige Ve
 
 * Ein einfacheres Sortiererlebnis beim Sortieren aus einer Spaltenüberschrift
 
-Weitere Informationen finden Sie unter [Verwalten der Tabellenansicht](/help/quicksilver/planning/views/manage-the-table-view.md).
+Weitere Informationen finden Sie unter [Tabellenansicht verwalten](/help/quicksilver/planning/views/manage-the-table-view.md).
 
 
 ## GenStudio for Performance Marketing-Marken können jetzt zu Planungsanfrageformularen hinzugefügt werden
@@ -235,7 +235,7 @@ Damit Sie Ihren Kampagnen ab dem Senden einer Anfrage Marken hinzufügen können
 
 Wenn ein Planungs-Datensatztyp mit dem Datensatztyp GenStudio Brands verbunden ist, können Sie das Feld Verbundene Marken einem Planungsanfrageformular hinzufügen, das mit dem Planungs-Datensatztyp verknüpft ist.
 
-Weitere Informationen finden Sie [Erste Schritte mit der Adobe Workfront Planning and Adobe GenStudio for Performance Marketing-Integration](/help/quicksilver/planning/planning-and-genstudio-integration/get-started-with-workfront-planning-and-genstudio-integration.md).
+Weitere Informationen finden Sie unter [Erste Schritte mit der Adobe Workfront Planning and Adobe GenStudio for Performance Marketing-Integration](/help/quicksilver/planning/planning-and-genstudio-integration/get-started-with-workfront-planning-and-genstudio-integration.md).
 
 
 ## Neue Registerkarte Beispiel-Arbeitsbereiche zur Landingpage Planung hinzugefügt
@@ -251,7 +251,7 @@ Wir haben die Registerkarte Beispiel-Arbeitsbereiche im Bereich Planung hinzugef
 
 Es wird empfohlen, die Beispiel-Arbeitsbereiche als Beispiele anzuzeigen und das Vorlagen-Bundle mit mehreren Arbeitsbereichen zu verwenden, um Arbeitsbereiche zu erstellen, zu bearbeiten und freizugeben, die bei der Verwendung dieser Vorlage entstehen.  Das Vorlagenpaket enthält dieselben Arbeitsbereiche wie die Registerkarte Beispiel-Arbeitsbereiche .
 
-Weitere Informationen finden Sie unter [Arbeitsbereiche - Übersicht](/help/quicksilver/planning/architecture/workspaces-overview.md).
+Weitere Informationen finden Sie unter [Übersicht über Arbeitsbereiche](/help/quicksilver/planning/architecture/workspaces-overview.md).
 
 >[!NOTE]
 >
@@ -281,9 +281,9 @@ Version 1 bleibt verfügbar, obwohl wir empfehlen, zur Verwendung von Version 2 
 >
 >Der Workfront Planning-Connector für Fusion wurde nicht auf API-Version 2 aktualisiert und verwendet Version 1 bis auf Weiteres.
 
-Weitere Informationen finden Sie unter [Grundlagen zur Adobe Workfront Planning-API](/help/quicksilver/planning/general/planning-api-basics.md).
+Weitere Informationen finden Sie unter [Grundlagen der Adobe Workfront Planning-API](/help/quicksilver/planning/general/planning-api-basics.md).
 
-Informationen zu den Spezifikationen der Workfront Planning-API finden Sie in der Entwicklerdokumentation zur [Workfront &#x200B;](https://developer.adobe.com/wf-planning/)-API.
+Informationen zu den Spezifikationen der Workfront-Planungs-API finden Sie in der Entwicklerdokumentation zur [Workfront-Planungs-API](https://developer.adobe.com/wf-planning/).
 
 ## Berechtigungen für Datensätze erteilen
 
@@ -314,7 +314,7 @@ You can give users the following permissions levels:
 >* Die Berechtigungen eines Benutzers auf Datensatzebene können seine Berechtigungen für den Datensatztyp nicht überschreiten. Beispielsweise kann einem Benutzer mit Ansichtszugriff auf einen Datensatztyp kein Verwaltungszugriff auf einzelne Datensätze dieses Typs gewährt werden.
 >* Derzeit können Sie die Berechtigungen von Benutzenden nicht aus einem Datensatz entfernen. Jeder Benutzer, der zumindest Anzeigezugriff auf den Datensatztyp hat, kann alle Datensätze dieses Typs anzeigen.
 
-Weitere Informationen finden Sie unter [Freigeben von Datensätzen](/help/quicksilver/planning/access/share-records.md).
+Weitere Informationen finden Sie unter [Datensätze freigeben](/help/quicksilver/planning/access/share-records.md).
 
 ## Optimierte Hinzufügung globaler Datensatztypen
 
@@ -347,7 +347,7 @@ Unabhängig davon, ob es direkt oder über den KI-Assistenten verwendet wird, bi
 
 Ein Workfront-Administrator kann die Verfügbarkeit der Planning-Designer im Bereich „Systemeinstellungen“ im Setup verwalten.
 
-Weitere Informationen finden Sie [Erste Schritte mit der Adobe Workfront Planning Designer](/help/quicksilver/planning/general/planning-ai-designer.md).
+Weitere Informationen finden Sie unter [Erste Schritte mit der Adobe Workfront Planning Designer](/help/quicksilver/planning/general/planning-ai-designer.md).
 
 
 ## Synchronisieren von Metadaten von Planning mit AEM Assets
@@ -394,7 +394,7 @@ Weitere Informationen finden Sie unter [Verwalten des GenStudio-Arbeitsbereichs 
 
 Workfront Planning-Funktionen sind jetzt über den Workfront MCP-Server verfügbar, sodass Teams auf den Planungskontext verweisen und mit den neuen MCP Connector-Tools Setup und Genehmigungen ausführen können.
 
-Weitere Informationen finden Sie unter [Adobe Workfront MCP-Server-Tools](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md).
+Weitere Informationen finden Sie unter [Adobe Workfront MCP-Server-Tools](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server-tools.md).
 
 ## Aktualisierungen der Listenansicht
 
@@ -422,7 +422,7 @@ Referenzfelder wie Felder mit automatischer Textvervollständigung und externe L
 
 Auch das Ziehen und Ablegen von Spalten wurde, sofern verfügbar, visuell verbessert.
 
-Weitere Informationen finden Sie unter [Verwalten der Listenansicht in Adobe Workfront Planning](/help/quicksilver/planning/views/manage-the-list-view.md).
+Weitere Informationen finden Sie unter [Listenansicht verwalten in Adobe Workfront Planning](/help/quicksilver/planning/views/manage-the-list-view.md).
 
 ## Workfront-Referenzfelder sind als Suchfelder für Planning-Verbindungen aktiviert
 
@@ -462,7 +462,7 @@ Weitere Informationen finden Sie unter [Verwalten der Timeline-Ansicht](/help/qu
 
 Wir haben eine Erinnerung hinzugefügt, dass sich das Bearbeiten oder Löschen von Datensatzfeldern auf Anfrageformulare auswirken kann, die diese Felder enthalten. Jetzt haben Sie die Möglichkeit, die betroffenen Formulare zu überprüfen und sicherzustellen, dass die Änderungen, die Sie an den Feldern vornehmen möchten, keine Auswirkungen auf bestehende Informationen haben.
 
-Weitere Informationen finden Sie unter [Bearbeiten von Feldeinstellungen](/help/quicksilver/planning/fields/edit-fields.md).
+Weitere Informationen finden Sie unter [Feldeinstellungen bearbeiten](/help/quicksilver/planning/fields/edit-fields.md).
 
 ## Gesendete Planungsanfragen bearbeiten
 
@@ -482,7 +482,7 @@ Die folgenden Benutzer können eine gesendete Anfrage bearbeiten:
 
 Vor dieser Verbesserung konnten Sie keine gesendeten Anfragen bearbeiten.
 
-Weitere Informationen finden Sie unter [Senden von Adobe Workfront-Planungsanfragen zum Erstellen von Datensätzen](/help/quicksilver/planning/requests/submit-requests.md).
+Weitere Informationen finden Sie unter [Adobe Workfront-Planungsanfragen zum Erstellen von Datensätzen einreichen](/help/quicksilver/planning/requests/submit-requests.md).
 
 ## Neues Vorschaufenster für AEM-Inhaltsfragmente
 
@@ -495,7 +495,7 @@ Für eine bessere Sichtbarkeit bei der Arbeit mit AEM-Inhaltsfragmenten, die mit
 
 Diese Funktion war bisher für AEM Assets verfügbar und wurde nun zu Inhaltsfragmenten hinzugefügt.
 
-Weitere Informationen finden Sie unter [Verbinden von Datensätzen](/help/quicksilver/planning/records/connect-records.md).
+Weitere Informationen finden Sie unter [Datensätze verbinden](/help/quicksilver/planning/records/connect-records.md).
 
 ## Suchfelder jetzt für AEM-Inhaltsfragmente in Workfront Planning verfügbar
 
@@ -532,7 +532,7 @@ Zusätzlich zum Hinzufügen von zwei bereits erstellten Detailseitenansichten, d
 
 Durch dieses Update wird die Einstellung **Alle Felder anzeigen** entfernt und durch benutzerdefinierte Detailansichten ersetzt.
 
-Weitere Informationen finden Sie unter [Verwalten der Datensatzseite](/help/quicksilver/planning/records/manage-the-record-page.md).
+Weitere Informationen finden Sie unter [Seite verwalten](/help/quicksilver/planning/records/manage-the-record-page.md).
 
 ## Hinzufügen von Gruppierungen zu einer Datensatzseite mit verbundenen Projekten
 
@@ -544,5 +544,5 @@ Weitere Informationen finden Sie unter [Verwalten der Datensatzseite](/help/quic
 
 Sie können Ihre Informationen jetzt auf der Seite „Mit Projekten verbundene Datensätze“ eines Datensatzes in Workfront Planning gruppieren. Diese Funktion war in diesem Bereich vor dieser Verbesserung nicht vorhanden.
 
-Weitere Informationen finden Sie unter [Verwalten der Listenansicht](/help/quicksilver/planning/views/manage-the-list-view.md).
+Weitere Informationen finden Sie unter [Listenansicht verwalten](/help/quicksilver/planning/views/manage-the-list-view.md).
 

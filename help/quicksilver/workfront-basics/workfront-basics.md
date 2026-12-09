@@ -2,7 +2,7 @@
 content-type: reference
 navigation-topic: get-started-with-workfront
 title: 'Adobe Workfront – Grundlagen: Artikelindex'
-description: Sehen Sie sich diese Bereiche an, um sich mit den Grundlagen von Adobe Workfront vertraut zu machen und zu erfahren, wie Sie grundlegende Funktionen ausführen, z. B. den Bereich „Startseite“ oder „Prioritäten“ verwenden, Ihr Kontoprofil verwalten, den KI-Assistenten verwenden oder sich über die Browser-Anforderungen und unterstützten Sprachen informieren. Mit dem Workfront-Glossar lernen Sie die gängige Terminologie in Workfront kennen.
+description: Sehen Sie sich diese Bereiche an, um sich mit den Grundlagen von Adobe Workfront vertraut zu machen und zu erfahren, wie Sie Grundfunktionen ausführen, z. B. den Bereich „Startseite“ oder „Prioritäten“ verwenden, Ihr Kontoprofil verwalten oder die Browser-Anforderungen und unterstützten Sprachen verstehen. Mit dem Workfront-Glossar lernen Sie die gängige Terminologie in Workfront kennen.
 short-description: Machen Sie sich mit den Grundlagen von Adobe Workfront vertraut und erfahren Sie, wie Sie grundlegende Funktionen ausführen.
 author: Courtney
 feature: Get Started with Workfront
@@ -30,16 +30,16 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 35d1ee552feec33f3f2ae17dff12601ab0d90951
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
-source-wordcount: '217'
-ht-degree: 96%
+source-wordcount: '197'
+ht-degree: 58%
 ---
 # Adobe Workfront – Grundlagen: Artikelindex
 
 <!--Audited: 01/2025-->
 
-Sehen Sie sich diese Bereiche an, um sich mit den Grundlagen von Adobe Workfront vertraut zu machen und zu erfahren, wie Sie grundlegende Funktionen ausführen, z. B. den Bereich „Startseite“ oder „Prioritäten“ verwenden, Ihr Kontoprofil verwalten, den KI-Assistenten verwenden oder sich über die Browser-Anforderungen und unterstützten Sprachen informieren. Mit dem Workfront-Glossar lernen Sie die gängige Terminologie in Workfront kennen.
+Sehen Sie sich diese Bereiche an, um sich mit den Grundlagen von Adobe Workfront vertraut zu machen und zu erfahren, wie Sie Grundfunktionen ausführen, z. B. den Bereich „Startseite“ oder „Prioritäten“ verwenden, Ihr Kontoprofil verwalten oder die Browser-Anforderungen und unterstützten Sprachen verstehen. Mit dem Workfront-Glossar lernen Sie die gängige Terminologie in Workfront kennen.
 
 Dieser Abschnitt enthält die folgenden Unterabschnitte:
 
@@ -56,7 +56,4 @@ Dieser Abschnitt enthält die folgenden Unterabschnitte:
 * [Erteilen und Anfordern von Berechtigungen für Objekte](../workfront-basics/grant-and-request-access-to-objects/grant-and-request-access-to-objects.md)
 * [Verwalten Ihres Kontos und Ihres Profils](../workfront-basics/manage-your-account-and-profile/manage-your-account-and-profile.md)
 * [Apps](../workfront-basics/mobile-apps/mobile-apps.md)
-* [KI-Assistent in Workfront](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant.md)
-* [Workfront MCP-Server](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server.md)
-* [CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-in-workfront.md)
 * [Tipps, Tricks und Fehlerbehebung für Adobe Workfront – Grundlagen](../workfront-basics/tips-tricks-and-troubleshooting/tips-tricks-troubleshooting-basics.md)

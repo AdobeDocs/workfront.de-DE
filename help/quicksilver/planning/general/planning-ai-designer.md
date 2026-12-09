@@ -30,7 +30,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0bcb6ef2abbf3789339af27119422ef413cd6eef
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1631'
 ht-degree: 6%
@@ -108,7 +108,7 @@ Informationen zu KI-Assistent und -Mitarbeiterin bei der Planung finden Sie in d
   </tr> 
   <tr> 
    <td role="rowheader"><p>Objektberechtigungen</p></td> 
-   <td>   <p>Verwalten von Berechtigungen für einen Arbeitsbereich</a> </p>  
+   <td>   <p>Berechtigungen für einen Arbeitsbereich verwalten</a> </p>  
    <p>Systemadministratoren haben Berechtigungen für alle Arbeitsbereiche, einschließlich der nicht erstellten</p>  
    </td> 
   </tr>  
@@ -124,24 +124,24 @@ Weitere Informationen zu Zugriffsanforderungen für Workfront finden Sie unter [
 Als Systemadministrator können Sie die Planning Designer Beta für Ihr Unternehmen aktivieren. Wenn diese Einstellung aktiviert ist, können alle Personen in Ihrer Workfront-Instanz die Funktionen von Planning Designer in ihrem Planning-Bereich anzeigen.
 
 1. Melden Sie sich als Workfront-Administrator an.
-1. Klicken Sie auf **Hauptmenü** ![Hauptmenüsymbol](assets/main-menu-shell.png) und dann auf **Setup**.
-1. Navigieren Sie **System** > **Voreinstellungen** > **KI-Voreinstellungen**.
-1. Aktivieren Sie **KI aktivieren**.
+1. Klicken Sie auf das **Hauptmenü** ![Hauptmenüsymbol](assets/main-menu-shell.png) und dann auf **Setup**.
+1. Navigieren Sie zu **System** > **Voreinstellungen** > **KI-Voreinstellungen**.
+1. **KI aktivieren**.
 
    >[!NOTE]
    >
    >Die Akzeptanz der KI-Vereinbarung ist für die Verwendung der Planning Designer in der Beta-Version nicht erforderlich.
 
-1. Schalten Sie die Einstellung **Opt-in für KI-Beta** ein, wenn sie nicht aktiviert ist.
-1. Aktivieren Sie die **Planning Designer**-Einstellung, falls sie nicht aktiviert ist.
+1. Aktivieren Sie die Einstellung **Opt-in für KI-Beta**, wenn sie nicht aktiviert ist.
+1. Aktivieren Sie die Einstellung **Planning Designer**, falls sie nicht aktiviert ist.
 
-   ![Planen der Designer-Einstellung in den Systemeinstellungen](assets/ai-preferences-with-planning-designer-unaccepted-agreement.png).
+   ![Einstellung für Planning Designer in den Systemeinstellungen](assets/ai-preferences-with-planning-designer-unaccepted-agreement.png).
 
    >[!TIP]
    >
-   >Die Optionen **Opt-in für KI-**) und **Planning Designer** sind standardmäßig aktiviert, Sie müssen jedoch die Beta-Vereinbarung akzeptieren, um Planning Designer verwenden zu können.
+   >Die Optionen **Opt-in für KI-Betas** und **Planning Designer** sind standardmäßig aktiviert. Sie müssen jedoch die Beta-Vereinbarung akzeptieren, um Planning Designer verwenden zu können.
 
-1. (Bedingt und obligatorisch) Wenn Sie die Beta-Vereinbarung nicht akzeptiert haben, klicken Sie auf **Beta-Vereinbarung überprüfen** und die Vereinbarung lesen. Klicken Sie dann auf **Akzeptieren**.
+1. (Bedingt und obligatorisch) Wenn Sie die Beta-Vereinbarung nicht akzeptiert haben, klicken Sie auf **Beta-Vereinbarung überprüfen** und lesen Sie die Vereinbarung. Klicken Sie dann auf **Akzeptieren**.
 
 1. Klicken Sie auf **Speichern**.
 
@@ -183,15 +183,15 @@ After we receive the email, our Engineering team will turn on the Planning Desig
 
 Sie können während des Beta-Programms Feedback zur Planning Designer senden.
 
-1. Melden Sie sich bei Workfront an und klicken Sie dann oben links auf **&#x200B;**-Symbol ![Hauptmenü „Zeilen](assets/lines-main-menu.png) und dann auf **Planung**.
+1. Melden Sie sich bei Workfront an und klicken Sie dann links oben auf das Symbol **Hauptmenü** ![Zeilen-Hauptmenü](assets/lines-main-menu.png) und dann auf **Planung**.
 
    Der Bereich **Planung** wird geöffnet.
 
-1. Klicken Sie **Erstellen mit KI**. <!--update this tag name when they change it-->
+1. Klicken Sie auf **Erstellen mit KI**. <!--update this tag name when they change it-->
 
-   Das **Planning Designer** wird geöffnet.
+   Das Fenster **Planning Designer** wird geöffnet.
 
-1. Klicken **unten auf der Seite** Feedback hier senden“.
+1. Klicken Sie unten auf der Seite auf **Feedback hier senden**.
 1. Fügen Sie Ihr Feedback in dem vorgesehenen Bereich hinzu und klicken Sie dann auf **Senden**.
 Ihr Feedback wird an die Entwicklungs- und Produkt-Teams gesendet.
 
@@ -208,13 +208,13 @@ Sargis and Ashot  said these are not required:
 
     * Workfront must make the AI features available for your organization.
 
-        For details, see [Prerequisites to AI Assistant](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant).
+        For details, see [Prerequisites to AI Assistant](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant).
     * After Workfront makes the AI features available for your organization, the main Workfront administrator can access it. 
 
         For information, see [Configure basic information for your system](/help/quicksilver/administration-and-setup/get-started-wf-administration/configure-basic-info.md). 
     * The Workfront administrator must accept the Gen AI agreement, and then turn on AI and the Planning Designer for your organization. 
 
-        For more information, see [Enable or disable AI Assistant](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md). 
+        For more information, see [Enable or disable AI Assistant](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md). 
 
 -->
 
@@ -272,7 +272,7 @@ Sie können entweder die Planning-Designer oder den KI-Assistenten oder -Kollege
   >Wenn Sie derzeit eine erhebliche Anzahl von Datensätzen importieren müssen, empfehlen wir, hierzu die in Planning verfügbaren manuellen Funktionen zu verwenden.
   >
   >Weitere Informationen finden Sie unter [Erstellen von Datensätzen durch Importieren von Informationen aus einer CSV- oder Excel-Datei](/help/quicksilver/planning/records/import-file-to-create-records.md).
-  >Informationen zu Dateitypbeschränkungen finden Sie im Abschnitt „Abrufen von Vorschlägen basierend auf einem Dokument, das Sie hochladen“ im Abschnitt &quot;[&#x200B; von Formularausfüllen mit KI zum Ausfüllen einer Anfrage mithilfe von Eingabeaufforderungen oder Dokumenten](/help/quicksilver/manage-work/requests/create-requests/autofill-from-prompt-document.md).
+  >Einschränkungen bezüglich Dateitypen finden Sie im Abschnitt „Abrufen von Vorschlägen basierend auf einem Dokument, das Sie hochladen“ im [Verwenden von Formularausfüllen mit KI, um eine Anfrage mithilfe von Eingabeaufforderungen oder Dokumenten auszufüllen](/help/quicksilver/manage-work/requests/create-requests/autofill-from-prompt-document.md).
 
 
   <!--* Generate thumbnail and over image for a record (not available yet, maybe Q2) -->
@@ -286,17 +286,17 @@ Sie können Objekte in Workfront Planning entweder mithilfe der Planning-Designe
 >Es wird empfohlen, nach einem vorhandenen Arbeitsbereich zu suchen, bevor Sie mit der Erstellung desselben beginnen. Die Planning-Designer zeigt möglicherweise eine Fehlermeldung an, wenn bereits ein Arbeitsbereich vorhanden ist.
 
 
-1. Melden Sie sich bei Workfront an und klicken Sie dann oben links auf **&#x200B;**-Symbol ![Hauptmenü „Zeilen](assets/lines-main-menu.png) und dann auf **Planung**.
+1. Melden Sie sich bei Workfront an und klicken Sie dann links oben auf das Symbol **Hauptmenü** ![Zeilen-Hauptmenü](assets/lines-main-menu.png) und dann auf **Planung**.
 
    Der Bereich **Planung** wird geöffnet. <!--update screen shot when they change the name of the button-->
 
-   ![Erstellen mit der Schaltfläche „KI“ auf der Seite „Arbeitsbereiche“](assets/design-with-ai-button-on-workspaces-page.png)
+   ![Mit KI-Schaltfläche erstellen auf der Seite „Arbeitsbereiche“](assets/design-with-ai-button-on-workspaces-page.png)
 
-1. Klicken Sie **Erstellen mit KI** oder klicken Sie auf **Arbeitsbereich erstellen** und verwenden Sie dann das Eingabeaufforderungsfenster oben, um anzugeben, welche Art von Arbeitsbereich Sie erstellen möchten. <!--update this when they change it to Generate with AI-->
+1. Klicken Sie auf **Erstellen mit KI** oder klicken Sie auf **Arbeitsbereich erstellen**. Verwenden Sie dann das Eingabeaufforderungsfenster oben, um anzugeben, welche Art von Arbeitsbereich Sie erstellen möchten. <!--update this when they change it to Generate with AI-->
 
-   Das **Planning Designer** wird geöffnet. <!--remove the Beta tag here when this removes from Beta-->
+   Das Fenster **Planning Designer** wird geöffnet. <!--remove the Beta tag here when this removes from Beta-->
 
-   ![Fenster &quot;Designer planen“](assets/planning-designer-window.png)
+   ![Designer-Planungsfenster](assets/planning-designer-window.png)
 
 1. Beginnen Sie in dem dafür vorgesehenen Feld mit der Eingabe von Eingabeaufforderungen für den Planning Designer AI-Assistenten und klicken Sie dann auf die Eingabetaste , wenn Sie fertig sind.
 
@@ -335,12 +335,12 @@ Sie können Objekte in Workfront Planning entweder mithilfe der Planning-Designe
    >Einige Objekte werden sofort erstellt, ohne dass eine Bestätigung erforderlich ist.
 
 1. (Optional) Geben Sie zusätzliche Eingabeaufforderungen ein, um Ihre Objekte weiter zu bearbeiten.
-1. (Optional) Klicken Sie auf das Symbol **Vorschaufenster anzeigen oder ausblenden** Symbol ![Vorschaufenster ein- oder &#x200B;](assets/hide-show-preview-screen-in-planning-designer.png) anzeigen), um den Vorschaufenster auf der rechten Seite zu öffnen oder zu schließen.
-1. Klicken Sie auf **Symbol „Arbeitsbereich in neuer Registerkarte öffnen** Symbol ![Arbeitsbereich in neuer Registerkarte öffnen](assets/open-workspace-on-new-tab-icon.png), um den Arbeitsbereich, den Sie aktualisieren, in einer neuen Registerkarte zu öffnen.
-1. Klicken Sie auf das **Schließen**-Symbol **X**, um Planning Designer zu schließen und den Arbeitsbereich zu öffnen.
+1. (Optional) Klicken Sie auf das Symbol **Vorschaufenster ein- oder ausblenden**![Symbol für ein- oder ausblenden](assets/hide-show-preview-screen-in-planning-designer.png), um den Vorschaufenster auf der rechten Seite zu öffnen oder zu schließen.
+1. Klicken Sie auf das Symbol **Arbeitsbereich in neuer Registerkarte öffnen** ![Arbeitsbereich in neuer Registerkarte öffnen](assets/open-workspace-on-new-tab-icon.png), um den Arbeitsbereich, den Sie aktualisieren, in einer neuen Registerkarte zu öffnen.
+1. Klicken Sie auf das Symbol **Schließen** **X**, um Planning Designer zu schließen und den Arbeitsbereich zu öffnen.
 1. (Optional) Führen Sie einen der folgenden Schritte aus, um einen Arbeitsbereich zu bearbeiten:
 
    * Öffnen Sie den Arbeitsbereich und nehmen Sie manuell Änderungen daran vor. Weitere Informationen finden Sie unter [Bearbeiten von Arbeitsbereichen](/help/quicksilver/planning/architecture/edit-workspaces.md).
-   * Öffnen Sie den Arbeitsbereich und klicken Sie auf **Mit KI bearbeiten**. Dadurch wird Planning Designer geöffnet. Wiederholen Sie die obigen Schritte, um AI zu verwenden, und nehmen Sie weitere Änderungen am Arbeitsbereich vor.
+   * Öffnen Sie den Arbeitsbereich und klicken Sie auf **Mit KI bearbeiten**. Dadurch wird die Planning-Designer geöffnet. Wiederholen Sie die obigen Schritte, um AI zu verwenden, und nehmen Sie weitere Änderungen am Arbeitsbereich vor.
 
 

@@ -1,0 +1,116 @@
+---
+title: Verwenden des KI-Assistenten für die Arbeit mit Projekten, Aufgaben und Problemen
+content-type: reference
+description: Mit der Funktion „Zusammenfassen“ können Sie Arbeitselemente und Dokumente schnell zusammenfassen.
+author: Becky
+feature: Get Started with Workfront
+exl-id: 5b0e1002-b6e9-4354-9ead-643de1de5bab
+TQID: 'https://experienceleague.adobe.com/mvz-eXJfHkjdqLVkMishEznQ2HrlHg-RSYTJgGjHEY8'
+product_v2:
+  - id: c4a86a5d-6562-4fc6-aa00-bfa25833aed9
+    internal-label: Workfront
+feature_v2:
+  - id: d968a1bc-9a90-4926-a531-bcf272c32aad
+    internal-label: Administration
+  - id: c042179c-157b-516d-b27c-e3bf303e8567
+    internal-label: Get Started with Workfront
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+topic_v2:
+  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+workflow-type: tm+mt
+source-wordcount: '216'
+ht-degree: 25%
+---
+# Verwenden des KI-Assistenten für die Arbeit mit Projekten, Aufgaben und Problemen
+
+>[!IMPORTANT]
+>
+>Ab September 2026 wechselt der KI-Assistent zu CX Enterprise Coworker, einer Gesprächsoberfläche zur Erledigung von Aufgaben. Der KI-Assistent ist nach dem 15. April 2027 nicht mehr verfügbar. Informationen zu Coworker finden Sie unter [Übersicht über CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
+
+Der KI-Assistent kann Ihnen dabei helfen, Projekte, Aufgaben und Probleme in Workfront zu finden.
+
+## Zugriffsanforderungen
+
++++ Erweitern, um die Zugriffsanforderungen für die in diesem Artikel beschriebene Funktionalität anzuzeigen.
+
+<table style="table-layout:auto"> 
+ <col> 
+ <col> 
+ <tbody> 
+  <tr> 
+   <td role="rowheader">Adobe Workfront-Abo</td> 
+   <td><p>Beliebig</p>
+  </tr> 
+  <tr> 
+   <td role="rowheader">Adobe Workfront-Lizenz</td> 
+   <td><p>Standard</p>
+  </tr> 
+ </tbody> 
+</table>
+
+Weitere Details zu den Informationen in dieser Tabelle finden Sie unter [Zugriffsanforderungen in der Dokumentation zu Workfront](/help/quicksilver/administration-and-setup/add-users/access-levels-and-object-permissions/access-level-requirements-in-documentation.md).
+
++++
+
+## Arbeitselemente suchen
+
+1. Klicken Sie auf das Symbol **KI-Assistent** ![Symbol für KI-Assistent](assets/ai-assistant-icon.png) in der oberen rechten Ecke des Bildschirms.
+1. Geben Sie eine Eingabeaufforderung ein, wie etwa:
+
+   * *Meine Aufgaben für diese Woche suchen*
+   * *Welche Probleme gibt es im Projekt „Frühlingskampagne“*?
+   * *Projekte mit aktuellem Status suchen*
+
+   >[!NOTE]
+   >
+   > Der KI-Assistent benötigt einige Minuten, um die Informationen zu finden, je nachdem, wie groß oder komplex die Eingabeaufforderung ist und wie viele Datensätze er durchsuchen muss.
+1. Die Antwort im Bedienfeld **KI-Assistent** anzeigen.
+1. (Optional) Um zum Arbeitselement zu wechseln, klicken Sie auf den Link im Bedienfeld **KI-Assistent**.
+
+
+<!--
+
+## Create a work item
+
+1. Click the **AI Assistant** icon ![AI Assistant icon](assets/ai-assistant-icon.png) near the upper-right corner of the screen.
+1. Enter a prompt such as 
+
+   * Create project "Spring campaign"
+   * Add issue "UI Bug" to project "New UI" 
+   * Create "photoshoot" task in project "Spring campaign"
+
+1. Check the AI Assistant response to ensure that it is taking the desired action
+1. (Conditional) If the response describes the correct action, click **Yes**.
+
+   AI Assistant may take a few moments to create the item, depending on how large or complex the prompt is and how many records it needs to search.
+1. (Conditional) To cancel the creation of the new item, click **No**.
+1. (Optional) To go to the work item, click the link in the AI Assistant panel.
+
+>[!NOTE]
+>
+>We recommend checking the new item to ensure that it was created as expected.
+
+-->
+
+<!--
+
+## Update a work item
+
+1. Click the **AI Assistant** icon ![AI Assistant icon](assets/ai-assistant-icon.png) near the upper-right corner of the screen.
+1. Enter a prompt such as 
+
+   * Assign task "Photoshoot" to me
+   * Change "Spring Campaign" status to Current 
+
+1. Check the AI Assistant response to ensure that it is taking the desired action
+1. (Conditional) If the response describes the correct action, click **Yes**.
+
+   AI Assistant may take a few moments to update the item, depending on how large or complex the prompt is and how many records it needs to search.
+1. (Conditional) To cancel the creation of the new item, click **No**.
+1. (Optional) To go to the work item, click the link in the AI Assistant panel.
+
+-->

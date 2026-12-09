@@ -19,7 +19,7 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 215b8f1bf28e8df2b95c4f0519ffebcbcaa8df16
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1097'
 ht-degree: 4%
@@ -43,13 +43,13 @@ Coworker behält alles, was AI Assistant heute tut, und fügt leistungsfähigere
 
 Sie wird innerhalb der bestehenden Zugriffssteuerungen auf Produktebene Ihres Unternehmens ausgeführt, sodass Benutzende nur Aktionen ausführen können, zu denen sie bereits in Workfront berechtigt sind. Der schreibgeschützte Zugriff wird dabei standardmäßig von Workfront-Admins gesteuert.
 
-Coworker nutzt die Workfront MCP-Server-Funktionen, um Aktionen in Ihrem Auftrag durchzuführen. Weitere Informationen finden Sie unter [Workfront-Kenntnisse in CX Enterprise Coworker](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md).
+Coworker nutzt die Workfront MCP-Server-Funktionen, um Aktionen in Ihrem Auftrag durchzuführen. Weitere Informationen finden Sie unter [Workfront-Kenntnisse in CX Enterprise Coworker](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md).
 
 >[!IMPORTANT]
 >
 >Coworker steht derzeit Organisationen im Gesundheitswesen, im Finanzwesen oder in einigen anderen Branchen mit sensiblen Daten nicht zur Verfügung. KI-Assistent steht diesen Organisationen zur Verfügung.
 >
->Weitere Informationen finden Sie unter [Übersicht über den KI-Assistenten](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
+>Weitere Informationen finden Sie unter Übersicht über den [KI-Assistenten](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md).
 
 
 ## Zugriffsanforderungen
@@ -90,7 +90,7 @@ ODER
   </tr> 
   <tr> 
    <td role="rowheader"><p>Objektberechtigungen</p></td> 
-   <td>   <p>Verwalten von Berechtigungen für einen Arbeitsbereich</a> </p>  
+   <td>   <p>Berechtigungen für einen Arbeitsbereich verwalten</a> </p>  
    <p>Systemadministratoren haben Berechtigungen für alle Arbeitsbereiche, einschließlich der nicht erstellten</p>  </td> 
   </tr>
 
@@ -110,11 +110,11 @@ Weitere Informationen zu Zugriffsanforderungen für Workfront finden Sie unter [
 
 * Worker müssen für Ihre Organisation aktiviert sein, damit sie für Benutzer in Ihrer Firma verfügbar ist.
 
-  Weitere Informationen finden Sie unter [Übersicht über CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+  Weitere Informationen finden Sie unter [Übersicht über CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 
-* Nachdem Workfront den Agenten für Ihre Workfront-Instanz aktiviert hat, ist er für den Workfront-Hauptadministrator verfügbar und er kann ihn für Ihr Unternehmen aktivieren. Weitere Informationen finden Sie [Konfigurieren von Systemvoreinstellungen](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
+* Nachdem Workfront den Agenten für Ihre Workfront-Instanz aktiviert hat, ist er für den Workfront-Hauptadministrator verfügbar und er kann ihn für Ihr Unternehmen aktivieren. Weitere Informationen finden Sie unter [Systemeinstellungen konfigurieren](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
 
-* Die Workfront-Administratorin bzw. der-Administrator muss auch Coworker für Sie in Ihrer Zugriffsebene aktivieren. Weitere Informationen finden Sie [Zugriffsebenen erstellen und ändern](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/create-modify-access-levels.md).
+* Die Workfront-Administratorin bzw. der-Administrator muss auch Coworker für Sie in Ihrer Zugriffsebene aktivieren. Weitere Informationen finden Sie unter [Zugriffsebenen erstellen und ändern](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/create-modify-access-levels.md).
 
 * Ein Mitarbeiter arbeitet mit Informationen und Objekten, die sich in Workfront oder Workfront Planning befinden und für die Sie über Zugriffsberechtigungen verfügen. In der rechten Leiste „Planung“ kann das Bedienfeld „Mitarbeiter“ im Kontext des Arbeitsbereichs, des Datensatztyps oder der Datensatzseite, den bzw. die Sie geöffnet haben, verwendet werden.
 
@@ -131,7 +131,7 @@ Weitere Informationen zu Zugriffsanforderungen für Workfront finden Sie unter [
 
 ## Derzeit für Mitarbeiter in Workfront Planning verfügbare Funktion
 
-Derzeit ist Coworker im Planungsbereich von Workfront verfügbar und verwendet eine Reihe von Kenntnissen, um auf Informationen für Planning-Objekte zuzugreifen und diese zu bearbeiten. Weitere Informationen finden Sie unter [Workfront-Kenntnisse in CX Enterprise Coworker](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md).
+Derzeit ist Coworker im Planungsbereich von Workfront verfügbar und verwendet eine Reihe von Kenntnissen, um auf Informationen für Planning-Objekte zuzugreifen und diese zu bearbeiten. Weitere Informationen finden Sie unter [Workfront-Kenntnisse in CX Enterprise Coworker](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md).
 
 Sie können Coworker verwenden, um die folgenden Aktionen auszuführen:
 
@@ -144,7 +144,7 @@ Sie können Coworker verwenden, um die folgenden Aktionen auszuführen:
 * Löschen, Duplizieren oder Wiederherstellen von Datensätzen
 * Datensätze mit anderen Datensätzen verknüpfen
 * Anzeigen des Änderungsverlaufs eines Datensatzes
-* Importieren Sie 10.000 oder mehr Datensätze, indem Sie eine Excel-Datei an Coworker anhängen
+* Importieren Sie 10.000 oder mehr Datensätze, indem Sie eine Excel-Datei an einen Kollegen anhängen
 * Geschäftsregeln erstellen und verwalten
 
 
@@ -157,19 +157,19 @@ Sie können Coworker in den folgenden Bereichen von Workfront Planning platziere
 
 ## Zugriff auf Mitarbeiter im Planungsbereich
 
-1. Melden Sie sich bei Workfront an und klicken Sie dann oben links auf **&#x200B;**-Symbol ![Hauptmenü „Zeilen](assets/lines-main-menu.png) und dann auf **Planung**.
+1. Melden Sie sich bei Workfront an und klicken Sie dann links oben auf das Symbol **Hauptmenü** ![Zeilen-Hauptmenü](assets/lines-main-menu.png) und dann auf **Planung**.
 
    Der Bereich Planung wird geöffnet.
 
-   Suchen Sie das Symbol **Mitarbeiter** ![Mitarbeiter-Symbol](assets/coworker-icon.png) in der rechten oberen Ecke der Seite oder fahren Sie mit den folgenden Schritten fort.
+   Suchen Sie das Symbol **Coworker** ![Coworker icon](assets/coworker-icon.png) in der oberen rechten Ecke der Seite oder fahren Sie mit den folgenden Schritten fort.
 
 1. Führen Sie einen der folgenden Schritte aus:
 
-* Klicken Sie auf eine **Arbeitsbereichskarte**.
-* Klicken Sie auf **Karte vom Typ Datensatz**.
-* Klicken Sie auf **Datensatz**, um die Seite **Details** des Datensatzes zu öffnen, und klicken Sie dann auf das Symbol **In neuer Registerkarte öffnen** ![In neuer Registerkarte öffnen](assets/open-workspace-on-new-tab-icon.png) .
+* Klicken Sie auf eine **Workspace-Karte**.
+* Klicken Sie auf eine Karte vom Typ **Datensatz**.
+* Klicken Sie auf einen **Datensatz**, um die Seite **Details** des Datensatzes zu öffnen, und klicken Sie dann auf das Symbol **In neuer Registerkarte öffnen** ![In neuer Registerkarte öffnen](assets/open-workspace-on-new-tab-icon.png) .
 
-1. Klicken Sie auf **Symbol &quot;**&quot; ![Symbol „Kollege](assets/coworker-icon.png) in der rechten oberen Ecke des Bildschirms.
+1. Klicken Sie auf das Symbol **Mitarbeiter** ![Mitarbeiter-Symbol](assets/coworker-icon.png) in der rechten oberen Ecke des Bildschirms.
 
 1. Beginnen Sie im vorgesehenen Feld mit der Eingabe von Befehlen für einen Kollegen, und klicken Sie anschließend auf die Eingabetaste.
 
@@ -193,6 +193,6 @@ Sie können Coworker in den folgenden Bereichen von Workfront Planning platziere
    Folgen Sie nach Erhalt einer erfolgreichen Antwort den angegebenen Links oder beachten Sie die Änderungen auf der linken Seite.
 
 
-1. (Optional) Klicken Sie auf das **Vollbildsymbol erweitern**-Symbol ![Vollbildsymbol erweitern](assets/expand-full-screen-icon.png), um das Chat-Feld „Mitarbeiter“ in einer Browser-Registerkarte im Vollbildmodus zu öffnen.
+1. (Optional) Klicken Sie auf das Symbol **Vollbild erweitern** ![Vollbildsymbol erweitern](assets/expand-full-screen-icon.png), um das Chat-Feld für Kollegen in einer Browser-Registerkarte im Vollbildmodus zu öffnen.
 
 

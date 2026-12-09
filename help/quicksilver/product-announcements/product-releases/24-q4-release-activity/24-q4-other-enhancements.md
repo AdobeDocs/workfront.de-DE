@@ -20,7 +20,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '329'
 ht-degree: 11%
@@ -29,7 +29,7 @@ ht-degree: 11%
 
 Auf dieser Seite werden die Verbesserungen beschrieben, die mit der Version vom vierten Quartal 2024 in der Vorschau-Umgebung vorgenommen wurden. Diese Verbesserungen werden wie angegeben in der Produktionsumgebung verfügbar gemacht.
 
-Eine Liste aller Änderungen, die zu diesem Zeitpunkt im vierten Quartal 2024-Veröffentlichungszyklus verfügbar sind, finden Sie unter [Versionsübersicht für das vierte Quartal 2024](/help/quicksilver/product-announcements/product-releases/24-q4-release-activity/24-q4-release-overview.md).
+Eine Liste aller Änderungen, die zu diesem Zeitpunkt im vierten Quartal 2024-Versionszyklus verfügbar sind, finden Sie in der [Versionsübersicht für das vierte Quartal 2024](/help/quicksilver/product-announcements/product-releases/24-q4-release-activity/24-q4-release-overview.md).
 
 ## Zusammenfassen von Projekten oder Aktualisierungen mit einem Klick
 
@@ -41,9 +41,9 @@ Um die schnelle Anzeige von Highlights eines Projekts oder eines Aktualisierungs
 
 Zuvor konnten Benutzende den KI-Assistenten öffnen und eine Eingabeaufforderung eingeben, um eine Zusammenfassung des Projekts oder Aktualisierungs-Streams zu erstellen.
 
-Ihr Workfront-Administrator kann den KI-Assistenten für Ihr Unternehmen aktivieren oder deaktivieren. Der KI-Assistent ist für Instanzen mit Select-, Prime- und Ultimate-Plänen verfügbar.
+Ihr Workfront-Administrator kann den KI-Assistenten für Ihr Unternehmen aktivieren oder deaktivieren. Der KI-Assistent ist für Instanzen mit Plänen für Select, Prime und Ultimate verfügbar.
 
-Weitere Informationen finden Sie unter [Erstellen von Zusammenfassungen mithilfe des KI-Assistenten](/help/quicksilver/workfront-basics/ai-assistant/summarize-this.md).
+Weitere Informationen finden Sie unter [Erstellen von Zusammenfassungen mithilfe des KI-Assistenten](/help/quicksilver/ai-in-workfront/ai-assistant/summarize-this.md).
 
 ## Adobe AI-Assistent in Workfront verfügbar
 
@@ -57,6 +57,6 @@ Um Ihnen die Durchführung Ihrer Arbeit zu erleichtern, haben wir den KI-Assiste
 * Bereitstellen von Informationen aus der Experience League-Dokumentation, Einbringen von Anweisungen und Referenzmaterial in Workfront und Links zu ausführlicheren Dokumentationen.
 * Erstellen und Verfeinern von Formeln für berechnete benutzerdefinierte Formularfelder, Generieren von Formeln aus Textaufforderungen oder Auffinden von Fehlern in vorhandenen Formeln.
 
-Ihr Workfront-Administrator kann den KI-Assistenten für Ihr Unternehmen aktivieren oder deaktivieren. Der KI-Assistent ist für Instanzen mit Select-, Prime- und Ultimate-Plänen verfügbar.
+Ihr Workfront-Administrator kann den KI-Assistenten für Ihr Unternehmen aktivieren oder deaktivieren. Der KI-Assistent ist für Instanzen mit Plänen für Select, Prime und Ultimate verfügbar.
 
-Weitere Informationen zum KI-Assistenten in Workfront finden Sie unter [KI-Assistent: Artikelindex](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant.md).
+Weitere Informationen zum KI-Assistenten in Workfront finden Sie unter [KI-Assistent: Artikelindex](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant.md).
