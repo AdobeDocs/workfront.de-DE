@@ -19,7 +19,7 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: f826fcc29be7293fe13b40d8e55e2d412341b615
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
 source-wordcount: '1588'
 ht-degree: 1%
@@ -36,7 +36,7 @@ information in this article come from this document, in addition to my notes for
 https://adobe-my.sharepoint.com/:w:/r/personal/alinaw_adobe_com/_layouts/15/Doc.aspx?sourcedoc=%7B513DE769-B70B-4040-8C9E-6A9B8E3167BB%7D&file=getting-started-catalyze.docx&action=default&mobileredirect=true
 -->
 
-<span class="preview">Die Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Es ist nur im Rahmen des Programms **Ideation Space Beta** verfügbar. </span>\
+<span class="preview">Die Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Sie ist nur im Rahmen des Programms **Ideation Space Beta** verfügbar. </span>\
 </span>
 
 >[!IMPORTANT]
@@ -74,10 +74,10 @@ Die Ideation-Spaces nutzen die Adobe Enterprise CX Coworker, um Briefs zu generi
 
 Der geplante Veröffentlichungszeitplan für Ideation Space kann sich ändern und umfasst die folgenden Milestones:
 
-* **Geschlossen Beta:** Im Juli 2026 für eine geringe Anzahl von Kunden eingeführt.
+* **Geschlossener Beta:** Launch im Juli 2026, für eine geringe Anzahl von Kunden.
 
   Ideenraum steht teilnehmenden Kunden in der Produktionsumgebung zur Verfügung.
-* **Open Beta:** Geplant für den 12. November 2026. Hierbei handelt es sich um ein Opt-in-Angebot, bei dem Sie die Option aktiv aktivieren müssen, anstatt sie aktiv abzuwählen.
+* **Beta öffnen:** Geplant für den 12. November 2026. Hierbei handelt es sich um ein Opt-in-Angebot, bei dem Sie die Option aktiv aktivieren müssen, anstatt sie aktiv abzuwählen.
 
   Ideationsraum steht in Produktions-, Vorschau- und Sandbox-Umgebungen für alle Kunden zur Verfügung, die alle anderen Anforderungen erfüllen.
 
@@ -91,7 +91,7 @@ Der geplante Veröffentlichungszeitplan für Ideation Space kann sich ändern un
 >
 >Sie benötigen keine separate Anmeldung, um auf Ideation Space zuzugreifen. Sie ist sofort verfügbar, wenn Sie sich bei Workfront anmelden können und Workfront Planning besitzen.
 >
->Weitere Informationen über den Zugriff, der für die Verwendung des Ideationsraums erforderlich ist, finden Sie unter [Zugriff erforderlich, um den Ideationsraum zu verwenden](/help/quicksilver/planning/ideation/access-needed-to-use-ideation-space.md).
+>Weitere Informationen zum Zugriff, der für die Verwendung des Ideationsraums erforderlich ist, finden Sie unter [Zugriff, der für die Verwendung des Ideationsraums erforderlich ist](/help/quicksilver/planning/ideation/access-needed-to-use-ideation-space.md).
 
 Sie können auf den Ideenbereich Ihrer Organisation zugreifen und haben Zugriff auf Folgendes:
 
@@ -108,7 +108,9 @@ Sie können auf den Ideenbereich Ihrer Organisation zugreifen und haben Zugriff 
 
     >[!IMPORTANT]
     >
-    >CX Enterprise Coworker ist derzeit nicht für Organisationen im Gesundheits- und Finanzwesen oder in einigen anderen Branchen mit sensiblen Daten verfügbar. KI-Assistent steht diesen Unternehmen zur Verfügung, der Raum für Ideen steht Workfront-Kunden jedoch nicht zur Verfügung, die keine Kollegen haben.
+    >CX Enterprise Coworker ist derzeit nicht für Organisationen im Gesundheits- und Finanzwesen oder in einigen anderen Branchen mit sensiblen Daten verfügbar.
+    >
+    >KI-Assistent steht diesen Unternehmen zur Verfügung, der Raum für Ideen steht Workfront-Kunden jedoch nicht zur Verfügung, die keine Kollegen haben.
 
 * Adobe-Pakete: <!--Et wanted the Coworker added to these-->
 
@@ -127,7 +129,7 @@ Sie können auf den Ideenbereich Ihrer Organisation zugreifen und haben Zugriff 
 
   * Workflow- und Planungs-Systemadministratoren oder Benutzer mit Standardlizenz
 
-Weitere Informationen finden Sie unter [Zugriff erforderlich, um den Ideationsbereich zu verwenden](/help/quicksilver/planning/ideation/access-needed-to-use-ideation-space.md).
+Weitere Informationen finden Sie unter [Zugriff erforderlich, um den Ideationsraum zu verwenden](/help/quicksilver/planning/ideation/access-needed-to-use-ideation-space.md).
 
 <!--not required anymore: * Adobe GenStudio for Performance Marketing-->
 
@@ -185,7 +187,7 @@ Nachdem Sie sichergestellt haben, dass Sie Zugriff auf die richtigen Produkte, P
 >
 >Sie können den Bereich „Ideen“ nicht mithilfe einer Layout-Vorlage aus dem Hauptmenü entfernen.
 >
->Weitere Informationen dazu, wie Sie einem Benutzer den Zugriff auf Ideation Space verweigern, finden Sie unter [Zugriff erforderlich, um den Ideation Space zu verwenden](/help/quicksilver/planning/ideation/access-needed-to-use-ideation-space.md).
+>Weitere Informationen dazu, wie Sie einem Benutzer den Zugriff auf den Ideationsbereich verweigern, finden Sie unter [Zugriff erforderlich für die Verwendung des Ideationsbereichs](/help/quicksilver/planning/ideation/access-needed-to-use-ideation-space.md).
 >
 
 Zugriff auf Ideation Space in den folgenden Bereichen von Workfront:
@@ -196,11 +198,11 @@ Zugriff auf Ideation Space in den folgenden Bereichen von Workfront:
 
 * In Workfront Planning beim manuellen Hinzufügen eines neuen Datensatzes
 
-  ![Ideenraum beim Hinzufügen eines neuen Datensatzes](assets/ideation-space-in-planning-new-record.png)
+  ![Ideenraum beim Hinzufügen eines neuen Eintrags](assets/ideation-space-in-planning-new-record.png)
 
 * In Workfront Planning beim Bearbeiten eines vorhandenen Datensatzes
 
-  ![Ideenraum auf der Seite „Datensatzdetails“](assets/ideation-space-button-in-details-page.png)
+  ![Ideenraum auf der Seite mit den Datensatzdetails](assets/ideation-space-button-in-details-page.png)
 
 >[!IMPORTANT]
 >
@@ -242,9 +244,9 @@ Im Folgenden finden Sie einige der Funktionen von Coworker bei der Verwendung im
 * Arbeiten Sie mit mehreren Benutzern zusammen, die Ideen hinzufügen, Kommentare auf bestimmten Arbeitsflächen-Elementen hinterlassen oder Haftnotizen für Freiformideen verwenden können, bevor eine Zusammenfassung abgeschlossen ist.
 * Wir empfehlen die folgenden Best Practices bei der Verwendung von Kollegen im Ideationsbereich:
 
-  * **Sei spezifisch**. Reichere Kampagnenbeschreibungen erzeugen relevantere, besser fundierte Karten.
-  * **Überprüfen vor Abschluss**. KI-generierte Antworten können ungenau sein. Überprüfen Sie daher immer **Quellen** auf einer Karte und vergleichen Sie diese mit verknüpften Quellen, bevor Sie einen Datensatz abschließen.
-  * **KI-Karten mit echten Datensätzen**. Ziehen Sie die tatsächlichen Datensätze per Drag-and-Drop in den Ideenbereich.
+  * **Spezifisch sein**. Reichere Kampagnenbeschreibungen erzeugen relevantere, besser fundierte Karten.
+  * **Überprüfen vor Abschluss**. KI-generierte Antworten sind möglicherweise ungenau. Überprüfen Sie daher immer **Quellen** auf einer Karte und vergleichen Sie sie mit verknüpften Quellen, bevor Sie einen Datensatz abschließen.
+  * **KI-Karten mit echten Datensätzen mischen**. Ziehen Sie die tatsächlichen Datensätze per Drag-and-Drop in den Ideenbereich.
 
 ## Zielgruppe und Anwendungsfälle
 
@@ -274,7 +276,7 @@ Im Folgenden finden Sie Anwendungsfälle für die Verwendung von Ideation Space:
   * Sie können beispielsweise vorhandene Kampagnen für ein neues Quartal, eine neue Saison oder ein neues Produktmoment aktualisieren.
   * Dadurch entsteht ein „Delta Brief“, der auf der vorherigen Leistung basiert und beschreibt, was bleibt, welche Änderungen vorgenommen werden und warum.
 
-* **Erstellen Sie eine neue Kampagne mit historischer Leistung**
+* **Erstellen einer neuen Kampagne mit historischer Leistung**
 
   * Sie können beispielsweise eine Kampagne erstellen, wenn Sie ein neues Produkt, Segment oder eine neue Initiative ohne direkten Kampagnenverlauf starten.
   * Dies erzeugt einen neuen Überblick durch geführte Ideen, einen empfohlenen Kanal-Mix und das anfängliche Konzept oder die Ausrichtung der Nachricht.
@@ -328,10 +330,10 @@ Worth noting
 <!--
 ## Additional resources
 
-* [Adobe Workfront Campaign Planning](https://business.adobe.com/de/products/workfront/campaign-planning.html)
+* [Adobe Workfront Campaign Planning](https://business.adobe.com/products/workfront/campaign-planning.html)
 * [Adobe Workfront Planning documentation](/help/quicksilver/planning/planning-information.md)
-* [Adobe GenStudio Overview](https://business.adobe.com/de/products/genstudio.html)
-* [Adobe Customer Journey Analytics](https://business.adobe.com/de/products/adobe-analytics/customer-journey-analytics.html)
+* [Adobe GenStudio Overview](https://business.adobe.com/products/genstudio.html)
+* [Adobe Customer Journey Analytics](https://business.adobe.com/products/adobe-analytics/customer-journey-analytics.html)
 
 -->
 

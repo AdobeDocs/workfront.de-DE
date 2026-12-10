@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '3769'
+source-wordcount: '3784'
 ht-degree: 1%
 ---
 # Erstellen von Einträgen
@@ -605,7 +605,7 @@ Sie können die CX Enterprise Coworker verwenden, um Datensätze zu erstellen, i
 
 Sie können auch die Funktion **Datei anhängen** des Workfront CX Enterprise Coworker verwenden, um eine große Anzahl von Datensätzen gleichzeitig hochzuladen. Mit dieser Methode können Sie 10.000 oder mehr Datensätze importieren.
 
-CX Enterprise Coworker ist derzeit nicht für Organisationen im Gesundheits- und Finanzwesen oder in einigen anderen Branchen mit sensiblen Daten verfügbar. KI-Assistent steht diesen Organisationen zur Verfügung.
+CX Enterprise Coworker ist derzeit nicht für Organisationen im Gesundheits- und Finanzwesen oder in einigen anderen Branchen mit sensiblen Daten verfügbar. Der KI-Assistent steht diesen Unternehmen zur Verfügung, sofern sie seine Funktionen vor dem Launch von CX Coworker im September 2026 aktiviert haben.
 
 Weitere Informationen finden Sie unter [Verwenden von CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md).
 

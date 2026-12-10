@@ -19,7 +19,7 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: f826fcc29be7293fe13b40d8e55e2d412341b615
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
 source-wordcount: '1017'
 ht-degree: 1%
@@ -27,9 +27,9 @@ ht-degree: 1%
 
 # Zugriff für die Nutzung des Ideationsraums erforderlich
 
-<span class="preview">Die Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Es ist nur im Rahmen des Programms **Ideation Space Beta** verfügbar. </span>
+<span class="preview">Die Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Sie ist nur im Rahmen des Programms **Ideation Space Beta** verfügbar. </span>
 
-<span class="preview">Weitere Informationen finden Sie unter [Erste Schritte mit Ideationsplatzierungen für Adobe Workfront Planning](/help/quicksilver/planning/ideation/get-started-with-planning-ideation.md).</span>
+<span class="preview">Weitere Informationen finden Sie unter [Erste Schritte mit Ideationsraum für Adobe Workfront Planning](/help/quicksilver/planning/ideation/get-started-with-planning-ideation.md).</span>
 
 
 >[!IMPORTANT]
@@ -63,7 +63,7 @@ Wenn Sie den Ideationsbereich in Workfront verwenden, können Sie die Dialogfunk
 
 In diesem Artikel werden die Zugriffsberechtigungen beschrieben, die Sie für den Zugriff auf den Ideationsbereich von Workfront Planning benötigen.
 
-Allgemeine Informationen zum Ideation-Bereich finden Sie unter [Erste Schritte mit dem Ideation-Bereich für Adobe Workfront Planning](/help/quicksilver/planning/ideation/get-started-with-planning-ideation.md).
+Allgemeine Informationen zu Ideation Space finden Sie unter [Erste Schritte mit Ideation Space für Adobe Workfront Planning](/help/quicksilver/planning/ideation/get-started-with-planning-ideation.md).
 
 ## Produktanforderungen
 
@@ -73,7 +73,7 @@ Allgemeine Informationen zum Ideation-Bereich finden Sie unter [Erste Schritte m
 >
 >Sie benötigen keine separate Anmeldung, um auf Ideation Space zuzugreifen. Sie ist sofort verfügbar, wenn Sie sich bei Workfront anmelden können und gleichzeitig Workfront Planning nutzen.
 >
->Weitere Informationen über den Zugriff, der für die Verwendung des Ideationsraums erforderlich ist, finden Sie unter [Zugriff erforderlich, um den Ideationsraum zu verwenden](/help/quicksilver/planning/ideation/access-needed-to-use-ideation-space.md).
+>Weitere Informationen zum Zugriff, der für die Verwendung des Ideationsraums erforderlich ist, finden Sie unter [Zugriff, der für die Verwendung des Ideationsraums erforderlich ist](/help/quicksilver/planning/ideation/access-needed-to-use-ideation-space.md).
 
 Sie können auf den Ideenbereich Ihrer Organisation zugreifen und haben Zugriff auf Folgendes:
 
@@ -90,7 +90,9 @@ Sie können auf den Ideenbereich Ihrer Organisation zugreifen und haben Zugriff 
 
     >[!IMPORTANT]
     >
-    >CX Enterprise Coworker ist derzeit nicht für Organisationen im Gesundheits- und Finanzwesen oder in einigen anderen Branchen mit sensiblen Daten verfügbar. KI-Assistent steht diesen Unternehmen zur Verfügung, der Raum für Ideen steht Workfront-Kunden jedoch nicht zur Verfügung, die keine Kollegen haben.
+    >CX Enterprise Coworker ist derzeit nicht für Organisationen im Gesundheits- und Finanzwesen oder in einigen anderen Branchen mit sensiblen Daten verfügbar.
+    >
+    >KI-Assistent steht diesen Unternehmen zur Verfügung, der Raum für Ideen steht Workfront-Kunden jedoch nicht zur Verfügung, die keine Kollegen haben.
 
 * Adobe-Pakete: <!--Et wanted the Coworker added to these-->
 
@@ -134,9 +136,9 @@ Der Zugriff auf Ideationsbereiche wird in Workfront konfiguriert, indem eine Kom
 
 Die folgenden Einstellungen sind erforderlich, um in Workfront auf Ideation Space zuzugreifen:
 
-* Aktivieren Sie die Einstellungen für Mitarbeiter und MCP im Bereich Systemeinstellungen von Setup <!--check the UI because Becky was going to change it-->
+* Aktivieren Sie die Einstellungen für Kollegen und MCP im Bereich „Systemeinstellungen“ von Setup <!--check the UI because Becky was going to change it-->.
 
-  Weitere Informationen finden Sie unter [Systemvoreinstellungen konfigurieren](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
+  Weitere Informationen finden Sie unter [Systemeinstellungen konfigurieren](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
 
   >[!IMPORTANT]
   >
@@ -157,7 +159,7 @@ Die folgenden Einstellungen sind erforderlich, um in Workfront auf Ideation Spac
     >
     > Systemadministratoren haben immer Zugriff auf Ideation Space.
     >
-    >Weitere Informationen finden Sie [Erstellen und Ändern benutzerdefinierter Zugriffsebenen](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/create-modify-access-levels.md).
+    >Weitere Informationen finden Sie unter [Erstellen und Ändern benutzerdefinierter Zugriffsebenen](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/create-modify-access-levels.md).
 
 * Akzeptieren des Beta-Abkommens
 
@@ -172,7 +174,7 @@ Ihre Workfront-Zugriffsebene muss die folgenden Lizenztypen enthalten, um auf Id
 * Eine Standard Planning-Lizenz, wenn Ihr Unternehmen eine der folgenden Komponenten erworben hat:
 
   * Ein Workflow- und ein Planungspaket während der offenen Beta-Version
-  * Workflow- und Planungspaket oder Workfront Planning als eigenständiges Produkt nach allgemeiner Verfügbarkeit.
+  * Ein Workflow- und ein Planungspaket oder ein Workfront Planning als eigenständiges Produkt nach allgemeiner Verfügbarkeit.
 
 ## Anforderungen an Workfront-Planungsberechtigungen
 

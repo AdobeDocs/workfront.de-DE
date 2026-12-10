@@ -26,16 +26,26 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '1758'
-ht-degree: 6%
+source-wordcount: '1875'
+ht-degree: 5%
 ---
 # Verwenden der KI-gestützten Formularausfüllung zum Ausfüllen einer Anfrage mithilfe von Prompts oder Dokumenten
 
->[!NOTE]
+>[!IMPORTANT]
 >
 >Um diese Funktion nutzen zu können, muss Ihr Unternehmen die Anforderungen für die Verwendung des Workfront AI Assistant erfüllen. Weitere Informationen finden Sie unter [Voraussetzungen für den KI-Assistenten](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant).
+>
+>Ab September 2026 wechselt der KI-Assistent zu CX Enterprise Coworker, einer Gesprächsoberfläche zur Erledigung von Aufgaben.
+>
+>Coworker steht derzeit Organisationen im Gesundheitswesen, im Finanzwesen oder in einigen anderen Branchen mit sensiblen Daten nicht zur Verfügung.
+>
+>AI Assistant steht diesen Organisationen zur Verfügung, wenn sie die AI-Vereinbarung vor dem Launch der CX Enterprise Coworker akzeptiert haben.
+>
+>Der KI-Assistent ist nach dem 15. April 2027 nicht mehr verfügbar.
+>
+>Informationen zu Coworker finden Sie unter [Übersicht über CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 
 Mit KI-Formularausfüllen können Sie Anfragefelder basierend auf einer von Ihnen eingegebenen Eingabeaufforderung automatisch ausfüllen. Sie kann auch Felder basierend auf den folgenden Informationen ausfüllen, die Sie der Eingabeaufforderung hinzufügen:
 
@@ -85,12 +95,13 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 Um ein von KI gesteuertes Ausfüllen von Formularen zum Ausfüllen einer Anfrage mithilfe einer Eingabeaufforderung oder eines Dokuments zu verwenden, müssen **alle** der folgenden Bedingungen erfüllt sein:
 
 * Ihr Unternehmen muss über ein Select-, Prime- oder Ultimate Workfront- oder Workflow-Paket verfügen
-* Bei Adobe muss eine unterzeichnete Adobe GenAI-Vereinbarung hinterlegt sein
+* Die folgenden Einstellungen müssen vor dem Start von CX Coworker im September 2026 aktiviert worden sein. Die folgenden Einstellungen sind nicht mehr verfügbar. Wenn Sie sie für Ihr Unternehmen aktivieren möchten, wenden Sie sich an Ihren Workfront-Kundenbetreuer:
+  * Ihr Workfront-Administrator muss die Adobe Gen AI-Vereinbarung für Ihr Unternehmen unterzeichnet haben
 
-  Weitere Informationen zum Unterzeichnen des Vertrags finden Sie unter [Unterschreiben des Adobe Gen AI-Vertrags](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md).
-* Der KI-Assistent muss in den Systemeinstellungen Ihrer Organisation aktiviert sein. Dieser wird von Ihrem Workfront-Administrator verwaltet.
+    Weitere Informationen zum Unterzeichnen des Vertrags finden Sie unter [Unterschreiben des Adobe Gen AI-Vertrags](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md).
+  * Ihr Workfront-Administrator muss den KI-Assistenten in den Systemeinstellungen Ihres Unternehmens aktiviert haben
 
-  Weitere Informationen zum Aktivieren des KI-Assistenten in den Systemeinstellungen finden Sie unter [Aktivieren oder Deaktivieren des KI-Assistenten](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md).
+    Weitere Informationen zum Aktivieren des KI-Assistenten in den Systemeinstellungen finden Sie unter [Aktivieren oder Deaktivieren des KI-Assistenten](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md).
 
 ## Überlegungen zur Verwendung von Formularausfüllen mit KI
 

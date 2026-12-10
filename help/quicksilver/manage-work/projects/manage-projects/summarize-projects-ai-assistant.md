@@ -21,14 +21,25 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '357'
-ht-degree: 13%
+source-wordcount: '484'
+ht-degree: 9%
 ---
 # Zusammenfassen von Projekten mit dem KI-Assistenten
 
 Der KI-Assistent von Workfront kann Projekte zusammenfassen, sodass Sie Projektinformationen wie Projektzweck und -status schnell verstehen können. Er gibt Beispiele für abgeschlossene und noch ausstehende Aufgaben und liefert einige zusätzliche Details und Hinweise.
+
+>[!IMPORTANT]
+>
+>Ab September 2026 wechselt der KI-Assistent zu CX Enterprise Coworker, einer Gesprächsoberfläche zur Erledigung von Aufgaben.
+>Coworker steht derzeit Organisationen im Gesundheitswesen, im Finanzwesen oder in einigen anderen Branchen mit sensiblen Daten nicht zur Verfügung.
+>
+>AI Assistant steht diesen Organisationen zur Verfügung, wenn sie die AI-Vereinbarung vor dem Launch der CX Enterprise Coworker akzeptiert haben.
+>
+>Der KI-Assistent ist nach dem 15. April 2027 nicht mehr verfügbar.
+>Informationen zu Coworker finden Sie unter [Übersicht über CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
+
 
 Sie können die Schaltfläche Projektzusammenfassung verwenden, um eine Zusammenfassung zu erstellen, oder Sie können eine Eingabeaufforderung in den KI-Assistenten eingeben.
 
@@ -68,13 +79,14 @@ Weitere Details zu den Informationen in dieser Tabelle finden Sie unter [Zugriff
 
 ## Voraussetzungen
 
+Die folgenden Einstellungen müssen vor dem Start von CX Coworker im September 2026 aktiviert worden sein. Die folgenden Einstellungen sind nicht mehr verfügbar. Wenn Sie sie für Ihr Unternehmen aktivieren möchten, wenden Sie sich an Ihren Workfront-Kundenbetreuer:
+
 * Ihr Workfront-Administrator muss den KI-Assistenten für Ihr Unternehmen aktiviert haben.
 
   Weitere Informationen finden Sie unter [Voraussetzungen für den KI-Assistenten](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant) im Artikel KI-Assistent - Übersicht.
 * Ihr Workfront-Administrator muss den KI-Assistenten für Ihre Zugriffsebene aktiviert haben.
 
   Weitere Informationen finden Sie unter [Aktivieren oder Deaktivieren des KI-Assistenten](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md).
-
 
 
 ## Zusammenfassen mithilfe der Schaltfläche Projektzusammenfassung
