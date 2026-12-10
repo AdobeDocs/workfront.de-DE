@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 82ebe4df89bd9db39629b36c31c0ae2a4e133838
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '2348'
+source-wordcount: '2354'
 ht-degree: 3%
 ---
 # Erste Schritte mit der kostenlosen Testversion von Adobe Workfront-Planung
@@ -105,7 +105,7 @@ Im Folgenden finden Sie wichtige Daten im Zusammenhang mit dem kostenlosen Testa
   Mit dem Start der Testversion werden die folgenden Elemente zu Ihrer Workfront-Instanz hinzugefügt:
 
   * Die Workfront Planning-Banner werden weiterhin für alle Benutzenden angezeigt. Ein Link zu diesem Dokument ist in den Bannern enthalten.
-  * Die **Testvereinbarung überprüfen**-Einstellung wird zum Bereich **Setup** hinzugefügt.
+  * Die Voreinstellung **Testvereinbarung überprüfen** wird zum Bereich **Setup** hinzugefügt.
 
   Die folgenden Szenarien sind vorhanden:
 
@@ -117,12 +117,12 @@ Im Folgenden finden Sie wichtige Daten im Zusammenhang mit dem kostenlosen Testa
 
   * Wenn Ihr Workfront-Administrator den Vertrag vor diesem Datum nicht akzeptiert hat, werden die Banner, die die Planungs-Testprogramme ankündigen, für alle Benutzer angezeigt. Planning ist jedoch noch nicht im Hauptmenü verfügbar. Ihr Systemadministrator muss zunächst die Vereinbarung akzeptieren, damit Sie Zugriff auf Workfront Planning erhalten.
 
-* **1. April 2026**: Sie können sich nicht mehr für die Studie registrieren.
+* **1. April 2026**: Sie können sich nicht mehr für die Testversion registrieren.
 
   Die folgenden Elemente werden aus Ihrer Workfront-Instanz entfernt:
 
   * In: The Workfront Planning Trial Banner.
-  * Die **Testvereinbarung überprüfen**-Einstellung wird aus dem Bereich **Setup** entfernt.
+  * Die Voreinstellung für die **Testvereinbarung überprüfen** wurde aus dem Bereich **Setup** entfernt.
 
 * **1. Mai 2026**: Die Workfront Planning-Testversion wird geschlossen und Ihr Zugriff auf Planning wird entfernt. Der Zugriff bleibt bis zum 15. Mai 2026 aktiv.
 
@@ -182,17 +182,17 @@ Die Testversion wurde gestartet, und Ihre Organisation hat am 2. März 2026 Zugr
 
 >[!WARNING]
 >
->Dieser Zeitraum ist jetzt geschlossen. Weitere Informationen finden Sie im Abschnitt [Registrieren bei der Planungsverhandlung zwischen dem 2. März und dem 1. April 2026](#enroll-in-the-planning-trial-between-march-2-and-april-1-2026) in diesem Artikel.
+>Dieser Zeitraum ist jetzt geschlossen. Weitere Informationen finden Sie im Abschnitt [Registrieren Sie sich für die Planning-Testversion zwischen dem 2. März und dem 1. April 2026](#enroll-in-the-planning-trial-between-march-2-and-april-1-2026) in diesem Artikel.
 
 1. (Bedingt) Melden Sie sich bei Adobe Workfront als Systemadministrator an.
 1. Führen Sie einen der folgenden Schritte aus:
 
-   * Folgen Sie dem In-App-Banner, das Informationen zur Testversion von **Workfront Planning enthält**
+   * Folgen Sie dem In-App-Banner, das Informationen zur **Workfront Planning-Testversion** enthält.
 
-   * Gehen Sie zum Bereich **Workfront** Benachrichtigungen in der oberen rechten Ecke des Bildschirms und klicken Sie dann auf **Alle Ankündigungen** und suchen Sie die Ankündigungscenter-Nachricht zur Workfront Planning-Testversion.
-1. Klicken Sie **Testvereinbarung überprüfen**. <!--not sure if this will be available in the email/ banner, or if they can go to System Preferences to do this - might need to adjust the steps here-->
-1. Klicken Sie **Akzeptieren**, nachdem Sie die Vereinbarung geprüft haben.
-1. (Bedingt) Wenn Sie kein Systemadministrator sind, folgen Sie dem In-App-Banner, das Informationen zur Testversion von **Workfront Planning enthält** und klicken Sie dann auf **Weitere Informationen**.
+   * Wechseln Sie zum Bereich **Workfront-Benachrichtigungen** in der oberen rechten Ecke des Bildschirms und klicken Sie dann auf **Alle Ankündigungen**. Suchen Sie die Ankündigungscenter-Nachricht zur Workfront Planning-Testversion.
+1. Klicken Sie auf **Testvereinbarung überprüfen**. <!--not sure if this will be available in the email/ banner, or if they can go to System Preferences to do this - might need to adjust the steps here-->
+1. Klicken Sie auf **Akzeptieren**, nachdem Sie die Vereinbarung geprüft haben.
+1. (Bedingt) Wenn Sie kein Systemadministrator sind, folgen Sie dem In-App-Banner, das Informationen zur Testversion **Workfront Planning** enthält, und klicken Sie dann auf **Weitere Informationen**.
 
    Weitere Informationen zur Workfront Planning-Testversion und zur Workfront Planning-Version finden Sie in diesem Artikel.
 
@@ -206,28 +206,28 @@ Die Testversion wurde gestartet, und Ihre Organisation hat am 2. März 2026 Zugr
 
 1. Führen Sie einen der folgenden Schritte aus:
 
-   * Folgen Sie dem In-App-Banner, das Informationen zur Testversion von **Workfront Planning enthält**
+   * Folgen Sie dem In-App-Banner, das Informationen zur **Workfront Planning-Testversion** enthält.
 
-   * Gehen Sie zum Bereich **Workfront** Benachrichtigungen in der oberen rechten Ecke des Bildschirms und klicken Sie dann auf **Alle Ankündigungen** und suchen Sie die Ankündigungscenter-Nachricht zur Workfront Planning-Testversion
+   * Wechseln Sie zum Bereich **Workfront-Benachrichtigungen** in der oberen rechten Ecke des Bildschirms und klicken Sie dann auf **Alle Ankündigungen**. Suchen Sie die Ankündigungscenter-Nachricht zur Workfront Planning-Testversion
 
-   * Navigieren Sie **Setup** > **System** > **Voreinstellungen**.
-1. (Bedingt) Wenn Sie sich im Bereich **Setup** befinden, gehen Sie zum Abschnitt **Andere Voreinstellungen** und klicken Sie dann auf **Testvereinbarung überprüfen**.
-1. Klicken Sie **Akzeptieren**, nachdem Sie die Vereinbarung geprüft haben.
+   * Navigieren Sie zu **Einrichtung** > **System** > **Voreinstellungen**.
+1. (Bedingt) Wenn Sie sich im Bereich **Setup** befinden, gehen Sie zum Abschnitt **Weitere Voreinstellungen** und klicken Sie dann auf **Testvereinbarung überprüfen**.
+1. Klicken Sie auf **Akzeptieren**, nachdem Sie die Vereinbarung geprüft haben.
 
    Ihr Unternehmen ist jetzt für die Testversion von Workfront Planning bis zum 1. Mai 2026 registriert. Der Zugriff bleibt bis zum 15. Mai 2026 aktiv.
 
    Nachdem Sie die Testvereinbarung akzeptiert haben, treten folgende Dinge auf:
 
-   * Der Bereich Planung wird dem Hauptmenü für Sie und alle Benutzer in Ihrem System hinzugefügt und zeigt einen **Trial**-Indikator an.
-   * Als Systemadministrator erhalten Sie Verwaltungszugriff auf die Registerkarte **Beispiel-**&quot; im Bereich Planung.
-   * Standardbenutzer erhalten in Planning Ansichtszugriff auf die Registerkarte **Beispiel-**&quot; und können ihre eigenen Arbeitsbereiche, Datensatztypen, Datensätze, Felder und Ansichten erstellen und diese für andere freigeben.
-   * Alle anderen Benutzer erhalten Ansichtszugriff auf den Tab **Beispiel-Arbeitsbereiche** im Bereich Planung und können Zugriff auf andere Arbeitsbereiche erhalten, wenn andere sie für sie freigeben.
+   * Der Bereich Planung wird dem Hauptmenü für Sie und alle Benutzer in Ihrem System hinzugefügt und zeigt einen Indikator für **Testversion** an.
+   * Als Systemadministrator erhalten Sie Verwaltungszugriff auf die Registerkarte **Beispiel-Workspaces** im Bereich Planung.
+   * Standardbenutzer erhalten Ansichtszugriff auf die Registerkarte **Beispiel-Arbeitsbereiche** in Planning und können ihre eigenen Arbeitsbereiche, Datensatztypen, Datensätze, Felder und Ansichten erstellen und diese für andere freigeben.
+   * Alle anderen Benutzer erhalten Ansichtszugriff auf die Registerkarte **Beispiel-Arbeitsbereiche** im Bereich Planung und können Zugriff auf andere Arbeitsbereiche erhalten, wenn andere sie für sie freigeben.
 1. (Bedingt) Wenn Sie kein Systemadministrator sind und Ihr Systemadministrator die Testvereinbarung noch nicht akzeptiert hat, folgen Sie dem In-App-Banner, das Informationen zur **Workfront Planning Trial** enthält, und klicken Sie dann auf **Weitere Informationen**.
 
    Weitere Informationen zur Workfront Planning-Testversion und zur Workfront Planning-Version finden Sie in diesem Artikel.
-1. (Bedingt) Wenn Sie kein Systemadministrator sind und Ihr Systemadministrator die Testvereinbarung akzeptiert hat, folgen Sie dem In-App-Banner, das Informationen zur **Workfront Planning Trial** enthält, und klicken Sie auf **Open Planning**.
+1. (Bedingt) Wenn Sie kein Systemadministrator sind und Ihr Systemadministrator die Testvereinbarung akzeptiert hat, folgen Sie dem In-App-Banner, das Informationen zur **Workfront Planning-Testversion** enthält, und klicken Sie auf **Planning öffnen**.
 
-   Beginnen Sie damit, die Registerkarte **Beispiel-**&quot; zu erkunden und die für Sie freigegebenen Arbeitsbereiche zu überprüfen, zu verwenden oder freizugeben.
+   Beginnen Sie damit, die Registerkarte **Beispiel-Arbeitsbereiche** zu erkunden und die für Sie freigegebenen Arbeitsbereiche zu überprüfen, zu verwenden oder freizugeben.
 
 Weitere Informationen zur Verwendung von Workfront Planning finden Sie unter [Erste Schritte mit Adobe Workfront Planning](/help/quicksilver/planning/general/planning-overview.md).
 
@@ -240,7 +240,7 @@ So senden Sie Feedback zu Ihren Erfahrungen mit Workfront Planning:
 1. Melden Sie sich bei Workfront an und öffnen Sie eine Seite.
 1. Suchen Sie die kurze Umfrage unten rechts auf jeder Workfront-Seite, beantworten Sie die Fragen und klicken Sie dann auf **Weiter**.
 
-   ![Promo-Testumfrage](assets/promo-trial-survey.png)
+   ![Umfrage zur Promo-Testversion](assets/promo-trial-survey.png)
 
 1. Beantworten Sie auf der zweiten Folie die Fragen und klicken Sie dann auf **Senden**.
 
@@ -253,45 +253,45 @@ Sie können Beispiel-Planning-Arbeitsbereiche und deren Objekte überprüfen und
 
 1. (Bedingt und erforderlich) Als Workfront-Administrator unterzeichnen Sie die Vereinbarung über die kostenlose Testversion.
 
-   Weitere Informationen finden Sie im Abschnitt [Registrieren bei der kostenlosen Testversion von Adobe Workfront &#x200B;](#enroll-in-the-adobe-workfront-planning-free-trial).
-1. (Bedingt) Nachdem der Testvertrag von einem Workfront-Administrator unterzeichnet wurde, klicken Sie auf das Symbol **Hauptmenü** ![Hauptmenü](assets/main-menu-shell.png) und dann auf eine der folgenden Optionen, um auf den Bereich **Planung** zuzugreifen:
+   Weitere Informationen finden Sie im Abschnitt [Registrieren bei der kostenlosen Adobe Workfront Planning-Testversion](#enroll-in-the-adobe-workfront-planning-free-trial) in diesem Artikel.
+1. (Bedingt) Nachdem der Testvertrag von einem Workfront-Administrator unterzeichnet wurde, klicken Sie auf das **Hauptmenüsymbol** ![Hauptmenü](assets/main-menu-shell.png) und dann auf eine der folgenden Optionen, um auf den Bereich **Planung** zuzugreifen:
 
-   * **Planung**. Neben dem Symbol wird die **&quot;**&quot; angezeigt.
-   * **Projekte**, **Anfragen**, **Kalender**, dann **Kampagnenkalender erkunden**
-   * **Portfolios**, **Programme** oder aus einem Portfolio oder Programm und klicken Sie dann auf **Benutzerdefinierte Hierarchien erkunden**.
+   * **Planung**. Neben dem Symbol wird die Bezeichnung **Testversion** angezeigt.
+   * **Projekte**, **Anfragen**, **Kalender** und anschließend auf **Kampagnenkalender erkunden**
+   * **Portfolios**, **Programme** oder aus einem Portfolio oder Programm klicken Sie dann auf **Benutzerdefinierte Hierarchien erkunden**.
 
-   Der Bereich **Planung** wird auf der Registerkarte **Beispielarbeitsbereiche** geöffnet.
-1. Überprüfen Sie die folgenden Arbeitsbereiche auf der Registerkarte **Beispiel-**&quot;:
+   Der Bereich **Planung** wird auf der Registerkarte **Beispiel-Workspaces** geöffnet.
+1. Überprüfen Sie die folgenden Arbeitsbereiche auf der Registerkarte **Beispiel-Arbeitsbereiche**:
 
-   * **Globale Klassifizierungen und Taxonomien**: Enthält Objekttypen für die Beispielplanung, die die Grundlage für ein Marketing-Aufzeichnungssystem bilden.
+   * **Globale Klassifizierungen und Taxonomien**: Enthält Objekttypen für die Beispielplanung, die die Grundlage eines Marketing-Datensatzsystems bilden.
 
-     Alle Datensatztypen in diesem Arbeitsbereich können De-Bausteine Ihrer Workfront-Planungsstruktur bilden. Alle Datensatztypen sind global und können von allen anderen Arbeitsbereichen hinzugefügt oder verbunden werden. Weitere Informationen finden Sie unter [Übersicht über Workspace-Datensatztypen](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
+     Alle Datensatztypen in diesem Arbeitsbereich können De-Bausteine Ihrer Workfront-Planungsstruktur bilden. Alle Datensatztypen sind global und können von allen anderen Arbeitsbereichen hinzugefügt oder verbunden werden. Weitere Informationen finden Sie unter [Übersicht über Workspace-übergreifende Datensatztypen](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
 
-     Unsere Empfehlung zur Verwendung des Arbeitsbereichs „Globale Taxonomien“ finden Sie unter [Ihren ersten Gewinn in nachhaltige Dynamik umwandeln: Ein Playbook für verwaltete Skalierung](/help/quicksilver/planning/best-practices.md/playbook-how-to-scale.md).
+     Unsere Empfehlung zur Verwendung des Arbeitsbereichs „Globale Taxonomien“ finden Sie unter [Ersten Gewinn in nachhaltigen Schwung umwandeln: ein Playbook für verwaltete Skalierung](/help/quicksilver/planning/best-practices.md/playbook-how-to-scale.md).
    * Zusätzliche Beispiel-Arbeitsbereiche: Die folgenden Arbeitsbereiche dienen als Beispiele dafür, was ein Beispielunternehmen (Fréscopa) als spezifische Arbeitsbereiche, Datensatztypen, Felder und Ansichten zur Architektur seiner Organisation und Arbeitsstruktur benötigen könnte:
 
-     * **Fréscopa Global Marketing**
-     * **Fréscopa Social Marketing**
-     * **Fréscopa Media &amp; PR**
-     * **Fréscopa Executive Company Leadership**
+     * **Globales Marketing von Fréscopa**
+     * **Fréscopa Social-Marketing**
+     * **Fréscopa Medien und PR**
+     * **Führungskräfte-Unternehmensführung von Fréscopa**
 
    >[!NOTE]
    >
    >Als Systemadministrator können Sie möglicherweise die Beispiel-Arbeitsbereiche bearbeiten. Wir empfehlen jedoch, sie beizubehalten, um sie als Anleitung zu verwenden, und stattdessen eigene Arbeitsbereiche zu erstellen, die die von uns als Beispiele angebotenen Arbeitsbereiche widerspiegeln.
 
-1. Klicken Sie **Arbeitsbereich erstellen**, um einen eigenen Arbeitsbereich zu erstellen.
+1. Klicken Sie auf **Arbeitsbereich erstellen**, um einen eigenen Arbeitsbereich zu erstellen.
 
    Weitere Informationen finden Sie unter [Erstellen von Arbeitsbereichen](/help/quicksilver/planning/architecture/create-workspaces.md).
 
-   Als System-Admin werden Ihre neuen Arbeitsbereiche auf den Registerkarten **Alle Arbeitsbereiche** und **Arbeitsbereiche, auf denen ich**.
+   Als Systemadministrator werden Ihre neuen Arbeitsbereiche auf den Registerkarten **Alle Arbeitsbereiche** und **Arbeitsbereiche, an denen ich mitarbeite** angezeigt.
 
    >[!TIP]
    >
-   >Benutzer von Standardlizenzen können Workspaces erstellen, die im Bereich **Workspaces** angezeigt werden.
+   >Benutzer von Standardlizenzen können Arbeitsbereiche erstellen, die im Bereich **Arbeitsbereiche** angezeigt werden.
 
-1. Klicken Sie **Erstellen mit KI**, damit der KI-Assistent basierend auf Ihren Spezifikationen einen Arbeitsbereich für Sie erstellen kann. <!--(**********have they changed the button to Generate or is it Create???*********)-->
+1. Klicken Sie auf **Mit KI erstellen**, damit Planning Designer basierend auf Ihren Angaben einen Arbeitsbereich für Sie erstellen kann. Diese Funktion ist derzeit in Beta verfügbar.
 
-   Weitere Informationen finden Sie [Erste Schritte mit der Adobe Workfront Planning Designer](/help/quicksilver/planning/general/planning-ai-designer.md).
+   Weitere Informationen finden Sie unter [Erste Schritte mit der Adobe Workfront Planning Designer](/help/quicksilver/planning/general/planning-ai-designer.md).
 
    >[!IMPORTANT]
    >
@@ -304,7 +304,7 @@ Sie können Beispiel-Planning-Arbeitsbereiche und deren Objekte überprüfen und
      Weitere Informationen finden Sie unter [Erstellen von Eintragstypen](/help/quicksilver/planning/architecture/create-record-types.md).
    * Einträge
 
-     Weitere Informationen finden Sie unter [Erstellen von Datensätzen](/help/quicksilver/planning/records/create-records.md).
+     Weitere Informationen finden Sie unter [Einträge erstellen](/help/quicksilver/planning/records/create-records.md).
    * Ansichten
 
      Weitere Informationen finden Sie unter [Verwalten von Eintragsansichten](/help/quicksilver/planning/views/manage-record-views.md).
@@ -324,21 +324,21 @@ Sie können Beispiel-Planning-Arbeitsbereiche und deren Objekte überprüfen und
      Weitere Informationen finden Sie unter [Freigeben von Arbeitsbereichen](/help/quicksilver/planning/access/share-workspaces.md).
    * Eintragstypen
 
-     Weitere Informationen finden Sie [Datensatztypen freigeben](/help/quicksilver/planning/access/share-record-types.md).
+     Weitere Informationen finden Sie unter [Freigeben von Datensatztypen](/help/quicksilver/planning/access/share-record-types.md).
    * Ansichten
 
-     Weitere Informationen finden Sie unter [Freigeben von Ansichten](/help/quicksilver/planning/access/share-views.md).
+     Weitere Informationen finden Sie unter [Ansichten freigeben](/help/quicksilver/planning/access/share-views.md).
 
-   Weitere Informationen zur Implementierung von Workfront Planning und zum Erstellen eines Governance-Centers dafür finden Sie im Abschnitt [Zusätzliche Informationen zur Workfront Planning](#additional-information-about-workfront-planning) in diesem Artikel.
+   Weitere Informationen zur Implementierung von Workfront Planning und zum Erstellen eines Governance-Centers dafür finden Sie im Abschnitt [Zusätzliche Informationen zu Workfront Planning](#additional-information-about-workfront-planning) in diesem Artikel.
 1. (Optional) Führen Sie einen der folgenden Schritte aus, um den von Ihnen erstellten Arbeitsbereich zu bearbeiten:
 
    * Öffnen Sie den Arbeitsbereich und nehmen Sie manuell Änderungen daran vor.
 
      Weitere Informationen finden Sie unter [Bearbeiten von Arbeitsbereichen](/help/quicksilver/planning/architecture/edit-workspaces.md).
-   * Klicken Sie **Bearbeiten mit KI** neben dem Workspace-Namen, um **Planning Designer** zu öffnen und mit KI weitere Änderungen am Workspace vorzunehmen.
+   * Klicken Sie auf **Mit KI bearbeiten** neben dem Workspace-Namen, um die **Planning Designer** zu öffnen, und verwenden Sie KI, um weitere Änderungen am Workspace vorzunehmen.
 
-     Weitere Informationen finden Sie [Erste Schritte mit der Adobe Workfront Planning Designer](/help/quicksilver/planning/general/planning-ai-designer.md).
-1. (Optional) Um den Bereich Planung aus dem **Hauptmenü** für Benutzer zu entfernen, passen Sie den **Layout-Vorlagen** an, der den Benutzern zugewiesen ist, und entfernen Sie ihn aus dem Bereich **Hauptmenü festlegen** der Layout-Vorlage.
+     Weitere Informationen finden Sie unter [Erste Schritte mit der Adobe Workfront Planning Designer](/help/quicksilver/planning/general/planning-ai-designer.md).
+1. (Optional) Um den Bereich Planung aus dem **Hauptmenü** für Benutzer zu entfernen, passen Sie die den Benutzern zugewiesenen **Layout-Vorlagen** an und entfernen Sie sie aus dem Bereich **Hauptmenü festlegen** der Layout-Vorlage.
 
    Weitere Informationen finden Sie unter [Anpassen des Hauptmenüs mithilfe einer Layout-Vorlage](/help/quicksilver/administration-and-setup/customize-workfront/use-layout-templates/customize-main-menu.md).
 

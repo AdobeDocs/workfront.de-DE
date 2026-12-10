@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '1464'
+source-wordcount: '1494'
 ht-degree: 3%
 ---
 # Überblick über den Abschnitt „Aktualisierungen“
@@ -166,7 +166,9 @@ Der Abschnitt Aktualisierungen zeigt Informationen auf den folgenden Registerkar
 
   >[!NOTE]
   >
-  >Sie müssen die KI-Assistentenvereinbarung unterzeichnen oder die Voreinstellungen für Kollegen und MCP in Ihrem Setup-Bereich aktivieren, um die Registerkarte **Kommentare zusammenfassen** verwenden zu können. Ihr Unternehmen verfügt möglicherweise entweder über den KI-Assistenten oder die CX Enterprise Coworker für Workfront.
+  >Sie müssen über eine unterzeichnete KI-Assistentenvereinbarung verfügen oder in Ihrem Setup-Bereich die Einstellungen für Mitarbeiter und MCP aktivieren, um die Registerkarte **Kommentare zusammenfassen** verwenden zu können. Ihr Unternehmen verfügt möglicherweise entweder über den KI-Assistenten oder die CX Enterprise Coworker für Workfront.
+  >
+  >Ab September 2026 wechselt der KI-Assistent zu CX Enterprise Coworker, einer Gesprächsoberfläche zur Erledigung von Aufgaben. Der KI-Assistent ist nach dem 15. April 2027 nicht mehr verfügbar.
   >
   >Weitere Informationen finden Sie unter [KI-Assistent in Workfront](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md) und [Überblick über CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-in-workfront.md).
 

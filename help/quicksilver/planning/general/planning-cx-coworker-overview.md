@@ -19,9 +19,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '1097'
+source-wordcount: '1165'
 ht-degree: 4%
 ---
 
@@ -39,7 +39,7 @@ ht-degree: 4%
 
 CX Enterprise Coworker ist eine Gesprächsoberfläche, auf der Sie ein Ziel in einfacher Sprache beschreiben und dann die Arbeit in Ihrer Workfront-Planung und anderen verbundenen Adobe-Systemen plant, ausführt und validiert, bevor Sie sie zur Genehmigung zurückbringen.
 
-Coworker behält alles, was AI Assistant heute tut, und fügt leistungsfähigere End-to-End-Funktionen sowohl in einem neuen Vollbilderlebnis als auch in der rechten Leiste von Workfront hinzu.
+Coworker behält alles, was AI Assistant getan hat, und fügt leistungsfähigere End-to-End-Funktionen sowohl in einem neuen Vollbilderlebnis als auch in der rechten Leiste von Workfront hinzu.
 
 Sie wird innerhalb der bestehenden Zugriffssteuerungen auf Produktebene Ihres Unternehmens ausgeführt, sodass Benutzende nur Aktionen ausführen können, zu denen sie bereits in Workfront berechtigt sind. Der schreibgeschützte Zugriff wird dabei standardmäßig von Workfront-Admins gesteuert.
 
@@ -47,9 +47,14 @@ Coworker nutzt die Workfront MCP-Server-Funktionen, um Aktionen in Ihrem Auftrag
 
 >[!IMPORTANT]
 >
->Coworker steht derzeit Organisationen im Gesundheitswesen, im Finanzwesen oder in einigen anderen Branchen mit sensiblen Daten nicht zur Verfügung. KI-Assistent steht diesen Organisationen zur Verfügung.
+>Coworker steht derzeit Organisationen im Gesundheitswesen, im Finanzwesen oder in einigen anderen Branchen mit sensiblen Daten nicht zur Verfügung. AI Assistant steht diesen Organisationen zur Verfügung, wenn sie die AI-Vereinbarung vor dem Launch der CX Enterprise Coworker akzeptiert haben.
+> 
+>Ab September 2026 wechselt der KI-Assistent zu CX Enterprise Coworker, einer Gesprächsoberfläche zur Erledigung von Aufgaben.
 >
->Weitere Informationen finden Sie unter Übersicht über den [KI-Assistenten](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md).
+>Der KI-Assistent ist nach dem 15. April 2027 nicht mehr verfügbar.
+>Informationen zu Coworker finden Sie unter [Übersicht über CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
+>
+>Weitere Informationen zum KI-Assistenten finden Sie unter [Übersicht über den KI-Assistenten](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md).
 
 
 ## Zugriffsanforderungen

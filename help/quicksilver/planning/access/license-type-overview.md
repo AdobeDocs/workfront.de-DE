@@ -23,7 +23,7 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
 source-wordcount: '958'
 ht-degree: 1%
@@ -45,7 +45,7 @@ ht-degree: 1%
 >
 >Dieser Artikel enthält allgemeine Informationen zu Workfront Planning, wenn Kunden auch ein Workfront- oder Workflow-Paket erwerben.
 >
->Eine vollständige Liste der Artikel mit Dokumentationen zu Workfront Planning finden Sie unter [Allgemeine Informationen und Artikelindex für Adobe Workfront Planning](/help/quicksilver/planning/planning-information.md).
+>Eine vollständige Liste der Artikel mit Dokumentationen zur Workfront-Planung finden Sie unter [Allgemeine Informationen und Artikelindex für Adobe Workfront Planning](/help/quicksilver/planning/planning-information.md).
 >
 >Informationen zu Workfront Planning als eigenständiges Produkt finden Sie unter [Erste Schritte mit Adobe Workfront Planning als eigenständiges Produkt](/help/quicksilver/planning/planning-sta/planning-sta-overview.md).
 
@@ -56,7 +56,7 @@ Ihr Adobe Workfront Workflow-Lizenztyp arbeitet mit Ihrem Adobe Workfront Planni
 
 Informationen zu Berechtigungen für Objekte in Workfront Planning finden Sie unter [Übersicht über Freigabeberechtigungen in Adobe Workfront Planning](/help/quicksilver/planning/access/sharing-permissions-overview.md).
 
-Informationen zum Zugriff auf Workfront Planning finden Sie unter [Adobe Planning-Zugriffsübersicht](/help/quicksilver/planning/access/access-overview.md).
+Informationen zum Zugriff auf Workfront Planning finden Sie unter [Zugriffsübersicht für Adobe Planning](/help/quicksilver/planning/access/access-overview.md).
 
 ## Die Beziehung zwischen Workflow- und Planning-Lizenztypen
 
@@ -65,7 +65,7 @@ Die Zugriffsebenen von Benutzern können den folgenden Lizenztypen zugeordnet we
 * Workflow-Lizenztyp
 * Planungs-Lizenztyp
 
-Weitere Informationen finden Sie [Erstellen und Ändern benutzerdefinierter Zugriffsebenen](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/create-modify-access-levels.md).
+Weitere Informationen finden Sie unter [Erstellen und Ändern benutzerdefinierter Zugriffsebenen](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/create-modify-access-levels.md).
 
 Der Typ der verfügbaren Planning-Lizenzen, mit denen Benutzende zugewiesen werden können, hängt vom von Ihrem Unternehmen erworbenen Workfront-Paket ab.
 
@@ -78,16 +78,16 @@ Ihr Unternehmen hat verschiedene Möglichkeiten, Workfront Planning zu erwerben:
 
 * In Kombination mit einem Workfront Workflow-Paket mit der gleichen Anzahl von Lizenzen für Workflow und Planung. Anwender erhalten Zugriff auf alle Funktionen von Adobe Workfront Workflow und Planning.
 * In Kombination mit einem Workfront Workflow-Paket mit einer unterschiedlichen Anzahl von Lizenzen für Workflow und Planung. Anwender erhalten Zugriff auf alle Funktionen des Adobe Workfront-Workflows und eingeschränkten Zugriff auf Workfront Planning.
-* Workfront Planning als eigenständiges Produkt. Benutzende erhalten keinen Zugriff auf Workfront Workflow-Funktionen und haben vollen Zugriff auf die Funktionen von Workfront Planning. Weitere Informationen finden Sie [Erste Schritte mit Adobe Workfront Planning als eigenständiges Produkt](/help/quicksilver/planning/planning-sta/planning-sta-overview.md).
+* Workfront Planning als eigenständiges Produkt. Benutzende erhalten keinen Zugriff auf Workfront Workflow-Funktionen und haben vollen Zugriff auf die Funktionen von Workfront Planning. Weitere Informationen finden Sie unter [Erste Schritte mit Adobe Workfront Planning als eigenständiges Produkt](/help/quicksilver/planning/planning-sta/planning-sta-overview.md).
 
 In der folgenden Tabelle wird die Beziehung zwischen dem Workflow und den Planning-Lizenztypen sowie die auf diesen Lizenzen basierenden Funktionen der Benutzer beschrieben:
 
 | Workfront-Paket | Planungs-Lizenztypen | Workflow-Lizenztypen | Lizenzierungsfunktionen |
-|---|---|---|---|
-| Planung und Workflow - Gleiche Anzahl Lizenzen | Standard, Mitwirkende, kein Zugriff | Standard, Licht, Mitwirkende | - Planungs- und Workflow-Lizenztypen sind separate Einstellungen für Zugriffsebenen<br>- Der Planungs-Lizenztyp lässt Optionen „Standard“, „Mitwirkende“ und „Leer“ zu<br>- Der Planungs-Lizenztyp kann auf jeder Zugriffsebene leer gelassen werden - Benutzende mit dieser Zugriffsebene haben keinen Zugriff auf die Planung<br>- Der Workflow-Lizenztyp kann nicht leer gelassen werden<br>- Der Planungsstandard mit der Lizenzkombination „Workflow-Mitwirkender“ ist nicht zulässig<br>- Der Planungsstandard kann nur mit Workflow-Light- und Standard-Lizenzen ausgewählt werden |
-| Planung und Workflow - Ungleiche Anzahl von Lizenzen | Standard, kein Zugriff | Standard, Licht, Mitwirkende | - Planungs- und Workflow-Lizenztypen sind separate Einstellungen für Zugriffsebenen<br>- Der Planungs-Lizenztyp lässt nur standardmäßige oder keine Zugriffsoptionen zu<br> - Planning Standard kann mit einem beliebigen Workflow-Lizenztyp ausgewählt werden<br> - Der Planungs-Lizenztyp kann „Keine“ sein - Benutzer mit dieser Zugriffsebene haben überhaupt keinen Zugriff auf Planning-Daten<br>- Der Workflow-Lizenztyp kann auf keiner Zugriffsebene leer gelassen werden<br>- Benutzer mit der Planning-Mitwirkendenlizenz können verbundene Workflow-Objekte in Planning anzeigen, aber keine Verbindung herstellen oder trennen |
+| --- | --- | --- | --- |
+| Planung und Workflow - Gleiche Anzahl Lizenzen | Standard, Mitwirkende, kein Zugriff | Standard, Licht, Mitwirkende | - Planungs- und Workflow-Lizenztypen sind separate Einstellungen für Zugriffsebenen<br>- Der Planungs-Lizenztyp ermöglicht Optionen „Standard“, „Mitwirkende“ und „Leer“<br>- Der Planungs-Lizenztyp kann auf jeder Zugriffsebene leer gelassen werden - Benutzer mit dieser Zugriffsebene haben keinen Zugriff auf „Planung“<br>- Der Workflow-Lizenztyp kann nicht leer gelassen werden<br>- Die Lizenzkombination „Planung Standard mit Workflow-Mitwirkender“ ist nicht zulässig<br>- Der Planungsstandard kann nur mit Workflow-Light- und Standard-Lizenzen ausgewählt werden |
+| Planung und Workflow - Ungleiche Anzahl von Lizenzen | Standard, kein Zugriff | Standard, Licht, Mitwirkende | - Planungs- und Workflow-Lizenztypen sind separate Einstellungen für Zugriffsebenen<br>- Der Planungs-Lizenztyp lässt nur standardmäßige oder keine Zugriffsoptionen zu<br> - Planning Standard kann mit jedem Workflow-Lizenztyp ausgewählt werden<br> - Der Planungs-Lizenztyp kann „Keine“ sein - Benutzer mit dieser Zugriffsebene haben überhaupt keinen Zugriff auf Planning-Daten<br>- Der Workflow-Lizenztyp kann auf keiner Zugriffsebene leer gelassen werden<br>- Benutzer mit der Planning Standard-Lizenz können verbundene Workflow-Objekte in Planning anzeigen, aber keine Verbindung herstellen oder trennen |
 
-Weitere Informationen zur Lizenzierung in Workfront Planning finden Sie unter [Adobe Workfront Planning-Zugriffsübersicht](/help/quicksilver/planning/access/access-overview.md).
+Weitere Informationen zur Lizenzierung in Workfront Planning finden Sie unter [Zugriffsübersicht für Adobe Workfront Planning](/help/quicksilver/planning/access/access-overview.md).
 
 <!--
 not sure if we need this anymore, this is before STA launched:
@@ -141,7 +141,7 @@ Users with all other license types can have View permissions to workspaces and r
 >
 >Im Freigabefeld gibt es einen Hinweis darauf, dass Benutzenden keine Berechtigungen zum Bereitstellen oder Verwalten eines Arbeitsbereichs erteilt werden können, wenn sie über eine Lizenz auf niedrigerer Ebene verfügen, da diese Berechtigungsebenen abgeblendet sind.
 >
->![Berechtigungen für Mitwirkende auf Arbeitsbereich ausgegraut](assets/permissions-grayed-out-for-contributor-user-on-workspace.png)
+>![Berechtigungen für Mitwirkende ausgegraut](assets/permissions-grayed-out-for-contributor-user-on-workspace.png)
 
 
 ## Lizenztypen und Berechtigungen für Ansichten
@@ -160,4 +160,4 @@ Benutzer mit allen anderen Lizenztypen können über Anzeigeberechtigungen für 
 >
 >Im Freigabefeld wird angegeben, dass Benutzenden keine Berechtigungen zum Verwalten einer Ansicht erteilt werden können, wenn sie Inhaber einer Lizenz auf niedrigerer Ebene sind, da diese Berechtigungsebenen abgeblendet sind.
 >
->![Berechtigungen sind für Light User on View Share ausgegraut](assets/permissions-grayed-out-for-light-user.png)
+>![Berechtigungen für Light User on View Share ausgegraut](assets/permissions-grayed-out-for-light-user.png)

@@ -23,10 +23,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '389'
-ht-degree: 12%
+source-wordcount: '506'
+ht-degree: 9%
 ---
 # Zusammenfassen von Aktualisierungen mit dem KI-Assistenten
 
@@ -34,11 +34,18 @@ Der KI-Assistent von Workfront kann den Inhalt des Aktualisierungsstroms zusamme
 
 Sie können die Schaltfläche Inhalte zusammenfassen verwenden, um eine Zusammenfassung zu erstellen, oder Sie können eine Eingabeaufforderung im KI-Assistenten eingeben.
 
->[!NOTE]
+
+>[!IMPORTANT]
 >
->Die Zusammenfassungsfunktion des KI-Assistenten unterscheidet sich vom Bedienfeld Zusammenfassung .
+>Ab September 2026 wechselt der KI-Assistent zu CX Enterprise Coworker, einer Gesprächsoberfläche zur Erledigung von Aufgaben.
+>Coworker steht derzeit Organisationen im Gesundheitswesen, im Finanzwesen oder in einigen anderen Branchen mit sensiblen Daten nicht zur Verfügung.
 >
->Informationen zum Bedienfeld „Zusammenfassung“ in Workfront finden Sie unter [Übersicht](/help/quicksilver/workfront-basics/the-new-workfront-experience/summary-overview.md).
+>AI Assistant steht diesen Organisationen zur Verfügung, wenn sie die AI-Vereinbarung vor dem Launch der CX Enterprise Coworker akzeptiert haben.
+>
+>Der KI-Assistent ist nach dem 15. April 2027 nicht mehr verfügbar.
+>
+>Informationen zu Coworker finden Sie unter [Übersicht über CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
+
 
 ## Zugriffsanforderungen
 
@@ -96,6 +103,8 @@ Old:
 
 ## Voraussetzungen
 
+Die folgenden Einstellungen müssen vor dem Start von CX Coworker im September 2026 aktiviert worden sein. Die folgenden Einstellungen sind nicht mehr verfügbar. Wenn Sie sie für Ihr Unternehmen aktivieren möchten, wenden Sie sich an Ihren Workfront-Kundenbetreuer:
+
 * Ihr Workfront-Administrator muss den KI-Assistenten für Ihr Unternehmen aktivieren.
 
   Weitere Informationen finden Sie unter [Voraussetzungen für den KI-Assistenten](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant) im Artikel KI-Assistent - Übersicht.
@@ -104,6 +113,12 @@ Old:
   Weitere Informationen finden Sie unter [Aktivieren oder Deaktivieren des KI-Assistenten](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md).
 
 ## Zusammenfassen mithilfe der Schaltfläche Kommentare zusammenfassen
+
+>[!NOTE]
+>
+>Die Zusammenfassungsfunktion des KI-Assistenten unterscheidet sich vom Bedienfeld Zusammenfassung .
+>
+>Informationen zum Bedienfeld „Zusammenfassung“ in Workfront finden Sie unter [Übersicht](/help/quicksilver/workfront-basics/the-new-workfront-experience/summary-overview.md).
 
 1. Navigieren Sie zum Objekt, dessen Aktualisierungen Sie zusammenfassen möchten.
 1. Klicken Sie im linken Bedienfeld auf **Aktualisierungen**.

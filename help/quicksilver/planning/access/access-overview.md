@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '1272'
+source-wordcount: '1283'
 ht-degree: 2%
 ---
 # Überblick über den Zugriff auf Adobe Workfront-Planung
@@ -180,7 +180,7 @@ Sie können einer Zugriffsebene die folgenden Planning-Lizenzen zuweisen:
   >
   >Sie können einer Benutzerin bzw. einem Benutzer unterschiedliche Zugriffsebenen zwischen Workflow und Planung gewähren. Die Workflow-Lizenz darf jedoch nicht niedriger sein als die Planning-Lizenz.
   >
-  >Sie können Benutzenden beispielsweise eine Lizenz für Workflow-Standard und eine Planning-Mitwirkende-Lizenz erteilen, ihnen jedoch keine Workflow-Mitwirkende- und eine Planning Standard-Lizenz.
+  >Wenn das Unternehmen beispielsweise in unübertroffenen Mengen Lizenzen für Planning und Workflow erworben hat, können Sie einem Benutzer eine Lizenz für Workflow-Standard und Planning-Mitwirkende erteilen, ihm jedoch keine Lizenz für Workflow-Mitwirkende und Planning Standard-Lizenzen erteilen.
   >
   >Der Workflow-Lizenztyp darf nicht leer sein, wenn Benutzende auf „Workflow“ oder „Planung“ zugreifen müssen.
 
