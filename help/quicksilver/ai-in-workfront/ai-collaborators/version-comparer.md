@@ -6,10 +6,10 @@ description: Erfahren Sie, wie der Versionsvergleich, ein vordefinierter KI-Mitw
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 4122da6486db9acb0d3cddb9b6bd39cbc6fd8198
+source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
 workflow-type: tm+mt
-source-wordcount: '347'
-ht-degree: 7%
+source-wordcount: '366'
+ht-degree: 6%
 ---
 # Versionsvergleich
 
@@ -50,6 +50,7 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
 * Der Versionsvergleich muss von einem Workfront-Administrator aktiviert werden, bevor er verwendet werden kann.
 * Ihr Unternehmen muss die neue Dokumentenerfahrung verwenden. Weitere Informationen finden Sie unter [Übersicht über den Adobe-Cloud-Speicher](/help/quicksilver/review-and-approve-work/esm-overview.md).
+* Für Ihr Unternehmen muss Adobe CX Coworker aktiviert sein. Weitere Informationen finden Sie unter [Übersicht über CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 * Sie müssen über ausreichende CX Enterprise Coworker-Credits verfügen, um die vom Versionsvergleich verwendeten Vorgänge ausführen zu können.
 
 ## Konfigurieren des Versionsvergleichs

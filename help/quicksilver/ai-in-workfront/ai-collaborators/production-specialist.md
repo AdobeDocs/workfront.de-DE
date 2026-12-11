@@ -6,9 +6,9 @@ description: Erfahren Sie, wie der Produktionsspezialist, ein vordefinierter KI-
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 4122da6486db9acb0d3cddb9b6bd39cbc6fd8198
+source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
 workflow-type: tm+mt
-source-wordcount: '430'
+source-wordcount: '461'
 ht-degree: 7%
 ---
 # Produktionsspezialist bzw. -spezialistin
@@ -48,8 +48,14 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
 ## Voraussetzungen
 
+<!--
+becky check me: Added the Firefly entitlement and credits and Coworker prerequisites from the Slack thread in #ai-collaborators (Dec 11). Confirm the wording of "Firefly entitlement and credits", which is not used elsewhere in the docs.
+-->
+
 * Der Produktionsspezialist muss von einem Workfront-Administrator aktiviert werden, bevor er verwendet werden kann.
 * Ihr Unternehmen muss die neue Dokumentenerfahrung verwenden. Weitere Informationen finden Sie unter [Übersicht über den Adobe-Cloud-Speicher](/help/quicksilver/review-and-approve-work/esm-overview.md).
+* Ihr Unternehmen muss über eine Berechtigung für Adobe Firefly und Adobe Firefly-Credits verfügen.
+* Für Ihr Unternehmen muss Adobe CX Coworker aktiviert sein. Weitere Informationen finden Sie unter [Übersicht über CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 * Sie müssen über ausreichende CX Enterprise Coworker-Credits verfügen, um die vom Produktionsspezialisten verwendeten Vorgänge ausführen zu können.
 
 ## Konfigurieren des Produktionsspezialisten
