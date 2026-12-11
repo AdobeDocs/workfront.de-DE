@@ -39,9 +39,9 @@ Ich erhalte diese Fehlermeldung bei Verwendung von SAML 2.0: „SAML 2.0-Authent
 
 ## Ursache
 
-Dies geschieht, wenn eine **UID** oder **NAME ID** nicht von den **ADFS-Anspruchsregeln** übergeben wird.
+Dies geschieht, wenn eine **UID**- oder **NAME-ID** nicht von den **ADFS-Anspruchsregeln** übergeben wird.
 
-In ADFS muss **Vertrauensstellung der vertrauenden Seite** über eine **Anforderungsregel** verfügen, die entweder einen **UID**- oder einen **NAME ID**-Wert übergibt. Wenn Sie eine **[!DNL Workfront]Testverbindung ausführen** sollte diese bei Erfolg angezeigt werden.
+In ADFS muss die **Vertrauensstellung der vertrauenden Seite** über eine **Anspruchsregel** verfügen, die entweder einen **UID**- oder einen **NAME ID**-Wert übergibt. Beim Ausführen einer **[!DNL Workfront]Testverbindung** sollte diese bei Erfolg angezeigt werden.
 
 ## Zugriffsanforderungen
 
@@ -73,12 +73,12 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
 ## Lösung
 
-1. Beim Bearbeiten der **[!UICONTROL ADFS-]**&quot; im Fenster **[!UICONTROL Vertrauensstellungen der vertrauenden Seite]** > Objekt auswählen **[!UICONTROL Anspruchsregeln bearbeiten]**.
+1. Beim Bearbeiten der **[!UICONTROL ADFS-INFORMATIONEN]** in den **[!UICONTROL Vertrauensstellungen der vertrauenden Seite]** > Select-Objekt >**[!UICONTROL Anspruchsregeln bearbeiten]**.
 
-1. Das **[!UICONTROL LDAP-Attribut]** (linke Spalte) sollte **[!UICONTROL E-Mail-Adressen]** (oder eine eindeutige Kennung) enthalten.
+1. Das **[!UICONTROL LDAP-Attribut]** (linke Spalte) sollte **[!UICONTROL E-Mail-Adressen]** (oder eine beliebige eindeutige Kennung) haben.
 
-1. Der **[!UICONTROL Typ des ausgehenden Anspruchs]** (rechte Spalte) sollte **[!UICONTROL Name ID]** lauten.
+1. Der **[!UICONTROL ausgehende Anspruchtyp]** (rechte Spalte) sollte **[!UICONTROL Name der ID]** sein.
 
    >[!NOTE]
    >
-   >Es muss nicht über die LDAP-Attribut E-Mail-Adressen verfügen. Es können alle eindeutigen Kennungen verwendet werden, die den Benutzer identifizieren. Sie müssen jedoch als **ID an [!DNL Adobe Workfront] übergeben**.
+   >Es muss nicht über die LDAP-Attribut E-Mail-Adressen verfügen. Jede eindeutige Kennung, die den Benutzer identifiziert, kann verwendet werden, muss jedoch als **NAME-ID** an [!DNL Adobe Workfront] übergeben werden.

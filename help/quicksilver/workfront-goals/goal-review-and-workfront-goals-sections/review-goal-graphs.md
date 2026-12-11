@@ -28,11 +28,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 55a9d9feae8cc1128e3427a8874414ba734dd467
 workflow-type: tm+mt
-source-wordcount: 913
+source-wordcount: '913'
 ht-degree: 8%
-
 ---
-
 # Überprüfen von Diagrammen, um die Trends beim Zielfortschritt in Adobe Workfront Goals zu verstehen
 
 <!--Audited for P&P only: 4/2025-->
@@ -184,7 +182,7 @@ Die folgenden Diagramme sind im Abschnitt Diagramme für Workfront-Ziele verfüg
 
 Dadurch wird der Bereich Workfront-Ziele geöffnet.
 
-1. Klicken Sie **linken** auf „Diagramme“.
+1. Klicken Sie im linken Bedienfeld auf **Diagramme**.
 
    ![Diagramme im linken Bedienfeld](assets/graphs-in-left-panel.png)
 
@@ -195,7 +193,7 @@ Dadurch wird der Bereich Workfront-Ziele geöffnet.
    * Die auf den Bereich Diagramme angewendeten Filter.
    * Ziele mit dem Status Aktiv und Entwurf
 
-1. (Optional) Wählen Sie den Typ der Informationen aus, die angezeigt werden sollen, indem Sie die Filter in der oberen rechten Ecke des Abschnitts Diagramme aktualisieren.
+1. (Optional) Select gibt die Art der Informationen an, die angezeigt werden sollen, indem die Filter oben rechts im Abschnitt Diagramme aktualisiert werden.
 
    Weitere Informationen zum Filtern von Zielen finden Sie unter [Filtern von Informationen in Adobe Workfront-Zielen](../../workfront-goals/goal-management/filter-information-wf-goals.md).
 
@@ -205,7 +203,7 @@ Dadurch wird der Bereich Workfront-Ziele geöffnet.
 
 1. Überprüfen Sie die Informationen in der folgenden Tabelle, wenn Sie die Zielintegritätstabelle überprüfen.
 
-   ![Tacho-Diagramm](assets/gauge-graph-wf-align-350x230.png)
+   ![Messdiagramm](assets/gauge-graph-wf-align-350x230.png)
 
    | Gesamtzahl der Ziele | Die Zahl am unteren Rand des Diagramms gibt die Anzahl aller Ziele im ausgewählten Zeitraum in allen ausgewählten Status an. |
    |---|---|
@@ -235,13 +233,13 @@ Dadurch wird der Bereich Workfront-Ziele geöffnet.
 1. Bewegen Sie den Mauszeiger über einen Wochenknoten im Diagramm zum Zielfortschritt und überprüfen Sie Folgendes:
 
    * **Wochendatum**: Der Monat, Tag und das Jahr der ausgewählten Woche.
-   * **Fortschritt**: Ein Durchschnitt des tatsächlichen Prozentsatzes der vollständigen Ziele für die ausgewählte Woche.
-   * **Baseline**: Ein Durchschnitt des erwarteten Prozentsatzes der vollständigen Ziele für die ausgewählte Woche.
+   * **Fortschritt**: Ein Durchschnitt des tatsächlichen Prozentsatzes der Abschlüsse aller Ziele für die ausgewählte Woche.
+   * **Baseline**: Ein Durchschnitt des erwarteten Prozentsatzes aller Ziele für die ausgewählte Woche.
 
-1. (Optional) Klicken Sie **Fortschritt** unten im Fortschrittsdiagramm, um die tatsächliche Gesamtfortschrittslinie zu entfernen
+1. (Optional) Klicken Sie unten im Fortschrittsdiagramm auf **Fortschritt**, um die tatsächliche Gesamtfortschrittslinie zu entfernen
 
    ODER
 
-   Klicken Sie **Baseline** am unteren Rand des Fortschrittsdiagramms, um den erwarteten Fortschritt aus dem Diagramm zu entfernen.
+   Klicken Sie unten im Fortschrittsdiagramm auf **Grundlinie**, um den erwarteten Fortschritt aus dem Diagramm zu entfernen.
 
 

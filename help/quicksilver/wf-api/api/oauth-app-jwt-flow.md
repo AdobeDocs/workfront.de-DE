@@ -62,14 +62,14 @@ Das Token muss mit dem privaten Schlüssel für ein digitales Signaturzertifikat
 
 Der verwendete Algorithmus ist RS256 (RSA Signature with SHA-256). Dies ist ein asymmetrischer Algorithmus, der ein Schlüsselpaar aus öffentlichem/privatem Schlüssel verwendet. Der Identitätsanbieter verfügt über einen privaten (geheimen) Schlüssel zum Generieren der Signatur, und der Benutzer des JWT erhält einen öffentlichen Schlüssel zum Validieren der Signatur.
 
-Um den öffentlichen Schlüssel zu generieren **führen Sie** der folgenden Schritte aus.
+Um den öffentlichen Schlüssel zu generieren, führen Sie **einen** der folgenden Schritte aus.
 
-* Öffnen Sie Ihr MacOS/Linux-Terminal und führen Sie den folgenden Befehl aus und laden Sie dann `certificate_pub.crt` mithilfe der Schaltfläche **Öffentlichen Schlüssel hinzufügen** im Setup der OAuth2-Anwendung in Workfront hoch.
+* Öffnen Sie Ihr MacOS/Linux-Terminal und führen Sie den folgenden Befehl aus und laden Sie `certificate_pub.crt` dann mithilfe der Schaltfläche **Öffentlichen Schlüssel hinzufügen** bei der Einrichtung der OAuth2-Anwendung in Workfront hoch.
 
   <!-- [Copy](javascript:void(0);) -->
   <pre><code>openssl req -x509 -sha256 -nodes -newkey rsa:2048 -keyout private.key -out certificate_pub.crt</code></pre>
 
-* Verwenden Sie die Schaltfläche **Schlüsselpaar aus öffentlichem/privatem Schlüssel generieren** im OAuth2-Programm-Setup in Workfront, um die RSA zu generieren.
+* Verwenden Sie die Schaltfläche **Öffentliches/privates Schlüsselpaar generieren** im OAuth2-Programm-Setup in Workfront, um die RSA zu generieren.
 
 ## Erstellen eines JSON-Web-Tokens
 

@@ -37,9 +37,9 @@ Im Folgenden finden Sie Beispiele für verschiedene Programmiersprachen, die fü
 * Löscht das Projekt
 * Abmelden
 
-Diese Beispiele können unter Workfront auf der GitHub-Seite heruntergeladen werden: [https://github.com/Workfront](https://github.com/Workfront)
+Diese Beispiele können unter Workfront auf der Github-Seite heruntergeladen werden: [https://github.com/Workfront](https://github.com/Workfront)
 
-Um Beispiele im Repository zu finden, geben Sie `example` in das Feld **Repository suchen…** ein.
+Um Beispiele im Repository zu finden, geben Sie `example` in das Feld **Repository suchen..** ein.
 
 >[!NOTE]
 >

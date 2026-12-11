@@ -24,11 +24,9 @@ role_v2:
     internal-label: User
 source-git-commit: 55a9d9feae8cc1128e3427a8874414ba734dd467
 workflow-type: tm+mt
-source-wordcount: 397
+source-wordcount: '397'
 ht-degree: 1%
-
 ---
-
 # Überblick über Aufgaben
 
 <!-- Audited: 01/2024 -->
@@ -37,7 +35,7 @@ Eine Aufgabe ist ein Arbeitselement innerhalb eines Projekts. Es stellt einen en
 
 Aufgaben können Benutzern zugewiesen werden, die sie abschließen möchten. Wenn alle Aufgaben in einem Projekt abgeschlossen sind, kann der Projektstatus als Abgeschlossen markiert werden.
 
-Weitere Informationen zu Projekten in Adobe Workfront finden Sie unter [Erstellen eines Projekts](../../../manage-work/projects/create-projects/create-project.md).
+Weitere Informationen zu Projekten in Adobe Workfront finden Sie unter [Projekt erstellen](../../../manage-work/projects/create-projects/create-project.md).
 
 Es folgen die Arten von Aufgaben in einem Projekt:
 
@@ -61,7 +59,7 @@ Teilaufgaben oder untergeordnete Aufgaben sind Aufgaben, die unter einer überge
 
 Weitere Informationen zu übergeordneten Aufgaben finden Sie unter [Übersicht über übergeordnete Aufgaben](#overview-of-parent-tasks) in diesem Artikel.
 
-Weitere Informationen zum Erstellen einer untergeordneten Aufgabe finden Sie unter [Aufgaben in einem Projekt erstellen](../../../manage-work/tasks/create-tasks/create-tasks-in-project.md).
+Weitere Informationen zum Erstellen einer untergeordneten Aufgabe finden Sie unter [Erstellen von Aufgaben in einem Projekt](../../../manage-work/tasks/create-tasks/create-tasks-in-project.md).
 
 ## Übersicht über die Aufgaben der obersten Ebene
 
@@ -77,4 +75,4 @@ Sie können Arbeitsaufgaben aktualisieren und abschließen, ohne die Aktualisier
 
 ## Wiederkehrende Aufgaben
 
-Wenn eine Aufgabe wiederholt auftritt, können Sie sie als wiederkehrende Aufgabe mit mehreren Wiederholungen erstellen. Weitere Informationen zu wiederkehrenden Aufgaben finden Sie unter [Übersicht über wiederkehrende Aufgaben](../../../manage-work/tasks/manage-tasks/recurring-tasks-overview.md).
+Wenn eine Aufgabe wiederholt auftritt, können Sie sie als wiederkehrende Aufgabe mit mehreren Wiederholungen erstellen. Informationen zu wiederkehrenden Aufgaben finden Sie unter [Übersicht über wiederkehrende Aufgaben](../../../manage-work/tasks/manage-tasks/recurring-tasks-overview.md).
