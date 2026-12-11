@@ -5,7 +5,7 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
 workflow-type: tm+mt
 source-wordcount: '2796'
 ht-degree: 8%
@@ -238,9 +238,9 @@ Die Verbesserungen auf dieser Seite sind in der Vorschauumgebung verfügbar. Die
         </tr>
         <tr>
             <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Konfigurieren des vorgefertigten KI-Mitwirkenden-Koordinators</a></p>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Konfigurieren des vordefinierten KI-Mitarbeiters für Anforderungsprüfer</a></p>
                 <p>[!BADGE Concurrent Release]{type=Neutral}</p>
-                <p>Admins können jetzt den Aufnahmekoordinator, einen vordefinierten KI-Mitwirkenden, als Arbeitsagenten konfigurieren, der Probleme auf fehlende, unklare oder inkonsistente Informationen prüft.</p>
+                <p>Administratoren können jetzt den Anforderungs-Reviewer, einen vordefinierten KI-Mitwirkenden, als Arbeitsagenten konfigurieren, der Probleme auf fehlende, unklare oder inkonsistente Informationen prüft.</p>
             </td>
             <td><p>12. November 2026</p></td>
             <td><p>12. November 2026</p></td>
@@ -702,7 +702,7 @@ Der Desktop Proofing Viewer wurde auf Version 2.3.0 aktualisiert. Dieses Update 
 
 * Das zugrunde liegende Framework (Electron) wurde auf die neueste Version aktualisiert, die auf Chrome Version 156 ausgeführt wird, um Leistungs- und Sicherheitsverbesserungen zu erzielen.
 
-Informationen zum Herunterladen und Aktualisieren der Desktop Proofing Viewer finden Sie unter [Aktualisieren der Desktop Proofing Viewer](https://experienceleague.adobe.com/de/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer).
+Informationen zum Herunterladen und Aktualisieren der Desktop Proofing Viewer finden Sie unter [Aktualisieren der Desktop Proofing Viewer](https://experienceleague.adobe.com/en/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer).
 
 ## Ankündigungen
 
@@ -771,7 +771,7 @@ Informationen zu den Vorgangsrollensätzen finden Sie unter [Erstellen und Verwa
 
 ### Workfront Maintenance Updates
 
-For information about the maintenance updates made during the First Quarter 2027 release, see [Workfront Maintenance Updates](https://experienceleague.adobe.com/docs/workfront-known-issues/releases/current-updates.html?lang=de).
+For information about the maintenance updates made during the First Quarter 2027 release, see [Workfront Maintenance Updates](https://experienceleague.adobe.com/docs/workfront-known-issues/releases/current-updates.html).
 
 -->
 

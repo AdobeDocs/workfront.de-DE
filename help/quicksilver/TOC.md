@@ -3,9 +3,9 @@ user-guide-title: Handbuch für Workfront
 user-guide-description: Nutzen Sie die Dokumente, Tutorials und zusätzlichen Ressourcen, um zu erfahren, wie Sie Adobe Workfront in Ihrem Unternehmen implementieren und effektiv nutzen können.
 role: User
 feature-set: Workfront
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
 workflow-type: tm+mt
-source-wordcount: '14823'
+source-wordcount: '14833'
 ht-degree: 90%
 ---
 # Handbuch für Workfront {#using}
@@ -1111,6 +1111,11 @@ ht-degree: 90%
     * [KI-Mitwirkung](/help/quicksilver/ai-in-workfront/ai-collaborators/ai-collaborators-overview.md)
     * [KI-Mitwirkende konfigurieren](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md)
     * [Konfigurieren von vordefinierten KI-Mitwirkenden](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)
+    * [Reviewer anfordern](/help/quicksilver/ai-in-workfront/ai-collaborators/request-reviewer.md)
+    * [Kontextzusammenfassung](/help/quicksilver/ai-in-workfront/ai-collaborators/context-summarizer.md)
+    * [Produktionsspezialist bzw. -spezialistin](/help/quicksilver/ai-in-workfront/ai-collaborators/production-specialist.md)
+    * [Versionsvergleich](/help/quicksilver/ai-in-workfront/ai-collaborators/version-comparer.md)
+    * [Metadaten-Manager](/help/quicksilver/ai-in-workfront/ai-collaborators/metadata-manager.md)
 * Agile {#agile}
   * [Agile](agile/agile.md)
   * [Überblick über Pinnwände](agile/boards-overview.md)
@@ -2379,7 +2384,7 @@ ht-degree: 90%
       * [Erfassen der Zeit mit dem Adobe Workfront-Plug-in](workfront-integrations-and-apps/adobe-workfront-for-creative-cloud/wf-cc-log-time.md)
       * [Verwalten von  [!DNL Adobe Workfront] -Benachrichtigungen über Adobe Creative Cloud](/help/quicksilver/workfront-integrations-and-apps/adobe-workfront-for-creative-cloud/wf-cc-notifications.md)
     * Hochladen von Dokumenten und Korrekturabzügen mit dem Adobe Workfront-Plug-in für Creative Cloud-Anwendungen {#upload-docs-proofs-wf-cc}
-      * {hide-from-toc}[Dokumente und Korrekturabzüge von der  [!DNL Adobe Workfront plugin]  in die  [!DNL Creative Cloud] hochladen](workfront-integrations-and-apps/adobe-workfront-for-creative-cloud/upload-documents-and-proofs.md)
+      * {hide-from-toc}[Dokumente und Korrekturabzüge von der  [!DNL Adobe Workfront plugin]  in die  [!DNL Creative Cloud]](workfront-integrations-and-apps/adobe-workfront-for-creative-cloud/upload-documents-and-proofs.md) hochladen
       * [Hochladen von Dokumenten und Korrekturabzügen mit dem Adobe Workfront-Plug-in für Creative Cloud-Anwendungen](workfront-integrations-and-apps/adobe-workfront-for-creative-cloud/wf-cc-docs-proofs-toc.md)
       * [Hochladen von Korrekturabzügen aus Photoshop](workfront-integrations-and-apps/adobe-workfront-for-creative-cloud/wf-cc-proofs-ps.md)
       * [Hochladen von Dokumenten aus Photoshop](workfront-integrations-and-apps/adobe-workfront-for-creative-cloud/wf-cc-docs-ps.md)

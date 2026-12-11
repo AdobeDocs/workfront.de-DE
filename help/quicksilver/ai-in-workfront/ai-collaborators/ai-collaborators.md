@@ -10,10 +10,10 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
 workflow-type: tm+mt
-source-wordcount: '35'
-ht-degree: 22%
+source-wordcount: '45'
+ht-degree: 31%
 ---
 # KI-Mitwirkende: Artikelindex
 
@@ -22,3 +22,8 @@ Dieser Abschnitt enthält die folgenden Artikel:
 * [KI-Mitwirkung](/help/quicksilver/ai-in-workfront/ai-collaborators/ai-collaborators-overview.md)
 * [KI-Mitwirkende konfigurieren](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md)
 * [Konfigurieren von vordefinierten KI-Mitwirkenden](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)
+* [Reviewer anfordern](/help/quicksilver/ai-in-workfront/ai-collaborators/request-reviewer.md)
+* [Kontextzusammenfassung](/help/quicksilver/ai-in-workfront/ai-collaborators/context-summarizer.md)
+* [Produktionsspezialist bzw. -spezialistin](/help/quicksilver/ai-in-workfront/ai-collaborators/production-specialist.md)
+* [Versionsvergleich](/help/quicksilver/ai-in-workfront/ai-collaborators/version-comparer.md)
+* [Metadaten-Manager](/help/quicksilver/ai-in-workfront/ai-collaborators/metadata-manager.md)

@@ -16,7 +16,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
 workflow-type: tm+mt
 source-wordcount: '1249'
 ht-degree: 2%
@@ -27,7 +27,7 @@ ht-degree: 2%
 
 Arbeitsagenten sind KI-Mitwirkende, die direkt Workfront-Aufgaben, -Problemen und -Anfragen zugewiesen werden können. Wie andere KI-Mitwirkende werden Arbeitsagenten im Bereich „Setup“ konfiguriert und Arbeitselementen wie Benutzenden zugewiesen.
 
-Sie können einen einsatzbereiten nativen Adobe-Arbeitsagenten verwenden, z. B. den CX Enterprise Coworker-Mitarbeiter oder einen vordefinierten KI-Mitarbeiter wie den Aufnahmekoordinator (weitere Informationen finden Sie unter [Vordefinierte KI-Mitarbeiter konfigurieren](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)) oder einen mit einer externen Plattform verbundenen Arbeitsagenten. Die verfügbaren Funktionen und Setup-Anforderungen hängen von der Herkunft des Agenten ab.
+Sie können einen einsatzbereiten nativen Adobe-Arbeitsagenten verwenden, z. B. den CX Enterprise Coworker-Mitarbeiter oder einen vordefinierten KI-Mitarbeiter wie den Anforderungs-Reviewer (weitere Informationen finden Sie unter [Vordefinierte KI-Mitarbeiter konfigurieren](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)) oder einen mit einer externen Plattform verbundenen Arbeitsagenten. Die verfügbaren Funktionen und Setup-Anforderungen hängen von der Herkunft des Agenten ab.
 
 <!-- BECKY CHECK ME: Why this changed: we added the Adobe Native origin to the usage article and need product confirmation on the final naming and on any @mention or follow-up reply trigger behavior that differs from the current external-agent guidance. -->
 

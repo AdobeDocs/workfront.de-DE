@@ -2,20 +2,16 @@
 user-type: administrator
 product-area: system-administration;setup
 title: Konfigurieren von vordefinierten KI-Mitwirkenden
-description: Als Adobe Workfront-Administrator können Sie vorgefertigte KI-Mitwirkende aus Adobe, wie z. B. den Aufnahmekoordinator, als Arbeitsagenten konfigurieren, die Benutzende Aufgaben und Problemen zuweisen können.
+description: Als Adobe Workfront-Administrator können Sie vorgefertigte KI-Mitwirkende aus Adobe, wie z. B. den Anforderungs-Reviewer, als Arbeitsagenten konfigurieren, die Benutzende Aufgaben und Problemen zuweisen können.
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 4122da6486db9acb0d3cddb9b6bd39cbc6fd8198
 workflow-type: tm+mt
-source-wordcount: '721'
+source-wordcount: '716'
 ht-degree: 4%
 ---
 # Konfigurieren von vordefinierten KI-Mitwirkenden
-
-<!--
-becky check me: Added the Preview notice because this article now has highlighted content for the new Add Collaborator page. Remove the notice and the highlighting when the feature is GA.
--->
 
 <div class="preview">Die hervorgehobenen Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Sie ist nur in der Vorschau -Umgebung für alle Kunden verfügbar.</div>
 
@@ -74,7 +70,7 @@ Die vollständigen Schritte finden Sie unter [Konfigurieren eines Arbeitsagenten
 
 <div class="preview">
 
-Sie können einen vordefinierten KI-Mitwirkenden über die Seite **Mitwirkenden hinzufügen** aktivieren. Klicken Sie unter **Native Adobe-Mitwirkende** auf den Mitwirkenden, den Sie konfigurieren möchten, z. B. **Aufnahmekoordinator** oder **CX Coworker**. Einige vorgefertigte Mitwirkende sind unter **Einsatzbereit** aufgeführt, wo Sie sie mit einem Umschalter aktivieren können.
+Sie können einen vordefinierten KI-Mitwirkenden über die Seite **Mitwirkenden hinzufügen** aktivieren. Klicken Sie unter **Native Adobe-Mitwirkende** auf den Mitwirkenden, den Sie konfigurieren möchten, z. B. **Validierungsverantwortliche anfordern** oder **CX Coworker**. Einige vorgefertigte Mitwirkende sind unter **Einsatzbereit** aufgeführt, wo Sie sie mit einem Umschalter aktivieren können.
 
 Die Schritte für die Bereiche Details und Trigger finden Sie unter [Konfigurieren eines Mitarbeiters in der Vorschau-Umgebung](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment).
 
@@ -90,13 +86,13 @@ Ein CX Enterprise Coworker-Agent, der von Adobe Agent Orchestrator unterstützt 
 
 Weitere Informationen finden Sie unter [Übersicht über CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 
-### Intake-Koordinator {#intake-coordinator}
+### Reviewer anfordern {#request-reviewer}
 
-Der Aufnahmekoordinator prüft die Details, benutzerdefinierten Formulare und Anhänge von Anfragen auf fehlende, unklare oder inkonsistente Informationen. Es veröffentlicht Feedback oder nimmt Änderungen mit Genehmigung des Benutzers vor.
+Der Anforderungs-Reviewer prüft die Details, benutzerdefinierten Formulare und Anhänge von Anforderungen auf fehlende, unklare oder inkonsistente Informationen. Es veröffentlicht Feedback oder nimmt Änderungen mit Genehmigung des Benutzers vor.
 
 >[!NOTE]
 >
->Sie können den Aufnahmekoordinator bei der Erstellung der Regel einer Routingregel zuweisen, ihn aber später nicht mehr zuweisen.
+>Sie können den Anforderungs-Reviewer einer Routingregel zuweisen, wenn die Regel erstellt wird, sie aber später nicht mehr zuweisen.
 
 <!--
 becky check me: Added the next section for the Ready to use collaborators, which are in Preview. Please check:
@@ -121,7 +117,7 @@ Anforderungen: Ein Workfront-Projekt und ein Workfront Planning-Projekt müssen 
 
 ### Produktionsspezialist bzw. -spezialistin {#production-specialist}
 
-Der Produktionsspezialist erstellt Bilder in jeder gewünschten Größe, sodass Designer die Größe nicht manuell ändern müssen. Dabei werden in der Größe angepasste Versionen in den Aufgabenlisten und Aufgaben vor dem Hochladen erstellt.
+Der Produktionsspezialist erstellt Bilder in jeder gewünschten Größe, sodass Designer die Größe nicht manuell ändern müssen. Dabei werden Versionen in der Größe in den Aufgabenlisten erstellt.
 
 Anforderung: Benutzer müssen den Produktionsspezialisten einer Aufgabe oder einem Problem zuweisen.
 
