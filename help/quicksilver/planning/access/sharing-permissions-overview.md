@@ -23,9 +23,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1479'
+source-wordcount: '1587'
 ht-degree: 5%
 ---
 <!--over time, this article should look like this one does: https://eperienceleague.adobe.com/docs/workfront/using/basics/grant-request-object-permissions/sharing-permissions-on-objects-overview.html?lang=en-->
@@ -78,28 +78,15 @@ Sie können die folgenden Objekte in Workfront Planning manuell freigeben:
 
   Weitere Informationen finden Sie unter [Datensätze freigeben](/help/quicksilver/planning/access/share-records.md).
 
-<!--
-* Fields
+* Felder
 
-    * In the Production environment, field permissions are inherited from record types. 
+  * Sie können Felder innerhalb Ihrer Organisation für Benutzer, Gruppen, Teams, Unternehmen und Aufgabengebiete freigeben.
+  * Der Zugriff auf ein Feld erfolgt durch die Kombination der folgenden Einstellungen:
 
-    * Field permissions grant access to field values, and not to field settings. 
-    * You must have both permissions to a record and to a field to see the values of that field for a record. 
+    * **Geerbte Berechtigungen**: Standardmäßig erbt ein Feld den gleichen Zugriff, den jemand auf den Datensatztyp hat. Sie können geerbte Berechtigungen deaktivieren und Benutzern einen geringeren Zugriff auf das Feld gewähren, als sie ihn für den Datensatztyp haben.
+    * Die **Benutzer mit Zugriff auf den Datensatztyp können** anzeigen oder **Nur eingeladene Benutzer können auf die**-Auswahl zugreifen. Sie können entweder zulassen, dass jeder Benutzer mit Berechtigungen für den Arbeitsbereich das Feld anzeigen kann, oder Berechtigungen nur für einzelne Entitäten erteilen.
 
-    <div class="preview">
-
-    * In the Preview environment, consider the following: 
-
-        * You can share fields inside your organization, with users, groups, teams, companies, and job roles. 
-        * Access to a field comes from combining the following settings:
-
-            * **Inherited permissions**: By default, a field inherits the same access someone has on the record type. You can turn off Inherited permissions and give users a lower access to the field than they have for the record type. 
-            * The **Everyone with access to the record type can view** or **Only invited people can access** selection. You can either allow everyone with permissions to the workspace to view the field or give permissions only to individual entities. 
-    
-    For more information, see [Share fields](/help/quicksilver/planning/access/share-fields.md). 
-
-    </div>
--->
+  Weitere Informationen finden Sie unter [Freigeben von Feldern](/help/quicksilver/planning/access/share-fields.md).
 
 * Ansichten
 
@@ -204,9 +191,10 @@ Folgendes können Sie jedoch nicht tun:
 
 * Gewähren Sie höhere Berechtigungen für den Datensatztyp als Benutzer für den Arbeitsbereich.
 * Erteilen Sie Workspace-Managern niedrigere Berechtigungen für einen Datensatztyp.
-* Entfernen Sie Anzeigeberechtigungen für den Datensatztyp oder den Arbeitsbereich, indem Sie Benutzer aus den Berechtigungen für den Datensatztyp entfernen.
+* Entfernen Sie Anzeigeberechtigungen für den Datensatztyp oder den Arbeitsbereich, indem Sie Benutzer aus den Berechtigungen für den Datensatztyp entfernen.\
+  <!--* <span class="preview">In the Preview environment, you can give specific users permissions to a record type, regardless of their permission to the workspace. They would be able to access the record type directly from a link or through the API.</span>-->
 
-Die folgenden Szenarien sind vorhanden:
+Die folgenden Szenarien sind vorhanden: <!--will this table change with manual permissions to "only invited users"??-->
 
 | Workspace-Berechtigungen | Automatische geerbte Berechtigungen für einen Datensatztyp | Mögliche Datensatztyp-Berechtigungen, wenn übernommene Berechtigungen deaktiviert (manuell gewährt) werden |
 |--------|--------|-------------|
@@ -216,7 +204,7 @@ Die folgenden Szenarien sind vorhanden:
 
 >[!NOTE]
 >
->Wenn Sie Berechtigungen von einem Datensatztyp entfernen, behalten Benutzer weiterhin Anzeigeberechtigungen für den Arbeitsbereich und alle Datensatztypen bei, es sei denn, Sie entfernen deren Berechtigungen vom Arbeitsbereich.
+>*Wenn Sie Berechtigungen von einem Datensatztyp entfernen, behalten Benutzer weiterhin Anzeigeberechtigungen für den Arbeitsbereich und alle Datensatztypen bei, es sei denn, Sie entfernen deren Berechtigungen vom Arbeitsbereich.
 
 ### Berechtigungen für Datensätze
 

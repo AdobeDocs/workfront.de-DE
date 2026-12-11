@@ -22,9 +22,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1530'
+source-wordcount: '1523'
 ht-degree: 2%
 ---
 
@@ -48,7 +48,7 @@ Sie können einen Datensatztyp für andere freigeben, um die Zusammenarbeit beim
 >Bei der Freigabe von Ansichten erhalten Benutzende keine Berechtigungen für Datensatztypen. Nur freigegebene Arbeitsbereiche können Benutzern Berechtigungen für Datensatztypen erteilen.
 >
 >* Allgemeine Informationen zum Freigeben von Objekten in Workfront Planning finden Sie auch unter [Übersicht über Freigabeberechtigungen in Adobe Workfront Planning](/help/quicksilver/planning/access/sharing-permissions-overview.md).
->* Weitere Informationen finden Sie im Abschnitt [Überlegungen bei der Freigabe &#x200B;](#considerations-when-sharing-record-types) Datensatztypen“ in diesem Artikel.
+>* Weitere Informationen finden Sie im Abschnitt [Überlegungen beim Freigeben von Datensatztypen](#considerations-when-sharing-record-types) in diesem Artikel.
 
 ## Zugriffsanforderungen
 
@@ -187,7 +187,20 @@ Old:
 
     Wenn beispielsweise jemand die Berechtigung Beitragen für den Arbeitsbereich hat, können Sie seine Berechtigung für die Anzeige in einen bestimmten Datensatztyp ändern. Wenn er/sie jedoch über die Berechtigung Anzeigen für den Arbeitsbereich verfügt, können Sie ihm/ihr keine Beitragsberechtigung für einen Datensatztyp erteilen.
 
-* Es ist nicht möglich, den Zugriff auf einen Datensatztyp für Personen im Arbeitsbereich zu entfernen. Jeder hat immer mindestens die Berechtigung Anzeigen für alle Datensatztypen, wenn er mindestens die Berechtigung Anzeigen für den Arbeitsbereich hat.
+<!--
+* Depending on which environment you access record types, the following might be true: (***********and change indent below*******:)
+-->
+
+* <!--In the Production environment,--> Es ist nicht möglich, den Zugriff auf einen Datensatztyp für Personen im Arbeitsbereich zu entfernen. Jeder hat immer mindestens die Berechtigung Anzeigen für alle Datensatztypen, wenn er mindestens die Berechtigung Anzeigen für den Arbeitsbereich hat.
+
+<!--
+
+<div class="preview">
+
+* In the Preview environment, you can restrict access to a record type from people that have permissions to access the workspace. 
+
+</div>
+-->
 
 * Sie können einen Datensatztyp intern für die folgenden Entitäten freigeben:
 
@@ -197,7 +210,7 @@ Old:
 
 * Sie können einen globalen Datensatztyp sowohl aus seinem ursprünglichen als auch aus anderen sekundären Arbeitsbereichen, in denen er hinzugefügt wurde, freigeben.
 
-  Weitere Informationen finden Sie [Übersicht über Workspace-übergreifende Datensatztypen](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
+  Weitere Informationen finden Sie unter [Übersicht über Workspace-übergreifende Datensatztypen](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
 
 
 ## Freigeben von Berechtigungen für einen Datensatztyp
@@ -211,23 +224,27 @@ Sie können Berechtigungen an einzelne Datensatztypen eines Arbeitsbereichs anpa
 1. Führen Sie einen der folgenden Schritte aus:
 
    * Klicken Sie auf der Karte Datensatztyp auf das Menü **Mehr** > **Freigeben**.
-   * Klicken Sie auf eine Karte für den Datensatztyp, um die Seite des Datensatztyps zu öffnen, und klicken Sie dann in einer beliebigen Datensatztypansicht auf **Freigeben** > **Datensatztyp** Freigeben).
+   * Klicken Sie auf eine Karte für den Datensatztyp, um die Seite des Datensatztyps zu öffnen, und klicken Sie dann auf **Freigeben** > **Datensatztyp freigeben** in jeder Datensatztyp-Ansicht.
 
    Das Feld **Freigeben** wird geöffnet.
 
    ![Berechtigungen für Datensatztypen mit geerbten Berechtigungen für](assets/permissions-for-record-types-with-inherited-permissions-on.png)
 
-1. (Optional) Im Bereich **Wer Zugriff hat** ist die Option **Jeder Benutzer im Arbeitsbereich kann** anzeigen) standardmäßig ausgewählt.  Alle Benutzenden mit Ansichts- oder höheren Berechtigungen für den Arbeitsbereich können den Datensatztyp anzeigen.
+   <!--new screen shot above-->
 
-1. (Optional) Klicken Sie unter der Option **Vererbte Berechtigungen** auf die Anzahl der Benutzer, um Benutzer, Teams, Gruppen, Unternehmen oder Aufgabengebiete anzuzeigen, die Berechtigungen vom Arbeitsbereich erben.
+   Die Option **, die jeder im Arbeitsbereich anzeigen kann**, ist standardmäßig ausgewählt.  Alle Benutzenden mit Ansichts- oder höheren Berechtigungen für den Arbeitsbereich können den Datensatztyp anzeigen.
+
+   <!--1. <span class="preview"> Expand the drop-down menu for granting access, and select Only invited people can access.</span>-->
+
+1. (Optional) Klicken Sie unter der Option **Geerbte Berechtigungen** auf die Anzahl der Benutzer, Teams, Gruppen, Unternehmen oder Aufgabengebiete, die Berechtigungen vom Arbeitsbereich erben.
 
    >[!TIP]
    >
    >Sie können keine einzelnen Entitäten aus der Liste „Geerbte Berechtigungen“ entfernen.
 
-1. (Optional und bedingt) Wenn Sie den Datensatztyp für bestimmte Entitäten freigeben und ihnen einen anderen Zugriff auf den Datensatztyp gewähren möchten, als sie bereits für den Arbeitsbereich haben, gehen Sie wie folgt vor:
+1. (Optional und bedingt) <!--reword this when "Only invited people..." is added--> Wenn Sie den Datensatztyp für bestimmte Entitäten freigeben und ihnen einen anderen Zugriff auf den Datensatztyp gewähren möchten, als sie bereits für den Arbeitsbereich haben, gehen Sie wie folgt vor:
 
-   1. Wählen **Deaktivieren** aus dem Dropdown **Menü „Übernommene Berechtigungen** aus.
+   1. Select **Deaktivieren** aus dem Dropdown-Menü **Geerbte Berechtigungen**.
 
       >[!TIP]
       >
@@ -237,6 +254,8 @@ Sie können Berechtigungen an einzelne Datensatztypen eines Arbeitsbereichs anpa
    1. (Optional) Wenn Sie eine Freigabe für eine Gruppe, ein Team, eine Rolle oder ein Unternehmen durchführen, bewegen Sie den Mauszeiger über den Namen der Entität und klicken Sie auf den Pfeil nach rechts, um eine Liste der Benutzer zu erweitern, die die Berechtigungen erhalten.
 
       ![Datensatztyp für Gruppe freigeben](assets/share-record-type-with-group-expanding-arrow-highlighted.png)
+
+      <!--new screen shot above-->
 
    1. Berechtigungsstufe wählen.
 
@@ -249,9 +268,9 @@ Sie können Berechtigungen an einzelne Datensatztypen eines Arbeitsbereichs anpa
    > Weitere Informationen finden Sie unter [Übersicht über Freigabeberechtigungen in Adobe Workfront Planning](/help/quicksilver/planning/access/sharing-permissions-overview.md).
    >* Wenn Sie einen Datensatztyp für einen Benutzer freigeben, werden dessen primäres Aufgabengebiet und dessen E-Mail-Adresse ebenfalls im Feld angezeigt. Damit Sie die E-Mail-Adresse des Benutzers anzeigen können, muss für das Benutzerobjekt in Ihrer Zugriffsebene die Einstellung „Kontaktinformationen anzeigen“ aktiviert sein.
 
-1. Wenn Sie Benutzenden, die keine Berechtigung zum Anzeigen eines Datensatztyps haben, Zugriff auf den Arbeitsbereich gewähren möchten, geben Sie im Feld **Zugriff auf diese Ansicht gewähren** zunächst den Namen eines Benutzers, einer Gruppe, eines Teams, eines Unternehmens oder eines Aufgabengebiets ein. Klicken Sie dann auf den Namen, wenn er in der Liste angezeigt wird.
+1. Um Benutzern, die nicht über die Berechtigung zum Anzeigen eines Datensatztyps für den Arbeitsbereich verfügen, Zugriff auf diese Ansicht zu gewähren **, geben Sie im Feld** Zugriff auf diese Ansicht gewähren den Namen eines Benutzers, einer Gruppe, eines Teams, eines Unternehmens oder eines Aufgabengebiets ein und klicken Sie dann auf den Namen, wenn er in der Liste angezeigt wird.
 
-   Die ausgewählte Entität wird dem Datensatztyp und dem Arbeitsbereich mit „Anzeigen **-** hinzugefügt.
+   Die ausgewählte Entität wird dem Datensatztyp und dem Arbeitsbereich mit den Berechtigungen **Anzeigen** hinzugefügt.
 
    Systemadministratoren erhalten immer Verwaltungsberechtigungen für Aufzeichnungstypen, die für sie freigegeben wurden, und es gibt einen Hinweis darauf, dass ein Benutzer Systemadministrator ist.
 
@@ -274,13 +293,13 @@ Sie können Benutzerberechtigungen von einem Datensatztyp entfernen. Sie behalte
 
 1. Öffnen Sie den Arbeitsbereich, dessen Datensatztypen Sie nicht mehr freigeben möchten, und klicken Sie dann auf eine Karte vom Typ Datensatz . Dadurch wird die Seite „Datensatztyp“ geöffnet.
 
-1. Klicken Sie auf der Registerkarte einer beliebigen Ansicht **Freigeben** in der oberen rechten Ecke des Datensatztyps.
-1. Klicken Sie **Datensatztyp freigeben**.
+1. Klicken Sie auf der Registerkarte einer beliebigen Ansicht in der oberen rechten Ecke des Datensatztyps auf **Freigeben**.
+1. Klicken Sie auf **Datensatztyp freigeben**.
 
    Das Feld **Freigeben** wird geöffnet.
-1. Suchen Sie die Person, Gruppe, Team, Firma oder Aufgabengebiet, deren Berechtigungen Sie entfernen möchten, erweitern Sie das Dropdown-Menü Berechtigungen rechts neben ihrem Namen und klicken Sie auf **Entfernen**. <!--check the screen shot below - the UI text for View might not be accurate-->
+1. Suchen Sie den Benutzer, die Gruppe, das Team, die Firma oder das Aufgabengebiet, dessen Berechtigungen Sie entfernen möchten, erweitern Sie das Dropdown-Menü „Berechtigungen“ rechts neben seinem Namen und klicken Sie dann auf **Entfernen**. <!--check the screen shot below - the UI text for View might not be accurate-->
 
-   ![Entfernen Sie die Option aus der Dropdown-Liste für die Freigabe des Datensatztyps](assets/remove-option-on-record-type-sharing-drop-down.png)
+   ![Option für die Dropdown-Liste zur Freigabe des Datensatztyps entfernen](assets/remove-option-on-record-type-sharing-drop-down.png)
 
 1. Klicken Sie auf **Speichern**.
 

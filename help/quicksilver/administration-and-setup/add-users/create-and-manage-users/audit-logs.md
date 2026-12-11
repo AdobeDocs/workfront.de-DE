@@ -26,7 +26,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8e8deaaa9d038d89357106662ce041c56feb0b51
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
 source-wordcount: '1589'
 ht-degree: 3%
@@ -97,8 +97,8 @@ Die folgenden Felder werden in jedem Auditprotokolleintrag aufgezeichnet:
 * [Schweregrad](#severity)
 * [Status](#status)
 * Voreinstellungen für [Aufgaben und Probleme](#tasks-issues-preferences)
-* [Benutzerin oder Benutzer](#user)
-<!--* [Login Attempt](#login-attempt) -->
+* [Benutzer](#user)
+  <!--* [Login Attempt](#login-attempt)-->
 
 ### Alle Protokolltypen
 
