@@ -6,9 +6,9 @@ description: Als Adobe Workfront-Administrator können Sie vorgefertigte KI-Mitw
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 4122da6486db9acb0d3cddb9b6bd39cbc6fd8198
+source-git-commit: 8efc808098eab9ae86e792dbbac00430121616d8
 workflow-type: tm+mt
-source-wordcount: '716'
+source-wordcount: '746'
 ht-degree: 4%
 ---
 # Konfigurieren von vordefinierten KI-Mitwirkenden
@@ -90,6 +90,8 @@ Weitere Informationen finden Sie unter [Übersicht über CX Enterprise Coworker 
 
 Der Anforderungs-Reviewer prüft die Details, benutzerdefinierten Formulare und Anhänge von Anforderungen auf fehlende, unklare oder inkonsistente Informationen. Es veröffentlicht Feedback oder nimmt Änderungen mit Genehmigung des Benutzers vor.
 
+Weitere Informationen finden Sie unter [Validierungsverantwortliche anfordern](/help/quicksilver/ai-in-workfront/ai-collaborators/request-reviewer.md).
+
 >[!NOTE]
 >
 >Sie können den Anforderungs-Reviewer einer Routingregel zuweisen, wenn die Regel erstellt wird, sie aber später nicht mehr zuweisen.
@@ -115,11 +117,15 @@ Der Kontextzusammenfasser fasst eine Kampagne zusammen und veröffentlicht die Z
 
 Anforderungen: Ein Workfront-Projekt und ein Workfront Planning-Projekt müssen mit einem Planning-Datensatz verbunden sein. Die Ausführung des Kontextzusammenfassers muss ausgelöst werden.
 
+Weitere Informationen finden Sie unter [Kontextzusammenfassung](/help/quicksilver/ai-in-workfront/ai-collaborators/context-summarizer.md).
+
 ### Produktionsspezialist bzw. -spezialistin {#production-specialist}
 
 Der Produktionsspezialist erstellt Bilder in jeder gewünschten Größe, sodass Designer die Größe nicht manuell ändern müssen. Dabei werden Versionen in der Größe in den Aufgabenlisten erstellt.
 
 Anforderung: Benutzer müssen den Produktionsspezialisten einer Aufgabe oder einem Problem zuweisen.
+
+Weitere Informationen finden Sie unter [Produktionsspezialist](/help/quicksilver/ai-in-workfront/ai-collaborators/production-specialist.md).
 
 ### Versionsvergleich {#version-comparer}
 
@@ -127,11 +133,15 @@ Der Versionsvergleich vergleicht zwei Versionen eines Dokuments, damit Projektte
 
 Anforderung: Das Dokument muss mehr als eine Version aufweisen.
 
+Weitere Informationen finden Sie unter [Versionsvergleich](/help/quicksilver/ai-in-workfront/ai-collaborators/version-comparer.md).
+
 ### Metadaten-Manager {#metadata-manager}
 
 Der Metadaten-Manager hilft Marketing-Teams beim Suchen, Markieren und Beschriften von Dokumenten während der Arbeit und nicht erst später im Prozess. Es werden durchsuchbare Bildmetadaten und -fragen vorgeschlagen, bevor sie angewendet werden.
 
 Anforderung: Der Metadaten-Manager ist verfügbar, wenn Sie ein Dokument hochladen. Benutzende müssen Trigger von der Symbolleiste aus erzeugen.
+
+Weitere Informationen finden Sie unter [Metadaten-Manager](/help/quicksilver/ai-in-workfront/ai-collaborators/metadata-manager.md).
 
 </div>
 
