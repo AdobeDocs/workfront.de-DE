@@ -16,7 +16,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
 workflow-type: tm+mt
 source-wordcount: '153'
 ht-degree: 2%
@@ -27,7 +27,7 @@ KI-Mitwirkende sind KI-Agenten, die Sie Aufgaben auf dieselbe Weise zuweisen kö
 
 Zu den verfügbaren KI-Kollaboratortypen gehören KI-Reviewer, Arbeitsagenten und Projektkoordinatoren.
 
-Für Arbeitsagenten können Sie einen Agenten über eine unterstützte externe Plattform, einen vordefinierten KI-Mitarbeiter wie den Aufnahmekoordinator oder, falls in Ihrem Unternehmen Adobe CX Coworker aktiviert ist, den CX Enterprise Coworker-Mitarbeiter verbinden. Die native Option von Adobe erfordert keine Anmeldeinformationen für externe Plattformen. Eine Liste der Optionen finden Sie unter [Vordefinierte KI-Mitwirkende konfigurieren](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
+Für Arbeitsagenten können Sie einen Agenten über eine unterstützte externe Plattform, einen vordefinierten KI-Mitarbeiter (z. B. den Anforderungs-Reviewer) oder, falls in Ihrem Unternehmen Adobe CX Coworker aktiviert ist, über den CX Enterprise Coworker-Mitarbeiter verbinden. Die native Option von Adobe erfordert keine Anmeldeinformationen für externe Plattformen. Eine Liste der Optionen finden Sie unter [Vordefinierte KI-Mitwirkende konfigurieren](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 
 ## KI-Mitwirkende bei der Arbeit
 
