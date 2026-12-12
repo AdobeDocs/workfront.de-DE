@@ -79,12 +79,12 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
 Stellen Sie auf dem ADFS-Server sicher, dass ein Anspruch für die Namens-ID besteht:
 
-1. Klicken Sie unter Windows auf **[!UICONTROL Start]** > **[!UICONTROL Administration]** > **[!UICONTROL ADFS 2.0-]**.\
+1. Klicken Sie unter Windows auf **[!UICONTROL Starten]** > **[!UICONTROL Administration]** > **[!UICONTROL ADFS 2.0-Verwaltung]**.\
    Das Dialogfeld ADFS 2.0-Verwaltung wird angezeigt.
 
-1. Wählen **[!UICONTROL Vertrauensbeziehung]** > **[!UICONTROL Vertrauensstellungen der vertrauenden]** im linken Bereich aus.
+1. Select **[!UICONTROL Vertrauensbeziehung]** > **[!UICONTROL Vertrauensstellungen der vertrauenden Seite]** im linken Bereich.
 
 1. Klicken Sie mit der rechten Maustaste auf die Vertrauensstellung der vertrauenden Seite in Bezug auf Adobe Workfront und wählen Sie **[!UICONTROL Anspruchsregeln bearbeiten]**.
-1. Überprüfen Sie, ob der Anspruch über **[!UICONTROL Typ des ausgehenden Anspruchs]** von **[!UICONTROL Name ID]** verfügt.
+1. Überprüfen, ob der Anspruch über einen **[!UICONTROL ausgehenden Anspruchtyp]** von **[!UICONTROL Name der ID]** verfügt.
 
 ![1.png](assets/1-350x287.png)

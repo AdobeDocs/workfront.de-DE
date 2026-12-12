@@ -34,11 +34,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
 workflow-type: tm+mt
-source-wordcount: 1755
+source-wordcount: '1755'
 ht-degree: 1%
-
 ---
-
 # Bestimmen der Struktur für Auffächerung des Arbeitsaufwands in einem Projekt
 
 Die Definition einer Projektstrukturplan-Aktivität (Work Breakdown Structure, PSP) für ein Projekt ist eine Reihe von Aktivitäten, die letztendlich den Projektplan umreißen. Der Projektstrukturplan unterteilt das Projektergebnis in überschaubare Arbeitselemente, mit denen Meilensteine definiert und Arbeitszuweisungen organisiert werden können.
@@ -83,14 +81,14 @@ Um PSP-Ergebnisse und -Ergebnisse in Workfront zu definieren, empfehlen wir die 
   Informationen zum Erstellen von Meilensteinaufgaben finden Sie in den Artikeln [Erstellen eines Meilensteinpfads](../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-milestone-path.md) und [Zuordnen von Meilensteinen zu Aufgaben](../../../manage-work/tasks/manage-tasks/associate-milestones-with-tasks.md).
 
 * Schlüsseln Sie die Aufgaben mit einem zu großen Bereich in Teilaufgaben auf. Verknüpfen Sie sie mit dem übergeordneten Element, das Ihre Leistung definiert .\
-  Informationen zum Erstellen von Teilaufgaben finden Sie im Artikel [Erstellen von &#x200B;](../../../manage-work/tasks/create-tasks/create-subtasks.md)&quot;.
+  Informationen zum Erstellen von Teilaufgaben finden Sie im Artikel [Erstellen von Teilaufgaben](../../../manage-work/tasks/create-tasks/create-subtasks.md).
 
 * Identifizieren Sie Abhängigkeitsbeziehungen zwischen Teilaufgaben und zwischen Meilensteinen.\
   In einer Abhängigkeitsbeziehung hängt der Beginn einer Aufgabe vom Abschluss einer anderen Aufgabe oder einer Gruppe von Aufgaben ab.\
   Informationen zu Aufgabenabhängigkeiten finden Sie in den Artikeln [Übersicht über Aufgabenvorgänger](../../../manage-work/tasks/use-prdcssrs/predecessors-overview.md) und [Erstellen einer Vorgängerbeziehung in der Aufgabenliste](../../../manage-work/tasks/use-prdcssrs/create-predecessors-on-task-list.md).
 
 * Stellen Sie fest, ob während der Lebensdauer des Projekts Genehmigungen und Überprüfungen erforderlich sind. Erstellen Sie Genehmigungsprozesse, um dieser Anforderung gerecht zu werden.\
-  Informationen zu Validierungen finden Sie im Artikel [Erstellen eines Validierungsprozesses für Arbeitselemente](../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-approval-processes.md).
+  Informationen zu Genehmigungen finden Sie im Artikel [Erstellen eines Genehmigungsprozesses für Arbeitselemente](../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-approval-processes.md).
 
 ## Kalkulation des Arbeitszeitplans und der Zeitplaneinschränkungen
 
@@ -106,7 +104,7 @@ Beachten Sie Folgendes:
 
   Da es sich bei der Dauer um eine Schätzung handelt, stellen Sie sicher, dass Sie optimistische Zeitwerte festlegen, um Faktoren zu berücksichtigen, die sich auf die Aufgabe auswirken können, z. B. Wetter, Stromausfälle, Lieferantenschwierigkeiten oder andere unvorhergesehene Ereignisse. Überlegen Sie außerdem, ob es Vorgänger- oder Abhängigkeitsaufgaben gibt und wie diese Einschränkungen für die Arbeit verursachen und sich auf den Abschluss von Aufgaben auswirken können.
 
-  Je nach Dauertyp der Aufgabe können Sie die Dauer einer Aufgabe während der Lebensdauer eines Projekts ändern. Dies wirkt sich jedoch auch auf die Zeitleiste des Projekts aus. Informationen zur Dauer einer Aufgabe finden Sie im Artikel [Übersicht über die Aufgabendauer und den &#x200B;](../../../manage-work/tasks/taskdurtn/task-duration-and-duration-type.md) .
+  Je nach Dauertyp der Aufgabe können Sie die Dauer einer Aufgabe während der Lebensdauer eines Projekts ändern. Dies wirkt sich jedoch auch auf die Zeitleiste des Projekts aus. Informationen zur Dauer einer Aufgabe finden Sie im Artikel [Übersicht über die Aufgabendauer und den Dauertyp](../../../manage-work/tasks/taskdurtn/task-duration-and-duration-type.md) .
 
 ## Zuweisen von Aufgaben
 
@@ -115,7 +113,7 @@ Nachdem Sie die Dauer und Einschränkungen jeder Aufgabe definiert haben, könne
 * Benutzende\
   Nur Benutzer mit der Zugriffsebene „Standard“, „Planer“ oder „Worker“ können Aufgaben zugewiesen werden. Obwohl Sie Anfordernden und Prüfenden Aufgaben zuweisen können, können diese sie nicht abschließen. Aus diesem Grund empfehlen wir, ihnen keine Aufgaben zuzuweisen.
 
-  Informationen zu den Zugriffsebenen und dazu, wie sie definieren, was Benutzende mit Workfront-Objekten tun können, finden Sie unter [Zugriffsebenen - Übersicht](../../../administration-and-setup/add-users/access-levels-and-object-permissions/access-levels-overview.md).
+  Informationen zu den Zugriffsebenen und dazu, wie sie definieren, was Benutzer mit Workfront-Objekten tun können, finden Sie unter [Zugriffsebenen - Übersicht](../../../administration-and-setup/add-users/access-levels-and-object-permissions/access-levels-overview.md).
 
 * Aufgabengebiete
 * Teams
@@ -134,7 +132,7 @@ Zu Beginn eines Geschäftsjahres oder Quartals möchten Sie möglicherweise Ihre
 Informationen zur Planung der Verwendung Ihrer Ressourcen auf einer höheren Ebene finden Sie im Artikel [Erste Schritte mit der Ressourcenplanung](../../../resource-mgmt/resource-planning/get-started-resource-planning.md).
 
 Wenn Sie Ihre Ressourcen im Zusammenhang mit dem Aufbau der Projektaufteilungsstruktur verwalten und sicherstellen, dass jede Aufgabe der richtigen Ressource zugewiesen ist, können Sie die Ressourcen für die zu erledigenden Arbeiten planen.\
-Informationen zur Planung Ihrer Ressourcen finden Sie in den Artikeln im Abschnitt [Der Workload Balancer: Artikelindex](../../../resource-mgmt/workload-balancer/workload-balancer.md) .
+Informationen zur Planung Ihrer Ressourcen finden Sie in den Artikeln im Abschnitt [Workload-Balancer: Artikelindex](../../../resource-mgmt/workload-balancer/workload-balancer.md).
 
 ## Projektfinanzen schätzen
 
@@ -146,7 +144,7 @@ Informationen zu den Projektfinanzen finden Sie im Abschnitt [Projektfinanzen: A
 
 Durch die Erstellung von Genehmigungsprozessen in Workfront können Sie Prüfpunkte für das Projekt festlegen, um den Fortschritt und potenzielle Problembereiche zu überwachen. Durch den Genehmigungsprozess können Projektbesitzer erkennen, welche Aufgaben zu spät oder zu früh durchgeführt wurden, Audit-Protokolle anzeigen, die auflisten, wer einen Aufgabenstatus geändert hat, und einen Verlauf von Problemen einsehen, einschließlich der Art und Weise, wie Probleme behoben wurden und wann sie geschlossen wurden. Nach der Überprüfung eines Projekts können Projektbesitzer festlegen, welche Schritte unternommen werden sollen, und den Projektplan bei Bedarf aktualisieren.
 
-Informationen zu Validierungen finden Sie im Artikel [Erstellen eines Validierungsprozesses für Arbeitselemente](../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-approval-processes.md)
+Informationen zu Genehmigungen finden Sie im Artikel [Erstellen eines Genehmigungsprozesses für Arbeitselemente](../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-approval-processes.md)
 
 ## PSP anzeigen
 
@@ -167,12 +165,12 @@ Sobald Sie Ihren PSP abgeschlossen haben, können Sie ihn in einer Aufgabenliste
 Sie können die Aufgabenliste auf Projektebene anzeigen.
 
 1. Wechseln Sie zu dem Projekt, für das Sie die Projektaufschlüsselungsstruktur anzeigen möchten.
-1. Wählen Sie die **Aufgaben** aus.
-1. (Optional) Wählen Sie **Keine** im Dropdown-Menü **Gruppierung** aus.
+1. Select: Registerkarte **Aufgaben**.
+1. (Optional) Select **Nichts** im Dropdown-Menü **Gruppierung**.
 
    Die Projektstrukturplan-Struktur zeigt nicht die Einrückung der Aufgaben im PSP an.
 
-1. Wählen Sie aus **Dropdown** Menü „Ansicht“ die Ansicht **Arbeitsaufwand** aus.
+1. Aus dem Dropdown-Menü **Ansicht** wählen Sie die Ansicht **Arbeitsaufschlüsselung**.
 
    Die Struktur für die Arbeitsaufschlüsselung wird in der zweiten Spalte der ausgewählten Ansicht angezeigt.
 

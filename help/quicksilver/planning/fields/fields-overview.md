@@ -23,10 +23,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '485'
-ht-degree: 4%
+source-wordcount: '542'
+ht-degree: 3%
 ---
 # Übersicht über Workfront-Planungsfelder
 
@@ -53,9 +53,30 @@ Sie können in Adobe Workfront Planning neue Felder hinzufügen, die den Lebensz
   * [Bearbeiten von Einstellungen für Felder](/help/quicksilver/planning/fields/edit-fields.md)
   * [Felder löschen](/help/quicksilver/planning/fields/delete-fields.md)
 
+* Feldnamen sind für einen Datensatztyp eindeutig.
+
+<!--
+<div class="preview">
+
+* Field names have the following restrictions: 
+
+    * They cannot contain brackets, parentheses, colons, braces.
+    * They cannot contain formula expressions. For information, see [Formula fields](/help/quicksilver/planning/fields/formula-fields.md).
+
+</div>
+-->
+
 * Die mit einem Datensatztyp verknüpften Felder können mit allen Datensätzen dieses Typs verknüpft werden. <!--will this change and will the fields be available for other record types, too?! Also, the next bullet might need to change too if this one changes -->
 
 * Mit einem Datensatztyp verknüpfte Felder können nicht zu einem anderen Datensatztyp hinzugefügt werden. <!-- this will change when they open the Field library tab when creating a field-->
+
+* Felder, die einem globalen Datensatztyp hinzugefügt wurden, werden automatisch einem sekundären Arbeitsbereich hinzugefügt, in den dieser Datensatztyp zuvor importiert wurde.
+
+<div class="preview">
+
+* Felder, die zum sekundären Arbeitsbereich eines Datensatztyps hinzugefügt wurden, sind nur im sekundären Arbeitsbereich vorhanden. Sie werden nicht zum primären Arbeitsbereich des globalen Datensatztyps hinzugefügt.
+
+</div>
 
 * Sie können Felder auf folgende Weise manuell oder automatisch erstellen:
 
@@ -101,7 +122,7 @@ Sie können in Adobe Workfront Planning neue Felder hinzufügen, die den Lebensz
 
 * Auf Workfront Planning-Felder kann von Workfront aus nicht zugegriffen werden.
 
-* Auf Workfront-Felder kann von Workfront Planning nur zugegriffen werden, wenn Sie Datensatztypen mit Workfront-Objekttypen verbinden und verknüpfte Felder oder Suchfelder aus Workfront-Objekten hinzufügen. Weitere Informationen finden Sie unter [Verbinden von Datensatztypen](/help/quicksilver/planning/architecture/connect-record-types.md).
+* Auf die Felder der Workfront-Objekte kann von Workfront Planning nur zugegriffen werden, wenn Sie Datensatztypen mit Workfront-Objekttypen verbinden und verknüpfte Felder oder Suchfelder aus Workfront-Objekten hinzufügen. Weitere Informationen finden Sie unter [Verbinden von Datensatztypen](/help/quicksilver/planning/architecture/connect-record-types.md).
 
 * Sie können die Einstellungen für die Felder, die Sie oder ein anderer Benutzer erstellt haben, anzeigen und aktualisieren, wenn Sie über Verwaltungsberechtigungen für den Arbeitsbereich und den Datensatztyp verfügen, zu dem das Feld gehört.
 

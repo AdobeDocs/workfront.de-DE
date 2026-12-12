@@ -37,11 +37,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 55a9d9feae8cc1128e3427a8874414ba734dd467
 workflow-type: tm+mt
-source-wordcount: 1676
+source-wordcount: '1676'
 ht-degree: 0%
-
 ---
-
 # Planen eines Projekts – Überblick
 
 <!--Audited: 12/2025-->
@@ -76,14 +74,14 @@ Beachten Sie die folgenden Fragen, bevor Sie ein Projekt planen:
 
 Mithilfe des Business Case eines Projekts können Sie Ihre Ziele definieren und sicherstellen, dass Ihr Projekt mit der Strategie Ihrer Organisation übereinstimmt.
 
-Weitere Informationen zum Definieren eines Business-Case für ein Projekt finden Sie im Artikel [Erstellen eines Business-Case für ein Projekt](../../../manage-work/projects/define-a-business-case/create-business-case.md).
+Weitere Informationen zum Definieren eines Business Case für ein Projekt finden Sie im Artikel [Erstellen eines Business Case für ein Projekt](../../../manage-work/projects/define-a-business-case/create-business-case.md).
 
 Nachdem Sie den Gesamtumfang des Projekts definiert haben, können Sie dann festlegen, ob Sie das Projekt überhaupt durchführen möchten, und mit der Planung beginnen.
 
 ## Vorläufige Projektplanung
 
-* [Definieren Sie das Start- und Abschlussdatum des Projekts](#define-the-start-and-completion-date-of-the-project)
-* [Definieren Sie den Projektzeitplan](#define-the-project-schedule)
+* [Anfangs- und Abschlussdatum des Projekts definieren](#define-the-start-and-completion-date-of-the-project)
+* [Projektzeitplan definieren](#define-the-project-schedule)
 * [Zusätzliche Informationen verwalten, die für die Projektplanung benötigt werden](#manage-additional-information-needed-for-planning-the-project)
 
 ### Definieren des Start- und Abschlussdatums des Projekts {#define-the-start-and-completion-date-of-the-project}
@@ -112,14 +110,14 @@ Um den Fortschritt Ihrer Aufgaben im Projekt zu verstehen, ist es wichtig zu wis
 
 Sie können mehrere Zeitpläne in Ihrer Workfront-Instanz erstellen und einen Standardzeitplan anwenden, der für alle Projekte verwendet wird. Sie können auch zusätzliche benutzerdefinierte Zeitpläne erstellen, um sie mit verschiedenen Personen zu verknüpfen.
 
-Weitere Informationen zu Zeitplänen finden Sie im Artikel [Erstellen eines Zeitplans](../../../administration-and-setup/set-up-workfront/configure-timesheets-schedules/create-schedules.md).
+Weitere Informationen zu Zeitplänen finden Sie im Artikel [Zeitplan erstellen](../../../administration-and-setup/set-up-workfront/configure-timesheets-schedules/create-schedules.md).
 
 ## Projekt-Zeitleiste erstellen
 
 Nachdem Sie die Hauptziele eines Projekts festgelegt und entschieden haben, dass es sich lohnt, das Projekt fortzusetzen, sollten Sie den Zeitplan für jedes Ziel berechnen. Jedes Ziel kann zu einer Ihrer Aufgaben im Projekt werden.
 
 Auf diese Weise können Sie Ihre Ziele priorisieren und Ihre Aufschlüsselungsstruktur entsprechend planen. Die Arbeitsaufschlüsselungsstruktur definiert die Zeitleiste des Projekts.\
-Weitere Informationen zum Erstellen von Aufgaben in einem Projekt finden Sie im Abschnitt [Definieren von Aufgaben](#define-tasks) in diesem Artikel.
+Weitere Informationen zum Erstellen von Aufgaben für ein Projekt finden Sie im Abschnitt [Definieren von Aufgaben](#define-tasks) in diesem Artikel.
 
 Beachten Sie beim Erstellen der Zeitleiste des Projekts Folgendes:
 
@@ -160,13 +158,13 @@ Beachten Sie beim Definieren von Aufgaben Folgendes:
 
 * Definieren Sie die Zeitleiste für jede Aufgabe. Dies wird im Feld Dauer jeder Aufgabe erfasst.
 
-  Informationen zur Aufgabendauer finden Sie im Artikel [Übersicht über die Aufgabendauer und den &#x200B;](../../../manage-work/tasks/taskdurtn/task-duration-and-duration-type.md)).
+  Informationen zur Aufgabendauer finden Sie im Artikel [Übersicht über die Aufgabendauer und den Dauertyp](../../../manage-work/tasks/taskdurtn/task-duration-and-duration-type.md).
 
 * Definieren Sie die hierarchische Beziehung zwischen den Aufgaben.
 * Definieren Sie die Vorgängerbeziehung zwischen den Aufgaben.
 * Verknüpfen Sie einen Meilensteinpfad mit dem Projekt und verknüpfen Sie einen Meilenstein mit der entsprechenden Aufgabe.
 
-  Weitere Informationen zur Verwendung von Meilensteinaufgaben finden Sie im Artikel [Erstellen eines Meilensteinpfads](../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-milestone-path.md).
+  Weitere Informationen zur Verwendung von Meilensteinaufgaben finden Sie im Artikel [Meilensteinpfad erstellen](../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-milestone-path.md).
 
 * den Arbeitsaufwand für die Ausführung jeder Aufgabe definieren. Dies wird im Feld „Geplante Stunden“ jeder Aufgabe erfasst.
 
@@ -175,11 +173,11 @@ Beachten Sie beim Definieren von Aufgaben Folgendes:
 * Weisen Sie jede Aufgabe einem Benutzer oder Team zu, der für die Durchführung verantwortlich ist.
 * Überprüfen Sie die Verfügbarkeit der Benutzer, die Sie den Aufgaben zuweisen. Stellen Sie sicher, dass sie frei arbeiten und nicht überlastet sind, damit sie ihre zugewiesenen Aufgaben ausführen können. Wenn Benutzerinnen und Benutzer überlastet sind oder Ausfallzeiten in ihren Zeitplänen haben, sollten Sie eine der folgenden Möglichkeiten in Betracht ziehen:
 
-   * Reduzieren Sie die geplanten Stunden für jede Aufgabe.
-   * Fügen Sie einer Aufgabe weitere Benutzer hinzu, um sicherzustellen, dass sie in der dafür vorgesehenen Zeit abgeschlossen werden kann.
-   * Weisen Sie die Aufgaben Benutzern zu, die ohne andere Einschränkungen verfügbar sind.\
-     Weitere Informationen zur Planung Ihrer Projektressourcen finden Sie im Artikel [Ressourcenplanung: Artikelindex](../../../resource-mgmt/resource-planning/resource-planning-overview.md).\
-     Weitere Informationen zum Planen Ihrer Ressourcen für die Ausführung eines Projekts finden Sie unter [Übersicht über den Workload-Balancer](../../../resource-mgmt/workload-balancer/overview-workload-balancer.md).
+  * Reduzieren Sie die geplanten Stunden für jede Aufgabe.
+  * Fügen Sie einer Aufgabe weitere Benutzer hinzu, um sicherzustellen, dass sie in der dafür vorgesehenen Zeit abgeschlossen werden kann.
+  * Weisen Sie die Aufgaben Benutzern zu, die ohne andere Einschränkungen verfügbar sind.\
+    Weitere Informationen zur Planung Ihrer Projektressourcen finden Sie im Artikel [Ressourcenplanung: Artikelindex](../../../resource-mgmt/resource-planning/resource-planning-overview.md).\
+    Weitere Informationen zum Planen Ihrer Ressourcen für die Durchführung der Arbeit an einem Projekt finden Sie unter [Übersicht über den Workload-Balancer](../../../resource-mgmt/workload-balancer/overview-workload-balancer.md).
 
 ## Zusätzliche Informationen verwalten, die für die Projektplanung benötigt werden {#manage-additional-information-needed-for-planning-the-project}
 
@@ -190,7 +188,7 @@ Stellen Sie sich die folgenden Fragen:
 * Gibt es eine Vorschrift, die vorschreibt, dass Ereignisse und Prozesse aufzuzeichnen sind? Wenn ja, welche Elemente müssen nachverfolgt werden?
 
   Mit Workfront können Sie Bearbeitungen, Umfangsänderungen, Statusänderungen und Aktionen aufzeichnen, damit Sie die branchenspezifischen Vorschriften einhalten können.\
-  Weitere Informationen zum Definieren der zu verfolgenden Aktualisierungen in Workfront finden Sie im Artikel [System-getrackte Aktualisierungen](../../../administration-and-setup/set-up-workfront/system-tracked-update-feeds/system-tracked-update-feeds.md).
+  Weitere Informationen zum Definieren der zu verfolgenden Aktualisierungen in Workfront finden Sie im Artikel [Vom System verfolgte Aktualisierungen](../../../administration-and-setup/set-up-workfront/system-tracked-update-feeds/system-tracked-update-feeds.md).
 
 * Gibt es Informationen, die Sie nachverfolgen müssen und die kein Feld in Workfront haben, um sie zu speichern?
 
@@ -200,12 +198,12 @@ Stellen Sie sich die folgenden Fragen:
 
 * Müssen Sie Prozesse dokumentieren und arbeiten Sie mit Assets, die entweder Teil der täglichen Arbeit sind oder die Lösung des Projekts bestimmen? Wenn ja, erstellen Sie ein System zum Speichern von Dokumenten.
 
-  Weitere Informationen finden Sie [Dokumente: Artikelindex](/help/quicksilver/documents/documents-overview.md).
+  Weitere Informationen finden Sie unter [Dokumente: Artikelindex](/help/quicksilver/documents/documents-overview.md).
 
 * Gibt es Genehmigungsprüfpunkte, die erteilt werden müssen, bevor die Arbeit an einem Projekt fortgesetzt werden kann? Wenn ja, erstellen Sie Genehmigungsprozesse für Projekte oder Aufgaben, die Sie beim Erstellen Ihres Projekts verwenden können, und erstellen Sie eine Bestandsaufnahme der Dokumente oder Korrekturabzüge, die genehmigt werden müssen, bevor die Arbeit fortgesetzt werden kann.
 
   Weitere Informationen zu Validierungen finden Sie in den folgenden Artikeln:
 
-   * [Erstellen eines Genehmigungsprozesses für Arbeitselemente](../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-approval-processes.md)
-   * [Arbeit überprüfen und genehmigen](/help/quicksilver/review-and-approve-work/review-and-approve-work.md)
-   * [Verfügbare Funktionen für Dokumentgenehmigungen](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/asset-review-and-approval.md)
+  * [Genehmigungsprozess für Arbeitselemente erstellen](../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-approval-processes.md)
+  * [Arbeit überprüfen und genehmigen](/help/quicksilver/review-and-approve-work/review-and-approve-work.md)
+  * [Verfügbare Funktionen für Dokumentgenehmigungen](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/asset-review-and-approval.md)

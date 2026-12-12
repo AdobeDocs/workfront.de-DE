@@ -23,9 +23,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1108'
+source-wordcount: '1130'
 ht-degree: 0%
 ---
 # Übersicht über Hierarchie und Breadcrumb
@@ -42,7 +42,7 @@ Als Workspace-Manager können Sie in Adobe Workfront Planning flexible, aber str
 
 Hierarchien sind Verbindungen zwischen Datensatztypen oder zwischen Datensatztypen und einem Workfront-Projekt.
 
-Weitere Informationen zum Erstellen von Hierarchien finden Sie unter [Erstellen von Workspace-Hierarchien](/help/quicksilver/planning/architecture/create-workspace-hierarchies.md).
+Informationen zum Erstellen von Hierarchien finden Sie unter [Erstellen von Workspace-Hierarchien](/help/quicksilver/planning/architecture/create-workspace-hierarchies.md).
 
 Die Verwendung von Hierarchien in Ihren Arbeitsbereichen bietet folgende Vorteile:
 
@@ -55,6 +55,7 @@ Die Verwendung von Hierarchien in Ihren Arbeitsbereichen bietet folgende Vorteil
 
 * Sie können bis zu 5 Hierarchien für einen Arbeitsbereich erstellen.
 * Es können bis zu 4 Datensatz- und Objekttypen in einer Hierarchie verbunden sein.
+* Verbindungen zwischen Datensatztypen werden weiter auf die Verbindungen zwischen Datensätzen dieser Typen übertragen. Sie können Datensatzverbindungen in ihren Breadcrumbs <!--<span class="preview">or the hierarchy map tab</span>--> anzeigen.
 * Sie können in einer Workspace-Hierarchie nur die folgenden Objekttypen verbinden:
   * Datensatztypen, die zu dem Arbeitsbereich gehören, in dem Sie die Hierarchien erstellen.
   * Workfront-Projekte. Workfront-Projekte können nicht als übergeordnete Elemente anderer Datensatztypen hinzugefügt werden. Sie sind immer der letzte Objekttyp in einer Hierarchie.
@@ -106,6 +107,15 @@ Wenn Sie Hierarchien zwischen Datensatztypen erstellen, generieren diese Breadcr
 Wenn Sie beispielsweise eine Hierarchie erstellen und Kampagnen mit Taktiken verknüpfen, können Sie bei Aktivitäten beim Navigieren zu einem Datensatz eines der in der Hierarchie verbundenen Typen anzeigen, wo in der Hierarchie der Datensatz platziert wird. Wenn der Datensatz in mehreren Arbeitsbereichen angezeigt wird, können Sie die Pfade in jedem Arbeitsbereich anzeigen, beginnend mit dem Arbeitsbereichsnamen im Breadcrumb.
 
 ![Breadcrumb](assets/breadcrumbs-on-activities-planning-only.png)
+
+<!--
+<div class="preview">
+
+In addition, you can view connections between records in the hierarchy map on the Connections tab of a record. For information, see [Manage the record page](/help/quicksilver/planning/records/manage-the-record-page.md). 
+
+</div>
+
+-->
 
 Beachten Sie Folgendes:
 

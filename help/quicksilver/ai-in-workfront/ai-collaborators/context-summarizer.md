@@ -6,9 +6,9 @@ description: Erfahren Sie, wie der Kontext-Zusammenfasser, ein vordefinierter KI
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 2f1e9a1823031be4ff7fb630c4855fe297a74214
+source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
 workflow-type: tm+mt
-source-wordcount: '369'
+source-wordcount: '388'
 ht-degree: 7%
 ---
 # Kontextzusammenfassung
@@ -52,6 +52,7 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
   Anweisungen finden Sie unter [Datensätze verbinden](/help/quicksilver/planning/records/connect-records.md)
 * Ein Workfront-Objekt muss mit einem Workfront Planning-Datensatz verbunden sein, bevor der ContextSummarizer dieses Objekt mit Änderungen am Datensatz aktualisieren kann.
+* Für Ihr Unternehmen muss Adobe CX Coworker aktiviert sein. Weitere Informationen finden Sie unter [Übersicht über CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 * Sie müssen über ausreichende CX Enterprise Coworker-Credits verfügen, um die vom Kontextzusammenfasser verwendeten Vorgänge auszuführen.
 
 ## Aktivieren des Kontext-Zusammenfassers

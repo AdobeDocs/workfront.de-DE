@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '380'
-ht-degree: 11%
+source-wordcount: '453'
+ht-degree: 9%
 ---
 # Vorschau von Dokumenten
 
@@ -75,11 +75,13 @@ Wenn sich Ihr Unternehmen im alten Workfront-Speicher befindet, wird der Bereich
 
 So zeigen Sie eine Vorschau eines Dokuments an:
 
-1. Bewegen Sie in einer Dokumentliste den Mauszeiger über die Zeile, die das Dokument enthält, und klicken Sie dann auf **Dokumentdetails**.
+1. Bewegen Sie in einer Dokumentliste den Mauszeiger über die Zeile mit dem Dokument und klicken Sie dann auf **Dokumentdetails**.
 1. Klicken Sie auf der angezeigten Seite auf das Miniaturbild des Dokuments.
 
    * Wenn Sie das Dokument nicht zur Überprüfung vorbereitet haben, wird es in einer neuen Browser-Registerkarte angezeigt.
    * Wenn Sie das Dokument zur Überprüfung vorbereitet haben, wird die Korrekturabzugsansicht geöffnet, um es anzuzeigen.
+
+   Auf einer neuen Browser-Registerkarte können Sie eine Vorschau von PDF-Dateien anzeigen, die noch nicht für die Überprüfung vorbereitet wurden. In den PDF-Einstellungen Ihres Browsers kann stattdessen die Datei heruntergeladen werden.
 
    Die folgenden Dateiformate können im Vorschaufenster nicht angezeigt werden:
 
@@ -89,13 +91,15 @@ So zeigen Sie eine Vorschau eines Dokuments an:
    * .png
    * .tiff
    * .plain
-   * .pdf
+     <!--* .pdf - this Hub request asked for this to be removed: 29778450-->
 
 ## Vorschau eines Dokuments im neuen Dokumentbereich
 
 Wenn Ihr Unternehmen Adobe Cloud Storage verwendet, wird der Bereich Neue Dokumente angezeigt, wenn Sie auf Dokumente in Workfront zugreifen. Weitere Informationen zu Adobe Cloud-Speicher finden Sie unter [Übersicht über Adobe Cloud-Speicher](/help/quicksilver/review-and-approve-work/esm-overview.md).
 
-Einige Dateiformate können nicht in der Vorschau angezeigt werden.
+&lt;!—!—Einige Dateiformate können nicht in der Vorschau angezeigt werden. — In dieser Hub-Anfrage wurde darum gebeten, dass dies entfernt wird: 29778450 — hat darum gebeten, dass dies durch die unten stehende Erklärung ersetzt wird —>
+
+Einige Dateiformate können nicht im Vorschaufenster im Bereich Neue Dokumente angezeigt werden. Diese Einschränkungen bestehen unabhängig davon, ob ein Dokument in einer Browser-Registerkarte mithilfe der Vorschau geöffnet wird.
 
 +++Erweitern Sie , um nicht unterstützte Dateiformate für die Vorschau von Dokumenten anzuzeigen.
 
@@ -169,7 +173,7 @@ Die folgenden Dateiformate können im Vorschaufenster nicht angezeigt werden:
 
 So zeigen Sie eine Vorschau eines Dokuments an:
 
-1. Gehen Sie zu dem Projekt, der Aufgabe oder dem Problem, das/das das Dokument enthält, und wählen **Dokumente** im linken Bereich aus.
+1. Gehen Sie zu dem Projekt, der Aufgabe oder dem Problem, das/das das Dokument enthält, und wählen Sie dann **Dokumente** im linken Bedienfeld aus.
 1. Suchen Sie das gewünschte Dokument und klicken Sie auf den Dokumentnamen.
    ![Dokumentvorschau](assets/preview-new-doc.png)
 

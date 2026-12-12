@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1283'
+source-wordcount: '1294'
 ht-degree: 2%
 ---
 # Überblick über den Zugriff auf Adobe Workfront-Planung
@@ -176,13 +176,13 @@ Sie können einer Zugriffsebene die folgenden Planning-Lizenzen zuweisen:
 
   >[!IMPORTANT]
   >
-  >Planning- und Workflow-Lizenzen arbeiten zusammen, um Benutzenden Zugriff auf Workfront zu gewähren.
+  >* Planning- und Workflow-Lizenzen arbeiten zusammen, um Benutzenden Zugriff auf Workfront zu gewähren.
   >
-  >Sie können einer Benutzerin bzw. einem Benutzer unterschiedliche Zugriffsebenen zwischen Workflow und Planung gewähren. Die Workflow-Lizenz darf jedoch nicht niedriger sein als die Planning-Lizenz.
+  >* Sie können einer Benutzerin bzw. einem Benutzer unterschiedliche Zugriffsebenen zwischen Workflow und Planung gewähren, aber die Workflow-Lizenz darf nicht niedriger sein als die Planning-Lizenz, wenn Ihr Unternehmen entsprechende Mengen von Workflow- und Planning-Lizenzen erworben hat.
   >
-  >Wenn das Unternehmen beispielsweise in unübertroffenen Mengen Lizenzen für Planning und Workflow erworben hat, können Sie einem Benutzer eine Lizenz für Workflow-Standard und Planning-Mitwirkende erteilen, ihm jedoch keine Lizenz für Workflow-Mitwirkende und Planning Standard-Lizenzen erteilen.
+  >* Wenn das Unternehmen beispielsweise entsprechende Mengen von Planning- und Workflow-Lizenzen erworben hat, können Sie einem Benutzer eine Workflow-Standardlizenz und eine Planning-Mitwirkende-Lizenz erteilen, ihm jedoch keine Workflow-Mitwirkende- und eine Planning Standard-Lizenz.
   >
-  >Der Workflow-Lizenztyp darf nicht leer sein, wenn Benutzende auf „Workflow“ oder „Planung“ zugreifen müssen.
+  >* Der Workflow-Lizenztyp darf nicht leer sein, wenn Benutzende auf „Workflow“ oder „Planung“ zugreifen müssen.
 
 Weitere Informationen finden Sie unter [Übersicht über den Lizenztyp bei Verwendung von Adobe Workfront Planning](/help/quicksilver/planning/access/license-type-overview.md).
 

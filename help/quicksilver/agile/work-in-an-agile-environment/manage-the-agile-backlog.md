@@ -39,10 +39,10 @@ ht-degree: 4%
 
 Die folgenden Arbeitselemente können einem Agile-Team zugewiesen und dem Rückstand dieses Teams als Geschichten hinzugefügt werden, je nach der Agile-Methode, die das Team verwendet:
 
-* **[!UICONTROL Agile-Teams von Scrum]:** Aufgaben und Probleme können dem Agile-Team zugewiesen und dem Rückstand hinzugefügt werden.
-* **[!UICONTROL Kanban Agile-]:** Aufgaben können dem Agile-Team zugewiesen und zum Rückstand hinzugefügt werden. Benutzer können den Rückstand direkt aus dem Agile-Story-Board anzeigen, wie beschrieben in [[!UICONTROL Hinzufügen des Rückstands] zum Kanban-Board](../../agile/use-kanban-in-an-agile-team/view-the-backlog-on-the-kanban-board.md). Das Team verwendet diesen Rückstand, um seine Arbeitswarteschlange zu priorisieren und zu verwalten.
+* **[!UICONTROL Agile-Scrum-Teams]:** Aufgaben und Probleme können dem Agile-Team zugewiesen und dem Rückstand hinzugefügt werden.
+* **[!UICONTROL Agile Kanban-Teams]:** Aufgaben können dem Agile-Team zugewiesen und dem Rückstand hinzugefügt werden. Benutzer können den Rückstand direkt im Agile-Story-Board anzeigen, wie in [[!UICONTROL Hinzufügen des Rückstands] zum Kanban-Board](../../agile/use-kanban-in-an-agile-team/view-the-backlog-on-the-kanban-board.md) beschrieben. Das Team verwendet diesen Rückstand, um seine Arbeitswarteschlange zu priorisieren und zu verwalten.
 
-Aufgaben oder Probleme können dem Team von überall in [!DNL Adobe Workfront] zugewiesen (und dann zum Team-Rückstand hinzugefügt) werden. Beispielsweise kann einem einzelnen Team Arbeitsaufträge aus mehreren Projekten zugewiesen werden.
+Aufgaben oder Probleme können dem Team von überall in [!DNL Adobe Workfront] zugewiesen (und anschließend zum Team-Rückstand hinzugefügt) werden. Beispielsweise kann einem einzelnen Team Arbeitsaufträge aus mehreren Projekten zugewiesen werden.
 
 >[!NOTE]
 >
@@ -81,7 +81,7 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 ## Storys im Rückstand erstellen und verwalten
 
 * [Storys neu anordnen](#reorder-stories)
-* [[!UICONTROL Geschichten &#x200B;].](#break-down-stories)
+* [[!UICONTROL Geschichten aufschlüsseln]](#break-down-stories)
 * [Storys bearbeiten](#edit-stories)
 
 ### Storys neu anordnen {#reorder-stories}
@@ -89,14 +89,14 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 Mithilfe der Drag-and-Drop-Methode können Sie Storys in der Rückstandsliste neu anordnen.
 
 1. Navigieren Sie zum Agile-Rückstand, in dem Sie Storys neu anordnen möchten.
-1. Wählen Sie **[!UICONTROL Dropdown]** Menü „Ansicht“ die Ansicht **[!UICONTROL Rückstand]** oder eine benutzerdefinierte Ansicht aus, die die Spalte **[!UICONTROL Reihenfolge]** enthält.
+1. Wählen Sie im Dropdown-Menü **[!UICONTROL Ansicht]** die Ansicht **[!UICONTROL Rückstand]** oder eine benutzerdefinierte Ansicht aus, die die Spalte **[!UICONTROL Bestellung]** enthält.
 
    >[!NOTE]
    >
    >Wenn einer Aufgabe oder einem Problem ein Agile-Team zugewiesen ist und das Projekt nicht den Status „Aktuell“ aufweist, werden sie bzw. es nicht im Rückstand angezeigt. Sie wirken sich jedoch weiterhin auf die Anzahl der Rückstände in der Spalte Bestellung aus.
 
-1. Wählen Sie eine oder mehrere Storys aus und ziehen Sie die Storys in die Reihenfolge, in der sie im Auftragsbestand angezeigt werden sollen.
-   ![Elemente im Auftragsbestand per Drag-and-Drop verschieben](assets/agile-backlog-drag-and-drop.png)
+1. Select eine oder mehrere Storys hinzufügen und die Storys in die Reihenfolge ziehen, in der sie im Auftragsbestand angezeigt werden sollen.
+   ![Rückstandselemente per Drag-and-Drop verschieben](assets/agile-backlog-drag-and-drop.png)
 
 ### Geschichten aufschlüsseln {#break-down-stories}
 
@@ -113,17 +113,17 @@ Da Storys in einem Rückstand unterschiedlich groß sind, können Benutzer sie f
 So schlüsseln Sie eine Story auf:
 
 1. Navigieren Sie zum Auftragsbestand, der die Story enthält, die Sie aufschlüsseln möchten.
-1. Wählen Sie die Story aus, die Sie aufschlüsseln möchten, und klicken Sie dann auf **[!UICONTROL Story aufschlüsseln]**.
-Das [!UICONTROL Story aufschlüsseln] wird angezeigt.
-   ![Dialogfeld Story aufschlüsseln](assets/backlog-breakdown-dialog.png)
+1. Select die Story, die Sie aufschlüsseln möchten, und klicken Sie dann auf **[!UICONTROL Story aufschlüsseln]**.
+Das Dialogfeld [!UICONTROL Story aufschlüsseln] wird angezeigt.
+   ![Dialogfeld „Story aufschlüsseln“](assets/backlog-breakdown-dialog.png)
 
 1. Geben Sie einen Namen und eine Schätzung für die Story an und wählen Sie aus, ob die Story bereit ist.
-1. Klicken Sie **[!UICONTROL Story hinzufügen]**, um eine weitere Story aus der ursprünglichen Story zu erstellen.
+1. Klicken Sie auf **[!UICONTROL Story hinzufügen]**, um eine weitere Story aus der ursprünglichen Story zu erstellen.
 1. Klicken Sie auf **[!UICONTROL Speichern]**.
 
 ### Storys bearbeiten {#edit-stories}
 
-Sie können Storys direkt über die Registerkarten [!UICONTROL Storys] oder [!UICONTROL Probleme] im Rückstand bearbeiten, wie Sie alle Aufgaben oder Probleme innerhalb eines Projekts stapelweise bearbeiten würden, wie [Aufgaben stapelweise bearbeiten](../../manage-work/tasks/manage-tasks/edit-tasks.md#edit-tasks-in-bulk) in [Aufgaben bearbeiten](../../manage-work/tasks/manage-tasks/edit-tasks.md) und [Probleme bearbeiten](../../manage-work/issues/manage-issues/edit-issues.md) beschrieben.
+Sie können Storys direkt über die Registerkarten [!UICONTROL Storys] oder [!UICONTROL Probleme] im Rückstand bearbeiten, genauso wie Sie alle Aufgaben oder Probleme innerhalb eines Projekts stapelweise bearbeiten würden, wie unter [Aufgaben stapelweise bearbeiten](../../manage-work/tasks/manage-tasks/edit-tasks.md#edit-tasks-in-bulk) in [Aufgaben bearbeiten](../../manage-work/tasks/manage-tasks/edit-tasks.md) und [Probleme bearbeiten](../../manage-work/issues/manage-issues/edit-issues.md) beschrieben.
 
 ## Neue Storys im Auftragsbestand erstellen {#create-new-stories-on-the-backlog}
 
@@ -138,16 +138,16 @@ Wenn Sie eine Story aus dem Rückstand erstellen, wird die Story als Aufgabe ode
 
 So erstellen Sie eine Story aus dem Auftragsbestand:
 
-1. Klicken Sie auf das **[!UICONTROL Hauptmenü]**-Symbol ![Hauptmenü](/help/_includes/assets/main-menu-icon.png) in der oberen rechten Ecke von Adobe Workfront oder (falls verfügbar) klicken Sie auf das **[!UICONTROL Hauptmenü]**-Symbol ![Hauptmenü](/help/_includes/assets/main-menu-icon-left-nav.png) in der oberen linken Ecke und klicken Sie dann auf **[!UICONTROL Teams]**.
+1. Klicken Sie auf das Symbol **[!UICONTROL Hauptmenü]** ![Hauptmenü](/help/_includes/assets/main-menu-icon.png) oben rechts in Adobe Workfront oder (falls verfügbar) auf das Symbol **[!UICONTROL Hauptmenü]** ![Hauptmenü](/help/_includes/assets/main-menu-icon-left-nav.png) oben links und dann auf **[!UICONTROL Teams]**.
 
-1. (Optional) Klicken Sie auf das Symbol **[!UICONTROL Team wechseln]** ![Symbol Team wechseln](assets/switch-team-icon.png) und wählen Sie dann entweder ein neues Scrum-Team aus dem Dropdown-Menü aus oder suchen Sie in der Suchleiste nach einem Team und wählen Sie es aus, wenn es angezeigt wird.
+1. (Optional) Klicken Sie auf das Symbol **[!UICONTROL Team wechseln]** ![Team wechseln](assets/switch-team-icon.png) und wählen Sie dann entweder ein neues Scrum-Team aus dem Dropdown-Menü aus oder suchen Sie in der Suchleiste nach einem Team und wählen Sie es aus, wenn es angezeigt wird.
 
-1. Wählen **[!UICONTROL Auftragsbestand]** im linken Bedienfeld aus.
+1. Select **[!UICONTROL Rückstand]** im linken Bereich.
 1. Führen Sie einen der folgenden Schritte aus, je nachdem, ob Sie eine Aufgabe oder ein Problem erstellen möchten:
 
-   * **So erstellen Sie eine Aufgabe** Klicken Sie auf **[!UICONTROL Storys]**.
+   * **So erstellen Sie eine Aufgabe:** Klicken Sie auf **[!UICONTROL Storys]**.
 
-   * **So erstellen Sie ein Problem:** Klicken Sie auf **[!UICONTROL Probleme]**.
+   * **Problem erstellen:** Klicken Sie auf **[!UICONTROL Probleme]**.
 
 1. Klicken Sie auf **[!UICONTROL Neue Story]** oder **[!UICONTROL Neues Problem]**.
 
@@ -167,7 +167,7 @@ So erstellen Sie eine Story aus dem Auftragsbestand:
      </tr>
      <tr>
       <td role="rowheader"><strong>[!UICONTROL Bereit]</strong></td>
-      <td> Wählen Sie aus, ob die Story bereit zum Hinzufügen zu einer Iteration ist. Diese Einstellung dient nur zu Informationszwecken. Storys können einer Iteration unabhängig vom Status dieser Einstellung hinzugefügt werden.</td>
+      <td> Select, ob die Story bereit zum Hinzufügen zu einer Iteration ist. Diese Einstellung dient nur zu Informationszwecken. Storys können einer Iteration unabhängig vom Status dieser Einstellung hinzugefügt werden.</td>
      </tr>
      <tr>
       <td role="rowheader"><strong>[!UICONTROL Schätzung]</strong></td>
@@ -183,12 +183,12 @@ So erstellen Sie eine Story aus dem Auftragsbestand:
      </tr>
      <tr>
       <td role="rowheader"><strong>[!UICONTROL Benutzerdefinierte Formulare]</strong></td>
-      <td> (Optional) Wählen Sie alle benutzerdefinierten Formulare aus, die Sie dieser Story hinzufügen möchten.</td>
+      <td> (Optional) Select : Alle benutzerdefinierten Formulare, die Sie dieser Story hinzufügen möchten.</td>
      </tr>
     </tbody>
    </table>
 
-1. Klicken Sie **[!UICONTROL Story speichern]**.
+1. Klicken Sie auf **[!UICONTROL Story speichern]**.
 
 ### Zuweisen einer Aufgabe oder eines Problems zu einem Agile-Team {#assign-a-task-or-issue-to-an-agile-team}
 
@@ -197,11 +197,11 @@ Sie können einem Agile-Team eine Aufgabe oder ein Problem zuweisen. Nachdem sie
 So weisen Sie einem Agile-Team eine Aufgabe oder ein Problem zu:
 
 1. Wechseln Sie zu dem Projekt, das die Aufgabe enthält, die Sie zuweisen möchten.
-1. Aufgabe oder Problem in der Liste auswählen.
+1. Select : Die Aufgabe oder das Problem in der Liste.
 1. Klicken Sie auf **[!UICONTROL Bearbeiten]**.
-1. Klicken Sie **[!UICONTROL Arbeitsaufträge]**.
+1. Klicken Sie auf **[!UICONTROL Arbeitsaufträge]**.
 1. (Optional) Löschen Sie alle vorhandenen Zugewiesenen.
-1. Klicken Sie **[!UICONTROL Verantwortlichen hinzufügen]**.
+1. Klicken Sie auf **[!UICONTROL Verantwortlichen hinzufügen]**.
 1. Geben Sie den Namen des Agile-Teams ein, das der Aufgabe oder dem Problem zugewiesen werden soll, und klicken Sie dann auf den Team-Namen, wenn er in der Dropdown-Liste angezeigt wird.
 1. Klicken Sie auf **[!UICONTROL Änderungen speichern]**.
 Die Aufgabe oder das Problem ist jetzt im Team-Rückstand verfügbar.
@@ -215,18 +215,18 @@ Die Aufgabe oder das Problem ist jetzt im Team-Rückstand verfügbar.
 ### Storys aus dem Rückstand in eine Iteration oder Pinnwand verschieben
 
 1. Rufen Sie den Rückstand des Agile-Teams auf.
-1. Wählen Sie die Storys aus, die Sie in eine Iteration oder ein Kanban-Board verschieben möchten, und klicken Sie dann auf **[!UICONTROL Mehr]** > **[!UICONTROL Verschieben nach]**.
-Wenn Sie die Story auf ein Kanban[!UICONTROL Board verschieben] wird das [!UICONTROL Story in das Kanban]Board verschieben angezeigt.
-Wenn Sie die Story in eine Iteration verschieben[!UICONTROL &#x200B; wird das Dialogfeld „Story in eine Iteration &#x200B;]&quot; angezeigt.
+1. Select zeigt die Storys an, die in eine Iteration oder ein Kanban-Board verschoben werden sollen, und klickt dann auf **[!UICONTROL Mehr]** > **[!UICONTROL Verschieben nach]**.
+Wenn Sie die Story auf eine [!UICONTROL Kanban]-Pinnwand verschieben, wird die [!UICONTROL Story auf die Kanban]-Pinnwand verschieben angezeigt.
+Wenn Sie die Story in eine Iteration verschieben, wird das Dialogfeld [!UICONTROL Story in eine Iteration verschieben] angezeigt.
    ![Dialogfeld „Story verschieben“](assets/agile-backlog-addtoiteration.png)
 
 1. Führen Sie einen der folgenden Schritte aus:
 
-   * **Für Scrum-Teams:** Wählen Sie im Feld **[!UICONTROL Wiederholung auswählen]** die Iteration aus, in die Sie die Storys verschieben möchten.
+   * **Für Scrum-Teams:** Wählen Sie im Feld **[!UICONTROL Select-Iteration]** die Iteration aus, in die Sie die Storys verschieben möchten.
 
-   * **Für Kanban-Teams:** Wählen Sie im Feld **[!UICONTROL Kanban-]** auswählen Ihr Team [!UICONTROL Kanban]Board aus. (Kanban-Teams können nur ein [!UICONTROL Kanban]-Board haben.)
+   * **Für Kanban-Teams:** Wählen Sie im Feld **[!UICONTROL Select Kanban-Board]** Ihr Team-[!UICONTROL Kanban]-Board aus. (Kanban-Teams können nur eine [!UICONTROL Kanban]-Pinnwand haben.)
 
-1. Klicken Sie **[!UICONTROL Story verschieben]**.
+1. Klicken Sie auf **[!UICONTROL Story verschieben]**.
 
 ### Vorhandene Storys in den Auftragsbestand verschieben {#move-existing-stories-to-the-backlog}
 

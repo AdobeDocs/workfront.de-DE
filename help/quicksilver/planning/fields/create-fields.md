@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '6329'
+source-wordcount: '6351'
 ht-degree: 1%
 ---
 <!--
@@ -185,6 +185,7 @@ Old:
 * In der Produktionsumgebung werden neu hinzugefügte Felder hinzugefügt, die in allen Tabellenansichten sichtbar sind.
 
   <span class="preview">In der Vorschau-Umgebung werden neu hinzugefügte Felder in allen Tabellenansichten, die sie enthalten, als ausgeblendete Felder hinzugefügt. Die neuen Felder sind in der Ansicht sichtbar, die Sie zum Hinzufügen verwenden. </span>
+* Eine vollständige Liste der Überlegungen zu Datensatzfeldern finden Sie unter [Übersicht über Workfront Planning Fields](/help/quicksilver/planning/fields/fields-overview.md).
 
 ## Erstellen von Feldern durch Verbinden von Datensatztypen
 
@@ -310,6 +311,10 @@ Weitere Informationen finden Sie unter [Felder aus Workfront importieren](/help/
     -->
 
    >[!IMPORTANT]
+   >
+   >* Feldnamen müssen pro Datensatztyp eindeutig sein.
+   >
+   ><!--* <span class="preview">Field names cannot contain brackets, parentheses, colons, braces, or formula expressions.</span>-->
    >
    >* Sie können den Feldtyp nach dem Speichern des Felds nicht mehr ändern.
    >
@@ -746,7 +751,7 @@ Mit dem Feldtyp Personen können Sie einen Benutzer zu einem Datensatz hinzufüg
 1. Fügen Sie in die Registerkarte **Neues Feld** folgende Informationen ein:
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Datensatzseite angezeigt wird.
    * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
-   * **Mehrere Werte zulassen**: Select verwendet diese Option, wenn Sie Benutzern das Hinzufügen mehrerer Benutzer zu diesem Feld ermöglichen möchten. Diese Option ist standardmäßig deaktiviert.
+   * **Mehrere Werte zulassen**: Wählen Sie diese Option aus, wenn Sie Benutzern das Hinzufügen mehrerer Benutzer zu diesem Feld ermöglichen möchten. Diese Option ist standardmäßig deaktiviert.
 
    >[!NOTE]
    >
@@ -849,7 +854,7 @@ Mit dem Feldtyp Datum der letzten Änderung können Sie einem Datensatz das Datu
 
    * **Name**: Der Name des Felds, wie er in einer Tabelle oder auf der Datensatzseite angezeigt wird. <!--this might change and they might prepopulate it with "Created date"-->
    * **Beschreibung**: Zusätzliche Informationen zum Feld. Die Beschreibung eines Felds wird angezeigt, wenn Sie den Mauszeiger über die Spalte des Felds in einer Tabelle bewegen oder auf das Informationssymbol neben dem Feldnamen auf der Detailseite des Datensatzes klicken.
-   * **Datumsformat**: Wählen Sie aus den folgenden Formaten:
+   * **Datumsformat**: Select in den folgenden Formaten:
 
      * **Gebietsschema**: Entspricht dem Gebietsschema Ihres Browsers.
      * **Standard**: 05/16/2023

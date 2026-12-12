@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1791'
+source-wordcount: '1792'
 ht-degree: 2%
 ---
 
@@ -342,7 +342,7 @@ Folgendes geschieht:
 
 
 1. Um alle Felder anzuzeigen, erweitern Sie das Dropdown-Menü Seitenansicht und wählen Sie **Alle Felder** aus.
-1. (Optional) Klicken Sie auf **Neue Details**, um eine neue Seite hinzuzufügen und sie anzupassen. Gehen Sie dann wie folgt vor:
+1. (Optional) Klicken Sie auf **Neue Details**, um eine neue Detailseite hinzuzufügen und sie anzupassen. Gehen Sie dann wie folgt vor:
 
    1. Fügen Sie im Feld **Ansicht erstellen** einen Namen für die neue Detailseitenansicht hinzu und klicken Sie dann auf **Erstellen**.
    1. Bewegen Sie den Mauszeiger über die Felder in der Ansicht und klicken Sie auf das Symbol **Feld ausblenden** ![Feldsymbol ausblenden](assets/hide-field-in-details-page-icon.png) links neben den Feldern, um das Feld auszublenden.
@@ -440,9 +440,8 @@ To view connected records in the record hierarchy map:
 
 1. (Optional) Save or share the exported file.
 
--->
-
 </div>
+-->
 
 <!--
 
