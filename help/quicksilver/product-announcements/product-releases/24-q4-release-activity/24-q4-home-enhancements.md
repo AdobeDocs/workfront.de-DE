@@ -70,7 +70,7 @@ Die Prioritäten sollen die alte Startseite ersetzen, und neue Funktionen werden
 
 Weitere Informationen finden Sie unter [Erste Schritte mit Prioritäten](/help/quicksilver/workfront-basics/priorities/get-started-with-priorities.md)
 
-[Sehen Sie sich eine Videodemonstration zu dieser Funktion an](https://video.tv.adobe.com/v/3434848/){target=_blank}
+[Sehen Sie sich eine Videodemonstration zu dieser Funktion an](https://video.tv.adobe.com/v/3510322?captions=ger){target=_blank}
 
 ## Einstellung des alten Startseiten-Erlebnisses mit 24.10
 
