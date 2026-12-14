@@ -144,7 +144,7 @@ Stundentypen erstellen:
       <td>Fügen Sie eine Beschreibung für Ihren Stundentyp hinzu.</td> 
      </tr> 
      <tr> 
-      <td role="rowheader">[!UICONTROL-Umfang]</td> 
+      <td role="rowheader">[!UICONTROL -Umfang]</td> 
       <td> <p>Select Ob es sich bei dem Stundentyp um einen allgemeinen oder einen projektspezifischen Stundentyp handelt, finden Sie im Dropdown-Menü <strong>Umfang</strong>.</p> <p>Allgemeine Stundentypen sind nur in Arbeitszeittabellen sichtbar und können nicht mit Projekten, Aufgaben oder Problemen verknüpft werden.</p> <p><b>WICHTIG</b></p><p> Wenn Sie einen benutzerdefinierten Stundentyp haben, der [!UICONTROL Project-spezifisch] ist, und Sie ihn in [!UICONTROL Allgemein] ändern, werden alle vorhandenen Aufgaben, Probleme und Projektstunden auf ihre Systemstandardtypen gesetzt.</p> </td> 
      </tr> 
      <tr> 
@@ -191,7 +191,7 @@ Als [!DNL Workfront]-Administrator können Sie Stundentypen für Ihre Organisati
       <td>Fügen Sie eine Beschreibung für Ihren Stundentyp hinzu.</td> 
      </tr> 
      <tr> 
-      <td role="rowheader">[!UICONTROL-Umfang]</td> 
+      <td role="rowheader">[!UICONTROL -Umfang]</td> 
       <td> <p>Select Ob es sich bei dem Stundentyp um einen allgemeinen oder einen projektspezifischen Stundentyp handelt, finden Sie im Dropdown-Menü <strong>Umfang</strong>.</p> <p>Allgemeine Stundentypen sind nur in Arbeitszeittabellen sichtbar und können nicht mit Projekten, Aufgaben oder Problemen verknüpft werden.</p> <p><b>WICHTIG</b></p> <p>Wenn Sie einen benutzerdefinierten Stundentyp haben, der [!UICONTROL Project-spezifisch] ist, und Sie ihn in [!UICONTROL Allgemein] ändern, werden alle vorhandenen Aufgaben, Probleme und Projektstunden auf ihre Systemstandardtypen gesetzt.</p> </td> 
      </tr> 
      <tr> 
