@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0765c0f585fe3ac1f055d601ce2aa21fbe2da3d1
 workflow-type: tm+mt
-source-wordcount: '259'
+source-wordcount: '244'
 ht-degree: 18%
 ---
 # Löschen von Arbeitszeittabellenprofilen
@@ -31,7 +31,7 @@ Durch das Erstellen und Zuweisen von Arbeitszeittabellen-Profilen zu Benutzenden
 
 Sie können ein Arbeitszeittabellen-Profil löschen, das möglicherweise nicht mehr relevant ist.
 
-Informationen zu Arbeitszeittabellen-Profilen finden Sie [Erstellen, Bearbeiten und Zuweisen von Arbeitszeittabellen-Profilen](../../timesheets/create-and-manage-timesheets/create-timesheet-profiles.md).
+Informationen zu Arbeitszeittabellen-Profilen finden Sie unter [Arbeitszeittabellen-Profile erstellen, bearbeiten und zuweisen](../../timesheets/create-and-manage-timesheets/create-timesheet-profiles.md).
 
 ## Zugriffsanforderungen
 
@@ -72,16 +72,12 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
    Wenn Sie ein Arbeitszeittabellen-Profil für eine Gruppe löschen möchten, klicken Sie auf **Gruppen** > auf den Namen der Gruppe und dann auf **Arbeitszeittabellen-Profile**.
 
-1. Wählen Sie auf Systemebene mindestens ein Arbeitszeittabellen-Profil aus, das Sie löschen möchten, und klicken Sie dann auf das Symbol **Mehr** ![Mehr](assets/more-icon.png) > **Löschen**.
+1. Wählen Sie auf Systemebene mindestens ein Arbeitszeittabellen-Profil aus, das Sie löschen möchten, und klicken Sie dann auf **Löschen**.
 
-   ODER
-
-   Klicken Sie für **Arbeitszeittabellen-Profil auf** > **Löschen**.
-
-1. (Bedingt) Wenn das Arbeitszeittabellen-Profil bereits Benutzenden zugewiesen ist, wird das Feld **Ersatz-Arbeitszeittabellen** angezeigt. Gehen Sie folgendermaßen vor:
-   1. Wählen Sie in der Dropdown-Liste ein anderes Arbeitszeittabellen-Profil aus. Das Arbeitszeittabellen-Profil, das Sie löschen möchten, wird durch das Arbeitszeittabellen-Profil ersetzt, durch das Sie es für alle zugewiesenen Benutzer ersetzen. Arbeitszeittabellen werden entsprechend dem neu zugewiesenen Profil im folgenden Arbeitszeittabellen-Generierungszyklus generiert.
+1. (Bedingt) Wenn das Arbeitszeittabellen-Profil bereits Benutzenden zugewiesen ist, wird das Feld **Ersatz-Arbeitszeittabellen-Profil** angezeigt. Gehen Sie folgendermaßen vor:
+   1. Select verwendet ein anderes Arbeitszeittabellen-Profil aus der Dropdown-Liste. Das Arbeitszeittabellen-Profil, das Sie löschen möchten, wird durch das Arbeitszeittabellen-Profil ersetzt, durch das Sie es für alle zugewiesenen Benutzer ersetzen. Arbeitszeittabellen werden entsprechend dem neu zugewiesenen Profil im folgenden Arbeitszeittabellen-Generierungszyklus generiert.
    1. Klicken Sie auf **Löschen**, um den Löschvorgang zu bestätigen.
 
-1. (Bedingt) Wenn das Arbeitszeittabellen-Profil keinen Benutzenden zugewiesen ist, wird das Feld **Arbeitszeittabelle löschen** angezeigt.
+1. (Bedingt) Wenn das Arbeitszeittabellen-Profil keinem Benutzer zugewiesen ist, wird das Feld **Arbeitszeittabelle löschen** angezeigt.
 
-   Klicken Sie **Löschen**, um den Löschvorgang zu bestätigen.
+   Klicken Sie auf **Löschen**, um den Löschvorgang zu bestätigen.

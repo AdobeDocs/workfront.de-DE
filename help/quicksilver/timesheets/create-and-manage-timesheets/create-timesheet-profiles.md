@@ -26,13 +26,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 77620c1b76d92d401efcf3d8c0ed311b0d6b1e04
+source-git-commit: 0765c0f585fe3ac1f055d601ce2aa21fbe2da3d1
 workflow-type: tm+mt
-source-wordcount: 1597
+source-wordcount: '1593'
 ht-degree: 4%
-
 ---
-
 # Arbeitszeittabellen-Profile erstellen, bearbeiten und zuweisen
 
 <!--Audited: 06/2025-->
@@ -43,7 +41,7 @@ Sie können Arbeitszeittabellen-Profile erstellen, bearbeiten und zuweisen, die 
 * Genehmigende Personen
 * Allgemeine Stundentypen
 
-Weitere Informationen zum manuellen Erstellen einer Arbeitszeittabelle finden Sie unter [Erstellen einer Arbeitszeittabelle zur einmaligen Verwendung](../../timesheets/create-and-manage-timesheets/create-tmshts.md).
+Weitere Informationen zum manuellen Erstellen einer Arbeitszeittabelle finden Sie unter [Erstellen einer Einzelnutzungs-Arbeitszeittabelle](../../timesheets/create-and-manage-timesheets/create-tmshts.md).
 
 ## Zugriffsanforderungen
 
@@ -100,7 +98,7 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
    * **Name**: Fügen Sie einen Namen für das Arbeitszeittabellen-Profil hinzu. Dabei kann es sich um den Namen eines Teams oder einer Gruppe handeln, dessen Personen für ihre Arbeitszeittabellen denselben Zeitrahmen verwenden. Dies ist ein Pflichtfeld.
    * **Beschreibung**: Fügen Sie weitere Informationen zum Arbeitszeittabellen-Profil hinzu.
-   * **Mit Administratorzugriff gruppieren**: Wenn Sie ein Arbeitszeittabellen-Profil auf Systemebene erstellen, lassen Sie dieses Feld leer.
+   * **Gruppe mit Administratorzugriff**: Wenn Sie ein Arbeitszeittabellen-Profil auf Systemebene erstellen, lassen Sie dieses Feld leer.
 
      Jeder Benutzer, der Benutzerkonten bearbeiten kann, kann anderen Benutzern eine Arbeitszeittabelle auf Systemebene anhängen.
 
@@ -114,7 +112,7 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
      >
      >Wenn Benutzende außerhalb der Gruppe Arbeitszeittabellen-Profile an andere Benutzende anhängen, können sie dieses Arbeitszeittabellen-Profil nicht anzeigen oder anhängen.
 
-   * **Arbeitszeittabellen erstellen**: Geben Sie an, wann das Arbeitszeittabellenprofil die Arbeitszeittabellen generieren soll. Eine Arbeitszeittabelle kann so eingerichtet werden, dass sie automatisch auf wöchentlicher, zweiwöchentlicher, halbmonatlicher oder monatlicher Basis generiert wird. Wählen Sie den Wochentag aus, an dem die Arbeitszeittabelle erstellt werden soll.
+   * **Arbeitszeittabellen erstellen**: Geben Sie an, wann das Arbeitszeittabellen-Profil die Arbeitszeittabellen generieren soll. Eine Arbeitszeittabelle kann so eingerichtet werden, dass sie automatisch auf wöchentlicher, zweiwöchentlicher, halbmonatlicher oder monatlicher Basis generiert wird. Select : Der Wochentag, an dem die Arbeitszeittabelle erstellt werden soll.
 
      Eine wöchentliche Arbeitszeittabelle beginnt mit dem Datum ihrer Erstellung. Wenn Sie beispielsweise wöchentliche Arbeitszeittabellen jeden Donnerstag erstellen, ist der erste Wochentag auf der Arbeitszeittabelle Donnerstag.
 
@@ -122,61 +120,61 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
      >
      >Workfront erstellt immer zwei Arbeitszeittabellen gleichzeitig: Die erste Arbeitszeittabelle enthält immer das aktuelle Datum, und die zweite Arbeitszeittabelle beginnt, wenn der Zeitrahmen der ersten endet.
 
-   * **Genehmiger**: Genehmigende Personen sind Benutzer, die die Arbeitszeittabelle für die mit der Arbeitszeittabelle verknüpften Benutzer genehmigen. Sie können bis zu 7 Benutzer in einer Arbeitszeittabelle als genehmigende Personen angeben. Die Identifizierung mehrerer Benutzer ist nützlich, um sicherzustellen, dass eine genehmigende Person verfügbar ist, wenn jemand abwesend ist. Alle genehmigenden Personen werden benachrichtigt, wenn ein Benutzer die Arbeitszeittabelle zur Genehmigung einreicht. Nur ein Benutzer muss die Arbeitszeittabelle genehmigen, damit sie genehmigt werden kann.
+   * **Genehmigende Personen**: Genehmigende Personen sind Benutzer, die die Arbeitszeittabelle für die mit der Arbeitszeittabelle verknüpften Benutzer genehmigen. Sie können bis zu 7 Benutzer in einer Arbeitszeittabelle als genehmigende Personen angeben. Die Identifizierung mehrerer Benutzer ist nützlich, um sicherzustellen, dass eine genehmigende Person verfügbar ist, wenn jemand abwesend ist. Alle genehmigenden Personen werden benachrichtigt, wenn ein Benutzer die Arbeitszeittabelle zur Genehmigung einreicht. Nur ein Benutzer muss die Arbeitszeittabelle genehmigen, damit sie genehmigt werden kann.
 
-     Nur Benutzer mit Verwaltungsrechten für Arbeitszeittabellen können als genehmigende Personen festgelegt werden. Weitere Informationen zu Arbeitszeittabellen-Administratorrechten finden Sie unter [Gewähren von administrativem Zugriff für Benutzer auf bestimmte Bereiche](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-users-admin-access-certain-areas.md).
+     Nur Benutzer mit Verwaltungsrechten für Arbeitszeittabellen können als genehmigende Personen festgelegt werden. Weitere Informationen zu Arbeitszeittabellen-Administratorrechten finden Sie unter [Benutzern administrativen Zugriff auf bestimmte Bereiche gewähren](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-users-admin-access-certain-areas.md).
 
      Wählen Sie im Dropdown-Menü die genehmigende Person für die Arbeitszeittabelle aus (wenn eine genehmigende Person erforderlich ist). Sie können aus den folgenden Optionen auswählen:
 
      * **Keine**: Die Arbeitszeittabelle muss nicht genehmigt werden.
-     * **Ihr Manager**: Dies ist die vom System festgelegte standardmäßige genehmigende Person. In diesem Fall genehmigt der als Manager benannte Benutzer die Arbeitszeittabelle, wenn sie zur Genehmigung eingereicht wird.
-     * **Spezifische Personen**: Sie können bestimmte Benutzer bzw. Benutzerinnen nach Namen als Arbeitszeittabellen-Genehmiger bzw. -Genehmigerinnen bestimmen. Eine Arbeitszeittabelle kann mehrere genehmigende Personen enthalten. Wenn eine der genehmigenden Personen die Arbeitszeittabelle genehmigt hat, wird diese als &quot;**&quot;** und verschwindet aus der Liste der Arbeitszeittabellen-Genehmigungen aller verbleibenden genehmigenden Personen.
+     * **Ihr(e) Manager(in)**: Dies ist die vom System festgelegte Standard-genehmigende Person. In diesem Fall genehmigt der als Manager benannte Benutzer die Arbeitszeittabelle, wenn sie zur Genehmigung eingereicht wird.
+     * **Bestimmte Personen**: Sie können bestimmte Benutzer nach Namen als Arbeitszeittabellen-Genehmiger festlegen. Eine Arbeitszeittabelle kann mehrere genehmigende Personen enthalten. In diesem Fall wird die Arbeitszeittabelle, nachdem sie von einer der genehmigenden Personen genehmigt wurde, als **Geschlossen** gekennzeichnet und verschwindet aus der Arbeitszeittabellen-Genehmigungsliste aller verbleibenden genehmigenden Personen.
 
-   * **Kann die Zeit bearbeiten**: Wählen Sie diese Option aus, damit die genehmigenden Personen Stunden auf der Arbeitszeittabelle bearbeiten können.
+   * **Kann die Zeit bearbeiten**: Select bietet diese Option, damit die genehmigenden Personen Stunden in der Arbeitszeittabelle bearbeiten können.
 
      Diese Option funktioniert zusammen mit der Einstellung **Bearbeitung von Arbeitszeittabellen auf Inhaber und Administratoren beschränken** im Bereich Setup > Arbeitszeittabellen und Stunden > Voreinstellungen. Weitere Informationen finden Sie unter [Arbeitszeittabelle und Stundenvoreinstellungen konfigurieren](/help/quicksilver/administration-and-setup/set-up-workfront/configure-timesheets-schedules/timesheet-and-hour-preferences.md).
 
      Die folgenden Szenarien sind vorhanden:
 
-     Wenn die **Bearbeitung von Arbeitszeittabellen auf Eigentümer und Administratoren beschränken** aktiviert ist:
+     Wenn die Option **Bearbeitung von Arbeitszeittabellen auf Inhaber und Admins beschränken** aktiviert ist:
 
      * Genehmigende Personen können Arbeitszeittabellen nur genehmigen und ablehnen, unabhängig davon, ob die Option Zeit bearbeiten aktiviert ist oder nicht.
      * Die Manager der Arbeitszeittabellen-Besitzer können nur die Arbeitszeittabellen ihrer direkt unterstellten Mitarbeiter anzeigen.
 
-     Wenn die **Bearbeitung von Arbeitszeittabellen auf Eigentümer und Administratoren beschränken** deaktiviert ist:
+     Wenn die Option **Bearbeitung von Arbeitszeittabellen auf Inhaber und Admins beschränken** deaktiviert ist:
 
      * Wenn **Kann die Zeit bearbeiten** aktiviert ist, können die genehmigenden Personen die Arbeitszeittabelle senden, erneut öffnen oder schließen und die Zeit bearbeiten.
-     * Wenn **Kann die Zeit bearbeiten** deaktiviert ist, können die genehmigenden Personen die Arbeitszeittabelle nicht senden, erneut öffnen oder schließen und auch die Zeit nicht bearbeiten. Genehmigende Personen können die Arbeitszeittabelle nur genehmigen oder ablehnen.
+     * Wenn **Kann die Zeit bearbeiten** deaktiviert ist, können die genehmigenden Personen die Arbeitszeittabelle nicht senden, erneut öffnen oder schließen und die Zeit nicht bearbeiten. Genehmigende Personen können die Arbeitszeittabelle nur genehmigen oder ablehnen.
      * Die Manager von Arbeitszeittabellen-Besitzern können die Arbeitszeittabellen ihrer direkt unterstellten Mitarbeiter senden, zurückrufen, erneut öffnen und bearbeiten.
 
      >[!NOTE]
      >
      >Nachdem Sie eine Arbeitszeittabelle zur Genehmigung eingereicht haben, können Sie die Stunden nicht mehr bearbeiten. Um eine übermittelte Arbeitszeittabelle in den bearbeitbaren Status zurückzuversetzen, rufen Sie die Arbeitszeittabelle zurück oder bitten Sie die genehmigende Person, die Arbeitszeittabelle abzulehnen. Weitere Informationen finden Sie unter [Arbeitszeittabelle zur Genehmigung einreichen](/help/quicksilver/timesheets/create-and-manage-timesheets/submit-timesheet-for-approval.md) und [Arbeitszeittabelle genehmigen](/help/quicksilver/timesheets/create-and-manage-timesheets/timesheet-approvals.md).
 
-   * **Überstunden**: Sie können das Feld „Überstunden“ in den Arbeitszeittabellen ausblenden. Standardmäßig ist diese Option deaktiviert.
+   * **Überstunden ausblenden**: Sie können das Feld „Überstunden“ in den Arbeitszeittabellen ausblenden. Standardmäßig ist diese Option deaktiviert.
    * **Verfügbare Stundentypen**: Diese Einstellung bezieht sich nur auf allgemeine Stundentypen und nicht auf projektspezifische Stundentypen.
 
      Standardmäßig sehen Benutzer alle allgemeinen Stunden auf einer Arbeitszeittabelle. Wenn Ihr Unternehmen jedoch möchte, dass nur bestimmte allgemeine Stunden für eine bestimmte Benutzergruppe angezeigt werden, können Sie die allgemeinen Stunden auswählen, die in den Arbeitszeittabellen angezeigt werden sollen, indem Sie sie in diesem Feld in ihrem Arbeitszeittabellen-Profil auswählen. Wenn Sie alle allgemeinen Stunden deaktivieren möchten, heben Sie die Auswahl aller Stundentypen auf, um die Arbeitszeittabelle ohne Abschnitt für allgemeine Stunden zu erstellen.
 
    * **Erinnerungsnachrichten**: Fügen Sie eine Erinnerungsnachricht hinzu. Workfront sendet Benutzern Erinnerungen, damit diese ihre Arbeitszeittabellen ausfüllen oder genehmigen können. Sie müssen Erinnerungsnachrichten erstellen, bevor Sie sie mit einem Arbeitszeittabellen-Profil verknüpfen können.
 
-1. Um das Arbeitszeittabellen-Profil bestimmten Benutzenden, Gruppen oder (wenn Sie Workfront-Administrator sind) Teams zuzuordnen, scrollen Sie nach unten auf der Seite und finden Sie den Abschnitt **Personen zuweisen**.
+1. Um das Arbeitszeittabellen-Profil bestimmten Benutzenden, Gruppen oder (wenn Sie Workfront-Administrator sind) Teams zuzuordnen, scrollen Sie nach unten auf der Seite und suchen Sie den Abschnitt **Personen zuweisen**.
 
    Beginnen Sie mit der Eingabe des Namens des Benutzers, der Gruppe oder des Teams und klicken Sie dann auf den Namen, wenn er in der Dropdown-Liste angezeigt wird.
 
    <!--To associate the timesheet profile with specific users, groups, or (if you are a Workfront administrator) teams, scroll towards the bottom of the page and find the **Assign People** section.-->
 
-   Wenn Sie Gruppenadministrator sind, können Sie das Arbeitszeittabellen-Profil Gruppen zuweisen, die Sie verwalten, jedoch nicht Teams. Weitere Informationen finden Sie unter [&#x200B; für einen Gruppenadministrator beim Zuweisen eines Arbeitszeittabellen-Profils &#x200B;](#limitations-for-a-group-administrator-assigning-a-timesheet-profile) diesem Artikel.
+   Wenn Sie Gruppenadministrator sind, können Sie das Arbeitszeittabellen-Profil Gruppen zuweisen, die Sie verwalten, jedoch nicht Teams. Weitere Informationen finden Sie unter [Einschränkungen für einen Gruppenadministrator beim Zuweisen eines Arbeitszeittabellen-Profils](#limitations-for-a-group-administrator-assigning-a-timesheet-profile) in diesem Artikel.
 
    >[!NOTE]
    >
-   >* Sie können einen Benutzer auch mit einem Arbeitszeittabellen-Profil verknüpfen, indem Sie das Benutzerprofil bearbeiten. Weitere Informationen finden Sie [Bearbeiten des Benutzerprofils](../../administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md).
+   >* Sie können einen Benutzer auch mit einem Arbeitszeittabellen-Profil verknüpfen, indem Sie das Benutzerprofil bearbeiten. Weitere Informationen finden Sie unter [Benutzerprofil bearbeiten](../../administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md).
    >* Wenn Sie eine Gruppe hinzufügen, wird nur der Gruppenname auf der Registerkarte Personen zuweisen angezeigt, nicht die Liste der Gruppenmitglieder. Wenn Sie die hier aufgeführten Gruppenmitglieder sehen möchten, klicken Sie auf Änderungen speichern und dann auf den Namen des soeben erstellten Arbeitszeittabellen-Profils.
    >* Wenn Sie diese Schritte abgeschlossen haben, generiert das Arbeitszeittabellen-Profil Arbeitszeittabellen nur für die zugewiesenen Benutzer oder Gruppenmitglieder, die für den aktuellen Zeitraum keine Arbeitszeittabellen haben.
 
 1. Klicken Sie auf **Speichern**.
 
-1. Klicken Sie oben in der Arbeitszeittabellen-Profilliste auf das Symbol **Mehr** (![-Symbol](assets/more-icon.png) und dann auf **Arbeitszeittabellen erstellen**.
+1. Select ein oder mehrere Arbeitszeittabellen-Profile in der Liste an und klicken dann auf **Arbeitszeittabellen erstellen**.
 
    Unten im Bildschirm wird eine Bestätigung angezeigt, dass Arbeitszeittabellen erfolgreich generiert wurden. Neue Arbeitszeittabellen werden auf der Grundlage der von Ihnen erstellten neuen Profile generiert.
 

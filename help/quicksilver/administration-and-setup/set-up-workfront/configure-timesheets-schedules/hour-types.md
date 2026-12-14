@@ -29,9 +29,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0765c0f585fe3ac1f055d601ce2aa21fbe2da3d1
 workflow-type: tm+mt
-source-wordcount: '1150'
+source-wordcount: '1134'
 ht-degree: 4%
 ---
 # Stundentypen verwalten
@@ -53,9 +53,9 @@ Stundentypen sind Beschriftungen, mit denen Sie Ihre Stundeneinträge definieren
 
 Es gibt zwei Kategorien von Stundentypen:
 
-* **Projektspezifische Stundentypen**: Dies ist die Zeit, die für Projekte, Aufgaben und Probleme protokolliert wird. Projektspezifische Stundentypen können Stundeneinträgen überall in [!DNL Adobe Workfront] zugeordnet werden, wo Sie Zeit für Projekte, Aufgaben und Probleme protokollieren können.
+* **Projektspezifische Stundentypen**: Diese Zeit wird für Projekte, Aufgaben und Probleme protokolliert. Projektspezifische Stundentypen können Stundeneinträgen an einer beliebigen Stelle in [!DNL Adobe Workfront] zugeordnet werden, wo Sie die Zeit für Projekte, Aufgaben und Probleme protokollieren können.
 
-  Beim Protokollieren der Zeit in [!DNL Workfront] hängen die verfügbaren projektspezifischen Stundentypen von den Konfigurationsoptionen ab, die auf System-, Projekt- und Benutzerebene festgelegt werden.
+  Beim Protokollieren der Zeit in [!DNL Workfront] hängen die verfügbaren projektspezifischen Stundentypen von den Konfigurationsoptionen ab, die auf System-, Projekt- und Benutzerebene festgelegt wurden.
 
   Die folgenden standardmäßigen projektspezifischen Stundentypen sind immer verfügbar:
 
@@ -63,15 +63,15 @@ Es gibt zwei Kategorien von Stundentypen:
   * Aufgabenzeit
   * Problemzeit
 
-  Der [!DNL Workfront] legt fest, welche projektspezifischen Stundentypen zur Verfügung gestellt werden, wie unter [Definieren von Stundentypen und Verfügbarkeit](../../../timesheets/create-and-manage-timesheets/define-hour-types-and-availability.md) beschrieben.
+  Der [!DNL Workfront]-Administrator bestimmt, welche projektspezifischen Stundentypen zur Verfügung gestellt werden, wie unter [Festlegen von Stundentypen und Verfügbarkeit](../../../timesheets/create-and-manage-timesheets/define-hour-types-and-availability.md) beschrieben.
 
   >[!NOTE]
   >
-  >Wenn Sie projektspezifische Stundentypen in Ihrem [!DNL Workfront] aktivieren, muss mindestens ein projektspezifischer Stundentyp für jedes Projekt in Ihrem System aktiviert sein. Sie können einen projektspezifischen Stundentyp nicht auf Systemebene aktivieren und haben keine projektspezifischen Stundentypen auf Projektebene verfügbar.
+  >Wenn Sie projektspezifische Stundentypen in Ihrem [!DNL Workfront]-System aktivieren, muss mindestens ein projektspezifischer Stundentyp für jedes Projekt in Ihrem System aktiviert sein. Sie können einen projektspezifischen Stundentyp nicht auf Systemebene aktivieren und haben keine projektspezifischen Stundentypen auf Projektebene verfügbar.
 
 * **Allgemeine Stundentypen**: Allgemeine Stunden können keinem Projekt, keiner Aufgabe und keinem Problem zugeordnet werden und werden direkt in einer Arbeitszeittabelle protokolliert.
 
-Informationen zur Protokollierung von Stunden und deren Verknüpfung mit Stundentypen finden Sie unter [Zeit protokollieren](/help/quicksilver/timesheets/create-and-manage-timesheets/log-time.md).
+Informationen zur Protokollierung und Zuordnung von Stunden zu Stundentypen finden Sie unter [Zeit protokollieren](/help/quicksilver/timesheets/create-and-manage-timesheets/log-time.md).
 
 ## Zugriffsanforderungen
 
@@ -109,14 +109,14 @@ Die im Lieferumfang von [!DNL Workfront] enthaltenen Stundentypen sind:
 
 * **[!UICONTROL Krankheitszeit]**: Ein allgemeiner Stundentyp, der nicht mit Stundeneinträgen für ein Projekt, eine Aufgabe oder ein Problem verknüpft werden kann. Krankenstunden können nicht als Umsatz gezählt werden.
 * **[!UICONTROL Urlaubszeit]**: Ein allgemeiner Stundentyp, der nicht mit Stundeneinträgen für ein Projekt, eine Aufgabe oder ein Problem verknüpft werden kann. Urlaubszeiten können nicht als Umsatz gezählt werden.
-* **[!UICONTROL Allgemeiner]**: Ein allgemeiner Stundentyp, der nicht mit Stundeneinträgen für ein Projekt, eine Aufgabe oder ein Problem verknüpft werden kann. Sie können in Ihrem Projektplanungsprozess als Umsatz zählen.
+* **[!UICONTROL Allgemeiner Mehraufwand]**: Ein allgemeiner Stundentyp, der keinem Stundeneintrag für ein Projekt, eine Aufgabe oder ein Problem zugeordnet werden kann. Sie können in Ihrem Projektplanungsprozess als Umsatz zählen.
 * **[!UICONTROL Projektzeit]**: Ein allgemeiner Stundentyp, der nur Stundeneinträgen in einem Projekt zugeordnet werden kann.
-* **[!UICONTROL Aufgabenzeit]** Ein allgemeiner Stundentyp, der nur Stundeneinträgen für eine Aufgabe zugeordnet werden kann.
+* **[!UICONTROL Aufgabenzeit]**: Ein allgemeiner Stundentyp, der nur Stundeneinträgen für eine Aufgabe zugeordnet werden kann.
 * **[!UICONTROL Anfragezeit]**: Ein allgemeiner Stundentyp, der nur Stundeneinträgen für ein Problem zugeordnet werden kann.
 
 ## Stundentypen erstellen
 
-Als [!DNL Workfront] können Sie Stundentypen für Ihr Unternehmen auf System- und Projektebene erstellen.
+Als [!DNL Workfront]-Administrator können Sie Stundentypen für Ihre Organisation auf System- und Projektebene erstellen.
 
 Nachdem Sie Stundentypen auf Systemebene definiert haben, können Benutzerinnen und Benutzer definieren, welche Stundentypen für bestimmte Projekte oder für bestimmte Benutzerinnen und Benutzer verfügbar sind.
 
@@ -126,10 +126,10 @@ Stundentypen erstellen:
 
 {{step-1-to-setup}}
 
-1. Klicken Sie im linken Bereich auf **Arbeitszeittabelle und Stunden** und dann auf **Stundentypen**.
+1. Klicken Sie im linken Bedienfeld auf **Arbeitszeittabelle und Stunden** und dann auf **Stundentypen**.
 
-1. Klicken Sie **Abschnitt** Stundentypen“ auf **Neuer Stundentyp**.
-1. Geben **im Dialogfeld &quot;** Stundentypen“ die folgenden Informationen an:
+1. Klicken Sie im Abschnitt **Stundentypen** auf **Neuer Stundentyp**.
+1. Geben Sie im Dialogfeld **Neue Stundentypen** die folgenden Informationen an:
 
    <table style="table-layout:auto"> 
     <col> 
@@ -144,12 +144,12 @@ Stundentypen erstellen:
       <td>Fügen Sie eine Beschreibung für Ihren Stundentyp hinzu.</td> 
      </tr> 
      <tr> 
-      <td role="rowheader">[!UICONTROL -Umfang]</td> 
-      <td> <p>Wählen Sie im Dropdown-Menü <strong>Umfang“ aus, ob es sich bei dem Stundentyp um einen allgemeinen oder </strong> projektspezifischen Stundentyp handelt.</p> <p>Allgemeine Stundentypen sind nur in Arbeitszeittabellen sichtbar und können nicht mit Projekten, Aufgaben oder Problemen verknüpft werden.</p> <p><b>WICHTIG</b></p><p> Wenn Sie einen benutzerdefinierten Stundentyp haben, der [!UICONTROL Project-spezifisch] ist, und Sie ihn in [!UICONTROL Allgemein] ändern, werden alle vorhandenen Aufgaben, Probleme und Projektstunden auf ihre Systemstandardtypen gesetzt.</p> </td> 
+      <td role="rowheader">[!UICONTROL-Umfang]</td> 
+      <td> <p>Select Ob es sich bei dem Stundentyp um einen allgemeinen oder einen projektspezifischen Stundentyp handelt, finden Sie im Dropdown-Menü <strong>Umfang</strong>.</p> <p>Allgemeine Stundentypen sind nur in Arbeitszeittabellen sichtbar und können nicht mit Projekten, Aufgaben oder Problemen verknüpft werden.</p> <p><b>WICHTIG</b></p><p> Wenn Sie einen benutzerdefinierten Stundentyp haben, der [!UICONTROL Project-spezifisch] ist, und Sie ihn in [!UICONTROL Allgemein] ändern, werden alle vorhandenen Aufgaben, Probleme und Projektstunden auf ihre Systemstandardtypen gesetzt.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Anzahl als Umsatz]</td> 
-      <td><p>Wählen Sie diese Option aus, wenn sich der mit diesem Stundentyp verknüpfte Stundeneintrag auf Ihre Umsatzberechnungen auswirken soll.</p>
+      <td><p>Select : Wählen Sie diese Option aus, wenn sich der mit diesem Stundentyp verknüpfte Stundeneintrag auf Ihre Umsatzberechnungen auswirken soll.</p>
       <p>Krankenstand und Urlaub können nicht als Umsatz gezählt werden.</p>
       <p><b>NOTIZ</b></p>
       <p>Wenn allgemeine Stundentypen als Umsatz gezählt werden, wird der Kostensatz, der dem Profil des Benutzers zugeordnet ist, der die Zeit erfasst, mit den Stundenkosten verknüpft.  
@@ -158,13 +158,13 @@ Stundentypen erstellen:
     </tbody> 
    </table>
 
-1. Klicken Sie **Speichern**.
+1. Klicken Sie auf **Speichern**.
 
    Der Stundentyp wird Ihrem Workfront-System hinzugefügt und ist standardmäßig aktiviert.
 
 ## Stundentypen bearbeiten
 
-Als [!DNL Workfront] können Sie Stundentypen für Ihr Unternehmen auf System- und Projektebene bearbeiten.
+Als [!DNL Workfront]-Administrator können Sie Stundentypen für Ihre Organisation auf System- und Projektebene bearbeiten.
 
 >[!NOTE]
 >
@@ -173,10 +173,10 @@ Als [!DNL Workfront] können Sie Stundentypen für Ihr Unternehmen auf System- u
 
 {{step-1-to-setup}}
 
-1. Klicken Sie im linken Bereich auf **Arbeitszeittabelle und Stunden** und dann auf **Stundentypen**.
+1. Klicken Sie im linken Bedienfeld auf **Arbeitszeittabelle und Stunden** und dann auf **Stundentypen**.
 
-1. Klicken Sie auf einen Namen für den Stundentyp oder wählen Sie den Stundentyp aus und klicken Sie dann oben in **Liste auf** Bearbeiten![Symbol &#x200B;](assets/edit-icon.png)Bearbeiten“.
-1. Geben **im Dialogfeld** Stundentypen bearbeiten“ die folgenden Informationen an:
+1. Klicken Sie auf einen Namen für den Stundentyp, oder wählen Sie den Stundentyp aus und klicken Sie anschließend auf **Bearbeiten**.
+1. Geben Sie im Dialogfeld **Stundentypen bearbeiten** die folgenden Informationen an:
 
    <table style="table-layout:auto"> 
     <col> 
@@ -191,12 +191,12 @@ Als [!DNL Workfront] können Sie Stundentypen für Ihr Unternehmen auf System- u
       <td>Fügen Sie eine Beschreibung für Ihren Stundentyp hinzu.</td> 
      </tr> 
      <tr> 
-      <td role="rowheader">[!UICONTROL -Umfang]</td> 
-      <td> <p>Wählen Sie im Dropdown-Menü <strong>Umfang“ aus, ob es sich bei dem Stundentyp um einen allgemeinen oder </strong> projektspezifischen Stundentyp handelt.</p> <p>Allgemeine Stundentypen sind nur in Arbeitszeittabellen sichtbar und können nicht mit Projekten, Aufgaben oder Problemen verknüpft werden.</p> <p><b>WICHTIG</b></p> <p>Wenn Sie einen benutzerdefinierten Stundentyp haben, der [!UICONTROL Project-spezifisch] ist, und Sie ihn in [!UICONTROL Allgemein] ändern, werden alle vorhandenen Aufgaben, Probleme und Projektstunden auf ihre Systemstandardtypen gesetzt.</p> </td> 
+      <td role="rowheader">[!UICONTROL-Umfang]</td> 
+      <td> <p>Select Ob es sich bei dem Stundentyp um einen allgemeinen oder einen projektspezifischen Stundentyp handelt, finden Sie im Dropdown-Menü <strong>Umfang</strong>.</p> <p>Allgemeine Stundentypen sind nur in Arbeitszeittabellen sichtbar und können nicht mit Projekten, Aufgaben oder Problemen verknüpft werden.</p> <p><b>WICHTIG</b></p> <p>Wenn Sie einen benutzerdefinierten Stundentyp haben, der [!UICONTROL Project-spezifisch] ist, und Sie ihn in [!UICONTROL Allgemein] ändern, werden alle vorhandenen Aufgaben, Probleme und Projektstunden auf ihre Systemstandardtypen gesetzt.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Anzahl als Umsatz]</td> 
-      <td><p>Wählen Sie diese Option aus, wenn sich der mit diesem Stundentyp verknüpfte Stundeneintrag auf Ihre Umsatzberechnungen auswirken soll.</p>
+      <td><p>Select : Wählen Sie diese Option aus, wenn sich der mit diesem Stundentyp verknüpfte Stundeneintrag auf Ihre Umsatzberechnungen auswirken soll.</p>
       <p>Krankenstand und Urlaub können nicht als Umsatz gezählt werden.</p>
       <p><b>NOTIZ</b></p>
       <p>Wenn allgemeine Stundentypen als Umsatz gezählt werden, wird der Kostensatz, der dem Profil des Benutzers zugeordnet ist, der die Zeit erfasst, mit den Stundenkosten verknüpft.  
@@ -212,7 +212,7 @@ Als [!DNL Workfront] können Sie Stundentypen für Ihr Unternehmen auf System- u
 
 ## Stundentypen deaktivieren
 
-Sie können Stundentypen deaktivieren, wenn Sie nicht mehr möchten, dass ihnen Benutzer ihre Stunden zuordnen. Wenn Sie Stundentypen deaktivieren, werden sie an allen Stellen in [!DNL Workfront] ausgeblendet, an denen Stundentypen sichtbar sind.
+Sie können Stundentypen deaktivieren, wenn Sie nicht mehr möchten, dass ihnen Benutzer ihre Stunden zuordnen. Wenn Sie „Stundentypen“ deaktivieren, werden sie an einer beliebigen Stelle in [!DNL Workfront] ausgeblendet, an der Stundentypen sichtbar sind.
 
 >[!NOTE]
 >
@@ -227,15 +227,15 @@ So deaktivieren Sie einen Stundentyp:
 
 {{step-1-to-setup}}
 
-1. Klicken Sie im linken Bereich auf **[!UICONTROL Arbeitszeittabelle und Stunden]** und dann auf **[!UICONTROL Stundentypen]**.
+1. Klicken Sie im linken Bedienfeld auf **[!UICONTROL Arbeitszeittabelle und Stunden]** und dann auf **[!UICONTROL Stundentypen]**.
 
-1. Wählen Sie den Stundentyp aus, den Sie deaktivieren möchten. Sie können mehrere Stundentypen auswählen.
+1. Select Der Stundentyp, den Sie deaktivieren möchten. Sie können mehrere Stundentypen auswählen.
 
-1. Klicken Sie **Mehr** und dann **Deaktivieren**.
+1. Klicken Sie auf **Deaktivieren**.
 
-   ![Aktivieren und Deaktivieren von Links zum Stundentyp](assets/activate-and-deactivate-hour-type-links.png)
+   ![Stundentyp deaktivieren](assets/activate-and-deactivate-hour-type-links.png)
 
    Der Stundentyp ist deaktiviert und kann von Benutzern beim Protokollieren von Stunden nicht mehr gefunden werden.
 
-1. (Optional) Um einen Stundentyp erneut zu aktivieren, wählen Sie ihn in der Liste **Stundentypen** aus und klicken Sie dann auf **Mehr** > **Aktivieren**.
+1. (Optional) Um einen Stundentyp erneut zu aktivieren, wählen Sie ihn in der Liste **Stundentypen** aus und klicken Sie dann auf **Aktivieren**.
 
