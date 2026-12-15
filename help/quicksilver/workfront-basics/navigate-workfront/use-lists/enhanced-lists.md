@@ -25,9 +25,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
+source-git-commit: 0765c0f585fe3ac1f055d601ce2aa21fbe2da3d1
 workflow-type: tm+mt
-source-wordcount: '4276'
+source-wordcount: '4295'
 ht-degree: 1%
 ---
 # Verwenden von erweiterten Listen
@@ -99,6 +99,7 @@ Im Folgenden finden Sie einige Typen von Workfront-Objektlisten, die das erweite
 | Pinnwand-Administratoransicht | Pinnwände > Admin-Ansicht |
 | Dokumente zum Adobe Cloud-Speicher | Projekt, Aufgabe, Problem, Portfolio, Programm, Vorlage, Vorlagenaufgabe > Dokumente |
 | Listen von Szenarioplänen <!--and initiatives--> | Hauptmenü > Szenarien |
+| Listen mit Arbeitszeittabellen-Profilen und Stundentypen | <ul><li>Setup > Arbeitszeittabellen und Stunden > Arbeitszeittabellen-Profile</li><li>Setup > Arbeitszeittabellen und Stunden > Stundentypen</li></ul> |
 
 <!--
 | Lists of goals and progress indicators | <ul><li>Main Menu > Goals</li><li>Main Menu > Goals > Progress Indicators</li></ul> |

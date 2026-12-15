@@ -22,13 +22,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: dbb2e1aee18e6435a79ee2071f0bd5ba84ce2af3
+source-git-commit: 0765c0f585fe3ac1f055d601ce2aa21fbe2da3d1
 workflow-type: tm+mt
-source-wordcount: 405
-ht-degree: 9%
-
+source-wordcount: '370'
+ht-degree: 10%
 ---
-
 # Manuelles Generieren von Arbeitszeittabellen
 
 Damit Änderungen, die Sie an den Arbeitszeittabellen-Profilen vorgenommen haben, auch in den aktuellen Arbeitszeittabellen übernommen werden, müssen Sie zunächst die vorhandenen Arbeitszeittabellen löschen und dann manuell neue Arbeitszeittabellen erstellen. Sie können Arbeitszeittabellen im Setup-Bereich manuell aus dem Arbeitszeittabellen-Bereich oder dem Diagnosebereich generieren, wie in diesem Artikel erläutert.
@@ -83,10 +81,7 @@ Sie können im Bereich „Arbeitszeittabellen und Stunden“ im Setup manuell Ar
 
    Wenn Sie Arbeitszeittabellen generieren, die von einer bestimmten Gruppe verwendet werden, klicken Sie auf **Gruppen** und dann auf den Namen der Gruppe.
 
-1. Klicken Sie **Arbeitszeittabellen-Profile**.
-1. Klicken Sie auf das **Mehr**-Symbol ![Mehr-Symbol](assets/more-icon.png) und dann **Arbeitszeittabellen generieren**.
-
-1. Klicken Sie oben in der Liste der Arbeitszeittabellen-Profile auf das Symbol **Mehr** ![Mehr](assets/more-icon.png) für Arbeitszeittabellen-Profile auf Systemebene oder **Mehr** für Arbeitszeittabellen-Profile und klicken Sie dann auf **Arbeitszeittabellen erstellen**.
+1. Klicken Sie auf **Arbeitszeittabellen-Profile** und dann auf **Arbeitszeittabellen erstellen**.
 
    Neue Arbeitszeittabellen werden für bis zu zwei Zeiträume für Benutzende erstellt, die mit Arbeitszeittabellen-Profilen verknüpft sind.
 
@@ -97,5 +92,5 @@ Sie können Arbeitszeittabellen auf Systemebene manuell über den Bereich „Dia
 {{step-1-to-setup}}
 
 1. Erweitern Sie **System** und klicken Sie dann auf **Diagnose**.
-1. Klicken Sie **Diagnose durchführen**.
-1. Klicken Sie **Arbeitszeittabellen erstellen**.
+1. Klicken Sie auf **Diagnose durchführen**.
+1. Klicken Sie auf **Arbeitszeittabellen erstellen**.
