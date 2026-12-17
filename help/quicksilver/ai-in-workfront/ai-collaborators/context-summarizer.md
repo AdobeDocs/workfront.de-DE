@@ -2,20 +2,20 @@
 user-type: administrator
 product-area: system-administration;setup
 title: Kontextzusammenfassung
-description: Erfahren Sie, wie der Kontext-Zusammenfasser, ein vordefinierter KI-Mitwirkender, einen Workfront-Planungsdatensatz zusammenfasst und die Zusammenfassung als Aktualisierung auf den zugehörigen Workfront-Objekten veröffentlicht.
+description: Erfahren Sie, wie der Kontextzusammenfasser, ein vordefinierter KI-Mitwirkender, Änderungen an einem Workfront-Planungsdatensatz zusammenfasst und die Zusammenfassung an die verbundenen Projekte dieses Datensatzes sendet.
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '388'
+source-wordcount: '386'
 ht-degree: 7%
 ---
 # Kontextzusammenfassung
 
 <div class="preview">Die Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Sie ist nur in der Vorschau -Umgebung für alle Kunden verfügbar.</div>
 
-Der Kontextzusammenfasser ist ein vordefinierter KI-Mitwirkender, der einen Workfront-Planungsdatensatz zusammenfasst und die Zusammenfassung als Aktualisierung auf den zugehörigen Workfront-Objekten veröffentlicht. Jedes Mal, wenn Sie den Planungsdatensatz zusammenfassen, erhält das verbundene Objekt eine Aktualisierung über die Änderungen. Dadurch werden Informationen kurz nachgelagert, damit der Kontext zwischen Workfront Planning und Workfront nicht verloren geht.
+Der Kontextzusammenfasser ist ein vordefinierter KI-Mitwirkender, der Änderungen an einem Workfront-Planungsdatensatz zusammenfasst und die Zusammenfassung an die verbundenen Projekte dieses Datensatzes sendet. Jedes Mal, wenn Sie den Planungsdatensatz zusammenfassen, erhält das verbundene Objekt eine Aktualisierung über die Änderungen. Dadurch werden Informationen kurz nachgelagert, damit der Kontext zwischen Workfront Planning und Workfront nicht verloren geht.
 
 Weitere Informationen zu vordefinierten KI-Mitwirkenden finden Sie unter [Vordefinierte KI-Mitwirkende konfigurieren](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 

@@ -2,20 +2,20 @@
 user-type: administrator
 product-area: system-administration;setup
 title: Versionsvergleich
-description: Erfahren Sie, wie der Versionsvergleich, ein vordefinierter KI-Mitwirkender, zwei Versionen eines Dokuments und Kommentare mit einer Zusammenfassung der Änderungen vergleicht.
+description: Erfahren Sie, wie der Versionsvergleich, ein vordefinierter KI-Mitwirkender, die neueste Version eines Dokuments mit der vorherigen Version vergleicht und Kommentare mit einer Zusammenfassung der Änderungen hinzufügt.
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '366'
-ht-degree: 6%
+source-wordcount: '378'
+ht-degree: 7%
 ---
 # Versionsvergleich
 
 <div class="preview">Die Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Sie ist nur in der Vorschau -Umgebung für alle Kunden verfügbar.</div>
 
-Der Versionsvergleich ist ein vordefinierter KI-Mitwirkender, der zwei Versionen eines Dokuments vergleicht, damit Projektteams Inhalte schneller verschieben können, anstatt Unterschiede von Hand zu erkennen. Er kommentiert mit einer kurzen Zusammenfassung dessen, was sich geändert hat.
+Der Versionsvergleich ist ein vordefinierter KI-Mitwirkender, der zwei Versionen eines Dokuments vergleicht, damit Projektteams Inhalte schneller verschieben können, anstatt Unterschiede von Hand zu erkennen. Er vergleicht die neueste Dokumentversion mit der vorherigen Version und kommentiert sie mit einer Zusammenfassung der Änderungen.
 
 Weitere Informationen zu vordefinierten KI-Mitwirkenden finden Sie unter [Vordefinierte KI-Mitwirkende konfigurieren](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 

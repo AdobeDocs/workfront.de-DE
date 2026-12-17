@@ -2,20 +2,20 @@
 user-type: administrator
 product-area: system-administration;setup
 title: Metadaten-Manager
-description: Erfahren Sie, wie der Metadaten-Manager, ein vordefinierter KI-Mitwirkender, durchsuchbare Metadaten für Bilder und Aufgaben vorschlägt, bevor er angewendet wird.
+description: Erfahren Sie, wie der Metadaten-Manager, ein vordefinierter KI-Mitwirkender, durchsuchbare Bildmetadaten vorschlägt und sie dann nach der Benutzergenehmigung anwendet.
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '447'
+source-wordcount: '448'
 ht-degree: 6%
 ---
 # Metadaten-Manager
 
 <div class="preview">Die Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Sie ist nur in der Vorschau -Umgebung für alle Kunden verfügbar.</div>
 
-Der Metadaten-Manager ist ein vordefinierter KI-Mitwirkender, der Marketing-Teams dabei hilft, Dokumente während der Arbeit zu finden, zu taggen und zu beschriften, anstatt später im Prozess. Es werden durchsuchbare Bildmetadaten und -fragen vorgeschlagen, bevor sie angewendet werden.
+Der Metadaten-Manager ist ein vordefinierter KI-Mitwirkender, der Marketing-Teams dabei hilft, Dokumente während der Arbeit zu finden, zu taggen und zu beschriften, anstatt später im Prozess. Er schlägt durchsuchbare Bildmetadaten vor und wendet sie dann nach der Benutzergenehmigung an.
 
 Weitere Informationen zu vordefinierten KI-Mitwirkenden finden Sie unter [Vordefinierte KI-Mitwirkende konfigurieren](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 

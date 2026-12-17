@@ -2,11 +2,11 @@
 user-type: administrator
 product-area: system-administration;setup
 title: Produktionsspezialist bzw. -spezialistin
-description: Erfahren Sie, wie der Produktionsspezialist, ein vordefinierter KI-Mitwirkender, skalierte Versionen von Bildern in den Größen erstellt, die von einer Aufgabenliste vorgegeben werden.
+description: Erfahren Sie, wie der Produktionsspezialist, ein vordefinierter KI-Mitwirkender, die Größe hochgeladener Bilder in den Spezifikationen in der Beschreibung der Aufgabe ändert.
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
 source-wordcount: '461'
 ht-degree: 7%
@@ -15,7 +15,7 @@ ht-degree: 7%
 
 <div class="preview">Die Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Sie ist nur in der Vorschau -Umgebung für alle Kunden verfügbar.</div>
 
-Der Produktionsspezialist ist ein vorgefertigter KI-Mitarbeiter, der Bilder in jeder benötigten Größe erstellt, sodass Designer ihre Größe nicht manuell ändern müssen. Dabei werden Versionen in der Größe in den Aufgabenlisten erstellt.
+Der Produktionsspezialist ist ein vorgefertigter KI-Mitarbeiter, der Bilder in jeder benötigten Größe erstellt, sodass Designer ihre Größe nicht manuell ändern müssen. Die Größe der hochgeladenen Bilder wird den Spezifikationen in der Beschreibung der Aufgabe angepasst.
 
 Weitere Informationen zu vordefinierten KI-Mitwirkenden finden Sie unter [Vordefinierte KI-Mitwirkende konfigurieren](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 
