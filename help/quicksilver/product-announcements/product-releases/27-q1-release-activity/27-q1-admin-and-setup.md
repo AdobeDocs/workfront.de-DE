@@ -4,9 +4,9 @@ description: Verbesserungen für Administratoren im ersten Quartal 2027
 author: Becky
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: a4449aa9bb4f50e8bb84d12d8ff79b0bed36a141
+source-git-commit: 19024c853245ac50d6935ecb999ba611ee5db091
 workflow-type: tm+mt
-source-wordcount: '1119'
+source-wordcount: '1179'
 ht-degree: 2%
 ---
 
@@ -129,6 +129,19 @@ Weitere Informationen finden Sie unter [Konfigurieren von benutzerdefinierten Qu
 Administratoren können jetzt Formelkonstanten erstellen: global definierte, wiederverwendbare Ausdrücke, die in berechneten Feldern referenziert werden können. Definieren Sie einen Ausdruck einmal in **Setup** > **benutzerdefinierten Forms** > **Formelkonstanten** und verweisen Sie dann mit der Syntax {CONST:constantName} in berechneten Feldern über mehrere benutzerdefinierte Formulare hinweg darauf, ohne die Berechnungslogik zu duplizieren. Formelkonstanten können auch auf andere Formelkonstanten verweisen.
 
 <!-- NEEDS HELP LINK: the CSV release note has an empty link "For more information, see []()." Add the article before publishing. -->
+
+## Aktualisierung der Benutzeroberfläche für Arbeitszeittabellen-Profile und Stundentyplisten
+
+>[!NOTE]
+>
+>Vorschau: 19. November 2026
+>Produktionsschnellveröffentlichung: 19. November 2026
+>Produktion für alle: 19. November 2026
+>[!BADGE Außerplanmäßig]{type=Neutral}
+
+Das Erscheinungsbild der Arbeitszeittabellen-Profile und -Stundentyplisten im Abschnitt Setup wurde aktualisiert und in erweiterte Listen konvertiert.
+
+Weitere Informationen finden Sie unter [Erweiterte Listen verwenden](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
 
 ## Umgebungs-Promotion für Workfront Planning verfügbar
 

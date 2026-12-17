@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 19024c853245ac50d6935ecb999ba611ee5db091
 workflow-type: tm+mt
-source-wordcount: '4014'
+source-wordcount: '4108'
 ht-degree: 1%
 ---
 # Versionsaktivität für Adobe Workfront Planning im ersten Quartal 2027
@@ -28,6 +28,18 @@ ht-degree: 1%
 In diesem Artikel werden die Funktionen beschrieben, die in der Version vom ersten Quartal 2027 für Workfront Planning veröffentlicht werden.
 
 Eine Liste aller für Adobe Workfront Planning veröffentlichten Funktionen finden Sie unter [Adobe Workfront Planning Release-Aktivität: Artikelindex](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md).
+
+## Datensatz-Kommentar-Threads anheften und auflösen
+
+>[!NOTE]
+>
+>Vorschau: 16. Dezember 2026
+>Produktions-Schnellveröffentlichung: 20. Januar 2027
+>Produktion für alle: 21. Januar 2027
+
+Sie können jetzt Kommentar-Threads in Planning anheften und auflösen. Einen Thread anheften, um ihn am oberen Rand des Bereichs „Aktualisierungen“ zu behalten, oder ihn über das Menü Mehr der oberen Nachricht auflösen, um ihn für alle Betrachter aus dem Kommentar-Stream auszublenden. Gelöste Threads sind schreibgeschützt, bis Sie sie auflösen. Sie können einen Filter auf der Registerkarte Aktualisierungen verwenden, um sie anzuzeigen.
+
+Weitere Informationen finden Sie unter [Verwalten von Datensatzkommentaren](/help/quicksilver/planning/records/manage-record-comments.md).
 
 ## Bearbeiten des Anfrageformulartitels und der richtigen Beschreibung im Formular-Builder
 
