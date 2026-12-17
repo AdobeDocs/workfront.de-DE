@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: d6b8847675bdda4450ffbd635019881090626e4c
 workflow-type: tm+mt
-source-wordcount: '1788'
+source-wordcount: '1790'
 ht-degree: 2%
 ---
 <!--add also Group and Company when they are available-->
@@ -213,7 +213,7 @@ Beachten Sie Folgendes, wenn Sie Workfront-Planungsdatensätze im Planungsabschn
    Der Arbeitsbereich wird geöffnet und die Datensatztypen werden als Karten angezeigt.
 
 1. Klicken Sie auf die Karte eines Datensatztyps, der mit einem Workfront-Projekt, -Portfolio oder -Programm verbunden ist.
-1. Wechseln Sie zu einem verbundenen Datensatzfeld, das über eine Verbindung mit einem Workfront-Objekt verfügt, entweder in der Tabellenansicht oder auf der Detailseite eines Datensatzes. Weitere Informationen finden Sie unter [Verbinden von Datensätzen](/help/quicksilver/planning/records/connect-records.md).
+1. Wechseln Sie zu einem verbundenen Datensatzfeld, das über eine Verbindung mit einem Workfront-Objekt verfügt, entweder in der Tabellenansicht oder auf der Detailseite eines Datensatzes. Weitere Informationen finden Sie unter [Datensätze verbinden](/help/quicksilver/planning/records/connect-records.md).
 1. Klicken Sie auf den Namen eines Workfront-Objekts im Feld Verbundener Datensatz .
 Die Seite des -Objekts wird in Workfront geöffnet.
 
@@ -221,7 +221,7 @@ Die Seite des -Objekts wird in Workfront geöffnet.
    >
    >  Wenn Sie wissen, dass ein Workfront-Objekt bereits mit einem Planning-Datensatz verbunden ist, können Sie vom Workfront-Objekt zum Planning-Abschnitt navigieren.
 
-1. Klicken **im linken** auf „Planung“.
+1. Klicken Sie im linken Bedienfeld auf **Planung**.
 
    >[!NOTE]
    >
@@ -235,21 +235,21 @@ Die Seite des -Objekts wird in Workfront geöffnet.
      * Der Name des verbundenen Datensatzfelds, wie er in Workfront Planning angezeigt wird.
    * Datensätze werden unter ihrem jeweiligen Arbeitsbereich und Datensatztyp angezeigt.
 
-   ![Planungsabschnitt zum Projekt](assets/planning-section-on-project.png)
+   ![Planungsabschnitt für Projekt](assets/planning-section-on-project.png)
 
-1. (Optional) Klicken Sie auf **Alle Verbindungen anzeigen** um alle verbundenen Datensatztypen anzuzeigen, einschließlich der Typen ohne verbundene Datensätze. Standardmäßig werden Datensatztypen ohne verbundene Datensätze nicht angezeigt.
+1. (Optional) Klicken Sie auf **Alle Verbindungen anzeigen**, um alle verbundenen Datensatztypen anzuzeigen, einschließlich der Typen ohne verbundene Datensätze. Standardmäßig werden Datensatztypen ohne verbundene Datensätze nicht angezeigt.
 1. Klicken Sie auf eine Datensatzkarte, um weitere Informationen zum Datensatz anzuzeigen. Das Datensatzvorschau-Feld wird angezeigt.
 1. (Optional) Beginnen Sie mit der Bearbeitung von Feldern im Vorschaufeld des Datensatzes. Ihre Änderungen werden automatisch gespeichert.
-1. (Optional) Klicken Sie auf **In einer neuen Registerkarte öffnen** Symbol ![Details in einer neuen Registerkarte öffnen](assets/open-details-in-a-new-tab-icon.png) in der oberen rechten Ecke des Vorschaufelds, um die Detailseite des Datensatzes zu öffnen. Die Detailseite des Datensatzes wird in Workfront Planning geöffnet.
-1. (Optional) Bewegen Sie den Mauszeiger über eine Datensatzkarte und klicken Sie dann auf das Symbol zum Trennen des Datensatzes **-** und anschließend auf **Trennen**.
+1. (Optional) Klicken Sie auf das Symbol **In einer neuen Registerkarte öffnen**-Symbol ![Details in einem neuen Registerkartensymbol öffnen](assets/open-details-in-a-new-tab-icon.png) in der oberen rechten Ecke des Vorschaufelds, um die Detailseite des Datensatzes zu öffnen. Die Detailseite des Datensatzes wird in Workfront Planning geöffnet.
+1. (Optional) Bewegen Sie den Mauszeiger über eine Datensatzkarte und klicken Sie dann auf das Symbol zum Trennen des Datensatzes **-**. Klicken Sie dann auf **Trennen**.
 Folgendes geschieht:
    * Der Datensatz ist nicht mehr mit dem Workfront-Objekt verbunden.
    * Das Workfront-Objekt wird auch aus dem verknüpften Feld des Datensatzes aus Workfront Planning entfernt.
    * Die Werte für die Workfront-Suchfelder, die mit dem Planungsdatensatz verbunden sind, werden ebenfalls gelöscht.
-1. Klicken Sie **Verbinden**, um weitere Datensätze für die verbundenen Datensatztypen zu verbinden.
+1. Klicken Sie auf **Verbinden**, um weitere Datensätze für die verbundenen Datensatztypen zu verbinden.
 
    Weitere Informationen finden Sie unter [Datensätze verbinden](/help/quicksilver/planning/records/connect-records.md).
-1. (Optional) Wenn Sie einen Datensatz für die Verbindung nicht finden können und Sie ihn hinzufügen möchten, klicken Sie auf **+ Hinzufügen**, um einen neuen Datensatz hinzuzufügen. Weitere Informationen finden Sie im Abschnitt „Erstellen von Datensätzen, während Sie sie mit anderen Datensätzen verbinden“ im Artikel [Erstellen von Datensätzen](/help/quicksilver/planning/records/create-records.md).
+1. (Optional) Wenn Sie keinen Datensatz zum Verbinden finden und ihn hinzufügen möchten, klicken Sie auf **+ Hinzufügen**, um einen neuen Datensatz hinzuzufügen. Weitere Informationen finden Sie im Abschnitt „Erstellen von Datensätzen, während Sie sie mit anderen Datensätzen verbinden“ im Artikel [Erstellen von Datensätzen](/help/quicksilver/planning/records/create-records.md).
 
    Folgendes geschieht:
 
@@ -279,7 +279,7 @@ Beachten Sie Folgendes, wenn Sie Workfront-Planungsdatensätze über ein Feld f�
 
 * Ein Feld für die Planning-Verbindung wird im benutzerdefinierten Formular eines Workfront-Objekts wie folgt angezeigt, nachdem Planning-Datensätze mit dem Workfront-Objekt verknüpft wurden:
 
-  * Wenn nur das primäre Feld des verbundenen Datensatzes ausgewählt ist, wird das Feld Planning-Verbindung als Feld mit mehreren Werten angezeigt, wenn die Verbindung die Verknüpfung mehrerer Datensätze zulässt. Weitere Informationen finden Sie unter [Übersicht über Datensatztypen verbinden](/help/quicksilver/planning/architecture/connect-record-types-overview.md).
+  * Wenn nur das primäre Feld des verbundenen Datensatzes ausgewählt ist, wird das Feld Planning-Verbindung als Feld mit mehreren Werten angezeigt, wenn die Verbindung die Verknüpfung mehrerer Datensätze zulässt. Weitere Informationen finden Sie unter [Übersicht über „Datensatztypen verbinden“](/help/quicksilver/planning/architecture/connect-record-types-overview.md).
   * Wenn Ihr Workfront- oder Gruppenadministrator bzw. Ihre Gruppenadministratorin zusätzliche Suchfelder aus dem verbundenen Datensatz im benutzerdefinierten Formular hinzugefügt hat, wird das Feld „Planning-Verbindung“ als Tabelle angezeigt. Für das Feld Verbindung planen können bis zu 7 Felder ausgewählt werden. Die Tabellenansicht ist schreibgeschützt.
 
 * Es kann nur ein Datensatztyp mit einem Planning-Verbindungsfeld verknüpft werden. Die Anzahl der Planning-Verbindungsfelder in einem Formular ist unbegrenzt.
@@ -304,7 +304,7 @@ Beachten Sie Folgendes, wenn Sie Workfront-Planungsdatensätze über ein Feld f�
    * Firma
    * Gruppe
 
-1. Klicken Sie im linken Bedienfeld auf **&lt; Objekt**> Details.
+1. Klicken Sie im linken Bedienfeld auf **&lt; Objekt > Details**.
 1. (Bedingt) Fügen Sie ein benutzerdefiniertes Formular mit mindestens einem Planning-Verbindungsfeld für das ausgewählte Objekt hinzu, wenn kein solches Feld vorhanden ist.
 
    >[!NOTE]
@@ -314,7 +314,7 @@ Beachten Sie Folgendes, wenn Sie Workfront-Planungsdatensätze über ein Feld f�
 
 1. Klicken Sie in das Feld, um verbundene Datensätze hinzuzufügen, und klicken Sie dann auf den nach unten zeigenden Pfeil innerhalb des Felds, um Datensätze aus der Liste auszuwählen.
 
-   ![Planen eines Verbindungsfelds in einem Projekt mit geöffneter Datensatzliste](assets/planning-connection-field-on-project-with-record-list-open.png)
+   ![Verbindungsfeld für Projekt mit geöffneter Datensatzliste planen](assets/planning-connection-field-on-project-with-record-list-open.png)
 
    >[!TIP]
    >
@@ -324,7 +324,7 @@ Beachten Sie Folgendes, wenn Sie Workfront-Planungsdatensätze über ein Feld f�
    >
    >Es gibt einen Hinweis darauf, dass das Objekt des Felds und das ausgewählte Objekt nicht übereinstimmen.
    >
-   >![Warnung: Nicht unterstütztes Objekt-Planungs-Verbindungsfeld im Formular](assets/warning-unsupported-object-planning-connection-field-on-form.png)
+   >![Warnung: Nicht unterstütztes Feld für Objektplanung-Verbindung im Formular](assets/warning-unsupported-object-planning-connection-field-on-form.png)
 
 1. Klicken Sie auf eine Stelle außerhalb der Liste, um sie zu schließen.
 
@@ -335,18 +335,18 @@ Beachten Sie Folgendes, wenn Sie Workfront-Planungsdatensätze über ein Feld f�
    * Die Werte für die Workfront-Suchfelder, die mit dem Planungsdatensatz verbunden sind, werden in Workfront Planning ausgefüllt.
    * Wenn Ihr Workfront- oder Gruppen-Administrator beim Erstellen des benutzerdefinierten Formulars Datensatzsuchfelder hinzugefügt hat, werden die Suchfelder des Datensatzes automatisch in einer Tabellenansicht ausgefüllt. Die Tabellenansicht im Feld Planning-Verbindung ist schreibgeschützt.
 
-     ![Planen eines Verbindungsfelds mit einer Tabelle im benutzerdefinierten Formular „Projektdetails“](assets/planning-connection-field-with-table-on-project-details-custom-form.png)
+     ![Verbindungsfeld mit Tabelle im benutzerdefinierten Formular für Projektdetails planen](assets/planning-connection-field-with-table-on-project-details-custom-form.png)
 
      >[!NOTE]
      >
      >Die Tabellenansicht wird nur angezeigt, wenn dem Feld Planning-Verbindungen im benutzerdefinierten Formular Suchfelder hinzugefügt wurden.
 
 
-1. (Optional) Klicken Sie auf den Namen eines Datensatzes oder bewegen Sie den Mauszeiger über den Namen des Datensatzes in der Tabelle und klicken Sie dann auf das Symbol **Datensatz öffnen** ![Symbol „Datensatz öffnen“ im benutzerdefinierten Formular „Planning-Verbindung](assets/open-record-icon-on-planning-connection-custom-form.png) im Feld „Planning-Verbindung“, um den Datensatz in Workfront Planning zu öffnen.
+1. (Optional) Klicken Sie auf den Namen eines Datensatzes oder bewegen Sie den Mauszeiger über den Namen des Datensatzes in der Tabelle und klicken Sie dann auf das Symbol **Datensatz öffnen**-Symbol ![Datensatzsymbol im benutzerdefinierten Formular für Planning-Verbindungen öffnen](assets/open-record-icon-on-planning-connection-custom-form.png) im Feld Planning-Verbindung , um den Datensatz in Workfront Planning zu öffnen.
 Das Vorschaufeld mit den Details der Workfront-Planungsdatensätze wird geöffnet.
 1. Überprüfen oder bearbeiten Sie Informationen zum Datensatz oder klicken Sie auf das Symbol **In neuer Registerkarte öffnen** ![Datensatz in neuer Registerkarte öffnen](assets/open-details-in-a-new-tab-icon.png), um die Seite mit den Datensatzdetails zu öffnen.
 
-1. (Optional) Klicken Sie im benutzerdefinierten Formular in Workfront auf das Symbol **Entfernen** ![Symbol Entfernen](assets/remove-icon.png) in einem Datensatz, um ihn aus dem Feld „Planning-Verbindung“ zu entfernen und vom Workfront-Objekt zu trennen.
+1. (Optional) Klicken Sie im benutzerdefinierten Formular in Workfront auf das Symbol **Entfernen** ![Symbol „Entfernen“](assets/remove-icon.png) neben dem Namen des Datensatzes, um ihn aus dem Feld „Planning-Verbindung“ zu entfernen und vom Workfront-Objekt zu trennen.
 Das Workfront-Objekt wird vom Planungsdatensatz getrennt und alle Suchinformationen aus Workfront werden aus dem Datensatz entfernt.
 
-1. Klicken Sie **Änderungen speichern**, um das benutzerdefinierte Formular und alle anderen Änderungen zu speichern, die Sie am Workfront-Objekt vorgenommen haben.
+1. Klicken Sie auf **Änderungen speichern**, um das benutzerdefinierte Formular und alle anderen Änderungen zu speichern, die Sie am Workfront-Objekt vorgenommen haben.

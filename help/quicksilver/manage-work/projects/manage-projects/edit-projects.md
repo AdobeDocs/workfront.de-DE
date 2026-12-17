@@ -35,9 +35,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 473ca817dc86415a268b95428abe20f34539c8c9
+source-git-commit: d6b8847675bdda4450ffbd635019881090626e4c
 workflow-type: tm+mt
-source-wordcount: '8298'
+source-wordcount: '8290'
 ht-degree: 2%
 ---
 # Bearbeiten von Projekten
@@ -205,7 +205,7 @@ Informationen zum Erstellen eines Projekts über eine Vorlage finden Sie unter [
 
    ODER
 
-   Wählen Sie aus einer Projektliste ein oder mehrere Projekte aus und klicken Sie dann oben in der Liste auf das Symbol **Bearbeiten** ![Bearbeiten](assets/edit-icon.png).
+   Wählen Sie aus einer Projektliste ein oder mehrere Projekte aus und klicken Sie dann auf **Bearbeiten** ![Symbol „Bearbeiten“](assets/edit-icon.png).
 
    Weitere Informationen zur Massenbearbeitung von Projekten finden Sie im Abschnitt [Projekte stapelweise bearbeiten](#edit-projects-in-bulk) in diesem Artikel.
 
