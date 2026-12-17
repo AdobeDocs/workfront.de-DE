@@ -19,9 +19,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 794654629c4ae17208182ce05ff7a1211bf9ec64
 workflow-type: tm+mt
-source-wordcount: '835'
+source-wordcount: '850'
 ht-degree: 1%
 ---
 
@@ -66,7 +66,7 @@ Es gibt einige Einschränkungen bei den Zugriffsebenen, die Sie Benutzenden in W
 </tbody> 
 </table>
 
-Weitere Informationen zum Zugriff für Workfront als eigenständiges Paket finden Sie unter [Zugriff für Adobe Workfront Planning als eigenständiges Produkt erforderlich](/help/quicksilver/planning/planning-sta/access-needed-for-planning-sta.md).
+Weitere Informationen zum Zugriff, der für Workfront als eigenständiges Paket erforderlich ist, finden Sie unter [Zugriff, der für Adobe Workfront Planning als eigenständiges Produkt erforderlich ist](/help/quicksilver/planning/planning-sta/access-needed-for-planning-sta.md).
 +++    
 
 ## Zugriffsebenen in Adobe Workfront Planning
@@ -76,14 +76,31 @@ Benutzenden in Workfront Planning können beim Kauf als eigenständiges Produkt 
 * Planungsadmin
 * Planungsstandard
 
-Weitere Informationen zu den in den einzelnen Zugriffsfunktionen enthaltenen Funktionen finden Sie unter [Zugriff erforderlich für Adobe Workfront Planning als eigenständiges Produkt](/help/quicksilver/planning/planning-sta/access-needed-for-planning-sta.md).
+Weitere Informationen zu den in jedem Zugriff enthaltenen Funktionen finden Sie unter [Zugriff erforderlich für Adobe Workfront Planning als eigenständiges Produkt](/help/quicksilver/planning/planning-sta/access-needed-for-planning-sta.md).
 
 Beachten Sie beim Arbeiten mit Zugriffsebenen in Workfront Planning als eigenständiges Produkt Folgendes:
 
+<!--* In the Production environment: modify indent here*******-->
+
 * Zugriffsebenen in Workfront Planning können nicht erstellt oder geändert werden. Sie sind vorkonfiguriert.
 
-* Nachdem Sie Benutzende als Admin für das Workfront-Produkt zur Adobe Admin Console hinzugefügt haben, werden sie in Workfront Planning automatisch dieser Zugriffsebene zugewiesen und ihre Zugriffsebene kann in Planning nicht bearbeitet werden.
-* Eine Planning Standard-Zugriffsebene kann nur Benutzern in Planning zugewiesen werden, nachdem die Benutzer zur Admin Console hinzugefügt wurden. Dies ist die einzige Zugriffsebene, die Sie einem Benutzer manuell zuweisen können.
+* Nachdem Sie einen Benutzer zur Adobe Admin Console hinzugefügt haben, wird er automatisch dieser Zugriffsebene in Workfront Planning zugewiesen, und seine Zugriffsebene kann in Planning nicht bearbeitet werden. Wenn Sie einen Benutzer als Administrator zur Adobe Admin Console hinzufügen, wird er in Planning automatisch als Systemadministrator zugewiesen.
+* Eine Planning Standard-Zugriffsebene kann nur Benutzern in Planning zugewiesen werden, nachdem sie der Admin Console hinzugefügt wurden. Dies ist die einzige Zugriffsebene, die Sie einem Benutzer manuell zuweisen können.
+
+<!--
+<div class="preview">
+
+* In the Preview environment:
+
+    * You can configure and assign custom access levels in Workfront Planning. 
+
+    * After you add a user to the Adobe Admin Console, you can assign them a custom access level in Planning. 
+    * You can only assign a Planning Standard license to an access level in Planning. This is the only license available to assign to an access level in Planning when purchased as a standalone product. 
+
+        For information, see [Manage your instance of Adobe Workfront Planning as a standalone product](/help/quicksilver/planning/planning-sta/manage-planning-sta-instance.md). 
+
+</div>
+-->
 
 ## Verwalten von Benutzern in Workfront Planning als eigenständiges Produkt
 
@@ -97,8 +114,8 @@ Beachten Sie beim Arbeiten mit Zugriffsebenen in Workfront Planning als eigenst�
 
 1. Beginnen Sie in der Admin Console damit, Benutzer auf einer der folgenden Registerkarten hinzuzufügen:
 
-   * **Administratoren**: Benutzer werden in Planning automatisch als Planning-Administratorbenutzer erstellt.
-   * **Benutzer**: In Workfront Planning muss eine Zugriffsebene zugewiesen werden.
+   * **Administratoren**: Benutzer werden in Planning automatisch als Planning-Administrator erstellt.
+   * **Benutzer**: In Workfront Planning müssen Sie eine Zugriffsebene zuweisen.
 
 1. (Bedingt) Melden Sie sich von der Adobe CX Enterprise-Startseite aus bei Workfront an.
 
@@ -107,13 +124,13 @@ Beachten Sie beim Arbeiten mit Zugriffsebenen in Workfront Planning als eigenst�
 
    ![Neues Benutzerfeld in Planning eigenständig](assets/new-user-box-planning-sta.png)
 
-1. Aktualisieren Sie **Feld** Neuer Benutzer“ die folgenden Informationen:
+1. Aktualisieren Sie im Feld **Neuer Benutzer** die folgenden Informationen:
 
    * **Vorname(n)**: Der Name, den Sie der Admin Console hinzugefügt haben.
    * **Nachname**: Der Name, den Sie der Admin Console hinzugefügt haben.
    * **E-Mail-Adresse (Benutzername)**: Dieselbe E-Mail, die Sie der Admin Console hinzugefügt haben.
-   * **Benutzer ist aktiv**: Um anzugeben, dass der Benutzer aktiv ist und sich bei Workfront Planning anmelden und Datensätzen zugewiesen werden kann, aktivieren Sie die Einstellung.
-   * **Zugriffsebene**: Wählen Sie „Planning Standard“ für Benutzer ohne Administratorrechte aus. Das ist die einzige Option.
+   * **Benutzer ist aktiv**: Wenn Sie angeben möchten, dass der Benutzer aktiv ist und sich bei Workfront Planning anmelden und Datensätzen zugewiesen werden kann, aktivieren Sie die Einstellung.
+   * **Zugriffsebene**: Select Planning Standard für Benutzer ohne Administratorrechte. Das ist die einzige Option.
 
      >[!TIP]
      >
@@ -121,27 +138,27 @@ Beachten Sie beim Arbeiten mit Zugriffsebenen in Workfront Planning als eigenst�
 
    * **Teams**: Wählen Sie aus dem Dropdown-Menü Teams aus, die mit dem Benutzer verknüpft werden sollen. Teams müssen erstellt werden, bevor Sie sie Benutzern zuweisen können.
 
-     Weitere Informationen finden Sie unter [Verwalten von Teams](/help/quicksilver/planning/planning-sta/manage-teams-in-planning-sta.md).
+     Weitere Informationen finden Sie unter [Teams verwalten](/help/quicksilver/planning/planning-sta/manage-teams-in-planning-sta.md).
 
-1. Klicken Sie **Jetzt hochladen**, um ein Profilbild hinzuzufügen, und klicken Sie dann auf **Speichern**.
+1. Klicken Sie auf **Jetzt hochladen**, um ein Profilbild hinzuzufügen, und klicken Sie dann auf **Speichern**.
 
-1. Klicken Sie auf **Speichern** oder **Person hinzufügen und eine andere**, um den Benutzer zu speichern und eine weitere hinzuzufügen.
+1. Klicken Sie auf **Speichern** oder **Person hinzufügen und beginnen Sie eine weitere**, um den Benutzer zu speichern und eine weitere hinzuzufügen.
 
    Benutzende werden hinzugefügt und erhalten eine E-Mail, um sich bei Workfront Planning anzumelden.
 1. (Optional) Führen Sie einen der folgenden Schritte aus, um einen vorhandenen Benutzer zu bearbeiten:
 
    * Bewegen Sie den Mauszeiger über den Namen des Benutzers in der Liste und klicken Sie dann auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png) > **Benutzer bearbeiten**
-   * Wählen Sie den Benutzer in der Liste aus und klicken **auf** Benutzer bearbeiten“ in der blauen Symbolleiste am unteren Rand der Seite.
+   * Select den Benutzer in der Liste aus und klicken dann unten auf der Seite in der blauen Symbolleiste auf **Benutzer bearbeiten**.
 1. (Optional) Führen Sie einen der folgenden Schritte aus, um einen Benutzer zu löschen:
 
    * Bewegen Sie den Mauszeiger über den Namen des Benutzers in der Liste und klicken Sie dann auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png) > **Benutzer löschen**
-   * Wählen Sie das Team in der Liste aus **klicken Sie dann unten auf** blauen Symbolleiste auf der Seite auf „Benutzer löschen“
-1. Klicken Sie **zur Bestätigung** „Löschen“.
+   * Select das Team in der Liste aus und klicken dann unten auf der Seite in der blauen Symbolleiste auf **Benutzer löschen**
+1. Klicken Sie zur Bestätigung auf **Löschen**.
 1. (Optional) Führen Sie einen der folgenden Schritte aus, um einen Benutzer zu deaktivieren:
 
    * Bewegen Sie den Mauszeiger über den Namen des Benutzers in der Liste und klicken Sie dann auf das Menü **Mehr** ![Mehr Menü](assets/more-menu.png) > **Deaktivieren**
-   * Wählen Sie das Team in der Liste aus **klicken Sie dann unten** der Seite in der blauen Symbolleiste auf „Deaktivieren“
-1. Klicken Sie **Bestätigung auf** Deaktivieren“.
+   * Das Team in der Liste Select und anschließend in der blauen Symbolleiste am unteren Seitenrand auf **Deaktivieren** klicken
+1. Klicken Sie zur Bestätigung auf **Deaktivieren**.
 
    Um historische Aufzeichnungen über Ihre Arbeit zu speichern, empfehlen wir, Benutzer zu deaktivieren, anstatt sie zu löschen.
 
