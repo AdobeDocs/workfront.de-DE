@@ -28,18 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
+source-git-commit: 273457594a82375d699e8cfccf5e2db8b788b66e
 workflow-type: tm+mt
-source-wordcount: '884'
-ht-degree: 2%
+source-wordcount: '1080'
+ht-degree: 1%
 ---
 # Verwalten von Kommentaren zu Einträgen
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">Die hervorgehobenen Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Sie ist nur in der Vorschau -Umgebung für alle Kunden verfügbar. Nach der Veröffentlichung in der Vorschau sind dieselben Funktionen auch monatlich in der Produktionsumgebung für Kunden verfügbar, die schnelle Versionen aktiviert haben. </span>
+
+<span class="preview">Informationen zu Schnellversionen finden Sie unter [Aktivieren oder Deaktivieren von Schnellversionen für Ihre Organisation](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
 
 {{planning-important-intro}}
 
@@ -238,15 +238,18 @@ Die Seite „Datensatztyp“ wird geöffnet und alle Datensätze dieses Typs wer
 
    ![Symbol für neuen Kommentar in Tabellenansicht](assets/new-comment-icon-in-table-view-highlighted.png)
 
-   <!--
-   1. <span class="preview">(Optional) To organize comments, click the **More** icon ![More menu icon](assets/more-menu.png) to the right of the comment, then click one of the following:</span>
-      * <span class="preview">**Pin**: Pinned threads display at the top of the Comments area. Only the original comment in a thread can be pinned.</span>
-      * <span class="preview">**Resolve**: Resolved comments are hidden from the Comments area. You cannot edit, delete, like, or pin comments that are marked as Resolved.</span>
-      * <span class="preview">**Unresolve**: This is available only when you previously resolved a comment.</span>
-      * <span class="preview">**Unpin thread**: This is available only when you previously pinned a thread.</span>
-   1. <span class="preview">(Optional and conditional) If you marked comments as resolved but you consider that there needs to be more interaction on them, click the **Filter** icon in the upper-right corner of the **Comments** area and deselect the **Hide resolved comments** setting.</span>
-      <span class="preview">For more information, see [Update work](/help/quicksilver/workfront-basics/updating-work-items-and-viewing-updates/update-work.md).</span>
-   -->
+
+1. <span class="preview">(Optional) Um Kommentare zu organisieren, klicken Sie auf das Symbol **Mehr** ![Mehr Menüsymbol](assets/more-menu.png) rechts neben dem Kommentar und dann auf eine der folgenden Aktionen:</span>
+
+   * <span class="preview">**Anheften**: Angeheftete Threads werden oben im Kommentarbereich angezeigt. Nur der ursprüngliche Kommentar in einem Thread kann angeheftet werden.</span>
+   * <span class="preview">**Auflösen**: Aufgelöste Kommentare werden im Bereich „Kommentare“ ausgeblendet. Kommentare, die als „Aufgelöst“ gekennzeichnet sind, können nicht bearbeitet, gelöscht, geliked oder angeheftet werden.</span>
+   * <span class="preview">**Auflösung aufheben**: Dies ist nur verfügbar, wenn Sie zuvor einen Kommentar aufgelöst haben.</span>
+   * <span class="preview">**Thread entfernen**: Dies ist nur verfügbar, wenn zuvor ein Thread angeheftet wurde.</span>
+
+1. <span class="preview">(Optional und bedingt) Wenn Sie Kommentare als aufgelöst markiert haben, aber der Meinung sind, dass mehr Interaktion damit verbunden sein muss, klicken Sie auf das Symbol **Filter** in der oberen rechten Ecke des Bereichs **Kommentare** und heben Sie die Auswahl der Einstellung **Aufgelöste Kommentare ausblenden** auf.</span>
+
+   <span class="preview">Weitere Informationen finden Sie unter [Arbeit aktualisieren](/help/quicksilver/workfront-basics/updating-work-items-and-viewing-updates/update-work.md).</span>
+
 
 1. (Optional) Klicken Sie oben rechts im Kommentar auf das Symbol **Mehr** ![Menü hinzufügen](assets/more-menu.png) und dann auf **Löschen**, um den Kommentar zu löschen.
 1. (Optional) Klicken Sie auf das Symbol **Kommentare ausblenden** ![Symbol zum Ausblenden von Kommentaren](assets/hide-comments-icon.png), um das rechte Bedienfeld zu schließen.
