@@ -2,20 +2,20 @@
 user-type: administrator
 product-area: system-administration;setup
 title: Reviewer anfordern
-description: Erfahren Sie, wie der Anforderungs-Reviewer, ein vordefinierter KI-Mitwirkender, Anfragen auf fehlende, unklare oder inkonsistente Informationen prüft.
+description: Erfahren Sie, wie der Anforderungs-Reviewer, ein vordefinierter KI-Mitwirkender, Anfragen auf fehlende oder inkonsistente Informationen prüft.
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 4122da6486db9acb0d3cddb9b6bd39cbc6fd8198
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '529'
+source-wordcount: '527'
 ht-degree: 5%
 ---
 # Reviewer anfordern
 
 <div class="preview">Die Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Sie ist nur in der Vorschau -Umgebung für alle Kunden verfügbar.</div>
 
-Der Anfrage-Reviewer ist ein vordefinierter KI-Mitarbeiter, der Details, benutzerdefinierte Formulare und Anhänge von Anfragen auf fehlende, unklare oder inkonsistente Informationen prüft. Es veröffentlicht Feedback oder nimmt Änderungen mit Genehmigung des Benutzers vor.
+Der Anfrage-Reviewer ist ein vordefinierter KI-Mitarbeiter, der Details, benutzerdefinierte Formulare und Anhänge von Anfragen auf fehlende oder inkonsistente Informationen prüft. Es veröffentlicht Feedback oder nimmt Änderungen mit Genehmigung des Benutzers vor.
 
 Weitere Informationen zu vordefinierten KI-Mitwirkenden finden Sie unter [Vordefinierte KI-Mitwirkende konfigurieren](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 

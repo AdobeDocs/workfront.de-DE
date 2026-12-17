@@ -5,9 +5,9 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '2796'
+source-wordcount: '2793'
 ht-degree: 8%
 ---
 
@@ -240,7 +240,7 @@ Die Verbesserungen auf dieser Seite sind in der Vorschauumgebung verfügbar. Die
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Konfigurieren des vordefinierten KI-Mitarbeiters für Anforderungsprüfer</a></p>
                 <p>[!BADGE Concurrent Release]{type=Neutral}</p>
-                <p>Administratoren können jetzt den Anforderungs-Reviewer, einen vordefinierten KI-Mitwirkenden, als Arbeitsagenten konfigurieren, der Probleme auf fehlende, unklare oder inkonsistente Informationen prüft.</p>
+                <p>Administratoren können jetzt den Anforderungs-Reviewer, einen vordefinierten KI-Mitwirkenden, als Arbeitsagenten konfigurieren, der Probleme auf fehlende oder inkonsistente Informationen prüft.</p>
             </td>
             <td><p>12. November 2026</p></td>
             <td><p>12. November 2026</p></td>
@@ -260,7 +260,7 @@ Die Verbesserungen auf dieser Seite sind in der Vorschauumgebung verfügbar. Die
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Arbeitsagenten: Nativer Adobe-Support</a></p>
                 <p>[!BADGE Concurrent Release]{type=Neutral}</p>
-                <p>Sie können jetzt einen Arbeitsagenten erstellen, der den CX Enterprise Coworker Collaborator verwendet, einen CX Enterprise Coworker-Agenten, der von Adobe Agent Orchestrator unterstützt wird, ohne eine externe Plattform zu konfigurieren oder externe Anmeldeinformationen einzugeben.</p>
+                <p>Sie können jetzt einen Arbeitsagenten erstellen, der den CX Enterprise Coworker-Mitarbeiter verwendet, der Arbeitsanfragen mithilfe von Adobe CX Enterprise Coworker erfüllt, ohne eine externe Plattform zu konfigurieren oder externe Anmeldeinformationen einzugeben.</p>
             </td>
             <td><p>12. November 2026</p></td>
             <td><p>12. November 2026</p></td>
@@ -702,7 +702,7 @@ Der Desktop Proofing Viewer wurde auf Version 2.3.0 aktualisiert. Dieses Update 
 
 * Das zugrunde liegende Framework (Electron) wurde auf die neueste Version aktualisiert, die auf Chrome Version 156 ausgeführt wird, um Leistungs- und Sicherheitsverbesserungen zu erzielen.
 
-Informationen zum Herunterladen und Aktualisieren der Desktop Proofing Viewer finden Sie unter [Aktualisieren der Desktop Proofing Viewer](https://experienceleague.adobe.com/de/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer).
+Informationen zum Herunterladen und Aktualisieren der Desktop Proofing Viewer finden Sie unter [Aktualisieren der Desktop Proofing Viewer](https://experienceleague.adobe.com/en/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer).
 
 ## Ankündigungen
 
@@ -771,7 +771,7 @@ Informationen zu den Vorgangsrollensätzen finden Sie unter [Erstellen und Verwa
 
 ### Workfront Maintenance Updates
 
-For information about the maintenance updates made during the First Quarter 2027 release, see [Workfront Maintenance Updates](https://experienceleague.adobe.com/docs/workfront-known-issues/releases/current-updates.html?lang=de).
+For information about the maintenance updates made during the First Quarter 2027 release, see [Workfront Maintenance Updates](https://experienceleague.adobe.com/docs/workfront-known-issues/releases/current-updates.html).
 
 -->
 

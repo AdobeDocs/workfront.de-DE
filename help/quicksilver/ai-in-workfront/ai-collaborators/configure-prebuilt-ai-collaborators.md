@@ -6,9 +6,9 @@ description: Als Adobe Workfront-Administrator können Sie vorgefertigte KI-Mitw
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 8efc808098eab9ae86e792dbbac00430121616d8
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '746'
+source-wordcount: '756'
 ht-degree: 4%
 ---
 # Konfigurieren von vordefinierten KI-Mitwirkenden
@@ -70,7 +70,7 @@ Die vollständigen Schritte finden Sie unter [Konfigurieren eines Arbeitsagenten
 
 <div class="preview">
 
-Sie können einen vordefinierten KI-Mitwirkenden über die Seite **Mitwirkenden hinzufügen** aktivieren. Klicken Sie unter **Native Adobe-Mitwirkende** auf den Mitwirkenden, den Sie konfigurieren möchten, z. B. **Validierungsverantwortliche anfordern** oder **CX Coworker**. Einige vorgefertigte Mitwirkende sind unter **Einsatzbereit** aufgeführt, wo Sie sie mit einem Umschalter aktivieren können.
+Sie können einen vordefinierten KI-Mitwirkenden über die Seite **Mitwirkenden hinzufügen** aktivieren. Klicken Sie unter **Native Adobe-Mitwirkende** auf den Mitwirkenden, den Sie konfigurieren möchten, z. B. **Validierungsverantwortliche anfordern** oder **CX Enterprise Coworker**. Einige vorgefertigte Mitwirkende sind unter **Einsatzbereit** aufgeführt, wo Sie sie mit einem Umschalter aktivieren können.
 
 Die Schritte für die Bereiche Details und Trigger finden Sie unter [Konfigurieren eines Mitarbeiters in der Vorschau-Umgebung](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment).
 
@@ -82,13 +82,13 @@ Nachdem der Mitarbeiter konfiguriert wurde, können Benutzer ihn Aufgaben oder P
 
 ### CX Enterprise Coworker {#cx-enterprise-coworker}
 
-Ein CX Enterprise Coworker-Agent, der von Adobe Agent Orchestrator unterstützt wird.
+Verwendet Adobe CX Enterprise Coworker, um Arbeitsaufträge zu erfüllen.
 
 Weitere Informationen finden Sie unter [Übersicht über CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 
 ### Reviewer anfordern {#request-reviewer}
 
-Der Anforderungs-Reviewer prüft die Details, benutzerdefinierten Formulare und Anhänge von Anforderungen auf fehlende, unklare oder inkonsistente Informationen. Es veröffentlicht Feedback oder nimmt Änderungen mit Genehmigung des Benutzers vor.
+Der Anforderungs-Reviewer prüft die Details, benutzerdefinierten Formulare und Anlagen von Anforderungen auf fehlende oder inkonsistente Informationen. Es veröffentlicht Feedback oder nimmt Änderungen mit Genehmigung des Benutzers vor.
 
 Weitere Informationen finden Sie unter [Validierungsverantwortliche anfordern](/help/quicksilver/ai-in-workfront/ai-collaborators/request-reviewer.md).
 
@@ -113,7 +113,7 @@ Die folgenden KI-Mitwirkenden sind einsatzbereit. Aktivieren Sie auf der Seite *
 
 ### Kontextzusammenfassung {#context-summarizer}
 
-Der Kontextzusammenfasser fasst eine Kampagne zusammen und veröffentlicht die Zusammenfassung als Aktualisierung zu den zugehörigen Projekten. Es fließen kurze Informationen nach unten, sodass der Kontext nicht verstreut wird. Dies hilft Kampagnen- und Projekt-Managern, das Projekt-Team auf dem neuesten Stand zu halten, ohne Berichte zu schreiben.
+Der Kontextzusammenfasser fasst Änderungen an einem Workfront-Planungsdatensatz zusammen und sendet die Zusammenfassung an die verbundenen Projekte dieses Datensatzes. Es fließen kurze Informationen nach unten, sodass der Kontext nicht verstreut wird. Dadurch können Datensatzmanager und Projektmanager das Projektteam auf dem neuesten Stand halten, ohne Berichte zu erstellen.
 
 Anforderungen: Ein Workfront-Projekt und ein Workfront Planning-Projekt müssen mit einem Planning-Datensatz verbunden sein. Die Ausführung des Kontextzusammenfassers muss ausgelöst werden.
 
@@ -121,7 +121,7 @@ Weitere Informationen finden Sie unter [Kontextzusammenfassung](/help/quicksilve
 
 ### Produktionsspezialist bzw. -spezialistin {#production-specialist}
 
-Der Produktionsspezialist erstellt Bilder in jeder gewünschten Größe, sodass Designer die Größe nicht manuell ändern müssen. Dabei werden Versionen in der Größe in den Aufgabenlisten erstellt.
+Der Produktionsspezialist erstellt Bilder in jeder gewünschten Größe, sodass Designer die Größe nicht manuell ändern müssen. Die Größe der hochgeladenen Bilder wird den Spezifikationen in der Beschreibung der Aufgabe angepasst.
 
 Anforderung: Benutzer müssen den Produktionsspezialisten einer Aufgabe oder einem Problem zuweisen.
 
@@ -129,7 +129,7 @@ Weitere Informationen finden Sie unter [Produktionsspezialist](/help/quicksilver
 
 ### Versionsvergleich {#version-comparer}
 
-Der Versionsvergleich vergleicht zwei Versionen eines Dokuments, damit Projektteams Inhalte schneller verschieben können, anstatt Unterschiede von Hand zu erkennen. Er kommentiert mit einer kurzen Zusammenfassung dessen, was sich geändert hat.
+Der Versionsvergleich vergleicht zwei Versionen eines Dokuments, damit Projektteams Inhalte schneller verschieben können, anstatt Unterschiede von Hand zu erkennen. Er vergleicht die neueste Dokumentversion mit der vorherigen Version und kommentiert sie mit einer Zusammenfassung der Änderungen.
 
 Anforderung: Das Dokument muss mehr als eine Version aufweisen.
 
@@ -137,7 +137,7 @@ Weitere Informationen finden Sie unter [Versionsvergleich](/help/quicksilver/ai-
 
 ### Metadaten-Manager {#metadata-manager}
 
-Der Metadaten-Manager hilft Marketing-Teams beim Suchen, Markieren und Beschriften von Dokumenten während der Arbeit und nicht erst später im Prozess. Es werden durchsuchbare Bildmetadaten und -fragen vorgeschlagen, bevor sie angewendet werden.
+Der Metadaten-Manager hilft Marketing-Teams beim Suchen, Markieren und Beschriften von Dokumenten während der Arbeit und nicht erst später im Prozess. Er schlägt durchsuchbare Bildmetadaten vor und wendet sie dann nach der Benutzergenehmigung an.
 
 Anforderung: Der Metadaten-Manager ist verfügbar, wenn Sie ein Dokument hochladen. Benutzende müssen Trigger von der Symbolleiste aus erzeugen.
 
