@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 4ba3c56fa21597952e3b9a13afa373e51b659772
 workflow-type: tm+mt
-source-wordcount: '504'
+source-wordcount: '506'
 ht-degree: 10%
 ---
 # Genehmigungsvorlagen verwalten
@@ -37,7 +37,7 @@ Nachdem Sie eine Validierungsvorlage erstellt haben, können Sie sie bearbeiten,
 
 >[!IMPORTANT]
 >
->Der Inhalt dieses Artikels bezieht sich auf aktualisierte Dokumentgenehmigungsfunktionen, die nur für bestimmte Konten verfügbar sind. Informationen zu standardmäßigen Genehmigungsprozessen finden Sie in den Artikeln, die unter [Arbeitsgenehmigungen“ aufgeführt &#x200B;](/help/quicksilver/review-and-approve-work/manage-approvals/manage-approvals.md).
+>Der Inhalt dieses Artikels bezieht sich auf aktualisierte Dokumentgenehmigungsfunktionen, die nur für bestimmte Konten verfügbar sind. Informationen zu standardmäßigen Genehmigungsprozessen finden Sie in den Artikeln, die unter [Arbeitsgenehmigungen](/help/quicksilver/review-and-approve-work/manage-approvals/manage-approvals.md) aufgeführt sind.
 
 ## Zugriffsanforderungen
 
@@ -69,8 +69,8 @@ Weitere Details zu den Informationen in dieser Tabelle finden Sie unter [Zugriff
 
 So bearbeiten Sie eine Vorlage:
 
-1. Klicken Sie im linken Bereich auf **Überprüfen und**) > **Genehmigungsvorlagen**.
-1. Aktivieren Sie das Kontrollkästchen neben der Vorlage, die Sie bearbeiten möchten. Unten auf der Seite wird eine Leiste angezeigt.
+1. Klicken Sie im linken Bedienfeld auf **Überprüfen und genehmigen** > **Genehmigungsvorlagen**.
+1. Aktivieren Sie das Kontrollkästchen neben der Vorlage, die Sie bearbeiten möchten, in Select. Unten auf der Seite wird eine Leiste angezeigt.
 1. Klicken Sie in der Leiste auf **Bearbeiten**.
 1. Aktualisieren Sie die Vorlage nach Bedarf.
 1. Klicken Sie auf **Speichern**.
@@ -79,13 +79,13 @@ Sie können die von Ihnen erstellten Vorlagen bearbeiten. Systemadministratoren 
 
 ## Freigeben einer Vorlage
 
-Standardmäßig ist eine Vorlage nur für Sie als Ersteller sichtbar. Sie können sie für bestimmte Benutzer oder für alle Personen in Ihrer Organisation freigeben, damit diese sie bei der Anforderung einer Genehmigung anzeigen und verwenden können.
+Standardmäßig ist eine Vorlage nur für Sie als Ersteller sichtbar. Sie können sie für bestimmte Benutzer oder für alle Personen in Ihrer Organisation freigeben, damit diese sie anzeigen, bearbeiten und verwenden können, wenn sie eine Genehmigung anfordern.
 
 Freigeben einer Vorlage:
 
-1. Klicken Sie im linken Bereich auf **Überprüfen und**) > **Genehmigungsvorlagen**.
-1. Aktivieren Sie das Kontrollkästchen neben der Vorlage, die Sie freigeben möchten. Unten auf der Seite wird eine Leiste angezeigt.
-1. Klicken Sie in der Leiste auf &quot;**&quot;**. Das **Freigabegenehmigungsvorlage** wird geöffnet.
+1. Klicken Sie im linken Bedienfeld auf **Überprüfen und genehmigen** > **Genehmigungsvorlagen**.
+1. Aktivieren Sie das Kontrollkästchen neben der Vorlage, die Sie freigeben möchten, in Select. Unten auf der Seite wird eine Leiste angezeigt.
+1. Klicken Sie in der Leiste auf **Freigeben**. Das Dialogfeld **Freigabegenehmigungsvorlage** wird geöffnet.
 1. Klicken Sie auf die Dropdown-Liste Freigabe und wählen Sie dann eine der folgenden Optionen:
 
    <table>
@@ -95,11 +95,11 @@ Freigeben einer Vorlage:
    </tr>
    <tr>
    <td><strong>Nur eingeladene Personen haben Zugriff</strong></td>
-   <td>Nur Sie und die von Ihnen hinzugefügten Benutzer können die Vorlage anzeigen und verwenden. Dies ist der Standard für neue Vorlagen.</td>
+   <td>Nur Sie und die von Ihnen hinzugefügten Benutzer können die Vorlage anzeigen, bearbeiten und verwenden. Dies ist der Standard für neue Vorlagen.</td>
    </tr>
    </table>
 
-1. Wenn Sie **Nur eingeladene Personen können zugreifen** unter **Zugriff auf Genehmigungsvorlage erteilen** ausgewählt haben, verwenden Sie das Feld **Nach Personen suchen**, um die Benutzer hinzuzufügen, denen Sie Zugriff erteilen möchten.
+1. Wenn Sie **Nur eingeladene Personen können zugreifen**, geben Sie unter **Genehmigungsvorlage Zugriff auf**, das Feld **Nach Personen suchen**, um die Benutzer hinzuzufügen, denen Sie Zugriff gewähren möchten.
 1. Klicken Sie auf **Freigabe**.
 
 Die Spalte **Freigegeben für** in der Liste der Genehmigungsvorlagen zeigt an, wer Zugriff auf jede Vorlage hat. Sie werden immer als Ersteller der Vorlage aufgeführt und können nicht entfernt werden.
@@ -110,8 +110,8 @@ Sie können eine von Ihnen erstellte Vorlage löschen. Systemadministratoren kö
 
 Löschen einer oder mehrerer Vorlagen:
 
-1. Klicken Sie im linken Bereich auf **Überprüfen und**) > **Genehmigungsvorlagen**.
-1. Aktivieren Sie das Kontrollkästchen neben einer oder mehreren Vorlagen.
+1. Klicken Sie im linken Bedienfeld auf **Überprüfen und genehmigen** > **Genehmigungsvorlagen**.
+1. Aktivieren Sie das Kontrollkästchen neben einer oder mehreren Vorlagen in Select.
 1. Klicken Sie in der Leiste unten auf der Seite auf **Löschen** und bestätigen Sie dann den Löschvorgang.
 
 >[!WARNING]
