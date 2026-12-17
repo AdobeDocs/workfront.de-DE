@@ -18,9 +18,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: f826fcc29be7293fe13b40d8e55e2d412341b615
+source-git-commit: 794654629c4ae17208182ce05ff7a1211bf9ec64
 workflow-type: tm+mt
-source-wordcount: '2386'
+source-wordcount: '2414'
 ht-degree: 1%
 ---
 
@@ -28,9 +28,9 @@ ht-degree: 1%
 
 <!--add to TOC and miniTOC-->
 
-<span class="preview">Die Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Es ist nur im Rahmen des Programms **Ideation Space Beta** verfügbar. </span>
+<span class="preview">Die Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Sie ist nur im Rahmen des Programms **Ideation Space Beta** verfügbar. </span>
 
-<span class="preview">Weitere Informationen finden Sie unter [Erste Schritte mit Ideationsplatzierungen für Adobe Workfront Planning](/help/quicksilver/planning/ideation/get-started-with-planning-ideation.md).</span>
+<span class="preview">Weitere Informationen finden Sie unter [Erste Schritte mit Ideationsraum für Adobe Workfront Planning](/help/quicksilver/planning/ideation/get-started-with-planning-ideation.md).</span>
 
 
 >[!IMPORTANT]
@@ -177,19 +177,19 @@ Sie können Briefs erstellen, um Planungsdatensätze zu erstellen oder zu bearbe
 
 1. Melden Sie sich bei Workfront mit Planning an, wo der -Mitarbeiter aktiviert wurde, und führen Sie einen der folgenden Schritte aus, um den Ideationsbereich zum ersten Mal zu öffnen und Briefs zu erstellen:
 
-   * Navigieren Sie zum **Hauptmenü** ![Hauptmenü](assets/main-menu-lines.png) und klicken Sie auf **Ideationsraum**
+   * Wechseln Sie zum **Hauptmenü** ![Hauptmenü](assets/main-menu-lines.png) > klicken Sie auf **Ideationsraum**
 
-     Der Bereich **Ideationsraum Home** wird geöffnet.
+     Der Hauptbereich **Ideationsraum** wird geöffnet.
 
      ![Ideenraum im Hauptmenü](assets/ideation-space-area-icon-in-main-menu.png)
 
-   * Wechseln Sie zu **Hauptmenü** ![Hauptmenü](assets/main-menu-lines.png) > **Planung** > klicken Sie auf einen Arbeitsbereich > klicken Sie auf einen Datensatztyp > klicken Sie auf **Neuer Datensatz** > klicken Sie auf **Ideationsbereich starten**
+   * Wechseln Sie zum **Hauptmenü** ![Hauptmenü](assets/main-menu-lines.png) > **Planung** > Klicken Sie auf einen Arbeitsbereich > Klicken Sie auf einen Datensatztyp > Klicken Sie auf **Neuen Datensatz** > Klicken Sie auf **Ideationsbereich starten**
 
      Eine neue Arbeitsfläche, die sofort mit einem neuen Datensatz verbunden ist, wird geöffnet.
 
-     ![Ideenraum in neuem Rekord](assets/ideation-space-in-planning-new-record.png)
+     ![Ideenraum in neuem Datensatz](assets/ideation-space-in-planning-new-record.png)
 
-   * Gehen Sie zu **Hauptmenü** ![Hauptmenü](assets/main-menu-lines.png) > **Planung** > klicken Sie auf einen Arbeitsbereich > klicken Sie auf einen Datensatztyp > klicken Sie auf einen vorhandenen Datensatz > klicken Sie auf **Öffnen Sie im Ideationsbereich**
+   * Wechseln Sie zum **Hauptmenü** ![Hauptmenü](assets/main-menu-lines.png) > **Planung** > Klicken Sie auf einen Arbeitsbereich > Klicken Sie auf einen Datensatztyp > Klicken Sie auf einen vorhandenen Datensatz > Klicken Sie auf **In Ideation Space öffnen**
 
      Die mit dem ausgewählten Datensatz verbundene Arbeitsfläche wird geöffnet.
 
@@ -208,34 +208,38 @@ Sie können Briefs erstellen, um Planungsdatensätze zu erstellen oder zu bearbe
      >* Wenn Sie sie über das Hauptmenü von Workfront starten, enthält die Zusammenfassung Felder und Informationen aus den Dateien, die Sie auf die Arbeitsfläche hochladen.
 
 1. Lesen Sie die Beta-Vereinbarung und klicken Sie auf **Zustimmen**. Sie müssen die Vereinbarung unterzeichnen, um Ideation Space zu nutzen.
-1. (Bedingt) Wenn Sie Ideation Space über das **Hauptmenü** aufgerufen haben und den Bereich **Ideation Space Home** geöffnet haben, führen Sie einen der folgenden Schritte aus, um eine Ideation-Arbeitsfläche zu öffnen:
+1. (Bedingt) Wenn Sie Ideationsraum über das **Hauptmenü** aufgerufen haben, führen Sie einen der folgenden Schritte aus, um eine Ideationsfläche zu öffnen:
 
-   * Klicken Sie auf eine kürzlich geöffnete Arbeitsfläche oben auf der Seite, um sie zu öffnen
-   * Klicken Sie **Neue Arbeitsfläche starten**, um eine neue Arbeitsfläche zu öffnen und mit der Erstellung einer Ideenbeschreibung zu beginnen
+   * Klicken Sie auf eine kürzlich geöffnete Arbeitsfläche.
+   * Klicken Sie auf **Neue Arbeitsfläche erstellen**, um eine neue Arbeitsfläche zu öffnen und mit der Erstellung einer Ideenbeschreibung zu beginnen.
 
      Die Arbeitsfläche „Ideationsraum“ wird geöffnet und die neue Idee wird nach dem folgenden Format automatisch benannt:
 
      `Untitled ideation - Month date, year at time`
 
-     ![Leere Ideenleinwand mit minimiertem Brief und Kollege](assets/empty-ideation-space-with-brief-minimized.png)
-   * Suchen Sie vorhandene Arbeitsflächen in der oberen rechten Ecke der Liste **Alle Arbeitsflächen** und klicken Sie dann darauf, wenn sie in der Liste angezeigt wird
+     ![Leere Ideenarbeitsfläche mit minimiertem Brief und Kollegen](assets/empty-ideation-space-with-brief-minimized.png)
+   * Suchen Sie vorhandene Arbeitsflächen in der oberen rechten Ecke der Liste **Alle Arbeitsflächen** und klicken Sie darauf, wenn sie in der Liste angezeigt wird
 
-     ![Ideationsraum-Startbereich](assets/ideation-space-home-area.png)
+     ![Startseite für den Ideenraum](assets/ideation-space-home-area.png)
 
      >[!TIP]
      >
      >Nicht alle Arbeitsflächen im Ideationsraum-Startbereich sind mit Planungsunterlagen verbunden.
 
-1. (Optional) Führen Sie im Bereich **Alle**&quot; einen der folgenden Schritte aus:
+1. (Optional) Führen Sie im Bereich **Alle Arbeitsflächen** einen der folgenden Schritte aus:
 
-   * Klicken Sie **Aktualisieren** ![Aktualisieren-Symbol](assets/refresh-icon.png), um die Liste aller verfügbaren Arbeitsflächen zu verlängern.
-   * Klicken Sie auf **Kartensymbol** ![Kartensymbol](assets/card-icon.png), um verfügbare Arbeitsflächen als Karten anzuzeigen.
-   * Klicken Sie auf **list icon** ![list icon](assets/list-icon.png), um die verfügbaren Arbeitsflächen in einer Listenansicht anzuzeigen.
-1. (Optional) Klicken Sie auf einer geöffneten Arbeitsfläche auf das Symbol **Startseite** ![Ideation Space Home-Symbol](assets/ideation-space-home-icon.png) im linken oberen Bereich des Bildschirms, um zum Bereich **Ideation Space Home** zurückzukehren.
+   * Klicken Sie auf das Symbol **Filter**![Filtersymbol](assets/filter-icon.png), um einen Filter auf die Liste der Arbeitsflächen anzuwenden. Sie können nach den folgenden Kriterien filtern:
+
+     * Datensatztypen, die mit einer Ideenraum-Arbeitsfläche verbunden sind
+     * Datum der letzten Änderung oder Erstellung für die letzte Änderung oder Erstellung der Arbeitsfläche.
+   * Klicken Sie auf **Aktualisieren** ![Aktualisierungssymbol](assets/refresh-icon.png), um die Liste aller verfügbaren Arbeitsflächen zu verlängern.
+   * Klicken Sie auf das **Kartensymbol** ![Kartensymbol](assets/card-icon.png), um die verfügbaren Arbeitsflächen als Karten anzuzeigen.
+   * Klicken Sie auf das **Listen-Symbol** ![Listen-Symbol](assets/list-icon.png), um die verfügbaren Arbeitsflächen in einer Listenansicht anzuzeigen.
+1. (Optional) Klicken Sie auf einer geöffneten Arbeitsfläche auf das Symbol **Startseite** ![Ideation Space Startsymbol](assets/ideation-space-home-icon.png) im linken oberen Bereich des Bildschirms, um zum Hauptbereich **Ideation Space** zurückzukehren.
 
    >[!TIP]
    >
-   >Das Startsymbol für Ideationsräume ![Startseite für Ideationsräume](assets/ideation-space-home-icon.png) ist auf jeder Arbeitsfläche verfügbar, selbst wenn Sie es über Workfront Planning geöffnet haben.
+   >Das Ideation Space Home-Symbol ![Ideation Space Home-Symbol](assets/ideation-space-home-icon.png) ist auf jeder Arbeitsfläche verfügbar, selbst wenn Sie es über Workfront Planning geöffnet haben.
 
 1. (Empfohlen) Klicken Sie auf den Namen der Idee, um den Namen zu ändern, wenn Sie sie zum ersten Mal geöffnet haben.
 
@@ -244,21 +248,21 @@ Sie können Briefs erstellen, um Planungsdatensätze zu erstellen oder zu bearbe
 1. Verwenden Sie die Eingabeaufforderung des Mitarbeiters, um die Art der Zusammenfassung zu beschreiben, die Sie erstellen möchten.
 
    Geben Sie zum Beispiel „Erstellen Sie eine Kampagne „Zurück zur Schule“ für Schüler der Klasse K-12, die durch den Monat August läuft, für Eltern und Lehrer in den USA ein“.  Um die Zusammenfassung so vollständig wie möglich zu gestalten, geben Sie so viele Informationen an, wie Sie für welche Art von Kampagne verfügbar haben, den Zeitplan, die Stakeholder, Validierungs-Checkpoints und andere Details.
-1. (Optional) Klicken Sie auf das Symbol **+** im Eingabeaufforderungsfeld „Mitarbeiter“ und fügen Sie Informationen wie folgt hinzu:
+1. (Optional) Klicken Sie auf das Symbol **+** im Feld „Coworker prompt“ und fügen Sie Informationen wie folgt hinzu:
 
-   * **Befehle**: Verwenden Sie einen Befehl aus der Liste, um einen Kollegen zur Eingabe von Inhalten aufzufordern.
+   * **Befehle**: Verwenden Sie einen Befehl aus der Liste, um einen Kollegen nach Inhalten zu fragen.
    * **Datei anhängen**: Hängen Sie eine Datei an das Eingabeaufforderungsfeld an, um sie oder ihre Informationen zur Ideenarbeitsfläche hinzuzufügen. Sie müssen Ihren Kollegen bitten, Karten basierend auf der Datei zu erstellen, um die Karten später an den Brief zu senden.
-   * **Objekt referenzieren**: Wählen Sie ein Objekt aus der Liste aus, um in Ihrer Idee darauf zu verweisen. Das Objekt muss in Workfront vorhanden sein.
+   * **Objekt referenzieren**: Select ein Objekt aus der Liste, um in Ihrer Idee darauf zu verweisen. Das Objekt muss in Workfront vorhanden sein.
 
-1. Klicken Sie auf die Eingabetaste.
+1. Drücken Sie die Eingabetaste.
 
-1. Beantworten Sie die Fragen von einem Kollegen, um die Idee fortzusetzen, und klicken Sie dann auf **Senden**
+1. Beantworten Sie die Fragen des Kollegen, um die Idee fortzusetzen, und klicken Sie dann auf **Senden**
 
    ODER
 
-   Klicken Sie **Umfrage überspringen**, um weitere Fragen zu überspringen.
+   Klicken Sie auf **Fragebogen überspringen**, um zusätzliche Fragen zu überspringen.
 
-1. (Bedingt) Wenn ein Mitarbeiter anbietet, Karten für die Idee zu erstellen, antworten Sie **Ja**.
+1. (Bedingt) Wenn ein Mitarbeiter anbietet, Karten für die Idee zu erstellen, antworte **Ja**.
 
    Karten werden der Ideenarbeitsfläche hinzugefügt, und Sie können die Quellen für jede Karte anzeigen und entscheiden, welche Karte zu Ihrem Briefing hinzugefügt werden soll.
 
@@ -266,18 +270,18 @@ Sie können Briefs erstellen, um Planungsdatensätze zu erstellen oder zu bearbe
    >
    >Sie können Dateien nicht direkt zur Zusammenfassung hinzufügen. Sie müssen die Dateiinformationen zuerst auf die Karten übertragen, die Sie an den Brief senden können.
 
-1. (Optional) Klicken Sie auf **Chats**-Symbol ![Chats-Symbol](assets/chats-icon-coworker.png) in der oberen rechten Ecke des Bedienfelds „Mitarbeiter“ und klicken Sie dann auf **Neuer Chat**, um eine neue Eingabeaufforderung zu öffnen, oder klicken Sie auf einen der vorherigen Chats in der Liste, um zu einem älteren Chat zurückzukehren.
+1. (Optional) Klicken Sie auf das Symbol **Chats** ![Chats-Symbol](assets/chats-icon-coworker.png) in der oberen rechten Ecke des Bedienfelds „Mitarbeiter“ und dann auf **Neuer Chat**, um eine neue Eingabeaufforderung zu öffnen, oder klicken Sie auf einen der vorherigen Chats in der Liste, um zu einem älteren Chat zurückzukehren.
 
    Weitere Informationen zu Chats finden Sie unter [Verwalten Ihrer Chats](https://experienceleague.adobe.com/de/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#manage-your-chats) in der Dokumentation zu Adobe CX Enterprise Coworker.
 
-1. Klicken Sie auf das **Suchen**-Symbol ![Suchen](assets/search-icon.png), um auf der Ideenarbeitsfläche nach Elementen zu suchen, und klicken Sie dann, wenn es in der Liste angezeigt wird, um dorthin zu navigieren.
+1. Klicken Sie auf das **Suchen**-Symbol ![Suchen](assets/search-icon.png), um auf der Ideenarbeitsfläche nach Elementen zu suchen, und klicken Sie dann auf die in der Liste angezeigte Seite, um dorthin zu navigieren.
 
-1. (Optional) Klicken Sie **Quellen** am unteren Rand jeder Karte, um zu verstehen, wo die Informationen erfasst wurden.
+1. (Optional) Klicken Sie unten auf jeder Karte auf **Quellen**, um zu verstehen, wo die Informationen erfasst wurden.
 
    Informationen können entweder aus Workfront Planning oder dem Web importiert werden.
 
-   Sie können auch auf das **Quellen**-Symbol ![Quellen-Symbol](assets/sources-icon.png) in der rechten oberen Ecke des Bereichs klicken, um eine Liste der Quellen für alle Karten im Bereich anzuzeigen.
-1. (Optional) Klicken Sie **Kommentare** ![Kommentarsymbol](assets/comments-icon.png) in der oberen rechten Ecke der Arbeitsfläche und **@** Taggen Sie die anderen, um innerhalb des Bereichs mit dem Brainstorming zu beginnen.
+   Sie können auch auf das Symbol **Quellen** ![Quellen-Symbol](assets/sources-icon.png) in der oberen rechten Ecke des Bereichs klicken, um eine Liste der Quellen für alle Karten im Bereich anzuzeigen.
+1. (Optional) Klicken Sie auf **Kommentare** ![Kommentarsymbol](assets/comments-icon.png) in der oberen rechten Ecke der Arbeitsfläche und **@** markieren Sie andere, um innerhalb des Bereichs mit dem Brainstorming zu beginnen.
 
    Benutzer erhalten eine E-Mail-Benachrichtigung über das Tag.
 
@@ -285,7 +289,7 @@ Sie können Briefs erstellen, um Planungsdatensätze zu erstellen oder zu bearbe
    >
    >Sie können Kommentare für eine Karte oder eine Gruppe von Karten hinzufügen.
 
-1. (Optional) Klicken Sie auf **Filter**-Symbol ![Filtersymbol](assets/filter-comments-icon.png) innerhalb der Kommentarkarte, um Kommentare nach folgenden Kriterien zu filtern:
+1. (Optional) Klicken Sie auf das **Filter**-Symbol ![Filtersymbol](assets/filter-comments-icon.png) in der Kommentarkarte, um Kommentare nach folgenden Kriterien zu filtern:
 
 
    * Prüfer
@@ -299,15 +303,15 @@ Sie können Briefs erstellen, um Planungsdatensätze zu erstellen oder zu bearbe
 
    Beispielsweise werden Zeitleisten zu Datumsfeldern und Beschreibungen zu Absatzfeldern hinzugefügt.
 
-1. (Bedingt) Klicken Sie auf eine Karte und dann auf **KI bitten an …**, um Ideen für den nächsten Schritt zu erhalten, bevor Sie die Informationen zur Zusammenfassung hinzufügen. Die Antworten werden im Kontext der Informationen der einzelnen Karten angezeigt.
-1. Klicken Sie auf **Dokumente hinzufügen**-Symbol ![Dokumente hinzufügen](assets/add-documents-in-ideation-space.png) in der linken oberen Ecke der Ideenarbeitsfläche, um Dokumente in den Bereich hochzuladen. Sie können neue Dokumente oder Dokumente hinzufügen, die Sie bereits zu dem zuvor eingefügten Bereich hinzugefügt haben.
+1. (Bedingt) Klicken Sie auf eine Karte und dann auf **Bitten Sie KI um …**, um Ideen für den nächsten Schritt zu erhalten, bevor Sie die Informationen zur Zusammenfassung hinzufügen. Die Antworten werden im Kontext der Informationen der einzelnen Karten angezeigt.
+1. Klicken Sie auf das Symbol **Dokumente hinzufügen** ![Symbol zum Hinzufügen von Dokumenten](assets/add-documents-in-ideation-space.png) in der linken oberen Ecke der Ideenarbeitsfläche, um Dokumente in den Bereich hochzuladen. Sie können neue Dokumente oder Dokumente hinzufügen, die Sie bereits zu dem zuvor eingefügten Bereich hinzugefügt haben.
 
    >[!TIP]
    >
    >Die Einstellung Dokumente muss aktiviert sein, damit auf Dokumente zugegriffen und sie in den Bereich hochgeladen werden können.
-   >Weitere Informationen finden Sie im Abschnitt [Konfigurieren der Arbeitsfläche &#x200B;](#configure-the-ideation-space-canvas) Ideationsraum“ in diesem Artikel.
+   >Weitere Informationen finden Sie im Abschnitt [Konfigurieren der Arbeitsfläche für Ideationsräume](#configure-the-ideation-space-canvas) in diesem Artikel.
    > 
-1. Klicken Sie auf das Symbol **Workfront Connected Planning-Datensätze hinzufügen** ![Workfront Connected Planning-Datensätze hinzufügen](assets/add-from-wf-planning-on-ideations-space.png) und wählen Sie einen verbundenen Datensatztyp und dann einen Datensatz aus jedem Typ aus, um die Informationen dieses Datensatztyps zum ausgewählten Datensatztyp hinzuzufügen.
+1. Klicken Sie auf das Symbol **Workfront Connected Planning-Datensätze hinzufügen**![Workfront Connected Planning-Datensätze hinzufügen](assets/add-from-wf-planning-on-ideations-space.png) und wählen Sie einen verbundenen Datensatztyp und dann einen Datensatz aus jedem Typ aus, um die Informationen dieses Datensatztyps zum ausgewählten Datensatztyp hinzuzufügen.
 
    Es wird eine Karte für den Datensatz erstellt, den Sie der Platzierung hinzufügen möchten. Der Datensatztyp wird in der oberen linken Ecke der Datensatzkarte angezeigt.
 
@@ -319,23 +323,23 @@ Sie können Briefs erstellen, um Planungsdatensätze zu erstellen oder zu bearbe
    >
    >   Wenn Sie beispielsweise eine Kampagne erstellen möchten, die vorhandene Datensatztypen nutzen muss, fügen Sie diese Datensätze zu Ihrer Arbeitsfläche hinzu.
 
-1. (Optional) Klicken Sie auf das **Mehr** Menü ![Mehr](assets/more-menu.png) auf der verbundenen Datensatzkarte und klicken Sie auf **In Workfront anzeigen**.
+1. (Optional) Klicken Sie auf das Menü **Mehr** ![Mehr](assets/more-menu.png) auf der verbundenen Eintragskarte und klicken Sie auf **In Workfront anzeigen**.
 
    Die Detailseite des Datensatzes wird in Workfront Planning auf einer anderen Browser-Registerkarte geöffnet.
-1. (Optional) Wählen Sie den Ideenrahmen oder eine Karte aus, klicken Sie auf das Symbol **Löschen** und klicken Sie dann zur Bestätigung auf **Löschen**. Die Karte wird aus der Arbeitsfläche „Ideationsraum“ entfernt.
+1. (Optional) Klicken Sie in Select auf den Ideenrahmen oder eine Karte, auf das Symbol **Löschen** und dann zur Bestätigung auf **Löschen**. Die Karte wird aus der Arbeitsfläche „Ideationsraum“ entfernt.
 
    Wenn Sie Karten löschen, die einem gespeicherten Dokument oder Datensatz entsprechen, werden die Elemente aus der Arbeitsfläche entfernt, bleiben jedoch in ihren jeweiligen Anwendungen.
 
-1. (Optional) Verwenden Sie das **Mitarbeiter fragen** in der rechten unteren Ecke jederzeit, um Ihre Idee zu verfeinern.
+1. (Optional) Verwenden Sie das Kästchen **Mitarbeiter um etwas bitten** in der rechten unteren Ecke jederzeit, um Ihre Idee zu verfeinern.
 
-   Geben Sie beispielsweise `regenerate` für eine bestimmte Karte ein, damit KI diese Karte unter Verwendung des aktualisierten Kontexts wiederholen kann. Der Ideenraum führt seine logischen Schritte (Suchen, Synthetisieren, Zitieren) erneut aus und aktualisiert die betroffenen Karten.
+   Geben Sie beispielsweise `regenerate` für eine bestimmte Karte ein, damit die KI diese Karte unter Verwendung des aktualisierten Kontexts wiederholen kann. Der Ideenraum führt seine logischen Schritte (Suchen, Synthetisieren, Zitieren) erneut aus und aktualisiert die betroffenen Karten.
 
 1. (Optional) Klicken Sie auf einen der lilafarbenen Connectoren aus beliebigen Ideenkartensätzen und klicken Sie dann auf das Symbol **Vollständige Eingabeaufforderung kopieren**, um die Eingabeaufforderung, die die Karte generiert hat, in die Zwischenablage zu kopieren, und fügen Sie sie dann in das Feld „Eingabeaufforderung für Mitarbeiter“ ein.
 
-   ![In Eingabeaufforderungsleiste kopieren](assets/copy-to-prompt-bar-icon-highlighted.png)
+   ![Symbol „In Eingabeaufforderungsleiste kopieren“](assets/copy-to-prompt-bar-icon-highlighted.png)
 
-1. (Optional) Klicken Sie auf die **Rückgängig** oder **Wiederholen**-Symbole ![Rückgängig und Wiederholen](assets/undo-redo-icons.png) oben auf der Arbeitsfläche, um eine Aktion abzubrechen oder rückgängig zu machen.
-1. Zoomen Sie heran, um das vollständige Bild zu sehen: Ihr ursprüngliches Kampagnenziel, alle KI-generierten Konzeptkarten mit Zitaten, zusätzliche Dokumente, die echten Workfront-Planungsdatensätze, die Sie eingezogen haben (Produkte, Personas usw.). Die **Brief** Zusammenfassungskarte in der linken unteren Ecke zieht alles zusammen.
+1. (Optional) Klicken Sie auf die **Symbole zum Rückgängigmachen** oder **Wiederholen** ![Symbole zum Rückgängigmachen und Wiederholen](assets/undo-redo-icons.png) oben auf der Arbeitsfläche, um eine Aktion abzubrechen oder rückgängig zu machen.
+1. Zoomen Sie heran, um das vollständige Bild zu sehen: Ihr ursprüngliches Kampagnenziel, alle KI-generierten Konzeptkarten mit Zitaten, zusätzliche Dokumente, die echten Workfront-Planungsdatensätze, die Sie eingezogen haben (Produkte, Personas usw.). Die Zusammenfassungskarte **Brief** in der linken unteren Ecke zieht alles zusammen.
 
 1. Klicken Sie auf das Bild für die Kurzvorschau in der linken unteren Ecke, prüfen Sie die Kurzvorschau und klicken Sie dann auf eine der folgenden Optionen:
 
@@ -348,12 +352,12 @@ Sie können Briefs erstellen, um Planungsdatensätze zu erstellen oder zu bearbe
 
    >[!TIP]
    >
-   >**In Workfront Planning exportieren** ist abgeblendet, wenn Sie über das Hauptmenü auf den Ideationsbereich zugreifen und die Zusammenfassung nicht mit einem Planungsdatensatz verbunden ist.
+   >**Der Export in Workfront Planning** ist abgeblendet, wenn Sie über das Hauptmenü auf den Ideationsbereich zugreifen, und die Zusammenfassung ist nicht mit einem Planungsdatensatz verbunden.
 
    Damit ist die Erstellung des Datensatzes oder der Datei mit den Zusatzinformationen abgeschlossen. Wenn Sie von einem vorhandenen Datensatz aus beginnen, werden die Informationen aus der Zusammenfassung zum Datensatz hinzugefügt. Wenn Sie mit einem neuen Datensatz beginnen, wird der Datensatz mit den Informationen in der Zusammenfassung erstellt.
 
-   Weitere Informationen zur Aktualisierung von Planungsdatensätzen mithilfe von Briefs finden Sie im Abschnitt „Überlegungen zur Verwendung des Ideationsraums zur Erstellung von Datensätzen“ im Artikel [Erstellen von Planungsdatensätzen aus Ideationsraumbeschreibungen](/help/quicksilver/planning/ideation/create-records-in-ideation-space-for-planning.md).
-1. (Optional) Klicken Sie auf **Freigeben**, um die Ideenarbeitsfläche mit anderen zu teilen.
+   Weitere Informationen zum Aktualisieren von Planungsdatensätzen mithilfe von Briefs finden Sie im Abschnitt „Überlegungen zur Verwendung des Ideationsraums für die Erstellung von Datensätzen“ im Artikel [Erstellen von Planungsdatensätzen aus Ideationsraum-Briefs](/help/quicksilver/planning/ideation/create-records-in-ideation-space-for-planning.md).
+1. (Optional) Klicken Sie auf **Freigeben**, um die Ideen-Arbeitsfläche für andere freizugeben.
 
    Weitere Informationen finden Sie unter [Ideen für andere freigeben](/help/quicksilver/planning/ideation/share-the-ideation-space.md).
 
@@ -361,27 +365,27 @@ Sie können Briefs erstellen, um Planungsdatensätze zu erstellen oder zu bearbe
 
 Es gibt Steuerelemente für den Ideationsbereich, mit denen Sie konfigurieren können, was Sie auf dem Bildschirm sehen, und Sie bei der Navigation auf der Arbeitsfläche unterstützen.
 
-1. Klicken Sie auf das **Einstellungen**-Symbol ![Einstellungen](assets/setting-icon.png), um zu steuern, woher KI Informationen abruft, und wählen Sie dann einen der folgenden **Source-Typen**:
+1. Klicken Sie auf das Symbol **Einstellungen** ![Einstellungen](assets/setting-icon.png), um zu steuern, woher KI Informationen abruft, und wählen Sie dann einen der folgenden **Source-Typen** aus:
 
-   * **Dokumente** - Dokumente, die in den ausgewählten Bereich hochgeladen wurden
-   * **Web Search** — externe Web-Forschung
+   * **Dokumente** — Dokumente, die in den ausgewählten Bereich hochgeladen wurden
+   * **Web-Suche** — externe Web-Forschung
    <!--
      **CJA** — Adobe Customer Journey Analytics
     -->
 1. Klicken Sie auf **Speichern**.
 
-1. Klicken Sie auf das **Zoomstufe** Dropdown-Menü links neben dem **Hilfe**-Symbol ![Hilfe-](assets/more-information-icon.png), um eine Option auszuwählen.
+1. Klicken Sie auf das Dropdown-Menü **Zoom-Ebene** links neben dem Symbol **Hilfe** ![Hilfe-Symbol](assets/more-information-icon.png), um eine Option auszuwählen.
 
    Wählen Sie aus den folgenden Optionen:
 
-   * **An Größe zoomen**
-   * **Einzoomen**
+   * **An Fenstergröße anpassen**
+   * **Vergrößern**
    * **Verkleinern**
-   * Zoomen Sie auf **50**, **100**, **150** oder **200%**
+   * Zoom auf **50**, **100**, **150** oder **200%**
    * **Punktraster anzeigen**: Aktivieren Sie die Auswahl, um das Punktraster anzuzeigen.
-   * **Produkttour**: Deaktivieren Sie die Auswahl, um sich von Leitungshinweisen bei der Verwendung von Ideation-Raum abzumelden.
+   * **Produkttour**: Deaktivieren Sie die Auswahl, um sich von Leitungshinweisen abzumelden, während Sie Ideation Space verwenden.
 
-1. Klicken Sie auf **Hilfe**-Symbol ![Hilfe-Symbol](assets/more-information-icon.png), um die Tastaturbefehle anzuzeigen, mit denen Sie auf der Arbeitsfläche navigieren oder einen anderen Zoom-Wert auswählen können:
+1. Klicken Sie auf das **Hilfe**-Symbol ![Hilfe-Symbol](assets/more-information-icon.png), um die Tastaturbefehle anzuzeigen, mit denen Sie auf der Arbeitsfläche navigieren oder einen anderen Zoom-Wert auswählen können:
 
 | Aktion | Tastenkombination |
 | --- | --- |
