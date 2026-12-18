@@ -22,9 +22,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 19e1a78a32429ddba173583bf56af8acc5d72eb0
+source-git-commit: 96f041052606397bfb36b715ee358a66671d74b8
 workflow-type: tm+mt
-source-wordcount: '1073'
+source-wordcount: '1169'
 ht-degree: 0%
 ---
 # Fehlerbehebung in Adobe Cloud Drive
@@ -44,13 +44,13 @@ Informationen zum Arbeiten mit Adobe Cloud Drive finden Sie unter [Verwenden von
 
 * Dateinamen dürfen auf keiner Plattform mehr als 255 Zeichen enthalten.
 * Der vollständige Dateipfad (alle Ordnernamen plus Dateiname) darf 1024 Zeichen nicht überschreiten. Dateien mit Pfaden, die länger als dieses Limit sind, werden in Adobe Cloud Drive nicht angezeigt, selbst wenn sie in der Workfront-Web-Oberfläche sichtbar sind.
-* Wenn bei einer Datei der Fehler **Vollständiger Pfad zu lang** angezeigt wird, kürzen Sie die Ordnernamen oder verringern Sie die Ordnerverschachtelungstiefe, um den Pfad in den Grenzwert zu bringen.
+* Wenn bei einer Datei der Fehler **Vollständiger Pfad zu lang** auftritt, kürzen Sie die Ordnernamen oder verringern Sie die Ordnerverschachtelungstiefe, um den Pfad in den Grenzwert zu bringen.
 
 ### Speicherung
 
 * In Adobe Cloud Drive gespeicherte Dateien verwenden lokal Speicherplatz auf dem Gerät.
 * Reine Cloud-Dateien verwenden keinen lokalen Speicher.
-* Entfernen Sie den Offline-Zugriff für Dateien, die Sie nicht mehr benötigen. Weitere Informationen finden Sie unter [Offline-Zugriff entfernen, um Speicherplatz freizugeben](/help/quicksilver/documents/adobe-cloud-drive/use-adobe-cloud-drive.md#remove-offline-access-to-free-up-space) in [Verwenden von Adobe Cloud Drive](/help/quicksilver/documents/adobe-cloud-drive/use-adobe-cloud-drive.md).
+* Entfernen Sie den Offline-Zugriff für Dateien, die Sie nicht mehr benötigen. Weitere Informationen finden Sie unter [Entfernen des Offline-Zugriffs, um Speicherplatz freizugeben](/help/quicksilver/documents/adobe-cloud-drive/use-adobe-cloud-drive.md#remove-offline-access-to-free-up-space) in [Verwenden von Adobe Cloud Drive](/help/quicksilver/documents/adobe-cloud-drive/use-adobe-cloud-drive.md).
 
 ## Überlegungen zur Leistung
 
@@ -70,7 +70,7 @@ Informationen zum Arbeiten mit Adobe Cloud Drive finden Sie unter [Verwenden von
 
 **Lösungen:**
 
-* Stellen Sie sicher, dass Adobe Cloud Drive installiert ist. Aktivieren Sie **Programme** (Mac) oder **Programme** (Windows).
+* Stellen Sie sicher, dass Adobe Cloud Drive installiert ist. **Programme** (Mac) oder **Programme** (Windows) überprüfen.
 * Starten Sie Adobe Cloud Drive manuell.
 * Wenden Sie sich an Ihren Workfront-Administrator, um zu bestätigen, dass Ihr Unternehmen eine Version von Workfront verwendet, die die Adobe-Cloud-Datenspeicherung unterstützt.
 * Installieren Sie bei Bedarf Adobe Cloud Drive neu. Weitere Informationen finden Sie unter [Installieren von Adobe Cloud Drive](/help/quicksilver/documents/adobe-cloud-drive/install-adobe-cloud-drive.md).
@@ -83,8 +83,24 @@ Informationen zum Arbeiten mit Adobe Cloud Drive finden Sie unter [Verwenden von
 
 **Lösungen:**
 
-* **Mac:** Halten Sie den Befehl und ziehen Sie vorhandene Menüleistensymbole, um sie neu anzuordnen oder zu entfernen, wodurch Platz für das Adobe Cloud Drive-Symbol geschaffen wird.
-* **Windows:** Klicken Sie in der Taskleiste auf den Aufwärtspfeil **ausgeblendete Symbole anzeigen**, um das Adobe Cloud Drive-Symbol zu finden, und ziehen Sie es dann in den sichtbaren Bereich.
+* **Mac:** Halten Sie die Befehlstaste gedrückt und ziehen Sie die vorhandenen Menüleistensymbole, um sie neu anzuordnen oder zu entfernen, wodurch Platz für das Adobe Cloud Drive-Symbol geschaffen wird.
+* **Fenster:** Klicken Sie in der Taskleiste auf den Nach-oben-Pfeil (**Ausgeblendete Symbole anzeigen**), um das Adobe Cloud Drive-Symbol zu finden, und ziehen Sie es dann in den sichtbaren Bereich.
+
+### Adobe Cloud Drive ist in der Suche unter Standorte nicht sichtbar (nur Mac)
+
+**Mögliche Ursachen:**
+
+* **Entfernen aus der Seitenleiste** wurde für Adobe Cloud Drive ausgewählt.
+* **Der Cloud-Speicher** ist in den Seitenleisteneinstellungen des Finders deaktiviert.
+
+**Lösungen:**
+
+1. Öffnen Sie ein **Finder**-Fenster und wählen Sie dann **Finder > Einstellungen…** (oder **Voreinstellungen…** bei älteren macOS-Versionen) in der Menüleiste aus.
+1. Select die Registerkarte **Seitenleiste**.
+1. Aktivieren Sie unter **Standorte** das Kontrollkästchen neben **Cloud-Speicher**.
+1. Wenn **Cloud-Speicher** bereits aktiviert ist, deaktivieren Sie diese Option, warten Sie einige Sekunden und aktivieren Sie sie dann erneut, um die Seitenleiste zu aktualisieren.
+1. Öffnen Sie ein neues Finder-Fenster und überprüfen Sie, ob **Adobe Cloud Drive** unter **Standorte** angezeigt wird.
+
 
 ### Projekte werden nicht angezeigt oder einige Projekte fehlen
 
@@ -112,7 +128,7 @@ Informationen zum Arbeiten mit Adobe Cloud Drive finden Sie unter [Verwenden von
 
 * Überprüfen Sie Ihre Internetverbindung.
 * Stellen Sie sicher, dass genügend Speicherplatz verfügbar ist.
-* Überprüfen Sie die Dateistatusanzeigen auf Synchronisierungsfehler. Weitere Informationen finden Sie unter [Dateistatusanzeigen](/help/quicksilver/documents/adobe-cloud-drive/use-adobe-cloud-drive.md#file-status-indicators) in [Verwenden von Adobe Cloud Drive](/help/quicksilver/documents/adobe-cloud-drive/use-adobe-cloud-drive.md).
+* Überprüfen Sie die Dateistatusanzeigen auf Synchronisierungsfehler. Weitere Informationen finden Sie unter [Dateistatusindikatoren](/help/quicksilver/documents/adobe-cloud-drive/use-adobe-cloud-drive.md#file-status-indicators) in [Verwenden von Adobe Cloud Drive](/help/quicksilver/documents/adobe-cloud-drive/use-adobe-cloud-drive.md).
 * Starten Sie Adobe Cloud Drive neu.
 * Überprüfen Sie den Status des Adobe Cloud Drive in der Taskleiste (Windows) oder in der Menüleiste (Mac).
 
@@ -150,7 +166,7 @@ Informationen zum Arbeiten mit Adobe Cloud Drive finden Sie unter [Verwenden von
 
 **Lösungen:**
 
-* Klicken Sie mit der rechten Maustaste auf Offlinedateien und wählen Sie **Speicherplatz freigeben**.
+* Klicken Sie mit der rechten Maustaste auf Offlinedateien und wählen Sie **Freien Speicherplatz**.
 * Überprüfen Sie regelmäßig den Speicherplatz.
 * Bewahren Sie große Dateien auf, auf die Sie im reinen Cloud-Modus nur selten zugreifen.
 
@@ -187,7 +203,7 @@ Informationen zum Arbeiten mit Adobe Cloud Drive finden Sie unter [Verwenden von
 
 **Lösungen:**
 
-1. Navigieren Sie **Systemeinstellungen** > **Datenschutz und** > **Dateien und Ordner**.
+1. Wechseln Sie zu **Systemeinstellungen** > **Datenschutz und Sicherheit** > **Dateien und Ordner**.
 1. Gewähren Sie Adobe Cloud Drive Zugriff auf die entsprechenden Ordner.
 1. Wiederholen Sie den Upload.
 
@@ -205,7 +221,7 @@ Informationen zum Arbeiten mit Adobe Cloud Drive finden Sie unter [Verwenden von
 
 Wenden Sie sich bei Lizenzfragen, Problemen mit dem Projektzugriff oder einer organisationsspezifischen Konfiguration an Ihren Workfront-Administrator.
 
-Um Protokolle für die Adobe-Unterstützung freizugeben, führen Sie die Schritte unter [Ausführen des Adobe-Tool zur Protokollerfassung](https://helpx.adobe.com/de/creative-cloud/apps/troubleshoot/diagnostics-repair-tools/run-log-collector-tool.html) aus.
+Um Protokolle für die Adobe-Unterstützung freizugeben, führen Sie die Schritte in [Ausführen des Tools Adobe Log Collector](https://helpx.adobe.com/de/creative-cloud/apps/troubleshoot/diagnostics-repair-tools/run-log-collector-tool.html) aus.
 
 ## Best Practices
 
@@ -213,5 +229,5 @@ Um Protokolle für die Adobe-Unterstützung freizugeben, führen Sie die Schritt
 * **Synchronisierungsstatus überwachen.** Überprüfen Sie die Dateiindikatoren, bevor Sie Anwendungen schließen.
 * **Befolgen Sie die Ordnerstruktur des Projekts.** Organisieren Sie Dateien in Projektordnern so, wie es der Projektinhaber beabsichtigt.
 * **Verwenden Sie beschreibende Dateinamen.** Helfen Sie Ihren Team-Mitgliedern, das zu finden, was sie brauchen.
-* **Erstellen von Duplikaten vermeiden.** Machen Sie keine unnötigen Kopien von Dateien.
+* **Erstellen Sie keine Duplikate.** Machen Sie keine unnötigen Kopien von Dateien.
 

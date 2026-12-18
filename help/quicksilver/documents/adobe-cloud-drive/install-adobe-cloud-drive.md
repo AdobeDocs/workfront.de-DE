@@ -21,9 +21,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: eb8e99bec12b161958e9127e28ef208de7a0c2cf
 workflow-type: tm+mt
-source-wordcount: '532'
+source-wordcount: '552'
 ht-degree: 6%
 ---
 # Installieren von Adobe Cloud Drive
@@ -59,7 +59,7 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
 Stellen Sie vor der Installation von Adobe Cloud Drive Folgendes sicher:
 
-* Ihr Gerät erfüllt die im Abschnitt [Systemanforderungen](#system-requirements) dieses Artikels aufgeführten Systemanforderungen.
+* Ihr Gerät erfüllt die Systemanforderungen, die im Abschnitt [Systemanforderungen](#system-requirements) in diesem Artikel aufgeführt sind.
 * Ihr Unternehmen verwendet eine Version von Workfront, die die Adobe-Cloud-Datenspeicherung unterstützt.
 
 Wenn Ihr Unternehmen Anwendungsinstallationen für Sie verwaltet und Adobe Cloud Drive nicht zum Herunterladen verfügbar ist, wenden Sie sich an Ihren Workfront-Administrator.
@@ -90,8 +90,8 @@ Um sicherzustellen, dass Adobe Cloud Drive die Services erreichen kann, von dene
 1. Wechseln Sie zu [Adobe-Software-Verteilung](https://experience.adobe.com/#/downloads).
 
 1. Melden Sie sich mit Ihrer Adobe ID an.
-1. Suchen Sie in der **Allgemein** Downloads nach **Adobe Cloud Drive**.
-1. Wählen Sie das Installationsprogramm für Ihr Betriebssystem aus:
+1. Suchen Sie in der Liste **Allgemeine** Downloads nach **Adobe Cloud Drive**.
+1. Select - das Installationsprogramm für Ihr Betriebssystem:
 
    * **macOS:** Adobe Cloud Drive für Mac (ARM64 oder Intel)
    * **Windows:** Adobe Cloud Drive für Windows (x64 oder ARM64)
@@ -108,7 +108,7 @@ Verwenden Sie das Verfahren für Ihr Betriebssystem.
 
 ### Auf macOS installieren
 
-1. Öffnen Sie die heruntergeladene `.dmg`.
+1. Öffnen Sie die heruntergeladene Datei `.dmg`.
 1. Doppelklicken Sie auf das Symbol Installieren .
 1. Folgen Sie dem Einrichtungsassistenten auf dem Bildschirm.
 
@@ -118,10 +118,10 @@ Verwenden Sie das Verfahren für Ihr Betriebssystem.
 
 ### Installieren unter Windows
 
-1. Führen Sie das heruntergeladene `.exe`-Installationsprogramm aus.
+1. Führen Sie das heruntergeladene Installationsprogramm für `.exe` aus.
 
 1. Befolgen Sie die Anweisungen im Installationsassistenten.
-1. Klicken Sie **Aufforderung auf** Installieren“.
+1. Klicken Sie auf **Installieren**, wenn Sie dazu aufgefordert werden.
 1. Starten Sie **Adobe Cloud Drive** über das Startmenü.
 1. Melden Sie sich bei Aufforderung mit Ihrer Adobe ID an.
 
@@ -129,8 +129,13 @@ Verwenden Sie das Verfahren für Ihr Betriebssystem.
 
 Nach der Installation wird Adobe Cloud Drive auf Ihrem Computer als bereitgestelltes Laufwerk angezeigt:
 
-* **macOS:** In der Finder-Seitenleiste unter **Standorte** als **Adobe Cloud Drive**.
-* **Windows:** Im Datei-Explorer unter **Dieser PC** als **Adobe Cloud Drive**.
+* **macOS:** in der Finder-Seitenleiste unter **Standorte**, als **Adobe Cloud Drive**.
+* **Windows:** im Datei-Explorer unter **diesem PC** als **Adobe Cloud Drive**.
+
+>[!NOTE]
+>
+>In Mac müssen Benutzer bei der ersten Auswahl von Adobe Cloud Drive unter „Speicherorte“ auf „Finder aktivieren“ klicken.
+
 
 Ihre Adobe-Cloud-Speicherprojekte sollten als Ordner im Laufwerk aufgeführt sein.
 
