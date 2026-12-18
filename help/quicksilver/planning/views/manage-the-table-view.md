@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
+source-git-commit: d6b8847675bdda4450ffbd635019881090626e4c
 workflow-type: tm+mt
-source-wordcount: '4450'
+source-wordcount: '4451'
 ht-degree: 2%
 ---
 # Verwalten der Tabellenansicht
@@ -362,7 +362,7 @@ Sie können bis zu 500 Felder (oder Spalten) in einer Tabellenansicht hinzufüge
      * Zuletzt geändert von
      * Eintrags-ID
    * Formelfelder und Lookup-Felder verfügen über die Aggregatoren, die ihrem Feldformat entsprechen.
-   * <span class="preview"> Nachdem Sie einen Aggregator am unteren Rand einer Spalte angewendet haben, gilt der Aggregator für die gesamten Spaltenwerte (am unteren Rand der Tabelle) und am unteren Rand jeder Gruppierung, wenn eine Gruppierung angewendet wird. </span>
+   * <span class="preview"> Nachdem Sie einen Aggregator am Ende einer Spalte angewendet haben, gilt der Aggregator für die gesamten Spaltenwerte (unten in der Tabelle) und in derselben Zeile wie die Gruppierung, wenn eine Gruppierung angewendet wird. </span>
    * Die Aggregatoren auf Spaltenebene <span class="preview"> oder Gruppenebene </span> zeigen die Ergebnisse bei der Berechnung aller auf dem Bildschirm geladenen Datensätze an, nicht aber aller verfügbaren Datensätze.
 
 
