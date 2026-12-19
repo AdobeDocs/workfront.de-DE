@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
+source-git-commit: 4957f3f7f5c299a052244809ed80d805a24c2a99
 workflow-type: tm+mt
-source-wordcount: '1589'
-ht-degree: 3%
+source-wordcount: '1661'
+ht-degree: 4%
 ---
 # Überblick über Auditprotokolle
 
@@ -92,10 +92,13 @@ Die folgenden Felder werden in jedem Auditprotokolleintrag aufgezeichnet:
 * [Wechselkurs](#exchange-rate)
 * [Gruppe](#group)
 * [Aufgabengebiet](#job-role)
+* [Portfolio-Konversion](#portfolio-conversion)
+* [Primärer Ordner](#primary-folder)
 * [Priorität](#priority)
 * [Projektvoreinstellung](#project-preference)
 * [Schweregrad](#severity)
 * [Status](#status)
+* [Sandbox-Aktualisierung](#sandbox-refresh)
 * Voreinstellungen für [Aufgaben und Probleme](#tasks-issues-preferences)
 * [Benutzer](#user)
   <!--* [Login Attempt](#login-attempt)-->
@@ -292,6 +295,17 @@ Das System generiert einen Eintrag im Administratorprotokoll für Aufgabengebiet
 
 Weitere Informationen zum Konfigurieren von Aufgabengebieten finden Sie unter [Erstellen und Verwalten von Aufgabengebieten](../../../administration-and-setup/set-up-workfront/organizational-setup/create-manage-job-roles.md).
 
+### Portfolio-Konvertierung
+
+Zeichnet auf, wenn ein Portfolio für die Verwendung von Unternehmensspeicher konvertiert wird.
+
+Weitere Informationen finden Sie unter [Übersicht über den Adobe-Cloud-Speicher](/help/quicksilver/review-and-approve-work/esm-overview.md).
+
+### Primärer Ordner
+
+Datensatzerstellung, -umbenennung, -verschiebung, -löschung und -freigabe für den mit einer Aufgabe verbundenen Hauptdokumentordner, ein Problemprojekt, in dem Adobe Cloud-Speicherdokumente gespeichert sind.
+
+
 <!--
 
 ### Login Attempt {#login-attempt}
@@ -391,6 +405,10 @@ Das System generiert einen Protokolleintrag für den Schweregrad , wenn ein Benu
 * Löscht einen Problemschweregrad
 
 Weitere Informationen zum Konfigurieren von Aufgabengebieten finden Sie unter [Problemschweregrade erstellen oder anpassen](../../../administration-and-setup/customize-workfront/creating-custom-status-and-priority-labels/create-customize-issue-severities.md).
+
+### Sandbox-Aktualisierung
+
+Zeichnet die Planung und den Abbruch einer Sandbox-Aktualisierung auf. Der Abschluss der Aktualisierung wird nicht aufgezeichnet.
 
 ### Status {#status}
 

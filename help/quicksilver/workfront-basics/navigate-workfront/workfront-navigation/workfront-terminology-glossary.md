@@ -62,9 +62,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: 4957f3f7f5c299a052244809ed80d805a24c2a99
 workflow-type: tm+mt
-source-wordcount: '22041'
+source-wordcount: '22070'
 ht-degree: 97%
 ---
 # Glossar der Terminologie von [!DNL Adobe Workfront]
@@ -1788,6 +1788,15 @@ The designated full time equivalency for users. A full-time user should have 100
    <p>Beim Konvertieren eines Problems in eine Aufgabe oder ein Projekt wird die als [!UICONTROL primärer Kontakt] des Problems angegebene Person zu „[!UICONTROL Konvertiertes Problem – Urheberin/Urheber]“ des Projekts oder der Aufgabe. Wenn der [!UICONTROL primäre Kontakt] des Problems nach der Konvertierung des Problems aktualisiert wurde, wird die zum Zeitpunkt der Konvertierung unter „[!UICONTROL Konvertiertes Problem – Urheberin/Urheber]“ genannte Person als [!UICONTROL primärer Kontakt] des Problems beibehalten. Siehe auch „[!UICONTROL Konvertiertes Problem – Urheberin/Urheber]“ in diesem Artikel.</p> 
    </td> 
   </tr>
+<tr>
+<td>
+<p>[!UICONTROL Primärer Ordner]</p>
+</td>
+<td>
+<p>Der mit einer Aufgabe verknüpfte Hauptdokumentordner, Problemprojekt, in dem Adobe Cloud-Speicherdokumente gespeichert werden.</p>
+<p>Die Auditprotokolle zeichnen alle Änderungen an einem primären Ordner auf.</p>
+</td>
+</tr>
   <tr> 
    <td>[!UICONTROL Priorität]</td> 
    <td>Ein Wert, der einer Aufgabe, einem Problem oder einem Projekt zugewiesen werden kann, um festzulegen, wie wichtig sie bzw. es ist. </td> 
