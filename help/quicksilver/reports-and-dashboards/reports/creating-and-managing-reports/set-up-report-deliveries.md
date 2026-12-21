@@ -28,9 +28,9 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d8cde4790120ba508fc1745ff720964f00e45082
+source-git-commit: 0c10377909ac1dce486e39ac532611d26d9254cd
 workflow-type: tm+mt
-source-wordcount: '1582'
+source-wordcount: '1558'
 ht-degree: 1%
 ---
 # Überblick über den Berichtversand
@@ -43,10 +43,10 @@ ht-degree: 1%
 
 Sie können Berichte planen, die Benutzern automatisch nach einem festgelegten Zeitplan bereitgestellt werden, oder Sie können Berichte einmalig manuell senden. Wenn Sie einen Bericht über Adobe Workfront senden, erhält der/die Benutzende eine E-Mail mit dem Workfront-Bericht in einer separaten Anlage.
 
-Informationen zum Einrichten eines Berichts für den Versand finden Sie im Artikel [Planen eines automatischen Versands von Berichten](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-automatic-report-delivery.md).
+Informationen zum Einrichten eines Berichts für den Versand finden Sie im Artikel [Planen eines automatischen Berichtversands](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-automatic-report-delivery.md).
 
-Sie können in der Sandbox-Vorschau-Umgebung keine Berichte für den Versand planen und auch nicht manuell bereitstellen. Weitere Informationen zur Sandbox-Vorschau finden Sie im Artikel [Die Sandbox-Vorschau von Adobe Workfront](../../../administration-and-setup/set-up-workfront/workfront-testing-environments/wf-preview-sandbox-environment.md).\
-Weitere Informationen zum Bereitstellen von Berichten in der Sandbox-Vorschau-Umgebung finden Sie im Artikel [Senden eines Berichts in der Sandbox-Vorschau-Umgebung](../../../reports-and-dashboards/reports/creating-and-managing-reports/send-report-preview-sandbox-environment.md).
+Sie können in der Sandbox-Vorschau-Umgebung keine Berichte für den Versand planen und auch nicht manuell bereitstellen. Weitere Informationen zur Sandbox-Vorschau finden Sie im Artikel [Die Sandbox-Vorschau-Umgebung von Adobe Workfront](../../../administration-and-setup/set-up-workfront/workfront-testing-environments/wf-preview-sandbox-environment.md).
+
 
 ## Limits für Berichtlieferungen
 
@@ -58,27 +58,27 @@ Beachten Sie beim Planen von Berichten für den Versand Folgendes:
 
 * Sie können für jeden Bericht bis zu 10 sich wiederholende Berichtlieferungen planen.
 * Sie können festlegen, dass ein Bericht nur dann bereitgestellt wird, wenn Sie der Ersteller des Berichts sind. Wenn Sie einen Bericht senden müssen, den Sie nicht erstellt haben, können Sie ihn manuell senden.
-* <span class="preview">In der Vorschau muss jeder geplante Berichtsversand ein definiertes Enddatum haben. Wenn ein Versand zuvor auf „Niemals“ festgelegt wurde, setzt Workfront das Enddatum automatisch auf 13 Monate ab dem nächsten Versanddatum des Berichts.</span>
+* Jeder terminierte Berichtsversand muss ein festgelegtes Enddatum aufweisen. Wenn ein Versand zuvor auf „Niemals“ festgelegt wurde, setzt Workfront das Enddatum automatisch auf 13 Monate ab dem nächsten Versanddatum des Berichts.
 
 ## Exportbeschränkungen
 
 Es gibt mehrere Größenbeschränkungen, die sich darauf auswirken, wie Berichte in Workfront angezeigt werden und wie sie über einen manuellen Export, einen bereitgestellten Bericht oder über die API exportiert werden:
 
-* **10 MB Dateigröße** Dateigrößenbeschränkung für exportierte Berichte, deren Bereitstellung geplant ist. Wenn eine exportierte Datei, die an eine E-Mail angehängt ist, größer als 5 MB ist, wird ein Link, über den die Datei heruntergeladen werden kann, anstelle des angehängten exportierten Berichts per E-Mail gesendet.
+* **Dateigröße von 10 MB:** Dateigrößenbeschränkung für jeden exportierten Bericht, der für die Bereitstellung geplant ist. Wenn eine exportierte Datei, die an eine E-Mail angehängt ist, größer als 5 MB ist, wird ein Link, über den die Datei heruntergeladen werden kann, anstelle des angehängten exportierten Berichts per E-Mail gesendet.
 
   >[!NOTE]
   >
-  >Excel-XLSX-Dateien mit mehr als 10 MB generieren keine E-Mail. Sie können den Bericht manuell in dieses Format exportieren. Informationen zum Exportieren von Berichten finden Sie unter [Exportieren von Daten](../../../reports-and-dashboards/reports/creating-and-managing-reports/export-data.md).
+  >Excel-XLSX-Dateien mit mehr als 10 MB generieren keine E-Mail. Sie können den Bericht manuell in dieses Format exportieren. Informationen zum Exportieren von Berichten finden Sie unter [Daten exportieren](../../../reports-and-dashboards/reports/creating-and-managing-reports/export-data.md).
 
-* **50.000 Zeilen:** Die Anzahl der Datenzeilen, die in einem Berichtsexport für PDF- und TAB-Dateien zulässig ist.
+* **50.000 Zeilen:** Die Anzahl der Datenzeilen, die in einem Berichtsexport für .pdf- und tabulatorgetrennte Dateien zulässig sind.
 
-  Bei Excel-XLS-Dateien beträgt dieser Grenzwert **65.000 Zeilen**.
+  Für Excel-XLS-Dateien beträgt dieser Grenzwert **65.000 Zeilen**.
 
-  Bei Excel-XLSX-Dateien beträgt dieser Grenzwert **100.000 Zeilen**.
+  Für Excel-XLSX-Dateien beträgt dieser Grenzwert **100.000 Zeilen**.
 
   Von diesen Beschränkungen ausgenommen sind die Spaltenüberschriften sowie die Zeilen für Gruppierungen im Bericht. Wenn ein Bericht beispielsweise 6 Gruppierungen und 50.000 Datenzeilen enthält, enthält die exportierte Datei 50.000 Zeilen.
 
-  Wenn Ihr Bericht mehr Elemente enthält als diese Limits, erhalten Sie eine Fehlermeldung, dass der Export und die Bereitstellung des Berichts nicht erfolgreich sind. Reduzieren Sie die Anzahl der Elemente auf dem Bildschirm auf eine Zahl, die kleiner oder gleich diesen Grenzwerten ist, um die Ergebnisse liefern zu können. Wenn Sie alle Daten exportieren möchten, empfehlen wir, Filter zu verwenden, um kleinere Datenmengen zu erhalten, und dann mehrere Exporte durchzuführen. Weitere Informationen finden Sie unter [Filter - Übersicht](../../../reports-and-dashboards/reports/reporting-elements/filters-overview.md).
+  Wenn Ihr Bericht mehr Elemente enthält als diese Limits, erhalten Sie eine Fehlermeldung, dass der Export und die Bereitstellung des Berichts nicht erfolgreich sind. Reduzieren Sie die Anzahl der Elemente auf dem Bildschirm auf eine Zahl, die kleiner oder gleich diesen Grenzwerten ist, um die Ergebnisse liefern zu können. Wenn Sie alle Daten exportieren möchten, empfehlen wir, Filter zu verwenden, um kleinere Datenmengen zu erhalten, und dann mehrere Exporte durchzuführen. Weitere Informationen finden Sie unter [Übersicht über Filter](../../../reports-and-dashboards/reports/reporting-elements/filters-overview.md).
 
   Diese Beschränkungen gelten für:
 
@@ -97,8 +97,8 @@ Es gibt mehrere Größenbeschränkungen, die sich darauf auswirken, wie Berichte
 
     Weitere Informationen zum Exportieren von Nutzungsinformationen für ein Projekt finden Sie unter [Übersicht über den Bericht zur Ressourcenauslastung](../../../reports-and-dashboards/reports/using-built-in-reports/resource-utilization-report.md).
 
-* **65.530 Hyperlinks:** Dies ist eine von Excel auferlegte Grenze für Dokumente, die mehr als 65.530 Hyperlinks enthalten. Diese Dokumente können nicht geöffnet werden, wenn sie manuell exportiert oder in einem zugestellten Bericht gesendet werden. Beachten Sie, dass ein Excel-Dokument möglicherweise nur 200 Datenzeilen enthält. Wenn das Dokument jedoch mehr als 65.530 Links enthält, wird es nicht geöffnet. Diese Beschränkung besteht nur für Excel-Dateien, nicht für die anderen unterstützten Formate.
-* **256 Spalten**: Dies ist eine Beschränkung, die Excel für Dokumente vorschreibt, die mehr als 256 Spalten enthalten. Diese Dokumente können nicht manuell exportiert oder in einem bereitgestellten Bericht gesendet werden. Diese Beschränkung besteht nur für Excel-Dateien, nicht für die anderen unterstützten Formate.
+* **65.530 Hyperlinks:** Dies ist ein Limit, das Excel für Dokumente vorgibt, die mehr als 65.530 Hyperlinks enthalten. Diese Dokumente können nicht geöffnet werden, wenn sie manuell exportiert oder in einem zugestellten Bericht gesendet werden. Beachten Sie, dass ein Excel-Dokument möglicherweise nur 200 Datenzeilen enthält. Wenn das Dokument jedoch mehr als 65.530 Links enthält, wird es nicht geöffnet. Diese Beschränkung besteht nur für Excel-Dateien, nicht für die anderen unterstützten Formate.
+* **256 Spalten**: Dies ist ein Limit, das Excel Dokumenten mit mehr als 256 Spalten auferlegt. Diese Dokumente können nicht manuell exportiert oder in einem bereitgestellten Bericht gesendet werden. Diese Beschränkung besteht nur für Excel-Dateien, nicht für die anderen unterstützten Formate.
 
 Wenn Sie versuchen, Daten über das Limit hinaus zu exportieren, erhalten Sie möglicherweise nicht alle erwarteten Daten im Export. Stattdessen wird ein geänderter Bericht innerhalb des Limits erstellt.
 
@@ -118,7 +118,7 @@ Beachten Sie Folgendes:
 
 * Wenn Sie einen Bericht im Browser anzeigen, entsprechen der Zeitstempel und das Format im Bericht dem Gebietsschema und der Zeitzone Ihres Browsers, wie in den Einstellungen Ihres Browsers definiert.
 * Wenn der Bericht als E-Mail zugestellt wird, wird der Bericht mit dem Zeitstempel und dem Format zugestellt, die dem Benutzergebietsschema und der Zeitzone entsprechen, wie sie in Ihrem Workfront-Profil angegeben sind.\
-  Weitere Informationen zum Benutzergebietsschema und zur Zeitzone in Workfront finden Sie im Artikel [Bearbeiten des Benutzerprofils](../../../administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md).
+  Weitere Informationen zum Benutzergebietsschema und zur Zeitzone in Workfront finden Sie im Artikel [Benutzerprofil bearbeiten](../../../administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md).
 
 ## Berichte mit besonderer Ansicht {#reports-with-a-special-view}
 
@@ -136,13 +136,13 @@ Die folgenden Ansichten gelten als besondere Ansichten:
 >
 >Wenn der Bericht zusätzlich zur Standardregisterkarte mit einer speziellen Ansicht auch eine Matrix-Registerkarte enthält, wird der Bericht so bereitgestellt, wie er auf der Matrix-Registerkarte angezeigt wird.
 
-Weitere Informationen dazu, wie Sie eine spezielle Ansicht auf einen Bericht anwenden, finden Sie im Artikel [Erstellen eines benutzerdefinierten Berichts](../../../reports-and-dashboards/reports/creating-and-managing-reports/create-custom-report.md).
+Weitere Informationen zum Anwenden einer speziellen Ansicht auf einen Bericht finden Sie im Artikel [Erstellen eines benutzerdefinierten Berichts](../../../reports-and-dashboards/reports/creating-and-managing-reports/create-custom-report.md).
 
 ## Verwendet die bereitgestellte Datei
 
 Wenn Sie einen Bericht über Workfront senden, erhält der/die Benutzende eine E-Mail mit dem Bericht in einer separaten Anlage.
 
-* [Betreffzeile, Name des Anhangs und Berichtstitel](#subject-line-attachment-name-and-report-title)
+* [Betreffzeile, Anlagenname und Berichtstitel](#subject-line-attachment-name-and-report-title)
 * [Zeitstempel](#timestamps)
 * [Branding](#branding)
 * [Formatierung](#formatting)
@@ -151,9 +151,9 @@ Wenn Sie einen Bericht über Workfront senden, erhält der/die Benutzende eine E
 
 ### Betreffzeile, Anlagenname und Berichtstitel {#subject-line-attachment-name-and-report-title}
 
-Weitere Informationen zur Betreffzeile der zugestellten Berichts-E-Mail finden Sie unter [Planen eines automatischen Berichtsversands](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-automatic-report-delivery.md).
+Weitere Informationen zur Betreffzeile der zugestellten Berichts-E-Mail finden Sie unter [Planen eines automatischen Berichtversands](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-automatic-report-delivery.md).
 
-Der Name des angehängten Berichts lautet: *The_Name_Of_The_Report*, gefolgt vom exportierten Dateiformat.
+Der Name des angehängten Berichts lautet: *Der_Name_des_Berichts* gefolgt vom exportierten Dateiformat.
 
 Wenn Sie geplant haben, dass der bereitgestellte Bericht als PDF- oder HTML-Datei formatiert wird, lautet der Berichtstitel wie folgt:
 
@@ -219,9 +219,9 @@ Sie können sehen, ob ein Bericht für die Bereitstellung konfiguriert wurde, in
   *Die Namen aller für diesen Bericht geplanten Sendungen werden in der Spalte in einer Aufzählungsliste aufgeführt.\
   ![scheduled_reports_info_in_view.png](assets/scheduled-reports-info-in-view-350x294.png)
 
-* **Ein Filter** für das Berichtsobjekt: Erstellen Sie einen Filter für eine Liste von Berichten oder einen Bericht zu Berichten mit der folgenden Anweisung: *ID des terminierten Berichts ist nicht leer*.\
+* **Ein Filter** für das Berichtsobjekt: Erstellen Sie einen Filter für eine Berichtsliste oder einen Bericht zu Berichten mit der folgenden Anweisung: *ID des terminierten Berichts ist nicht leer*.\
   Dadurch werden nur Berichte angezeigt, die in Ihrer Liste oder Ihrem Bericht geplant wurden.\
-  ![Filter für geplante Berichte](assets/qs-scheduled-report-filter-350x101.png)\
+  ![Filter für terminierte Berichte](assets/qs-scheduled-report-filter-350x101.png)\
   Weitere Informationen zum Erstellen von Berichten finden Sie unter [Erstellen eines benutzerdefinierten Berichts](../../../reports-and-dashboards/reports/creating-and-managing-reports/create-custom-report.md). Informationen zum Erstellen eines Berichts zu Berichten finden Sie unter [Erstellen eines Berichts zu Berichtsaktivitäten](../../../reports-and-dashboards/reports/report-usage/create-report-reporting-activities.md).
 
 <!--

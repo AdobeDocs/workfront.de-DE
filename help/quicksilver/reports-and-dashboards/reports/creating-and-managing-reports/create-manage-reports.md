@@ -23,10 +23,10 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0c10377909ac1dce486e39ac532611d26d9254cd
 workflow-type: tm+mt
-source-wordcount: '131'
-ht-degree: 19%
+source-wordcount: '123'
+ht-degree: 30%
 ---
 # Erstellen und Verwalten von Berichten
 
@@ -34,25 +34,24 @@ ht-degree: 19%
 
 Dieser Abschnitt enthält die folgenden Artikel:
 
-* [Erstellen eines Berichts](../../../reports-and-dashboards/reports/creating-and-managing-reports/create-report.md)
-* [Erstellen eines benutzerdefinierten Berichts](../../../reports-and-dashboards/reports/creating-and-managing-reports/create-custom-report.md)
+* [Bericht erstellen](../../../reports-and-dashboards/reports/creating-and-managing-reports/create-report.md)
+* [Benutzerdefinierten Bericht erstellen](../../../reports-and-dashboards/reports/creating-and-managing-reports/create-custom-report.md)
 * [Bericht ausführen](../../../reports-and-dashboards/reports/creating-and-managing-reports/run-report.md)
 * [Erstellen eines Matrix-Berichts](../../../reports-and-dashboards/reports/creating-and-managing-reports/create-matrix-report.md)
 * [Kopie eines Berichts erstellen](../../../reports-and-dashboards/reports/creating-and-managing-reports/create-copy-report.md)
 * [Berichte nach Zeitrahmen filtern](/help/quicksilver/reports-and-dashboards/reports/creating-and-managing-reports/filter-reports-time-frames.md)
 * [Eingabeaufforderung zu einem Bericht hinzufügen](../../../reports-and-dashboards/reports/creating-and-managing-reports/add-prompt-report.md)
-* [Hinzufügen eines Diagramms zu einem Bericht](../../../reports-and-dashboards/reports/creating-and-managing-reports/add-chart-report.md)
+* [Diagramm zu einem Bericht hinzufügen](../../../reports-and-dashboards/reports/creating-and-managing-reports/add-chart-report.md)
 * [Übersicht über den Berichtsversand](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-report-deliveries.md)
 * [Planen eines automatischen Berichtsversands](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-automatic-report-delivery.md)
 * [Freigeben eines Berichts in Adobe Workfront](../../../reports-and-dashboards/reports/creating-and-managing-reports/share-report.md)
-* [Bericht mit den Zugriffsrechten eines anderen Benutzers ausführen und bereitstellen](../../../reports-and-dashboards/reports/creating-and-managing-reports/run-deliver-report-access-rights-another-user.md)
-* [Senden eines Berichts in der Sandbox-Vorschau-Umgebung](../../../reports-and-dashboards/reports/creating-and-managing-reports/send-report-preview-sandbox-environment.md)
-* [Referenzieren eines benutzerdefinierten Formulars in einem Bericht](../../../reports-and-dashboards/reports/creating-and-managing-reports/reference-custom-form-report.md)
+* [Ausführen und Bereitstellen eines Berichts mit den Zugriffsrechten einer anderen Person](../../../reports-and-dashboards/reports/creating-and-managing-reports/run-deliver-report-access-rights-another-user.md)
+* [Benutzerdefiniertes Formular in einem Bericht referenzieren](../../../reports-and-dashboards/reports/creating-and-managing-reports/reference-custom-form-report.md)
 * [Exportieren von Daten](../../../reports-and-dashboards/reports/creating-and-managing-reports/export-data.md)
 * [Erstellen von Finanzdatenberichten mit eindeutigen Wechselkursen](../../../reports-and-dashboards/reports/creating-and-managing-reports/create-financial-data-reports-unique-exchange-rates.md)
 * [Berichteinstellungen bearbeiten](../../../reports-and-dashboards/reports/creating-and-managing-reports/edit-report-settings.md)
-* [Ändern des Inhabers eines Berichts](../../../reports-and-dashboards/reports/creating-and-managing-reports/change-owner-report.md)
-* [Bericht im Bereich „Aktualisierungen“ mit einem Journaleintragsbericht](../../../reports-and-dashboards/reports/creating-and-managing-reports/create-journal-entry-report.md)
+* [Besitzer eines Berichts ändern](../../../reports-and-dashboards/reports/creating-and-managing-reports/change-owner-report.md)
+* [Bericht zum Bereich „Aktualisierungen“ mit einem Journaleintragsbericht](../../../reports-and-dashboards/reports/creating-and-managing-reports/create-journal-entry-report.md)
 * [Erstellen eines Berichts zur Benutzerdelegierung](../../../reports-and-dashboards/reports/creating-and-managing-reports/create-user-delegation-report.md)
 
 <!--outdated: For in-depth training on reports, see [Basic Report Creation Program for the new Workfront experience](https://one.workfront.com/s/basic-report-creation-program).-->
