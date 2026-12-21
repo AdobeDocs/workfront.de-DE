@@ -10,9 +10,9 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: e33b4264741f952524f84c192da1cf7ace1eaac3
 workflow-type: tm+mt
-source-wordcount: '287'
+source-wordcount: '291'
 ht-degree: 0%
 ---
 # Überblick über CX Enterprise Coworker in Workfront
@@ -33,7 +33,7 @@ Weitere Informationen zu Coworker und seinen Funktionen finden Sie unter [Übers
 
 Informationen zur Verwendung von Coworker in Workfront finden Sie unter [Verwenden von CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md).
 
-Informationen zu den in „Mitarbeiter“ in Workfront verfügbaren Kenntnissen finden Sie unter [Workfront-Kenntnisse in CX Enterprise Coworker](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md).
+Informationen zu den in Coworker in Workfront verfügbaren Kenntnissen und Funktionen finden Sie unter [Workfront-Kenntnisse und -Funktionen in CX Enterprise Coworker](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md).
 
 Informationen zu Eingabeaufforderungen für einen Kollegen in Workfront finden Sie in den Eingabeaufforderungen im Artikel [Verwenden des Adobe Workfront MCP-Servers](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md).
 

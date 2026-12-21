@@ -22,9 +22,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ea962a3458b52b2bd7f18f5922930b4929dd9440
+source-git-commit: 4cf202e9fcb76213cce2c7d3bc1f2db38149ac92
 workflow-type: tm+mt
-source-wordcount: '974'
+source-wordcount: '977'
 ht-degree: 5%
 ---
 
@@ -122,7 +122,12 @@ Logik wird in Auswahl-, Datums- und Typeahead-Feldern unterstützt.
 | Benutzerdefinierte Formulare | |
 | Priorität | |
 
-> **Hinweis:** Beim Ändern der **Aktion** werden alle bereits konfigurierten Felder gelöscht und nur die Felder für die neue Auswahl angezeigt. Wählen Sie die Aktion aus, bevor Sie die anderen Einstellungen eingeben.
+> **Hinweis:** Beim Wechseln zwischen „Einzelne Aufgabe erstellen“ und „Einzelnes Problem erstellen“ werden absichtlich kompatible gemeinsame Felder (übergeordnetes Projekt, Beauftragter, Priorität) beibehalten und nur Felder gelöscht, die für den Zielobjekttyp ungültig sind. <!--from Clint G in slack: https://workfront.slack.com/archives/C0CSDVBLXV3/p1797287893591089-->
+
+<!--
+Old, not accurate: 
+Changing the **Action** clears any fields you already configured and shows only the fields for the new selection. Choose the action before you fill in the other settings.
+-->
 
 ## &#x200B;4. Formular freigeben
 
