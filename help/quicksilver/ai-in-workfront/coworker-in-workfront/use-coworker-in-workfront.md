@@ -10,12 +10,14 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 24dc4011a3326821fde5dc955cdf13da46b0d2b8
 workflow-type: tm+mt
-source-wordcount: '518'
-ht-degree: 8%
+source-wordcount: '587'
+ht-degree: 6%
 ---
 # Verwenden von CX Enterprise Coworker in Workfront
+
+<div class="preview">Die hervorgehobenen Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Sie ist nur in der Vorschau -Umgebung für alle Kunden verfügbar.</div>
 
 Sie können in Workfront auf CX Enterprise Coworker zugreifen.
 
@@ -26,7 +28,7 @@ Bei Verwendung von Coworker in Workfront kann mit Informationen und Objekten arb
 
 Da Coworker Teil des größeren Adobe CX Enterprise-Ökosystems ist, können Sie Coworker verwenden, um mit Informationen und Objekten in anderen Adobe-Produkten zu arbeiten, entweder in der rechten Leiste in Workfront oder Sie können von Workfront in die Adobe-Coworker-Oberfläche springen.
 
-Weitere Informationen zu Coworker und seinen Funktionen außerhalb von Workfront finden Sie in der [Übersicht über den Adobe CX Enterprise Coworker-Chat](https://experienceleague.adobe.com/de/docs/coworker/content/chat/overview).
+Weitere Informationen zu Coworker und seinen Funktionen außerhalb von Workfront finden Sie in der [Übersicht über den Adobe CX Enterprise Coworker-Chat](https://experienceleague.adobe.com/en/docs/coworker/content/chat/overview).
 
 
 ## Zugriffsanforderungen
@@ -62,8 +64,12 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
 ## Verwenden von Kollegen in Workfront
 
-1. Klicken Sie oben auf einer Workfront-Seite auf das Symbol „Mitarbeiter“ ![Symbol „Mitarbeiter“](assets/coworker-icon.png).
-1. Geben Sie Ihre Frage oder Ihren Prompt in das Panel auf der rechten Seite des Bildschirms ein.
+1. Führen Sie einen der folgenden Schritte aus:
+
+   * Klicken Sie oben auf einer Workfront-Seite auf das Symbol „Mitarbeiter“ ![Symbol „Mitarbeiter“](assets/coworker-icon.png).
+   * <span class="preview">Geben Sie auf Ihrer Startseite eine Frage oder Eingabeaufforderung in das Feld **Mitarbeiter fragen** oben auf der Seite ein, oder klicken Sie auf eine vorgeschlagene Eingabeaufforderung. Weitere Informationen finden Sie unter [Mitarbeiter von zu Hause aus fragen](/help/quicksilver/workfront-basics/using-home/using-the-home-area/get-started-with-home.md#coworker-prompt-box).</span>
+
+1. (Bedingt) Wenn Sie auf das Symbol „Mitarbeiter“ geklickt haben, geben Sie Ihre Frage oder Eingabeaufforderung in das Bedienfeld rechts am Bildschirm ein.
 
 1. Wenn Coworker nicht die gewünschte Antwort liefert, verfeinern Sie Ihre Eingabeaufforderung und versuchen Sie es erneut.
 
@@ -79,11 +85,11 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
    * **Mikrofon**: Diktieren Sie Ihre Nachricht mit Spracheingabe. Select stoppt die Aufzeichnung erneut.
    * **Senden**: Senden Sie die Nachricht. Während der Coworker Chat reagiert, wird dies zu einem Stopp-Steuerelement, das Sie verwenden können, um zu unterbrechen.
 
-   Weitere Informationen zu diesen Aktionen finden Sie unter [Das Chat-Eingabefeld](https://experienceleague.adobe.com/de/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#the-chat-input-box) in der Dokumentation zu Adobe CX Enterprise Coworker.
+   Weitere Informationen zu diesen Aktionen finden Sie unter [Das Chat-Eingabefeld](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#the-chat-input-box) in der Dokumentation zu Adobe CX Enterprise Coworker.
 
 1. Um frühere Chats anzuzeigen und zu verwalten, klicken Sie auf das Symbol Chats ![Chats icon](assets/ai-icon.png) im Bedienfeld „Mitarbeiter“.
 
-   Weitere Informationen zu Chats finden Sie unter [Verwalten Ihrer Chats](https://experienceleague.adobe.com/de/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#manage-your-chats) in der Dokumentation zu Adobe CX Enterprise Coworker.
+   Weitere Informationen zu Chats finden Sie unter [Verwalten Ihrer Chats](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#manage-your-chats) in der Dokumentation zu Adobe CX Enterprise Coworker.
 1. Um das Bedienfeld „Mitarbeiter“ zu erweitern, klicken Sie auf das Symbol „Erweitern“ ![Symbol „Erweitern“](assets/coworker-expand-icon.png).
 1. Um zur Adobe CX Enterprise Coworker-Benutzeroberfläche zu gelangen, klicken Sie oben rechts auf der Seite auf das Apps-Symbol ![Apps-Symbol](assets/apps-icon.png) und wählen Sie Coworker aus der Liste der verfügbaren Apps aus.
 
