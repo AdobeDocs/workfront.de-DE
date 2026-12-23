@@ -18,10 +18,10 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 1dfe5e65561accf5232045ae70b43a03656f4e79
 workflow-type: tm+mt
-source-wordcount: '1003'
-ht-degree: 7%
+source-wordcount: '1106'
+ht-degree: 6%
 ---
 # Erste Schritte mit der Startseite
 
@@ -37,6 +37,9 @@ ht-degree: 7%
 >
 >Der Inhalt in diesem Artikel wurde durch den Inhalt des Artikels Erste Schritte mit der neuen Startseite ersetzt. Die neue Startseite wird jetzt als Startseite bezeichnet.
 
+
+<div class="preview">Die hervorgehobenen Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Sie ist nur in der Vorschau -Umgebung für alle Kunden verfügbar.</div>
+
 Das neue Zuhause in Adobe Workfront soll das aktuelle Zuhause-Erlebnis verbessern und Ihnen gleichzeitig eine flexiblere Möglichkeit bieten, sich auf die richtige Arbeit zu konzentrieren.
 
 Die neue Startseite ist eine leistungsstarke neue Funktion zur Verwaltung Ihrer Arbeit. Sie können diesen flexiblen Bereich anpassen, um die für Sie wichtigsten Aufgaben hervorzuheben und die Verwaltung von Aufgaben, Problemen, Anfragen und Genehmigungen zu optimieren.
@@ -44,6 +47,19 @@ Die neue Startseite ist eine leistungsstarke neue Funktion zur Verwaltung Ihrer 
 ## Anpassen der neuen Startseite
 
 Die neue Startseite ist in hohem Maße anpassbar, sodass Sie die Widgets auswählen können, die Ihre wichtigsten Arbeiten verfolgen, den Umfang dieser Arbeiten nach dem Fälligkeitsdatum filtern und sogar einen Farbtupfer hinzufügen können.
+
+
+<div class="preview">
+
+### Aufforderungsfeld für Kollegen {#coworker-prompt-box}
+
+Oben auf der Startseite können Sie unter der Begrüßung mit einem Eingabeaufforderungsfeld eine Unterhaltung mit CX Enterprise Coworker beginnen, ohne die Startseite verlassen zu müssen. Geben Sie eine Frage, eine Idee oder eine Aufgabe in das Feld ein oder klicken Sie auf eine der vorgeschlagenen Eingabeaufforderungen, und der Mitarbeiter öffnet sich im Seitenbereich, um auf Ihre Eingabeaufforderung zu reagieren.
+
+Wenn dieses Feld nicht sichtbar ist, ist die Option „Mitarbeiter“ für Ihre Organisation nicht aktiviert.
+
+Weitere Informationen finden Sie unter [Verwenden von CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md).
+
+</div>
 
 ### Widgets
 
@@ -79,7 +95,7 @@ Im Folgenden finden Sie die 11 Widgets, aus denen Sie derzeit wählen können, s
     Zeigt alle ausstehenden, zugewiesenen, delegierten und gesendeten Genehmigungen an, sowie eine Schaltfläche zum Delegieren von Genehmigungen und Schaltflächen zum direkten Treffen von Genehmigungsentscheidungen innerhalb des Widgets.
 
 * **Metriken für Dokumentengenehmigung**\
-        Zeigt zwei Diagramme mit Informationen zur durchschnittlichen Dokumentzeit und zu Entscheidungen sowie Listenansichten mit ausstehenden und überfälligen Genehmigungen. Dieses Widget kann nur verwendet werden, wenn [Einheitliche Genehmigungen](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/document-approvals-overview.md) aktiviert ist.
+        Zeigt zwei Diagramme mit Informationen zur durchschnittlichen Dokumentzeit und zu Entscheidungen sowie Listenansichten mit ausstehenden und überfälligen Genehmigungen. Für die Verwendung dieses Widgets müssen [einheitliche Genehmigungen](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/document-approvals-overview.md) aktiviert sein.
 
 * **Erwähnungen**\
         Es werden aktuelle Kommentare angezeigt, die Sie in den letzten zwei Wochen hinzugefügt haben, oder Kommentare, bei denen andere Benutzer Sie getaggt haben. Sie können die Schaltfläche Antworten verwenden, um eine Antwort innerhalb des Widgets zu erstellen.
@@ -154,20 +170,20 @@ Standardmäßig werden auf der Startseite je nach Lizenztyp einige spezifische W
 
 Sie können Ihrer Startseite ein wenig persönlichen Flare hinzufügen, indem Sie ein farbiges Banner am oberen Seitenrand auswählen.
 
-**So ändern Sie die Farbe Ihres Startseiten-Hintergrunds:**
+**Farbe des Startseiten-Hintergrunds ändern:**
 
 1. Gehen Sie auf die Startseite, indem Sie einen der folgenden Schritte ausführen:
 
-   * Wenn die Startseite als Landingpage festgelegt ist, klicken Sie auf das Symbol **Adobe Workfront** ![Adobe Workfront](assets/home-icon-30x29.png)Symbol in der linken oberen Ecke Ihres Bildschirms.
-   * Klicken Sie auf das **Hauptmenü**-Symbol in der oberen rechten Ecke des Bildschirms oder auf das **Hauptmenü**-Symbol ![Hauptmenüsymbol](assets/main-menu-icon.png) in der oberen linken Ecke, falls verfügbar, und klicken Sie dann auf **Startseite**.
+   * Wenn die Startseite als Landingpage festgelegt ist, klicken Sie auf das **Adobe Workfront**-Symbol ![Adobe Workfront-Symbol](assets/home-icon-30x29.png) in der linken oberen Ecke Ihres Bildschirms.
+   * Klicken Sie auf das Symbol **Hauptmenü** in der oberen rechten Ecke des Bildschirms oder auf das Symbol **Hauptmenü** ![Hauptmenüsymbol](assets/main-menu-icon.png) in der oberen linken Ecke, falls verfügbar, und klicken Sie dann auf **Startseite**.
 
-1. Klicken **oben rechts** Bildschirm auf „Anpassen“.
+1. Klicken Sie oben rechts im Bildschirm auf **Anpassen**.
 
-   ![Schaltfläche „Anpassen](assets/customize-button.png)
+   ![Schaltfläche anpassen](assets/customize-button.png)
 
    Das Bedienfeld „Anpassen“ wird geöffnet.
 
-1. Klicken Sie **Abschnitt** Hintergrund“ des Bedienfelds **Anpassen** auf die Farbe, die Sie für Ihren Starthintergrund auswählen möchten. Sie können auch auf **Keine** klicken, um den Hintergrund zu entfernen.
+1. Klicken Sie im Abschnitt **Hintergrund** des Bedienfelds **Anpassen** auf die Farbe, die Sie für Ihren Startseiten-Hintergrund auswählen möchten. Sie können auch auf **Keine** klicken, um den Hintergrund zu entfernen.
 
 
 

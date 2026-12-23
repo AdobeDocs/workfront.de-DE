@@ -10,12 +10,14 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 24dc4011a3326821fde5dc955cdf13da46b0d2b8
 workflow-type: tm+mt
-source-wordcount: '518'
-ht-degree: 8%
+source-wordcount: '587'
+ht-degree: 6%
 ---
 # Verwenden von CX Enterprise Coworker in Workfront
+
+<div class="preview">Die hervorgehobenen Informationen auf dieser Seite beziehen sich auf Funktionen, die noch nicht allgemein verfügbar sind. Sie ist nur in der Vorschau -Umgebung für alle Kunden verfügbar.</div>
 
 Sie können in Workfront auf CX Enterprise Coworker zugreifen.
 
@@ -62,8 +64,12 @@ Weitere Informationen finden Sie unter [Zugriffsanforderungen](/help/quicksilver
 
 ## Verwenden von Kollegen in Workfront
 
-1. Klicken Sie oben auf einer Workfront-Seite auf das Symbol „Mitarbeiter“ ![Symbol „Mitarbeiter“](assets/coworker-icon.png).
-1. Geben Sie Ihre Frage oder Ihren Prompt in das Panel auf der rechten Seite des Bildschirms ein.
+1. Führen Sie einen der folgenden Schritte aus:
+
+   * Klicken Sie oben auf einer Workfront-Seite auf das Symbol „Mitarbeiter“ ![Symbol „Mitarbeiter“](assets/coworker-icon.png).
+   * <span class="preview">Geben Sie auf Ihrer Startseite eine Frage oder Eingabeaufforderung in das Feld **Mitarbeiter fragen** oben auf der Seite ein, oder klicken Sie auf eine vorgeschlagene Eingabeaufforderung. Weitere Informationen finden Sie unter [Mitarbeiter von zu Hause aus fragen](/help/quicksilver/workfront-basics/using-home/using-the-home-area/get-started-with-home.md#coworker-prompt-box).</span>
+
+1. (Bedingt) Wenn Sie auf das Symbol „Mitarbeiter“ geklickt haben, geben Sie Ihre Frage oder Eingabeaufforderung in das Bedienfeld rechts am Bildschirm ein.
 
 1. Wenn Coworker nicht die gewünschte Antwort liefert, verfeinern Sie Ihre Eingabeaufforderung und versuchen Sie es erneut.
 
